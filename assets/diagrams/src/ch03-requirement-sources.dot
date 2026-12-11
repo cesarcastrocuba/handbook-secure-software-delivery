@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ arch [label="Security architecture\nshared services, controls"];
+ reg [label="Regulation and contracts\nPCI DSS, GDPR, CRA"];
+ tm [label="Threat models,\nincidents, findings"];
+ asvs [label="Verification standard\nOWASP ASVS by tier"];
+ cat [class="focal", label="Requirements catalogue\none set per product,\nsource and method per item"];
+ arch -> cat; reg -> cat; tm -> cat; asvs -> cat;
+}

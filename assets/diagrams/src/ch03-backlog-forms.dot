@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ req [class="focal", label="Security requirement"];
+ story [label="Security story\na capability to build"];
+ dod [label="Definition of done\napplies to every change"];
+ ac [label="Acceptance criterion\nconstrains one feature"];
+ con [label="Constraint\nrecorded in decisions"];
+ req -> story; req -> dod; req -> ac; req -> con;
+}
