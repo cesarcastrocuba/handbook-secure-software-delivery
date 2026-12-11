@@ -99,6 +99,26 @@
       "png_sha256": "5f8e52a365aca478d1b7e811eccb8193150cbd509832142bc18b3b4ae0fd66d7",
       "source_sha256": "d4d872e62974140505168712b49ac054390a448a7e4187c79ee56f5ad7c602cc",
       "styled_source_sha256": "3c4facb334f080f3723844e88af8cdc8a8cb777fa8ba9189205a4d687c4a90a2"
+    },
+    "ch06-automation-layers": {
+      "png_sha256": "702631042d16ea5b2c046bcd49c680988a937bfb76c0177c4906a53d9e89f5ed",
+      "source_sha256": "ae3450b28081cc7601ea87a38b1aa63262301296f5ecfd9b7a76010dd1db7225",
+      "styled_source_sha256": "51ed6edb0ebb614080450daaf0084b8507f21c36392c22d1e29abf660aac19e3"
+    },
+    "ch06-change-type-questions": {
+      "png_sha256": "f153bf9593ce53413286c0dff8d5cf0598c427147f56b54f58ec167614726759",
+      "source_sha256": "a7d09ab97c40c435c75bf5f511075ac812b00a4dde019a28ca954fd56821d60e",
+      "styled_source_sha256": "fc62453bf8307c03ca1c49e3fa083ca40816a64433ba3920a6bf3b16b0e59531"
+    },
+    "ch06-refund-review": {
+      "png_sha256": "35c864f434600110ec24dbdad799bcd0fbf2b6f7fb11fa99d509d5e69207769d",
+      "source_sha256": "3478e8ba170999759f0c212b33a7bd6023be2d9de00cc25e6427fa9621e8a87e",
+      "styled_source_sha256": "b93bac0c7b3beaf61ab7550d7109a451cd1c3df6284ff1716d28049eeaacb160"
+    },
+    "ch06-review-levels": {
+      "png_sha256": "577a52b44a95468b2f9b655b64ee3faed9db60097aee39dc82edc88cb887e3c0",
+      "source_sha256": "3bf5501c17b242631cef4d713cc85e9729e2d22ea63a4ff81cc8317a2749c81c",
+      "styled_source_sha256": "6e4e8aac18cea9449d700eacf92db4aeab9e3d7889815fec13e8e7e3ae976326"
     }
   },
   "style": {

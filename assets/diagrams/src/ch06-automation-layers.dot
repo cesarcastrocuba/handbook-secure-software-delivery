@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Pull request"];
+ auto [label="Automated checks\non changed lines"];
+ blk [label="Blocking: secrets, high-\nconfidence rules, critical\nfixable dependencies, tests"];
+ adv [label="Advisory: new and\nlower-confidence rules"];
+ human [class="focal", label="Human review:\nlogic, authorization,\ndesign"];
+ merge [label="Merge policy"];
+ pr -> auto; auto -> blk; auto -> adv; blk -> human; adv -> human; human -> merge;
+}
