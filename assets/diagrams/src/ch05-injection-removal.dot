@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ inv [label="Inventory\n37 call sites"];
+ qb [label="Typed query builder,\nallow-listed sort columns"];
+ rep [label="Rule in report mode"];
+ mig [label="Migrate, external\nendpoints first"];
+ blk [class="focal", label="Rule blocking\nat zero call sites"];
+ share [label="Shared rule package,\n31 of 40 repositories"];
+ inv -> qb -> rep -> mig -> blk -> share;
+}

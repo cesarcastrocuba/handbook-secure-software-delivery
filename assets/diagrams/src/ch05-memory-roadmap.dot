@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ inv [label="Inventory of\nmemory-unsafe code"];
+ new [label="New components in\na memory-safe language"];
+ rw [class="focal", label="Rewrite exposed\nparsers and protocol\nhandlers"];
+ hard [label="Harden and fuzz\nwhat remains"];
+ meas [label="Measure unsafe code\nand defects found"];
+ inv -> new; inv -> rw; inv -> hard; new -> meas; rw -> meas; hard -> meas;
+}

@@ -52,6 +52,16 @@
       "title": "18.1 Threat Modeling at Component Level",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-threat-modeling"
     },
+    "SW:18.2": {
+      "number": "18.2",
+      "title": "18.2 Secure Design Principles in Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-secure-design-principles"
+    },
+    "SW:18.3": {
+      "number": "18.3",
+      "title": "18.3 Input Handling and Injection Defenses",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-input-handling"
+    },
     "SW:18.7": {
       "number": "18.7",
       "title": "18.7 Verification Standards",

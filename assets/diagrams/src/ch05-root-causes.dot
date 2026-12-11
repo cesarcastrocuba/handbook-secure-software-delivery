@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ node [shape=box];
+ c1 [label="Strings joined\nwith untrusted data"]; r1 [label="Parameterized queries,\nquery builder"];
+ c2 [label="Output without\ncontext encoding"]; r2 [label="Auto-encoding templates,\ntrusted types"];
+ c3 [label="Checks each handler\nmust remember"]; r3 [class="focal", label="Central policy point,\ndeny by default"];
+ c4 [label="Manual memory\nmanagement"]; r4 [label="Memory-safe language,\nhardening, fuzzing"];
+ c1 -> r1; c2 -> r2; c3 -> r3; c4 -> r4;
+}
