@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ tpl [label="Service template\nwith security settings"];
+ lib [label="Shared libraries\n(encoding, authorization,\nURL fetch, crypto)"];
+ code [label="Team code"];
+ rule [class="focal", label="Tool rules on\nunsafe functions"];
+ sup [label="Suppression with reason,\nexpiry, approver"];
+ tst [label="Response tests for\nheaders and cookies"];
+ tpl -> code; lib -> code; code -> rule; rule -> sup [label="exception"]; code -> tst;
+}

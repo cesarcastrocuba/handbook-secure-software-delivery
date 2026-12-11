@@ -5,6 +5,7 @@ chapters:
   - chapters/ch02-secure-development-programmes-and-maturity.qmd
   - chapters/ch03-security-requirements-and-abuse-cases.qmd
   - chapters/ch04-threat-modelling-in-delivery-teams.qmd
+  - chapters/ch05-secure-coding-practices.qmd
 back: []
 appendices: []
 references: []

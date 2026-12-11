@@ -79,6 +79,26 @@
       "png_sha256": "831982981d1052174975c4690203bcdfb36de33a5c81ab0358de09841d7a4b29",
       "source_sha256": "0cb544dd2cbf19307ace7296b01db53cc5dd93016cb7655df619b3e35b83bbd6",
       "styled_source_sha256": "40ba13be40a17c710214f973e6e849297441f5006405be03b0c90b64ab3bb215"
+    },
+    "ch05-injection-removal": {
+      "png_sha256": "d1a194168805c2c034e4c7b2c0a7e0f7d7b719354e21b3add619c00547dadbcb",
+      "source_sha256": "a05133a615f81ba9c95f33c239b764d4caf8f4b9f65e5c737066ee08e31409ae",
+      "styled_source_sha256": "4b79a119da87b8941c7e2ef5aa806395a77305326c7e1702e713fc29e334b8b2"
+    },
+    "ch05-memory-roadmap": {
+      "png_sha256": "94875dd0b574c226e4a4db376eab9abc39c22f8d2573a082e814111c4181ecb9",
+      "source_sha256": "d8ec5d6d296fe15345c8732c0c5a8ad74c41b9dd488d29e5d26bfc7c14251323",
+      "styled_source_sha256": "6b16e93dd3027ad7993796ee1fe160ef0f511a9f1d89f0feb725e309fcb6130e"
+    },
+    "ch05-root-causes": {
+      "png_sha256": "ec372aa7ae0dab6c7b5ccd5d68823465e5947e1a3394ff6357bab5e2c48c1496",
+      "source_sha256": "86c15ef0ebc268353dcdbe57fa8a5e33d3d7be741a47d545284ef4fc09c7163c",
+      "styled_source_sha256": "b4a4bd173dde050c941ca8481ce5dbeb2b31309b00d4da859dc7481cb28146de"
+    },
+    "ch05-safe-defaults": {
+      "png_sha256": "5f8e52a365aca478d1b7e811eccb8193150cbd509832142bc18b3b4ae0fd66d7",
+      "source_sha256": "d4d872e62974140505168712b49ac054390a448a7e4187c79ee56f5ad7c602cc",
+      "styled_source_sha256": "3c4facb334f080f3723844e88af8cdc8a8cb777fa8ba9189205a4d687c4a90a2"
     }
   },
   "style": {
