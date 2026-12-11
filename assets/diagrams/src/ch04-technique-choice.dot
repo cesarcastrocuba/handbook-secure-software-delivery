@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ chg [label="Change to model"];
+ d [shape=diamond, label="Main concern"];
+ stride [class="focal", label="STRIDE\non new flows and\ntrust boundaries"];
+ tree [label="Attack tree\nfor a goal such as\naccount takeover"];
+ abuse [label="Abuse cases\nfor business logic\nand fraud"];
+ lind [label="LINDDUN\nfor personal data"];
+ out [shape=box, label="Threats -> backlog items -> tests"];
+ chg -> d; d -> stride [label="technical"]; d -> tree [label="attacker goal"];
+ d -> abuse [label="misuse"]; d -> lind [label="privacy"];
+ stride -> out; tree -> out; abuse -> out; lind -> out;
+}

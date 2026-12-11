@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-secure-software-delivery-foundations.qmd
   - chapters/ch02-secure-development-programmes-and-maturity.qmd
   - chapters/ch03-security-requirements-and-abuse-cases.qmd
+  - chapters/ch04-threat-modelling-in-delivery-teams.qmd
 back: []
 appendices: []
 references: []

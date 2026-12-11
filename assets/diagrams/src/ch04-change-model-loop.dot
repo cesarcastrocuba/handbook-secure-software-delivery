@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ trig [label="Change meets\na trigger"];
+ q1 [label="What are we\nworking on?"];
+ q2 [class="focal", label="What can\ngo wrong?"];
+ q3 [label="What are we going\nto do about it?"];
+ q4 [label="Did we do a\ngood enough job?"];
+ model [shape=folder, label="Living system model\nin the repository"];
+ trig -> q1 -> q2 -> q3 -> q4;
+ q4 -> model [label="update"];
+ model -> q1 [label="start from"];
+}

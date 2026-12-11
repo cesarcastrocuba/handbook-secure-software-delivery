@@ -59,6 +59,26 @@
       "png_sha256": "4c513af95d5552efff12906b4407886089dee651f5ef19eaec155061a60c2065",
       "source_sha256": "3f1c03a7e63ee0a3d836f48d9edcb415fa1667259bf63baf81ac369bd2a87670",
       "styled_source_sha256": "f2c1788df6247de7207f05984819c8c3774fefd0b7fff483edccad6e1ef3ac40"
+    },
+    "ch04-change-model-loop": {
+      "png_sha256": "7dfbf7ce30f8254c19a8070c991d66ffe6c00375ac4c460ddc1da37f1ba8a1f7",
+      "source_sha256": "3bb0d73b74e3d023ec8929abb407bfafd0e3a017b34c9e9f92dc98add2c9a368",
+      "styled_source_sha256": "65714d7ac44bf2e3f99cbf57cc40e35145d4999f042a8dba6564bb94fedee235"
+    },
+    "ch04-model-as-code": {
+      "png_sha256": "a080ec0bf347a033b673cd6300cd901b2585a1e4729bf3c115410c84fbbe6fdc",
+      "source_sha256": "44b10376c6e044a1634ac3abb2849f76acc350e57464d6d49899f0829d66ecaf",
+      "styled_source_sha256": "75d508a34fd4014c9379fd1f6d1f55b1f07c8b6988023e6eb1ff5fcbeb590d87"
+    },
+    "ch04-sms-signin-change": {
+      "png_sha256": "ab9bcc1dfb5e42b1778371b67692f907cf441bd3a9c0b6e07c0342587b0cffb4",
+      "source_sha256": "0b72d9311484472c6afafc021f965ab8823edcca07e19b5cbcb0c29a0b622d45",
+      "styled_source_sha256": "d39cdc18821f2235f6a6e61c623a536ad7cb616d4f2a1f5f342e3a15bf94ecaa"
+    },
+    "ch04-technique-choice": {
+      "png_sha256": "831982981d1052174975c4690203bcdfb36de33a5c81ab0358de09841d7a4b29",
+      "source_sha256": "0cb544dd2cbf19307ace7296b01db53cc5dd93016cb7655df619b3e35b83bbd6",
+      "styled_source_sha256": "40ba13be40a17c710214f973e6e849297441f5006405be03b0c90b64ab3bb215"
     }
   },
   "style": {
