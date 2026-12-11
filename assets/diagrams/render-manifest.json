@@ -39,6 +39,26 @@
       "png_sha256": "5f53e2500c4123b567de11d536462d1c1fbde971988e1ae5e78cf730eaaeeefb",
       "source_sha256": "4d63a568203b631ec32e1448dc3f081c2a03d33f823ddf7749c6c5510f69790a",
       "styled_source_sha256": "027ba68f0115f21318b977cf25b44e72b904c201e895c6a51225a96a4c93cb6b"
+    },
+    "ch03-abuse-to-test": {
+      "png_sha256": "0905d5b548f0948e10020cdc09bc55778d507d655c1e44384388347e7de2147f",
+      "source_sha256": "3932ebfeeb35b1901979dcf8c8e469abc4098d47612654459c38fa5fa9066254",
+      "styled_source_sha256": "8c6ceb8b65b98a717848df8c8b7f62a6f3d7e1e331b4aec7035faf7e49fb0051"
+    },
+    "ch03-backlog-forms": {
+      "png_sha256": "70835664c22a5d2dd39211db36855dfbca31fecd47e7a0ea72b8e6bd68490f71",
+      "source_sha256": "57247f5457dfcd31677b7449cbf7d3495f8259e06b0232eb5731dcc99cd8b7c9",
+      "styled_source_sha256": "b2a66b37772482c22c503d19853bd0ab82382301c35b3f2d88bc301abddc450d"
+    },
+    "ch03-requirement-sources": {
+      "png_sha256": "b12c33cd904154d902f6152ba554a25d4e6dc2cd7c7ff6e4bf86fc0319a0f99c",
+      "source_sha256": "368fd548b5b03d569757fa7c4679121fc79682af9198604efd2a6dc7d3a2d2df",
+      "styled_source_sha256": "e690450fe2446970f2cd5bb6ce8393722ef4074183b7d2f4c429f57f14aebaf2"
+    },
+    "ch03-saved-carts": {
+      "png_sha256": "4c513af95d5552efff12906b4407886089dee651f5ef19eaec155061a60c2065",
+      "source_sha256": "3f1c03a7e63ee0a3d836f48d9edcb415fa1667259bf63baf81ac369bd2a87670",
+      "styled_source_sha256": "f2c1788df6247de7207f05984819c8c3774fefd0b7fff483edccad6e1ef3ac40"
     }
   },
   "style": {

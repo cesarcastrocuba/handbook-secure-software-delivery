@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ base [label="Catalogue baseline\n18 requirements,\n13 met by template"];
+ ab [label="Abuse case session\n11 cases"];
+ ac [class="focal", label="14 acceptance criteria\n12 automated tests"];
+ r1 [label="Random share tokens,\n14-day expiry"]; r2 [label="No personal data\nin shared carts"];
+ r3 [label="Re-price and re-validate\non conversion"]; r4 [label="At most 20\nsaved carts"];
+ base -> ac; ab -> ac; ac -> r1; ac -> r2; ac -> r3; ac -> r4;
+}
