@@ -1,0 +1,13 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; eng wf script}
+ {rank=same; ci job}
+ eng [label="46 engineers\nwith write access"];
+ wf [label="Workflow files\neditable by all"];
+ script [label="Manual deployment\nscript (incidents)"];
+ ci [label="Pipelines\n14 long-lived cloud keys"];
+ job [label="Scheduled job\nlong-lived key"];
+ console [label="Deployment tool\nadmin console"];
+ prod [class="focal", label="Checkout production\n60 services"];
+ eng -> wf -> ci -> prod; script -> prod; job -> prod; console -> prod;
+}

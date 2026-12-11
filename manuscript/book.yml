@@ -1,7 +1,7 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
 front: []
 chapters:
-  - chapters/01-example.qmd
+  - chapters/ch01-secure-software-delivery-foundations.qmd
 back: []
 appendices: []
 references: []

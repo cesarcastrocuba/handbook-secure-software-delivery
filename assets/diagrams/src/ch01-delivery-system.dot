@@ -1,0 +1,16 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; dev scm reg}
+ {rank=same; ci sign}
+ {rank=same; areg deploy prod}
+ dev [label="Developer workstation\nand editor"];
+ scm [label="Source control\nbranches, reviews"];
+ reg [label="Package registries\nthird-party code"];
+ ci [class="focal", label="Pipeline and runners\nprivileged identities"];
+ sign [label="Secrets and\nsigning services"];
+ areg [label="Artifact and\nimage registry"];
+ deploy [label="Deployment\ncontroller"];
+ prod [label="Production platform"];
+ dev -> scm [label=" push"]; scm -> ci [label=" trigger"]; reg -> ci [label=" fetch"];
+ sign -> ci [style=dashed]; ci -> areg [label=" publish"]; areg -> deploy; deploy -> prod;
+}
