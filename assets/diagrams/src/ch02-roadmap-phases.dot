@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ p1 [label="Phase 1 (0-6 months)\ninventory and risk tiers,\nplatform security defaults"];
+ p2 [class="focal", label="Phase 2 (6-12 months)\nrequirements and threat models,\ndefect management, champions"];
+ p3 [label="Phase 3 (12-18 months)\nmeasurement and\noptimization"];
+ p1 -> p2 -> p3;
+}

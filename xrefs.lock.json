@@ -37,6 +37,11 @@
       "title": "13.5 Secure Development and Security Testing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5"
     },
+    "SA:13.5.1": {
+      "number": "13.5.1",
+      "title": "13.5.1 Secure Development Lifecycle and OWASP",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_1"
+    },
     "SW:18.1": {
       "number": "18.1",
       "title": "18.1 Threat Modeling at Component Level",

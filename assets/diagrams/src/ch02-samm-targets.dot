@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ base [label="Baseline average 1.1\nlevel 2: secure deployment, security testing\nbelow 1: threats, requirements, defects"];
+ tgt [class="focal", label="Targets for 9 streams\nlevel 2 for most,\nlevel 3 for secure build"];
+ init [label="6 initiatives in\n3 phases of 6 months"];
+ re [label="Reassessment at 18 months\naverage 1.8"];
+ base -> tgt -> init -> re;
+}
