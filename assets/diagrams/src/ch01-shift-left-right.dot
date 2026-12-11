@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; ed pr merge}
+ {rank=same; test prod}
+ ed [label="Editor\nhints, secrets"];
+ pr [label="Pull request\nsecrets, dependency policy,\nincremental static analysis"];
+ merge [label="Merge and nightly\nfull static analysis,\nimage scans"];
+ test [label="Test environment\nauthenticated dynamic tests"];
+ prod [class="focal", label="Production\nruntime, exposure,\nnew vulnerabilities"];
+ ed -> pr -> merge -> test -> prod;
+ prod -> pr [style=dashed, label=" feedback:\n new tests and policies"];
+}

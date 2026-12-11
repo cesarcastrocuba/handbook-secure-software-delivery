@@ -1,0 +1,51 @@
+{
+  "books": {
+    "EA": {
+      "edition": "1.0.3",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
+      "slug": "enterprise-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.0.3/book-source.zip",
+      "source_sha256": "9905d26f220a883fb87b907ffe142903a4ed6f88cb57a5a856907baebdaa8c50",
+      "tag": "v1.0.3"
+    },
+    "SA": {
+      "edition": "6.1.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.2/book-source.zip",
+      "source_sha256": "75042625c2a7aba2f6a08ad217b49409c1149b2202e8434aab415b5e989498bb",
+      "tag": "v6.1.2"
+    },
+    "SW": {
+      "edition": "1.0.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.2/book-source.zip",
+      "source_sha256": "d2d0572fb1dfb1007fcf23281362c14ed44e9351a6ef0d2a31d99d3560eeb541",
+      "tag": "v1.0.2"
+    }
+  },
+  "schema_version": "1.0",
+  "targets": {
+    "EA:6.4": {
+      "number": "6.4",
+      "title": "6.4 Guardrails and Paved Roads",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
+    "SA:13.5": {
+      "number": "13.5",
+      "title": "13.5 Secure Development and Security Testing",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5"
+    },
+    "SW:18.1": {
+      "number": "18.1",
+      "title": "18.1 Threat Modeling at Component Level",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-threat-modeling"
+    },
+    "SW:21": {
+      "number": "21",
+      "title": "21. Designing for Deployment",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
+    }
+  }
+}

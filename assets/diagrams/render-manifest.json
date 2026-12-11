@@ -1,0 +1,51 @@
+{
+  "diagrams": {
+    "ch01-checkout-delivery-paths": {
+      "png_sha256": "b9a85e6cc60e4574e10508983ce6bbe8777a2c368b1fa9f2ffbb3f284056705c",
+      "source_sha256": "0dc5e611e3ca2297b0458cf5407be9ead79b43f575177204ee6b5c6a250ad43b",
+      "styled_source_sha256": "6973cb143f46d56468c50cd6587bb235b893440f30178820b0934ead0561f7ed"
+    },
+    "ch01-delivery-system": {
+      "png_sha256": "229757812c474deb9ed57615d790f623d4dd37fb7c1ee6c56dc2c7efaa16eb5d",
+      "source_sha256": "b3b0a8bc29be88a2c54dd2f6f9f1668c62e6fd378c31a2ca7096987f39a85a57",
+      "styled_source_sha256": "92323c17ab99c1efca24c94dd0c8af4544f354f39f9a0c294f782e0d55578bbb"
+    },
+    "ch01-four-assurances": {
+      "png_sha256": "732bdcddf01dfcc467db476654e944dab5905986e15e58061db492b694cb1a21",
+      "source_sha256": "c1b1a86087e4a9f2547df27ac96cccc0d205e9961fc51f2286071d3bfca108ec",
+      "styled_source_sha256": "bef9208c7f1e14df40b573c2fcbe81dc62e1970b2135b7334d457ad2d905a842"
+    },
+    "ch01-shift-left-right": {
+      "png_sha256": "bfe6da2511c62dd53b39c63ed7608381f8539e3919a0e22e16a197bb9bbcc314",
+      "source_sha256": "e831cddd327b4862c4c9318811ab7bc38fbec506b33f1651c7988f5ff9bd187c",
+      "styled_source_sha256": "1b6185bdd7c6ef77230908b253a553a3532fa7a399efdfc189df4bce094e57e3"
+    }
+  },
+  "style": {
+    "accent": "#0065b3",
+    "arrowsize": 0.7,
+    "background": "transparent",
+    "cluster_border": "#7f7f7f",
+    "cluster_fill": "#fafafa",
+    "diamond_fill": "#e6e6e6",
+    "dpi": 200,
+    "edge": "#7f7f7f",
+    "edge_label_fill": "#ffffff",
+    "edge_label_text": "#333333",
+    "focal_penwidth": 1.8,
+    "font": "Liberation Sans",
+    "fontsize": 11,
+    "margin": "0.14,0.07",
+    "max_width_px": 2000,
+    "name": "transparent",
+    "node_border": "#444444",
+    "node_fill": "#f2f2f2",
+    "nodesep": 0.3,
+    "pad": 0.15,
+    "penwidth": 1.0,
+    "ranksep": 0.4,
+    "target_width_px": 1700,
+    "text": "#000000"
+  },
+  "version": 3
+}

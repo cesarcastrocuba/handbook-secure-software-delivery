@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ rel [class="focal", label="Secure release\nsecure by default and provable"];
+ wrote [label="What we wrote\nrequirements, design,\ncode and tests"];
+ used [label="What we used\ndependencies, base images,\ntools"];
+ built [label="How we built it\nsource control, build,\npipeline integrity"];
+ shipped [label="What we shipped\nprovenance, inventory,\nvulnerability handling"];
+ wrote -> rel; used -> rel; built -> rel; shipped -> rel;
+}
