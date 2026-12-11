@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ed [label="Editor\nfast rules"];
+ pre [label="Pre-commit\nhigh-confidence rules"];
+ pr [class="focal", label="Pull request\nchanged code, SARIF"];
+ main [label="Main branch\ndeep analysis, baseline"];
+ store [shape=cylinder, label="Findings store"];
+ ed -> pre -> pr -> main; pr -> store; main -> store;
+}

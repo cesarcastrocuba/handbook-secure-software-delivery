@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ wf [class="focal", label="Shared baseline\nworkflow"];
+ sast [label="Static analysis\ncurated + custom rules"];
+ sca [label="Composition analysis\nwith reachability"];
+ sec [label="Secrets scanning,\npush protection"];
+ pr [label="Pull request\nnew findings only"];
+ st [shape=cylinder, label="Findings store\nmapped to catalogue"];
+ gate [label="Staged gates"];
+ wf -> sast; wf -> sca; wf -> sec; sast -> pr; sca -> pr; sec -> pr; pr -> st; pr -> gate;
+}

@@ -119,6 +119,26 @@
       "png_sha256": "577a52b44a95468b2f9b655b64ee3faed9db60097aee39dc82edc88cb887e3c0",
       "source_sha256": "3bf5501c17b242631cef4d713cc85e9729e2d22ea63a4ff81cc8317a2749c81c",
       "styled_source_sha256": "6e4e8aac18cea9449d700eacf92db4aeab9e3d7889815fec13e8e7e3ae976326"
+    },
+    "ch07-one-baseline": {
+      "png_sha256": "185518babaf7857aa8bcaa10929e703a1dae9829bfc2397a621d473f870c63af",
+      "source_sha256": "16d587f1069c1fd4bffdcbb93791affec83944e76ee1ddbdf2525de446372a95",
+      "styled_source_sha256": "f46cec637911e23a0dd819fdc4dcd36e266305d7cd017488d25a40fa59f77e64"
+    },
+    "ch07-sast-placement": {
+      "png_sha256": "1cc924e748634a49bcc0801c53f9d042ee1fce1e28d86b8c3a82b9ab6a6282c1",
+      "source_sha256": "a0ccaa5608f3dca618d939a60349766aa971f73bfa16a90bf95b522c46433ce4",
+      "styled_source_sha256": "2e8a0be73a26179f1dc3623fcc29e8fb0cd8122bdf1bd74ab9781216f96a09c3"
+    },
+    "ch07-sca-funnel": {
+      "png_sha256": "40be5aec926a8768c076538f465d9882d2b88b11ddaefe1fa1cf0d2840d4882e",
+      "source_sha256": "5358c4a4f97425475c5567070ab528c8fbe1552e6df5e88f4c14d0a1092f1fde",
+      "styled_source_sha256": "73764629ba9c10a16bc587d9b3b5349c82ba7d892b51dd71b5fa93bdc241c422"
+    },
+    "ch07-secret-lifecycle": {
+      "png_sha256": "0416190df018711665dbba38fd872248cf4f8ea2784d09b0ece09db1ac6d9f3c",
+      "source_sha256": "28439b351a1598340f8ffb5c5c47ee68191589f80630b02f5faa2830b0e590ba",
+      "styled_source_sha256": "916be485d8a04b423f519bcc40222c5782ec8f98f526d101f1af635c21342693"
     }
   },
   "style": {
