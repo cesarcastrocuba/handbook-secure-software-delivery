@@ -1,8 +1,8 @@
 # Book descriptor. Replace the identifiers and summary before the first commit.
 # Keep toolkit and profile versions exact: ranges are rejected by the schema.
 schema_version: "1.0"
-id: template-book
-title: Handbook template
+id: "secure-software-delivery-handbook"
+title: "Secure Software Delivery Handbook"
 status: draft
 
 profile:
@@ -25,13 +25,14 @@ publication:
     - pdf
     - docx
   manifest: publication-manifest.json
+  cross_reference_links: true
 
 catalog:
-  slug: template-book
+  slug: "secure-software-delivery-handbook"
   categories:
-    - authoring
-  summary: Replace this summary before the book is listed in the hub catalog.
+    - "security"
+  summary: "A vendor-neutral guide to building and shipping secure software: secure development programmes, code review and testing, the software supply chain, CI/CD and infrastructure as code, vulnerability management and disclosure."
 
 repository:
-  url: null
+  url: "https://github.com/cesarcastrocuba/handbook-secure-software-delivery"
   default_branch: main
