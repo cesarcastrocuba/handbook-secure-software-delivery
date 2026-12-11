@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ samm [class="focal", label="OWASP SAMM 2\n15 practices, 2 streams each,\n3 maturity levels"];
+ g [label="Governance\nstrategy, policy,\neducation"]; d [label="Design\nthreats, requirements,\narchitecture"];
+ i [label="Implementation\nbuild, deployment,\ndefect management"]; v [label="Verification\narchitecture assessment,\nrequirements tests, security tests"];
+ o [label="Operations\nincidents, environment,\noperational management"];
+ samm -> g; samm -> d; samm -> i; samm -> v; samm -> o;
+}

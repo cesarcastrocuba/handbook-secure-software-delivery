@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ po [label="Prepare the Organization (PO)\nrequirements, roles,\ntoolchains, environments"];
+ ps [label="Protect the Software (PS)\ntamper protection, release\nintegrity, archiving"];
+ pw [class="focal", label="Produce Well-Secured\nSoftware (PW)\ndesign, code, review, test"];
+ rv [label="Respond to\nVulnerabilities (RV)\nfind, fix, root cause"];
+ po -> ps; po -> pw; pw -> rv; rv -> po [style=dashed, label=" lessons"];
+}

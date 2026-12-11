@@ -2,6 +2,7 @@
 front: []
 chapters:
   - chapters/ch01-secure-software-delivery-foundations.qmd
+  - chapters/ch02-secure-development-programmes-and-maturity.qmd
 back: []
 appendices: []
 references: []

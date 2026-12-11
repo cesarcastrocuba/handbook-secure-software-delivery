@@ -19,6 +19,26 @@
       "png_sha256": "bfe6da2511c62dd53b39c63ed7608381f8539e3919a0e22e16a197bb9bbcc314",
       "source_sha256": "e831cddd327b4862c4c9318811ab7bc38fbec506b33f1651c7988f5ff9bd187c",
       "styled_source_sha256": "1b6185bdd7c6ef77230908b253a553a3532fa7a399efdfc189df4bce094e57e3"
+    },
+    "ch02-roadmap-phases": {
+      "png_sha256": "22680f5f7688563b8bf34dece2699b097334d89160e4e4a601c235032d665449",
+      "source_sha256": "8783bc79297ebbb01782d90cd0cabf435d5514acbd511ce1b6cbcf32c8ed2059",
+      "styled_source_sha256": "61b0c53f8e97a803508586b92e5869f058af94f4e20b7effa985b48d0fdad99b"
+    },
+    "ch02-samm-model": {
+      "png_sha256": "b92f403a078cc9532b3d4ae27565697ada7579a5a73815f2087fbc69e6729efd",
+      "source_sha256": "8ec00a8aea12ec8ea7156346e30cc546ab40d58c1cd0ce33bd2d2d22d63765c6",
+      "styled_source_sha256": "aacb9a032ee115528cc2243a7e4d6d050d463948d98aad635a6ad037a79c5e30"
+    },
+    "ch02-samm-targets": {
+      "png_sha256": "b75bf26a60acc63e1e9a1612391c38f75dabee71bccf67499e35289fa6aab729",
+      "source_sha256": "cf042bbd03e8ce3c0a6760af2817733891cca37e358f358c4d24fdccedee1647",
+      "styled_source_sha256": "00eca7ca5adf5da6ef85678043aef665d5b63d812503263373e966045a6e681e"
+    },
+    "ch02-ssdf-groups": {
+      "png_sha256": "5f53e2500c4123b567de11d536462d1c1fbde971988e1ae5e78cf730eaaeeefb",
+      "source_sha256": "4d63a568203b631ec32e1448dc3f081c2a03d33f823ddf7749c6c5510f69790a",
+      "styled_source_sha256": "027ba68f0115f21318b977cf25b44e72b904c201e895c6a51225a96a4c93cb6b"
     }
   },
   "style": {
