@@ -219,6 +219,26 @@
       "png_sha256": "14a6d9dc8da00ef848440f3b656790b8a2c8843e4f3fdaec08676c0427ed3be8",
       "source_sha256": "012b58665f9d3d6e069f5e6b449fbbe5e43fb2f14d50c97dcc9ded36d3fd4591",
       "styled_source_sha256": "0b0b14b6f0409cfcfa2d59bf38b7d1e4251b1512e644e94cc66235f5fb84a550"
+    },
+    "ch12-curated-registry": {
+      "png_sha256": "3989eab4a8d1d108f5916fca03e15610bbd67e6a622a34cf6473aa1fcf9d5635",
+      "source_sha256": "9c411d20a84b89b660ce7d3c63ce22ea2958516556109d738147cc14ce0666be",
+      "styled_source_sha256": "e85131f2e99890c6b894489c0dab1f6b37c83d6920db27de4e815cffa762592e"
+    },
+    "ch12-dependency-decision": {
+      "png_sha256": "5a0991fb1be4b7dafea71d0391318ae28af6c014a6f7e3678ec4554f897424eb",
+      "source_sha256": "8c6ba6926099e29c5cb3e8ce280051f7e4d154969fb9eba2cca074268ef09b79",
+      "styled_source_sha256": "5dba96c26be591eb56970e83a171e7ddab0057a8d6c3f9cfd831e45441286c28"
+    },
+    "ch12-registry-flow": {
+      "png_sha256": "78fc0dec9b9cd4660aa2e6639870ab15b7b33dab5f83303c590ba71d30d984bd",
+      "source_sha256": "d9564a28439a0107e8edc3ffae5d39bc9fd96b741b5d3856ab9f47a9c4101cd0",
+      "styled_source_sha256": "5b353aa17838b978f8dd23de732dc0ef27c83ac4fb039cdfc0af56c54a8be9c7"
+    },
+    "ch12-update-flow": {
+      "png_sha256": "25859baead4140f5f929a7262effbe0a4603711cb8330cd152ef29babc435ae3",
+      "source_sha256": "029d4e062e853b7434e26a003408adf5b7b02ee22dc7460871d60a131362977c",
+      "styled_source_sha256": "698340f6a8de356df7008a395c15064b1c02e3982c634216e56b50e2ad8df555"
     }
   },
   "style": {
