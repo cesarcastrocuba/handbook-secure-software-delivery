@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ node [shape=box];
+ a [label="Build system compromise\n(SolarWinds, 2020)"];
+ b [label="Maintainer compromise\n(xz utils, 2024)"];
+ c [class="focal", label="Pipeline components\n(Codecov 2021, tj-actions 2025)"];
+ d [label="Malicious packages\n(registry campaigns 2021-2025)"];
+ e [label="Vulnerable and cascading\n(Log4Shell 2021, 3CX 2023)"];
+ l [shape=ellipse, label="Controls across\nthe whole chain"];
+ a -> l; b -> l; c -> l; d -> l; e -> l;
+}

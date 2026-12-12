@@ -11,6 +11,7 @@ chapters:
   - chapters/ch08-dynamic-interactive-and-api-testing.qmd
   - chapters/ch09-penetration-testing-bug-bounty-and-disclosure.qmd
   - chapters/ch10-securing-ai-assisted-development.qmd
+  - chapters/ch11-software-supply-chain-threats.qmd
 back: []
 appendices: []
 references: []

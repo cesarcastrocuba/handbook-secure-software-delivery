@@ -130,7 +130,7 @@ SLSA, NIST SP 800-161 and SP 800-204D · 11.4 Assessing Supply Chain Risk · 11.
 Software Suppliers · 11.6 Worked Example — Mapping the Checkout's Supply Chain
 
 *Sources:* SLSA 1.2; NIST SP 800-161 Rev. 1; NIST SP 800-204D; Software Supply Chain Security
-(Hutchins and others); ENISA Threat Landscape for Supply Chain Attacks.
+(Crossley, 2024); ENISA Threat Landscape for Supply Chain Attacks.
 
 ### Chapter 12 — Dependency Management ⚠ SwA 18.6
 
