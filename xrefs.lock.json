@@ -37,6 +37,16 @@
       "title": "15.5 Control Frameworks and Compliance Mapping",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
     },
+    "EA:15.5.2": {
+      "number": "15.5.2",
+      "title": "15.5.2 The Common Control Framework",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_5_2"
+    },
+    "EA:15.5.4": {
+      "number": "15.5.4",
+      "title": "15.5.4 Continuous Compliance and Evidence",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_5_4"
+    },
     "EA:18.4.1": {
       "number": "18.4.1",
       "title": "18.4.1 From Gates to Guardrails",
