@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ node [shape=box];
+ inj [label="Injection, XSS"]; cfg [label="Configuration"]; par [label="Parser defects"]; az [class="focal", label="Authorization,\nbusiness logic"];
+ sast [label="Static analysis"]; dast [label="Dynamic scanning"]; iast [label="Interactive testing"]; fz [label="Fuzzing"]; mt [label="Model-driven tests"];
+ sast -> inj; dast -> inj; iast -> inj; dast -> cfg; fz -> par; mt -> az;
+}
