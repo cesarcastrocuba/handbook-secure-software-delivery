@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ adv [label="Advisory:\npackage + versions"];
+ q [class="focal", label="Saved inventory query\nby package URL"];
+ bsb [label="Build SBOMs\nlinked to workloads"];
+ ssb [label="Supplier SBOMs\nlinked via CMDB"];
+ vex [label="Existing VEX"];
+ out [label="Affected services,\nenvironments, owners\nin 40 minutes"];
+ adv -> q; bsb -> q; ssb -> q; vex -> q; q -> out;
+}

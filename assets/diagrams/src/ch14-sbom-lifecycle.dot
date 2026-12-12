@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ src [label="Source SBOM\nmanifests"];
+ bld [class="focal", label="Build SBOM\nper artefact digest"];
+ ana [label="Analysed SBOM\nimage layers"];
+ dep [label="Deployed\nlinks to workloads"];
+ run [label="Runtime\nloaded packages"];
+ inv [shape=cylinder, label="Inventory"];
+ src -> bld -> dep -> run; ana -> bld [style=dashed]; bld -> inv; dep -> inv; run -> inv;
+}

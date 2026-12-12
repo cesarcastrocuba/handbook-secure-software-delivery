@@ -259,6 +259,26 @@
       "png_sha256": "9de69550e091bcb7b89c7694912f36a953237c18a4758fc212d5a6b5a371e304",
       "source_sha256": "90a5e6d251eedae9f96a9722b74b36ada1b5b08a9e4a0946252121f52a96a087",
       "styled_source_sha256": "253b2cd96d7a9d2b2b55db8135ba32153538f4dcd2acc0de49a7855d660e10dc"
+    },
+    "ch14-are-we-affected": {
+      "png_sha256": "31bb399ab7a60186c2c4d4d7a7839213942e84da84b31101c22f038b9ccc1944",
+      "source_sha256": "d9495ec7251cfb3af35888a94dbf1ed4204d67c06ea4f3194b4d3b4fedfd4ff3",
+      "styled_source_sha256": "691efdd8a9a8895ecff7a77050d11979c31a9ca28ba67f07d24deb508a77dab9"
+    },
+    "ch14-sbom-content": {
+      "png_sha256": "141493eafe7ea2da0bd73f75a3c21eeb7cc320853a09961e84edb3e832a69536",
+      "source_sha256": "bda9097aa29a6bc9e28d9793e24fd6427739e3427197e54aacb3920d094251fa",
+      "styled_source_sha256": "bfbe6e7b9ae136f83e46b1d538bd6c02903d352df71f681e43f50abd70b806b4"
+    },
+    "ch14-sbom-lifecycle": {
+      "png_sha256": "0aea1b2b74dea2a54184c910c6508f4eda6c27f6a52164c3f71a2aa2516a7b0c",
+      "source_sha256": "97b1508a9a46273fd6a2393044c6761d960222302920e02f30a1189c9c978fc9",
+      "styled_source_sha256": "b17628b4af0898b20df09ca957bc87551052a1d5d90f5544c96352c0fe6c66cc"
+    },
+    "ch14-vex-flow": {
+      "png_sha256": "a8686a4d6375c92d307d81d198c9adaebb90ea09720a44988ebc0ed0ae572897",
+      "source_sha256": "2d8d7a827cdb3bd99dbf6d7207beee248982e0e409702204f78f2f8a9fdb36a6",
+      "styled_source_sha256": "85679c25989cb1be577b10c5a6b87adfda9f396f62b9d7d24c576048a7f08878"
     }
   },
   "style": {
