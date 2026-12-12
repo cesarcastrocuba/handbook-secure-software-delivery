@@ -29,5 +29,14 @@ chapters:
   - chapters/ch23-measuring-and-scaling-secure-delivery.qmd
 back:
   - back-matter/conclusions.qmd
-appendices: []
-references: []
+appendices:
+  - appendices/appendix-a-worked-cases.qmd
+  - appendices/appendix-b-templates.qmd
+  - appendices/appendix-c-control-crosswalk.qmd
+  - appendices/appendix-d-secure-delivery-checklists.qmd
+  - appendices/appendix-e-vulnerability-and-test-catalog.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd

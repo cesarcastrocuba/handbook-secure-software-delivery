@@ -1,0 +1,148 @@
+# Appendix H — Glossary of Terms and Acronyms
+
+The glossary is **Table H.1**. Terms are listed alphabetically; the last column points to the section that defines or discusses each term. Terms that belong to the enterprise, solution or system level are defined in the glossaries of the *Enterprise Architecture Handbook* (Appendix H), the *Solutions Architecture Handbook* (Appendix K) and the *Software Architecture Handbook*. Terms of security architecture and security operations are defined in the sibling security books.
+
+Where a framework, standard or specification is named, the definition gives its role in this book, not a full summary; the edition used is listed in Appendix G and the References.
+
+| Term | Meaning | Defined in |
+| :--- | :--- | :--- |
+| Abuse case | A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests. | 3.3.1 |
+| Acceptance criterion (security) | A testable condition in the Definition of Done that shows a security requirement is met. | 3.4.1 |
+| Admission control | Policy evaluated when a workload is created in a cluster, rejecting images or settings that break the standard. | 17.3.1 |
+| Advisory (security) | A public notice describing a vulnerability, affected and fixed versions, impact and actions for users. | 21.3.1 |
+| Agent (coding) | An AI system that plans and makes changes to code with some autonomy, such as opening pull requests. | 10.1.1 |
+| API inventory | The list of all API operations a service exposes, compared with specifications and observed traffic. | 8.3.1 |
+| ASVS | OWASP Application Security Verification Standard: verification requirements for web applications and APIs. | 3.1.4 |
+| Attack tree | A model that decomposes an attacker's goal into alternative and combined steps. | 4.2.2 |
+| Attestation (artefact) | A signed statement about a software artefact, such as its provenance, SBOM or test results. | 13.3.1 |
+| Attestation (practice) | A formal statement by a producer that its development practices meet defined requirements. | 22.4.1 |
+| Authorization test model | A model of roles, operations and ownership from which tests call each operation as each role. | 8.5.1 |
+| Base image | The image from which application images are built, providing operating system libraries and runtimes. | 18.1.5 |
+| Baseline (findings) | The set of existing findings recorded when a check is introduced, so that only new findings block changes. | 7.4.2 |
+| BOLA | Broken object-level authorization: an API returns or changes objects the caller does not own. | 8.5.2 |
+| Branch protection | Rules on a source control branch, such as required reviews and checks, that prevent unreviewed changes. | 15.4.1 |
+| Break-glass | An audited emergency path that bypasses a normal control for a limited time. | 7.5.3 |
+| BSIMM | Building Security In Maturity Model: a descriptive model of software security activities observed across organizations. | 2.3.1 |
+| Bug bounty | A programme that rewards external researchers for reporting valid vulnerabilities within a defined scope. | 9.3.2 |
+| Build cache | Stored intermediate results reused between builds; a target for poisoning if shared across trust zones. | 13.1.4 |
+| Canary release | A release that exposes a new version to a small share of traffic first, with automated analysis before widening. | 19.2.1 |
+| Change advisory board (CAB) | A group that reviews and approves planned production changes, usually in a regular meeting. | 19.1.1 |
+| Change type | A category of change, such as authentication or payments, that determines review questions and depth. | 6.1.2 |
+| CNA | CVE numbering authority: an organization authorized to assign CVE identifiers within its scope. | 21.3.2 |
+| Code owners | A file that names the people or teams whose review is required for changes to given paths. | 6.2.2 |
+| Common control set | One list of the organization's delivery controls, each mapped to all external requirements it satisfies. | 22.1.2 |
+| Composition analysis | Software composition analysis (SCA): identifying components in software and matching them with vulnerabilities and licences. | 7.2.1 |
+| Continuous control monitoring | Automated testing of controls over complete populations on an ongoing basis. | 22.3.4 |
+| Coordinated vulnerability disclosure (CVD) | A process in which reporter and vendor agree that details are published once a fix is available. | 21.2.1 |
+| CRA | Cyber Resilience Act: the EU regulation setting cybersecurity requirements for products with digital elements. | 3.5.1 |
+| CSAF | Common Security Advisory Framework: an OASIS standard for machine-readable advisories and VEX. | 21.3.3 |
+| CVE | Common Vulnerabilities and Exposures: the list of identifiers for publicly disclosed vulnerabilities. | 21.3.2 |
+| CVSS | Common Vulnerability Scoring System: the FIRST standard for rating the technical severity of vulnerabilities. | 20.2.1 |
+| CWE | Common Weakness Enumeration: the MITRE taxonomy of software and hardware weakness types. | 5.1.1 |
+| CycloneDX | An SBOM and transparency specification, standardized as ECMA-424, also covering VEX and ML-BOM. | 14.1.3 |
+| Decision record | A short document recording a decision, its context, the options considered and its consequences. | Appendix F |
+| Definition of Done | The shared criteria a backlog item must meet before it counts as complete, including security criteria. | 3.2.2 |
+| Dependency confusion | An attack in which a public package with an internal package's name is installed instead of the internal one. | 12.4.1 |
+| Deployment context | Information about a running workload — owner, version, provenance, change — that responders need. | 18.5.3 |
+| Developer experience | How engineers perceive and are affected by their tools and processes, including security controls. | 23.2.2 |
+| Distroless image | A minimal image without package manager, shell or general-purpose utilities. | 18.1.2 |
+| Drift | A difference between infrastructure as defined in code and as it actually exists. | 16.3.1 |
+| Dynamic testing (DAST) | Testing a running application from outside by sending requests and analysing responses. | 8.1.1 |
+| Embargo | The agreed period during which vulnerability details are kept confidential until disclosure. | 21.2.5 |
+| Ephemeral environment | A short-lived, automated environment created for a change or test run and destroyed afterwards. | 19.5.5 |
+| Ephemeral runner | A build runner created for a single job and destroyed afterwards, so no state survives between jobs. | 15.2.2 |
+| EPSS | Exploit Prediction Scoring System: FIRST's estimate of the probability that a vulnerability will be exploited. | 20.2.2 |
+| Escape | A vulnerability found late, in production or by external parties, that an earlier control should have caught. | 6.5.2 |
+| Evidence store | The system that collects delivery records into tamper-evident, retained, queryable storage for assurance. | 22.3.2 |
+| Exception as code | A policy or risk exception stored as structured data in a repository, with owner, scope and expiry. | 17.4.2 |
+| Excessive agency | Giving an AI agent more permissions, tools or autonomy than its task needs. | 10.1.4 |
+| Expected behaviour profile | A description of what a workload normally does at run time, used by runtime sensors. | 18.5.2 |
+| Fail closed | A design in which an error or missing decision results in denial rather than access. | 5.4.1 |
+| False positive | A reported finding that is not a real vulnerability in the context where it was found. | 7.4.3 |
+| Feature flag | A run-time switch that enables or disables functionality for all or selected users. | 19.2.4 |
+| Federation (workload identity) | Exchanging a short-lived token issued to a job or workload for cloud credentials, replacing stored keys. | 15.3.1 |
+| Findings store | The single system holding all vulnerability findings with a common schema, owners and history. | 20.1.2 |
+| Fuzzing | Testing by feeding large numbers of generated, often malformed inputs to find crashes and unexpected behaviour. | 8.4.1 |
+| Gate | A check that blocks a change from progressing until a condition is met. | 7.5.1 |
+| GitOps | A deployment model in which an in-cluster agent applies the desired state from a version-controlled repository. | 16.3.5, 18.4.2 |
+| Golden path | See paved road. | 16.4.2 |
+| Guardrail | A control that keeps teams within safe limits while letting them move fast, often automated. | 17.2.1 |
+| Hermetic build | A build whose inputs are all declared and fetched before the build, which then runs without network access. | 13.1.2 |
+| IaC | Infrastructure as code: defining infrastructure in declarative, version-controlled files applied by tools. | 16.1.1 |
+| in-toto | A framework and format for signed attestations about the steps and artefacts of a software supply chain. | 13.3.2 |
+| Install script | Code that a package manager runs when installing a package; a common vector for malicious packages. | 12.4.3 |
+| Interactive testing (IAST) | Testing with instrumentation inside the running application that observes data flows during tests. | 8.2.1 |
+| Internal registry | An organization-controlled package or image registry that proxies, caches and filters external sources. | 12.2.3 |
+| KEV | Known Exploited Vulnerabilities catalogue: CISA's list of vulnerabilities with evidence of exploitation. | 20.2.2 |
+| Keyless signing | Signing with short-lived certificates bound to a workload identity, recorded in a transparency log. | 13.4.3 |
+| Least privilege | Granting an identity only the permissions its task requires. | 15.3.3 |
+| Living threat model | A threat model kept with the code and updated with each triggered change. | 4.1.4 |
+| Lock file | A file recording the exact resolved versions and hashes of all dependencies. | 12.2.2 |
+| Memory safety | Protection against classes of bugs such as buffer overflows and use-after-free. | 5.2.1 |
+| Minimum release age | A delay before newly published package versions may be installed, giving time to detect malicious releases. | 12.3.3 |
+| Mitigation (vulnerability) | A measure that reduces the likelihood or impact of exploitation without removing the vulnerability. | 20.3.2 |
+| ML-BOM | Machine learning bill of materials: an inventory of models, datasets and their provenance. | 10.5.4 |
+| Multi-stage build | A container build that compiles in one stage and copies only results into a minimal final stage. | 18.1.3 |
+| Network policy | A declaration of which pods may connect to which destinations in a cluster. | 18.3.4 |
+| Non-human identity | An identity used by software, such as a pipeline, workload, bot or agent. | 15.3.5 |
+| OpenVEX | A lightweight format for VEX statements. | 14.3.2 |
+| Paved road | A supported, opinionated path for a common engineering task that includes security controls by default. | 1.4.4, 23.3.1 |
+| Penetration test | A time-boxed attempt by skilled testers to find and exploit weaknesses within agreed rules. | 9.1.1 |
+| Pipeline | An automated sequence of jobs that builds, tests and deploys software. | 1.2.1 |
+| Plan-based check | A policy check run against the planned changes of an infrastructure tool before they are applied. | 16.2.2 |
+| Pod Security Admission | The Kubernetes mechanism that enforces the Pod Security Standards per namespace. | 18.3.1 |
+| Pod Security Standards | Kubernetes profiles — privileged, baseline and restricted — for workload security settings. | 18.3.1 |
+| Policy as code | Expressing rules as code that engines evaluate automatically, with tests and versioning. | 17.1.1 |
+| Policy engine | A component that evaluates policies against inputs and returns decisions. | 17.1.1 |
+| Product with digital elements | Under the CRA, a software or hardware product and its remote data processing solutions. | 3.5.1 |
+| Progressive delivery | Releasing a change gradually to increasing shares of users or traffic. | 19.2.1 |
+| Prompt injection | Instructions hidden in content an AI system processes that cause it to act against its user's intent. | 10.1.3 |
+| Provenance | A record of how an artefact was built: source, builder, inputs and process. | 13.3.1 |
+| PSIRT | Product security incident response team: the function that handles vulnerabilities in shipped products. | 21.1.1 |
+| Reachability analysis | Determining whether application code can call a vulnerable function in a dependency. | 7.2.3 |
+| Rebuild chain | Pipeline logic that rebuilds, tests and redeploys dependent images when a base changes. | 18.2.4 |
+| Release record | A generated record listing a release's change, class, evidence and approvals. | 19.1.3 |
+| Remediation target | The maximum time allowed to fix or mitigate a finding of a given class. | 20.3.1 |
+| Reproducible build | A build that produces bit-for-bit identical output from the same inputs, allowing independent verification. | 13.1.3 |
+| Risk acceptance | A documented decision by an accountable person to leave a known risk untreated for a defined period. | 20.3.3 |
+| Risk classification (change) | Assigning a change to a class from what it touches, so that review matches risk. | 19.1.2 |
+| Ruleset | A source control configuration applying protections to many repositories and branches by pattern. | 15.4.1 |
+| Runner | The machine or container that executes pipeline jobs. | 15.2.1 |
+| Runtime sensor | A component observing process, file and network behaviour of workloads to detect attacks. | 18.5.1 |
+| S2C2F | Secure Supply Chain Consumption Framework: an OpenSSF maturity framework for consuming open source. | 11.3.4 |
+| SAMM | OWASP Software Assurance Maturity Model: a prescriptive maturity model for software security. | 2.2.1 |
+| SARIF | Static Analysis Results Interchange Format: an OASIS format for analysis results. | 7.1.4 |
+| SBOM | Software bill of materials: a formal inventory of the components of a piece of software. | 14.1.1 |
+| Secrets scanning | Detecting credentials and keys in code, history, logs and artefacts. | 7.3.3 |
+| Security champion | An engineer in a delivery team who spends part of their time on security. | 2.5.1 |
+| Security chaos engineering | Controlled experiments that introduce security failures to verify controls and responses. | 19.4.1 |
+| Security context | Pod and container settings controlling user, privileges, capabilities and file system. | 18.3.1 |
+| Security signal | A runtime measure indicating whether a change has weakened security, used in canary analysis. | 19.2.2 |
+| Segregation of duties | Ensuring no single person can make and release a change without independent review. | 22.5.2 |
+| Shift left | Moving security activities earlier in delivery, where feedback is cheaper. | 1.3.1 |
+| Signature verification | Checking that an artefact was signed by a trusted identity before using it. | 13.5.1 |
+| SLSA | Supply-chain Levels for Software Artifacts: an OpenSSF framework of levels for build and source integrity. | 11.3.1, 13.2 |
+| SPDX | Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962. | 14.1.2 |
+| SSDF | Secure Software Development Framework: NIST SP 800-218, a set of outcome-based secure development practices. | 2.1.1 |
+| SSVC | Stakeholder-Specific Vulnerability Categorization: a decision-tree model mapping vulnerability context to actions. | 20.2.4 |
+| Static analysis (SAST) | Analysing source or compiled code without running it to find weaknesses. | 7.1.1 |
+| STRIDE | Threat categories: spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege. | 4.2.1 |
+| Supply chain attack | An attack that compromises software through its sources, dependencies, build or distribution. | 11.1.1 |
+| Support period | The time during which a manufacturer must handle vulnerabilities and provide security updates. | 3.5.5, 21.4.5 |
+| Synthetic data | Generated test data that respects schemas and rules without containing real personal data. | 19.5.3 |
+| Technical documentation (CRA) | Documents showing how a product meets the CRA essential requirements, kept for authorities. | 22.2.3 |
+| Threat model | A structured analysis of what can go wrong with a system or change and what to do about it. | 4.1.1 |
+| Tier (service) | A classification of services by business criticality that sets the depth of controls. | 3.2.4 |
+| Transparency log | An append-only public or private log of signatures or certificates that can be audited. | 13.4.4 |
+| Triage | The initial assessment of a finding to confirm validity, applicability and class. | 7.4.1, 20.1.5 |
+| Trigger question | A question whose yes answer means a change needs a threat model. | 4.1.3 |
+| Trust policy | The conditions under which a cloud role accepts a federated token, such as repository and branch. | 15.3.2 |
+| Trusted build template | A reusable, platform-owned pipeline definition that builds, signs and attests artefacts. | 13.6 |
+| Typosquatting | Publishing packages with names similar to popular ones to trick users into installing them. | 12.4.2 |
+| VEX | Vulnerability Exploitability eXchange: statements saying whether a product is affected by a vulnerability. | 14.3.1 |
+| Virtual patch | A runtime rule that blocks exploitation of a vulnerability until the code is fixed. | 19.3.1 |
+| Vulnerability disclosure policy | A public statement of how an organization receives and handles vulnerability reports. | 9.3.1, 21.2.1 |
+| Workflow injection | Untrusted input interpolated into pipeline scripts, letting an attacker run commands in the pipeline. | 15.4.4 |
+| Workload identity | An identity bound to a running workload, used to call APIs and cloud services without stored keys. | 18.3.3 |
+
+: Glossary of terms and acronyms

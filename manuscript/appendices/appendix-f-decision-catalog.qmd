@@ -1,0 +1,282 @@
+# Appendix F — Decision Catalog
+
+This catalogue lists the recurring secure delivery decisions from the Decision & Trade-off callouts of each chapter, with the options the chapter compares. It is meant as a starting point for a decision record: find the decision, read the options and the conditions in the section listed, and record the choice with its context, consequences and review date. The section each entry points to gives the conditions for choosing each option and its consequences.
+
+**Using the catalogue.** Most secure delivery decisions recur: where a slow check runs, how review effort is allocated, how dependencies are admitted, how pipelines obtain credentials, how policies are rolled out, who may accept vulnerability risk. Treating them as recurring decisions with known options shortens debates and makes the choice explicit. Where the organization has already decided, record the decision once, with its scope and review date, in the repository where it applies, and cite it instead of reopening it. The worked example of each chapter (Table A.2) shows one of these decisions taken for the reference retailer, with the alternatives considered and what went wrong. Enterprise-level decisions are catalogued in the *Enterprise Architecture Handbook*'s Appendix F, solution-level decisions in the *Solutions Architecture Handbook*'s Appendix J, and security architecture decisions in the *Security Architecture Handbook*'s Appendix F.
+
+## F.1 Chapter 1: Secure Software Delivery Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the backbone of the secure delivery approach. | Phase-based SDL with gates; Continuous checks with risk-based review; Outcome framework (SSDF) with team-chosen practices | 1.1 |
+| Choose how to manage the delivery system's security. | Each team secures its own pipeline; Shared delivery platform with built-in controls; Production-grade governance of delivery tools | 1.2 |
+| Choose where a slow or noisy security check runs. | On every pull request, blocking; On merge or nightly, reported; In test or production, monitored | 1.3 |
+| Choose how to address a recurring vulnerability class. | Detect and fix instances; Secure framework or template default; Language or platform change | 1.4 |
+| Choose where delivery security controls are implemented. | In each product team; In the platform, offered as defaults; By the security team, centrally operated | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Secure Development Programmes and Maturity
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the depth of an SSDF assessment. | Practice-level self-assessment; Task-level assessment with evidence; Continuous evidence from pipelines | 2.1 |
+| Choose the scope of a SAMM assessment. | Whole organization; Per business unit or product line; Per critical product | 2.2 |
+| Choose how to compare the programme with peers. | No comparison; Self-assessment against BSIMM activities; Formal external assessment | 2.3 |
+| Choose how to fund the programme. | Central security budget; Engineering and platform budgets; Mixed: central for tools and specialists, teams for their time | 2.4 |
+| Choose how much time champions receive. | Best effort, no protected time; 10% to 20% protected time; Dedicated embedded security engineer | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Security Requirements and Abuse Cases
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to manage generic security requirements. | Teams select from the full standard; Central per-tier subsets; Requirements catalogue as data with generated sets | 3.1 |
+| Choose how a security requirement enters delivery. | Security story; Definition-of-done item; Acceptance criterion of a feature | 3.2 |
+| Choose when abuse cases are written. | For every feature in refinement; Only for features flagged by tier or data; In periodic workshops per product | 3.3 |
+| Choose how a security acceptance criterion is verified. | Automated test in the pipeline; Review checklist item; Periodic expert test | 3.4 |
+| Choose how to organize CRA conformity work. | Separate compliance project per product; Essential requirements in the shared catalogue; Rely on a harmonized standard when available | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Threat Modelling in Delivery Teams
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the unit of threat modelling. | System, periodically; Change, triggered; Both: living system model plus change models | 4.1 |
+| Choose the depth of threat analysis for a change. | Checklist conversation (15 minutes); Team session with one or two techniques (1 hour); Facilitated workshop with specialists (half day or more) | 4.2 |
+| Choose how threat models are stored and maintained. | Documents or diagrams in a shared tool; Model as code in the repository; Generated skeleton plus human threats | 4.3 |
+| Choose what an event carries. | Full data (fat events); Identifiers only (thin events); Mixed: non-sensitive fields plus identifiers | 4.4 |
+| Choose who facilitates threat models. | Product security specialists; Trained champions in each team; Teams themselves with templates | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Secure Coding Practices
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to respond to a recurring vulnerability class. | Fix instances as found; Detect with a custom rule; Remove structurally (safe API, language, framework) | 5.1 |
+| Choose how to handle a memory-unsafe component. | Harden and fuzz; Rewrite exposed parts; Rewrite whole component | 5.2 |
+| Choose where security settings live. | Each service configures its own; Service template sets defaults; Shared library plus template plus checks | 5.3 |
+| Choose how a security control behaves when its dependency fails. | Fail closed; Fail closed with local cache; Fail open with limits and alerts | 5.4 |
+| Choose the form of the secure coding standard. | Adopt a public standard as is; Short internal standard referencing public guidance; Rules only as tool configuration | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Secure Code Review
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how security questions reach reviewers. | Rely on reviewer experience; One generic checklist; Questions per change type, answered by authors | 6.1 |
+| Choose who approves high-risk changes. | Any team member; Trained champion via ownership rules; Central product security | 6.2 |
+| Choose how generated changes are reviewed. | Same as human changes; Labelled, same review level, extra checks; Higher review level for sensitive paths | 6.3 |
+| Choose how automated dependency updates merge. | Always human review; Auto-merge patch updates with passing tests; Auto-merge after a waiting period | 6.4 |
+| Choose how to judge review effectiveness. | Activity measures only; Escape reviews for serious findings; Escape reviews plus quality sampling | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Static and Composition Analysis
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the static analysis approach. | Pattern-based tool with custom rules; Whole-program taint engine; Both, in different places | 7.1 |
+| Choose how to prioritize dependency findings. | Severity score only; Severity plus exploitation and exposure; Reachability, exploitation and exposure | 7.2 |
+| Choose where to stop secrets. | Scan after commit; Push protection plus continuous scanning; Remove long-lived secrets with federation | 7.3 |
+| Choose who triages findings. | Central security team; Owning team with criteria; Owning team, central for cross-team | 7.4 |
+| Choose how strict a new gate is at launch. | Report only; Staged: report, warn, block by date; Block immediately | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Dynamic, Interactive and API Testing
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where active dynamic scans run. | Pre-release only; Nightly against main in ephemeral environment; Targeted on pull requests plus nightly full | 8.1 |
+| Choose whether to add interactive testing. | Static and dynamic only; IAST for well-tested tier 1 services; IAST everywhere | 8.2 |
+| Choose the source of truth for API testing. | Hand-written API tests; Specification-driven generation; Inventory from specs, gateway and traffic | 8.3 |
+| Choose how to fuzz a component. | API fuzzing from outside; In-process coverage-guided fuzzing; Both | 8.4 |
+| Choose how to test authorization. | Hand-written tests per feature; Replay traffic with other users' sessions; Authorization model with generated tests and gate | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Penetration Testing, Bug Bounty and Disclosure Programmes
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how penetration tests are scoped. | Fixed annual scope; Change-driven scope only; Fixed core plus variable part | 9.1 |
+| Choose the kind of test for a question. | Grey or white box application test; Black box external test; Red or purple team exercise | 9.2 |
+| Choose how to receive outside reports. | Disclosure policy only; Private bounty; Public bounty | 9.3 |
+| Choose who rates the severity of human findings. | Tester's rating as delivered; Owning team rates; Tester, team and product security agree | 9.4 |
+| Choose how human testing is spread over the year. | One annual test; Annual test plus change-driven tests; Continuous programme with bounty and internal testing | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Securing AI-Assisted Development
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the organization's stance on AI coding tools. | Ban; Approve assistants, restrict agents; Approve assistants and sandboxed agents | 10.1 |
+| Choose where coding agents run. | Developer machine, confirmation per command; Local container sandbox; Managed sandbox per task | 10.2 |
+| Choose how much context assistants receive. | Open files only; Repository with central exclusions; Repository plus connected tools | 10.3 |
+| Choose how to record provenance of generated code. | No recording; Trailers and labels for agent changes; Full session logs linked to every change | 10.4 |
+| Choose where models come from. | Direct from public hubs; Internal registry with safe formats; Vendor-hosted models only | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Software Supply Chain Threats
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the scope of supply chain security. | Dependencies only; Dependencies, build and delivery system; Whole chain including suppliers and distribution | 11.1 |
+| Choose how to use public incidents. | Respond to each incident as it happens; Tabletop exercises per incident class; Exercises plus red team on delivery system | 11.2 |
+| Choose the primary supply chain framework. | SLSA as main reference; S2C2F as main reference; Own control set mapped to several | 11.3 |
+| Choose how to handle a high-reach third-party component with weak health signals. | Pin and review updates; Fork or vendor internally; Replace | 11.4 |
+| Choose what to require from critical software suppliers. | Certifications and questionnaire; Attestation plus SBOM and notification terms; Attestation, artefacts, provenance and audit rights | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Dependency Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how new dependencies are approved. | Developer judgement with checklist; Approved list with light exception path; Strict allow-list for all packages | 12.1 |
+| Choose the source of dependencies for builds and developers. | Public registries directly; Internal proxy registry; Vendored dependencies | 12.2 |
+| Choose how dependency updates are merged. | Manual review of every update; Auto-merge patches with tests and delay; Auto-merge all with canary deployment | 12.3 |
+| Choose how to handle install scripts. | Allow all scripts; Disable by default with allow-list; Run installation only in isolated sandboxes | 12.4 |
+| Choose where open source governance sits. | Platform team with legal and security support; Dedicated open source programme office; Legal department | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Build Integrity and Provenance
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how far to take build determinism. | Ephemeral builds with locked inputs; Hermetic builds without network; Reproducible builds with independent rebuild | 13.1 |
+| Choose the SLSA build level for a class of artefacts. | Level 1; Level 2; Level 3 | 13.2 |
+| Choose which attestations to require for production artefacts. | Provenance only; Provenance and SBOM; Provenance, SBOM, scan and test attestations | 13.3 |
+| Choose how artefacts are signed. | Long-lived key in a key service; Keyless with public infrastructure; Keyless with private infrastructure | 13.4 |
+| Choose how admission control behaves when the policy engine is unavailable. | Fail open with alerts; Fail closed with break-glass; Fail closed with cached decisions | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: SBOM, VEX and Transparency
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose which SBOM formats to produce. | SPDX only; CycloneDX only; One internal, export the other on request | 14.1 |
+| Choose when SBOMs are generated. | From source manifests; At build time per artefact; Build time plus runtime observation | 14.2 |
+| Choose how VEX statements are published. | Internal use only; With products on request; Published with every release in a standard format | 14.3 |
+| Choose what to require from suppliers who resist sharing full SBOMs. | Full SBOM under NDA; VEX and advisories only; Analyse delivered artefacts ourselves | 14.4 |
+| Choose the depth of SBOMs for products under regulation. | Top-level dependencies only; Full transitive depth for applications; Full depth including firmware, OS and hardware components | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Securing the CI/CD System
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose who owns the delivery platform's security. | Each team for its own pipelines; Platform team with security standards; Platform team as tier 0 operator with security monitoring | 15.1 |
+| Choose the runner model. | Hosted runners only; Ephemeral self-hosted runners; Hosted for builds, self-hosted for deployment | 15.2 |
+| Choose how deployment to production is authorized. | Manual approval for every deployment; Automated checks with federated deploy role; Automated for routine, manual for high-risk | 15.3 |
+| Choose where branch protection is configured. | Per repository by its administrators; Organization rulesets with exceptions; Organization rulesets plus policy checks | 15.4 |
+| Choose where pipeline secrets live. | CI/CD platform secret store; External secrets manager via federation; No stored secrets: federation only | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Infrastructure as Code Security
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how apply pipelines are scoped. | One pipeline, broad rights; Per environment; Per layer and environment | 16.1 |
+| Choose where IaC policy is evaluated. | Static scan of source only; Source scan plus plan checks; Source, plan and runtime compliance | 16.2 |
+| Choose how drift is handled. | Periodic detection and manual fix; Continuous detection with alerts; Automatic reconciliation | 16.3 |
+| Choose how strongly modules are required. | Modules recommended; Modules default, custom code checked equally; Modules mandatory for regulated resources | 16.4 |
+| Choose how secrets for IaC-managed resources are handled. | Generated by IaC, stored in protected state; Generated by secrets manager, referenced; Managed identities, no secrets | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Policy as Code and Guardrails
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the policy engine strategy. | Built-in mechanisms of each platform; One general-purpose engine everywhere; General engine plus built-in admission | 17.1 |
+| Choose where a production-critical rule is enforced. | Pull request only; Pull request and admission; Pull request, admission and run time | 17.2 |
+| Choose how Kubernetes admission rules are implemented. | Built-in validating policies and Pod Security Admission; External engine via webhook; Built-in for simple rules, webhook for signatures | 17.3 |
+| Choose who approves policy exceptions. | Central security for all; Tiered by risk: champion, product security, risk owner; Policy owner per domain | 17.4 |
+| Choose how new policies are introduced. | Enforce immediately; Audit, warn, enforce on published dates; Warn only, indefinitely | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Container and Kubernetes Delivery Security
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose a base image strategy. | Public general-purpose bases; Public minimal bases, pinned; Internally built minimal bases | 18.1 |
+| Choose a rebuild policy. | Rebuild on code change only; Scheduled rebuilds with review; Automatic rebuild and deploy with age limit | 18.2 |
+| Choose how workload settings are applied. | Guidance only; Template defaults; Template defaults plus admission enforcement | 18.3 |
+| Choose cluster tenancy for delivery teams. | Shared cluster, namespace per team; Clusters per tier or sensitivity; Cluster per team | 18.4 |
+| Choose how expected behaviour is defined. | Generic rules only; Learned profiles; Declared profiles from delivery data, refined by learning | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Secure Release, Deployment and Runtime Feedback
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose a release approval model. | Change board for all changes; Peer review only; Risk-based classes with evidence gates | 19.1 |
+| Choose a progressive delivery technique for tier 1 services. | Blue-green; Canary with automated analysis; Feature flags per user group | 19.2 |
+| Choose where runtime rules are managed. | Security team console; Rules as code in a central repository; Rules as code in service repositories | 19.3 |
+| Choose where security experiments run. | Test environments only; Production, announced; Production, partly unannounced | 19.4 |
+| Choose a test data approach. | Production copies; Masked production data; Synthetic data | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Vulnerability Management for Software
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose where findings are managed. | In each tool; Central store, synchronized to team trackers; Central store only | 20.1 |
+| Choose a prioritization model. | CVSS base score thresholds; Score plus exploitation and tier; Decision tree such as SSVC | 20.2 |
+| Choose who may accept vulnerability risk. | Security team only; Service owner only; Tiered by decision class | 20.3 |
+| Choose how transitive vulnerabilities are fixed. | Wait for intermediate libraries; Per-service overrides; Central platform overrides | 20.4 |
+| Choose the headline vulnerability metric. | Open findings count; Time to remediate by class; Target adherence with coverage | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Product Security Incident Response and Disclosure
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose how to staff the PSIRT. | Dedicated PSIRT team; Virtual team with a small core; Outsourced intake with internal handling | 21.1 |
+| Choose a default disclosure deadline. | No fixed deadline; 90 days default with extensions; Shorter deadline, such as 45 days | 21.2 |
+| Choose how to obtain CVE identifiers. | Request from another CNA; Become a CNA for own products; No CVE identifiers | 21.3 |
+| Choose who decides on CRA reporting. | Legal function; PSIRT lead with legal advice; Committee | 21.4 |
+| Choose how PSIRT and incident response are organized. | Separate teams, escalation criteria; PSIRT inside incident response; Joint team for products and services | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Compliance and Assurance for Delivery
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose a base framework for the common control set. | Organization's own controls only; NIST SSDF as backbone; ISO/IEC 27001 Annex A as backbone | 22.1 |
+| Choose how CRA technical documentation is produced. | Written manually per product; Generated per release from delivery evidence; Hybrid: generated evidence, written narrative | 22.2 |
+| Choose how auditors access evidence. | Prepared evidence packs; Exports from the evidence store; Read-only query access | 22.3 |
+| Choose what to offer customers as assurance. | Practice-level attestation form; Artefact-level attestations; Both, from the same evidence | 22.4 |
+| Choose how segregation of duties is enforced. | Separate release team; Peer review enforced by platform; Peer review plus targeted approvals | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Measuring and Scaling Secure Delivery
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Choose the scope of the secure delivery scorecard. | Security activity metrics; Security outcomes and coverage; Balanced delivery, security and experience | 23.1 |
+| Choose how to handle a noisy but important check. | Keep blocking; Warn only while tuning; Move to a later stage with triage | 23.2 |
+| Choose how secure practices spread across teams. | Mandates and audits; Paved roads, voluntary; Paved roads plus policy for essentials | 23.3 |
+| Choose how to justify security investment. | Compliance requirement; Qualitative risk ratings; Own data plus quantified scenarios | 23.4 |
+| Choose when to adopt an emerging practice. | Early, broadly; Early, for highest-risk components; When it becomes standard | 23.5 |
+
+: Decisions from Chapter 23
+

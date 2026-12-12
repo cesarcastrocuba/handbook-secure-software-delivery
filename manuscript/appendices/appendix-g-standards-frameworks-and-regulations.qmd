@@ -1,0 +1,124 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix brings together, in one place, the frameworks, standards, specifications and regulations used in the book.
+Each entry gives the issuer and the edition the book relies on, what the reference is for in secure delivery work, and the
+chapters that use it. Full citations are in the References.
+
+**How to read the catalogue.** The entries are grouped by topic, in the order of the parts of the book. *Frameworks* give
+a method or a structure for organizing work; *standards* are formal documents from a standards body or an industry
+council; *specifications* define formats and protocols; *regulations* are law. Appendix C maps the practices of the
+book to five of these references in detail.
+
+**Editions.** Editions are those current in December 2026, when this edition of the handbook was written. Standards are
+revised often, specifications are superseded and regulations gain implementing acts and guidance; check the current
+edition before relying on a specific clause.
+
+## G.1 Secure Development Frameworks and Maturity Models
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| Secure Software Development Framework (SSDF) | NIST, SP 800-218 version 1.1 (2022); version 1.2 in draft | Outcome-based secure development practices; basis of attestations | 1, 2, 22 |
+| OWASP SAMM | OWASP, version 2 | Maturity assessment and roadmap for software assurance | 2, 23 |
+| BSIMM | Black Duck, BSIMM16 (2025) | Observed software security activities across organizations | 2, 23 |
+| Secure by Design | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
+| Memory safe roadmaps | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
+| DORA metrics and SPACE | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |
+
+: Secure development frameworks and maturity models
+
+## G.2 Requirements, Verification and Vulnerability Classes
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| Application Security Verification Standard (ASVS) | OWASP, 5.0 (2025) | Verification requirements for web applications and APIs | 3, 6, 8 |
+| OWASP Top 10 | OWASP, 2025 edition | Awareness of the main web application risk categories | 3, 5, Appendix E |
+| OWASP API Security Top 10 | OWASP, 2023 edition | Main API risk categories | 3, 8, Appendix E |
+| OWASP Top 10 for LLM Applications | OWASP, 2025 edition (2024) | Risks of applications built on language models | 4, 10 |
+| CWE and CWE Top 25 | MITRE, 2025 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
+| OWASP Web Security Testing Guide | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
+| Penetration Testing Execution Standard | PTES working group, current | Phases of a penetration test | 9 |
+| NIST SP 800-115 | NIST (2008) | Planning and conducting security tests | 9 |
+
+: Requirements, verification and vulnerability class references
+
+## G.3 Threat Modelling
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| Threat Modeling Manifesto | Threat Modeling Manifesto working group (2020) | Values and principles for threat modelling | 4 |
+| STRIDE | Described by Shostack (2014) | Threat categories per element and flow | 4 |
+| LINDDUN | KU Leuven, current | Privacy threat categories | 4 |
+| MITRE ATLAS | MITRE, current | Adversarial techniques against AI systems | 4, 10 |
+
+: Threat modelling references
+
+## G.4 Supply Chain, Build Integrity and Transparency
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| SLSA | OpenSSF, version 1.2 (2025) | Build and source track levels for artefact integrity | 11, 13, 15 |
+| S2C2F | OpenSSF, current | Maturity framework for consuming open source | 11, 12 |
+| NIST SP 800-161 | NIST, Revision 1 (2022) | Cybersecurity supply chain risk management | 11 |
+| NIST SP 800-204D | NIST (2024) | Supply chain security in DevSecOps pipelines | 11, 16 |
+| in-toto | in-toto project, attestation framework | Format for signed statements about software artefacts | 13 |
+| Sigstore | Sigstore project, current | Keyless signing and transparency log | 13 |
+| SPDX | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
+| CycloneDX | Ecma International, ECMA-424 (2024) | SBOM, VEX and ML-BOM format | 10, 14 |
+| Minimum elements for an SBOM | NTIA (2021) | Baseline SBOM content | 14 |
+| VEX minimum requirements | CISA (2023) | Exploitability statements | 14 |
+| CSAF | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |
+| OpenSSF Scorecard | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |
+| OWASP Top 10 CI/CD Security Risks | OWASP (2022) | Main risks of CI/CD systems | 15 |
+| Defending CI/CD Environments | NSA and CISA (2023) | Hardening guidance for pipelines | 15 |
+
+: Supply chain, build integrity and transparency references
+
+## G.5 Infrastructure, Containers and Policy
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| CIS Benchmarks | Center for Internet Security, current | Configuration baselines for clouds and Kubernetes | 16, 18 |
+| NIST SP 800-190 | NIST (2017) | Application container security | 18 |
+| Kubernetes Pod Security Standards | Kubernetes project, current | Privileged, baseline and restricted workload profiles | 16, 17, 18 |
+| Kubernetes Hardening Guide | NSA and CISA, version 1.2 (2022) | Cluster hardening guidance | 18 |
+| Common Expression Language | CEL project, current | Expression language for built-in admission policies | 17 |
+| SARIF | OASIS, version 2.1.0 (2020) | Exchange format for static analysis results | 7 |
+
+: Infrastructure, container and policy references
+
+## G.6 Vulnerability Management and Disclosure
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| CVSS | FIRST, version 4.0 (2023) | Severity scoring | 20 |
+| EPSS | FIRST, current | Probability of exploitation | 7, 20 |
+| SSVC | CISA guide (2022) | Decision tree for vulnerability prioritization | 20 |
+| Known Exploited Vulnerabilities Catalog | CISA, continuously updated | Evidence of exploitation | 7, 20 |
+| ISO/IEC 29147 | ISO/IEC, 2018 edition | Vulnerability disclosure | 9, 21 |
+| ISO/IEC 30111 | ISO/IEC, 2019 edition | Vulnerability handling processes | 9, 20, 21 |
+| PSIRT Services Framework | FIRST, version 1.1 (2020) | Services of a product security incident response team | 21 |
+| CVE Program CNA rules | CVE Program, current | Assigning and publishing CVE records | 21 |
+| security.txt | IETF, RFC 9116 (2022) | Publishing security contact information | 9, 21 |
+
+: Vulnerability management and disclosure references
+
+## G.7 Regulation, Compliance and Assurance
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| Cyber Resilience Act | EU, Regulation (EU) 2024/2847; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
+| PCI DSS | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
+| ISO/IEC 27001 | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |
+| Secure Software Development Attestation Form | CISA (2024) | Attestation of secure development practices | 2, 22 |
+| AI RMF Generative AI Profile | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
+
+: Regulation, compliance and assurance references
+
+## G.8 Protocols and Token Practices
+
+| Reference | Issuer and edition | Use in secure delivery | See |
+| :--- | :--- | :--- | :--- |
+| OAuth 2.0 Security Best Current Practice | IETF, RFC 9700 (2025) | Secure implementation of OAuth clients and servers | 8 |
+| JSON Web Token Best Current Practices | IETF, RFC 8725 (2020) | Validating and issuing tokens safely | 8 |
+
+: Protocol and token references

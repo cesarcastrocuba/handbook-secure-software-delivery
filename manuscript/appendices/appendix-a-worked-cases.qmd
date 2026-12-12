@@ -1,0 +1,197 @@
+# Appendix A — Worked Cases on the Reference Scenario
+
+The chapters develop the reference retailer's secure delivery one practice at a time, in the examples of each section and
+the worked example at the end of each chapter. This appendix assembles those steps into cases that cross chapters. A.1
+describes the reference organization and its delivery system. A.2 summarizes the 23 worked examples. A.3 to A.8 follow six
+cases through several chapters: the checkout's delivery system from baseline to target, one change from requirement to
+release, one vulnerability from advisory to verified fix, one image from base to runtime, one shipped product from
+report to advisory, and one audit from evidence to assessment. A.9 lists the canonical facts of the scenario, which every
+chapter keeps consistent.
+
+## A.1 The Reference Organization
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the architecture trilogy. It sells
+through about 180 own stores, 40 more after the acquisition of a regional competitor, a web shop and a mobile app. Card
+data is tokenized at the payment provider. This book focuses on its online checkout and the platform that delivers it.
+
+**Teams and systems.** Five stream-aligned teams — storefront, checkout, order, payments and customer accounts — and a
+platform team of eight engineers own about 40 repositories and some 60 deployable services and libraries. The back end
+uses a JVM language; the storefront and its back end for front end use TypeScript. Code is hosted on a cloud source
+control platform, pipelines run on hosted and self-hosted runners in the primary cloud, and services run on managed
+Kubernetes. The teams make about 120 production deployments a week; the checkout takes up to 1,500 orders per second in
+the annual sale.
+
+**Products.** The retailer manufactures two products with digital elements under the Cyber Resilience Act: own-brand smart
+kitchen scales, with about 180,000 lines of C firmware and a companion app, supported for six years; and a loyalty mobile
+app with about 1.8 million active installations, whose SDK is embedded by six partner apps.
+
+**Security organization.** In the commerce product line of 140 engineers in 16 teams, four product security specialists,
+later five, work with 11 security champions who spend 10 percent of their time on security (Section 2.6). A virtual PSIRT
+handles product vulnerabilities (Section 21.1). A security architecture practice and a security operations centre,
+described in the sibling books, design the controls and detect attacks.
+
+## A.2 The Worked Examples at a Glance
+
+| Chapter | Worked example | Decision taken | What went wrong |
+| :--- | :--- | :--- | :--- |
+| 1 | Baseline of the checkout delivery system | Attack surface map with targeted checks; about 60 person-days | Credentials moved to a secrets manager but still long-lived |
+| 2 | From SAMM assessment to an 18-month plan | Risk-based targets for nine streams; SAMM 1.1 to 1.8 | Accepted findings rose from 6 to 31 percent |
+| 3 | Security requirements for saved carts | Catalogue baseline plus abuse case session; 18 requirements, 11 abuse cases | Share token leaked through a marketing email tool |
+| 4 | Threat modelling a change, not a system | Change model on the living system model for SMS code sign-in | A rule enforced in an old client library was bypassed |
+| 5 | Removing a class of injection bugs | Typed query builder; 37 string-built SQL call sites to none | Suppression without expiry in a shared library |
+| 6 | Reviewing the refund flow | Split change, staged review, four refund rules | "Buy three pay two" offer allowed about 300 euros over-refund |
+| 7 | Bringing 40 repositories under one baseline | One reusable scanning workflow; critical fixes 31 to 9 days | New repository created from an old template |
+| 8 | Testing the order API for broken object-level authorization | Authorization model with about 1,100 generated tests | Click-and-collect lookup ignored store scope |
+| 9 | The annual pentest before the sale season | Core test in April plus change-driven tests and bounty | Untested buy-now-pay-later callback replay, 11 fraudulent orders |
+| 10 | Letting a coding agent open pull requests safely | Managed sandbox with its own identity and egress limits | Hidden changelog instruction, blocked by egress |
+| 11 | Mapping the checkout's supply chain | Full map, risk-ranked; plan of about 0.8 million euros | Malicious test-reporting package on 12 laptops |
+| 12 | A curated registry for the storefront | Internal registry, preferred packages, 3-day minimum age | Critical fix held 26 hours by the delay |
+| 13 | Reaching SLSA Build Level 3 for the order service | Trusted reusable build template; L3 in four months | Copied verification policy matched the wrong repositories |
+| 14 | Answering "are we affected?" in one hour | SBOMs and VEX; 23 images and 2 products found in 40 minutes | Reporting tool on VMs without SBOMs |
+| 15 | Hardening the shared build platform | Federation, ephemeral runners, rulesets; about 110 person-days | Imported gift card repository outside the ruleset pattern |
+| 16 | Secure modules for the landing zone | Modules and plan checks; high findings 31 to 3 | Wildcard replication role in the storage module |
+| 17 | From warn to enforce for 18 standards | 34 policies in four waves; all enforced by month ten | Encryption policy blocked a data team's analytics service |
+| 18 | Rebuilding every image within 48 hours | Four approved bases and automated rebuild chain; 68 of 70 in 31 hours | Vendored library in a loyalty batch job escaped the chain |
+| 19 | Releasing a payment change under PCI DSS | Risk-based release with evidence and staged flag | Staff test accounts left in production |
+| 20 | A critical library flaw across 60 services | Graph-driven update with interim gateway rule; all fixed in six days | Internal library override kept seven services vulnerable |
+| 21 | Disclosing a flaw in the retailer's mobile app | Coordinated disclosure with partners, CVE and CSAF | A partner's security contact had left |
+| 22 | PCI DSS requirement 6 evidence without manual screenshots | Evidence store and population queries; preparation 30 to 8 person-days | Default 90-day retention lost three months of scan logs |
+| 23 | Two years of the programme in numbers | Scorecard with stories; about 1.4 million euros over two years | Acquired repositories never entered the scorecard |
+
+: The worked examples and their failure scenarios
+
+## A.3 The Delivery System From Baseline to Target
+
+**Baseline.** The assessment of Section 1.6, which took five weeks and about 60 person-days, found 14 long-lived cloud
+credentials in pipelines, three shared stateful self-hosted runners, workflow files editable by all engineers, branch
+protection on 27 of 40 repositories, no SBOMs or provenance, a dependency policy only on a wiki and a median of 31 days to
+fix critical dependency vulnerabilities. The plan for the first year cost about 0.6 million euros.
+
+**Steps.**
+
+| Step | Control | Chapter |
+| :--- | :--- | :--- |
+| Protect source | Rulesets on all 40 repositories; workflow files owned by the platform team; 17 workflow injections fixed | 15.1, 15.4 |
+| Remove long-lived secrets | Federation for pipelines; 14 credentials to none over two years; revocation drill in 50 minutes | 15.3, 15.5 |
+| Isolate builds | Ephemeral and hosted runners replace shared ones; fetch and build phases separated | 13.2, 15.2 |
+| Prove provenance | Trusted reusable build template; SLSA Build Level 3 for order, payments and checkout | 13.3, 13.6 |
+| Control dependencies | Internal registry, 3-day minimum release age, install scripts off by default | 12.2, 12.3 |
+| Enforce at admission | Signature verification fails closed for tier 1; 34 policies enforced | 17.3, 17.6 |
+
+: Steps from baseline to target for the delivery system
+
+**Result.** Two years later, deployment frequency held at about 120 a week while lead time from merge to production fell
+from three days to under four hours, and the median time to fix critical dependency vulnerabilities fell to 9 days
+(Section 23.6).
+
+## A.4 One Change From Requirement to Release
+
+**The change.** The payments team let returning customers pay with a stored card token, with step-up authentication for
+higher amounts (Section 19.6).
+
+**Steps.** The requirement catalogue generated the baseline requirements, as for saved carts in Section 3.6; the threat
+model trigger questions of Section 4.1 classified the change as triggered, and the model added abuse cases for token
+replay and step-up bypass with negative tests. The change was reviewed at the high-risk level of Section 6.2 by a
+reviewer with payments knowledge. Static and composition analysis ran in the reusable workflow of Section 7.6, and the
+order API authorization tests of Section 8.6 were extended to the new operations. The build produced signed provenance
+and an SBOM. The pipeline classified the release as high risk; the release record gathered the evidence and approvals; 11
+dark deployments preceded a flag rollout to staff, 1, 10 and 100 percent, with canary analysis on authorization failures,
+challenge rates and declines.
+
+**Result.** The feature reached all eligible customers in five weeks; the qualified security assessor later found no
+change management findings for checkout (Sections 19.6 and 22.6).
+
+## A.5 One Vulnerability From Advisory to Verified Fix
+
+**The vulnerability.** A critical remote code execution flaw in a JSON processing library for the JVM, with exploitation
+reported within hours and added to the KEV catalogue the next day (Section 20.6).
+
+**Steps.** The SBOMs of Section 14.2 located the library in 60 components within 20 minutes. The SSVC tree of Section
+20.2 classified 14 internet-facing services as Act. A gateway rule mitigated the known payload within three hours. The
+platform team updated the central platform file and released four internal libraries first, following the dependency
+graph of Section 20.4; update tooling opened pull requests on all dependants, and tier 2 and 3 services deployed
+automatically through the progressive delivery of Section 19.2. Supplier advisories and VEX were collected from the 14
+critical delivery suppliers of Section 11.5.
+
+**Result.** All internet-facing services were fixed within 30 hours and all 60 components within six days, with about 12
+person-days of effort compared with an estimated 60 for the Log4Shell response in December 2021. Findings closed only on
+the SBOM of the deployed image, after an internal library override was found to have kept seven services vulnerable.
+
+## A.6 One Image From Base to Runtime
+
+**The image.** A checkout service image built on the minimal JVM base (Section 18.1).
+
+**Steps.** The base is one of four approved images built on the trusted template at SLSA Build Level 3, rebuilt weekly and
+on critical upstream fixes. The service image is built in multiple stages on an ephemeral runner, signed, and published
+with an SBOM to the internal registry. Its manifest comes from the workload chart, with a restricted security context,
+resource limits, its own federated identity and a default deny network policy (Section 18.3). Admission verifies the
+signature, provenance, approved base and an image age of at most 30 days (Sections 17.3 and 18.4). At run time, a sensor
+watches for shells and writes to binaries, with an expected behaviour profile generated from the manifest and the threat
+model (Section 18.5).
+
+**Result.** Median production image age fell from 96 to 9 days, and the median number of operating system packages per
+image from 212 to 31 (Sections 18.1 and 18.6).
+
+## A.7 One Shipped Product From Report to Advisory
+
+**The report.** A researcher reported through the bug bounty that the loyalty app accepted a deep link that could send the
+session token to an attacker, a flaw in the SDK used by six partner apps (Section 21.6).
+
+**Steps.** The PSIRT acknowledged the report within its published two working days and triaged it within one; no
+exploitation was found, so CRA reporting was not triggered and the decision was recorded (Section 21.4). The fix
+validated deep link targets and bound tokens to the app instance; app and SDK were released on day 9. Partners were
+notified under embargo; the advisory, CVE record and CSAF document were published on day 30, and the minimum supported
+app version was raised (Section 21.3). A deep link abuse case and a static analysis rule followed (Section 21.5).
+
+**Result.** 93 percent of active installations were on the fixed version within 30 days. One partner was reached only
+through its account manager, which led to annual verification of partner security contacts.
+
+## A.8 One Audit From Evidence to Assessment
+
+**The audit.** The PCI DSS assessment of requirement 6 for checkout, covering a year of continuous delivery (Section 22.6).
+
+**Steps.** The 42 controls of the common control set were mapped to the sub-requirements in scope (Section 22.1). Release
+records linked each deployment to its reviews, scans, signatures and test leftover checks (Section 19.1). The evidence
+store held records in write-once storage for 13 months, and 18 daily control queries tested the controls over complete
+populations (Section 22.3). Internal audit agreed the queries before the assessment period, and a reconciliation found 12
+deployments from a batch scheduler outside the GitOps path (Section 22.5).
+
+**Result.** Preparation took about 8 person-days instead of 30; the assessor sampled 25 changes from the release records
+and raised no findings on requirement 6.
+
+## A.9 Canonical Facts of the Scenario
+
+| Fact | Value | Section |
+| :--- | :--- | :--- |
+| Checkout teams | Five stream-aligned teams and a platform team of eight | 1.1 |
+| Repositories and deployables | About 40 repositories; some 60 services and libraries | 1.1 |
+| Production deployments | About 120 a week | 1.1, 19.1 |
+| Peak load | 1,500 orders per second in the annual sale | 1.1 |
+| Engineers with write access | 46 | 1.2 |
+| Commerce product line | 140 engineers in 16 teams; 4 then 5 product security specialists; 11 champions | 2.6 |
+| SSDF coverage at start | 14 of 19 practices | 2.1 |
+| Requirement catalogue | 64 requirements, 41 met by the platform | 3.1 |
+| Threat model triggers | Five trigger questions; 87 percent of triggered changes with a model | 4.1, 4.5 |
+| Firmware | About 180,000 lines of C; Rust for new components; six-year support period | 3.6, 5.2 |
+| Static analysis | 24 custom rules; about 2,300 dependency alerts to 96 reachable or known exploited | 7.1, 7.2 |
+| API inventory | 412 operations, 37 found only in traffic | 8.3 |
+| Bug bounty | 1,140 reports, 92 valid, about 85,000 euros a year | 9.3 |
+| External testing | About 210,000 euros a year | 9.6 |
+| AI-labelled changes | About 18 percent of merged changes | 10.4 |
+| Supply chain map | 2,860 packages, 64 pipeline actions, 9 base images, 23 runner tools | 11.4 |
+| Critical delivery suppliers | 14, with SSDF attestation, SBOMs and 5-day critical notice | 11.5 |
+| Storefront dependencies | 187 direct; tree about 1,640 to 1,190 packages | 12.1, 12.6 |
+| Malicious versions blocked | 37 in the first year of the internal registry | 12.6 |
+| Provenance | SLSA Build Level 3 for order, payments, checkout, base images and firmware | 13.6 |
+| SBOM coverage | All checkout production images; 91 percent of all production | 14.2 |
+| Non-human identities | 61, of which 19 removed | 15.3 |
+| IaC findings | 212 misconfigurations, 31 high, reduced to 3 high | 16.1, 16.6 |
+| Policies | 34 policies from 18 of 31 standards; 23 active exceptions | 17.6 |
+| Base images | 9 to 4 approved bases | 18.1 |
+| Release classes | 82 percent standard, 15 percent normal, 3 percent high risk | 19.1 |
+| Remediation targets | Act: 48 hours to mitigate, 7 days to fix; Attend: 30 days | 20.3 |
+| Product reports | 37 in the first PSIRT year, 9 valid, 3 advisories | 21.1 |
+| Common control set | 42 delivery controls | 22.1 |
+| Programme cost | About 0.6 and 0.8 million euros in successive years; about 1.4 million over two years | 1.6, 11.6, 23.6 |
+
+: Canonical facts of the reference scenario
