@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rep [label="Researchers, bounty,\nsupport, partners"];
+ psirt [class="focal", label="PSIRT\nintake, triage,\ncoordination"];
+ prod [label="Product teams\nanalysis and fix"];
+ adv [label="Advisories, CVE,\nCSAF"];
+ auth [label="Authorities\nCRA reporting"];
+ cust [label="Users and\npartners"];
+ rep -> psirt -> prod -> psirt; psirt -> adv -> cust; psirt -> auth;
+}

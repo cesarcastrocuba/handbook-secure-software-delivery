@@ -399,6 +399,26 @@
       "png_sha256": "705c20577f6566acc01f4b55cab17e57cbf12aab9bc6ff5e454f3593275798f2",
       "source_sha256": "3c5369e98bba55de02716247df21f43bad341c7449b4dea61b8cece57d88ec62",
       "styled_source_sha256": "d22f377ccef1fb3d09ff70b29f3749f2e052c4c3949c835284614f9febc45330"
+    },
+    "ch21-app-disclosure": {
+      "png_sha256": "bffb981d36e5c3bb8f6a45105577c24163fe0fea62f7e094bcc6f115ad5216c2",
+      "source_sha256": "723ce1231393930e477bf5dd557e6a1e5b9c182b6e386f9ca38da12e54f95867",
+      "styled_source_sha256": "e0e0d115cc64660461135ea36d600d993eeafe1a9b0a0bbf0582258d734135a6"
+    },
+    "ch21-cra-timeline": {
+      "png_sha256": "8647a09574c9339d59e385d1b28cadc84e789460f05311df98ca5580de59aab4",
+      "source_sha256": "f9bc855270464ba4eab0d8eb3817c6f11895427fde94baf9ab356c9d15cd5b0a",
+      "styled_source_sha256": "deaa65e732aa9eaa52413c98e7d04a8f522a8ff99c9a66cf0d2a8d5d5b011488"
+    },
+    "ch21-cvd-timeline": {
+      "png_sha256": "914d9f846992447c1393304de7df2a74c69be85b8a436e76c822551ca86c45fe",
+      "source_sha256": "82c251bc491ccf484b8a8859465110c946863afc3caa8029624743ec7dad46a3",
+      "styled_source_sha256": "8d228bb6bfae198d9c2923ce2c41d5ecf0e555cb199b166cd5d43176d85a12c1"
+    },
+    "ch21-psirt-services": {
+      "png_sha256": "d5b6659bcd9c74e1c2ae419b27313f48d44c24ee0e0c6e179fd1e88255fb232c",
+      "source_sha256": "a98f15402373365a0e6fd5b9dd48368668e10797532fd60c7a5c01dd26245d20",
+      "styled_source_sha256": "64c340fc646608937fe97f1b7b4fd668584f0145eb7bb26f25c92afae4f6731f"
     }
   },
   "style": {
