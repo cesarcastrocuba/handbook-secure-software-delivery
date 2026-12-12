@@ -279,6 +279,26 @@
       "png_sha256": "a8686a4d6375c92d307d81d198c9adaebb90ea09720a44988ebc0ed0ae572897",
       "source_sha256": "2d8d7a827cdb3bd99dbf6d7207beee248982e0e409702204f78f2f8a9fdb36a6",
       "styled_source_sha256": "85679c25989cb1be577b10c5a6b87adfda9f396f62b9d7d24c576048a7f08878"
+    },
+    "ch15-federation": {
+      "png_sha256": "5498eeca8fde223f9f21452190e69e076cc87c8660c28b8d561b84d75e44c428",
+      "source_sha256": "881667fd1d706ff784d83aedcede052ffad8b792dfc86386a6c95526aa3db75d",
+      "styled_source_sha256": "ef1c0da5202eea495187157ab8733985f88839eecca3f9d5faf726bf17983a2e"
+    },
+    "ch15-hardened-platform": {
+      "png_sha256": "988707509c31f78dcf76d158725fbcfa5d668b1b748c7fbab8935a6ee896ee28",
+      "source_sha256": "bcd2c1a03e179de24f6bfc6dc63dca9635a9760c562f8bb5469b00848b2688cc",
+      "styled_source_sha256": "c10b2235bda0443e9db0ca7b936b3bc45352f2a06acf930f31f16e5361181fc5"
+    },
+    "ch15-pipeline-attack-surface": {
+      "png_sha256": "9dbf8633368a259f28f328725b4c143d7e377026d300d14419ad051c5e8ebd1b",
+      "source_sha256": "2cf8f141d9534eaccba836075a3c220ca39d5219bec213f92ce9738530171458",
+      "styled_source_sha256": "781b23e69b6542553cd28d080bdd90739290754e3e340901433479c0172bbb00"
+    },
+    "ch15-runner-groups": {
+      "png_sha256": "a6b6c873500ad12d7c0011d421202ded20861fd980635dea03f4363f676aba19",
+      "source_sha256": "30d0946215752109f1aba6dafcab6e5671667fd5bb45b96a3f38de8020193452",
+      "styled_source_sha256": "fcdc034f22c4b23b22a8e68aeff19884d7be3292e1b83aff1b5df4cd0b5ace1c"
     }
   },
   "style": {

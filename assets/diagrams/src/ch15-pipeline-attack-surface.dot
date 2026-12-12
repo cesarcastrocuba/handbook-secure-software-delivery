@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Pull requests\nforks, agents"];
+ wf [label="Workflow and\nbuild files"];
+ act [label="Third-party actions\nand scripts"];
+ dep [label="Dependencies\ninstall scripts"];
+ adm [label="Admin interfaces\nintegrations"];
+ pipe [class="focal", label="Pipeline job"];
+ assets [shape=box, label="Secrets, signing,\nregistry, deploy rights"];
+ pr -> pipe; wf -> pipe; act -> pipe; dep -> pipe; adm -> pipe; pipe -> assets;
+}
