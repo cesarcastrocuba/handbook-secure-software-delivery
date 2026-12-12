@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ repo [label="Order service repo\nreferences template\nby commit"];
+ tpl [label="Trusted template\nephemeral hosted runners"];
+ bld [label="Build job\nno network"];
+ prov [class="focal", label="Provenance job\nkeyless signing with\ntemplate identity"];
+ reg [label="Registry\nimage + attestations"];
+ adm [label="Admission control\nrepo, branch, identity"];
+ repo -> tpl -> bld -> prov -> reg -> adm;
+}

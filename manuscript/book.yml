@@ -13,6 +13,7 @@ chapters:
   - chapters/ch10-securing-ai-assisted-development.qmd
   - chapters/ch11-software-supply-chain-threats.qmd
   - chapters/ch12-dependency-management.qmd
+  - chapters/ch13-build-integrity-and-provenance.qmd
 back: []
 appendices: []
 references: []

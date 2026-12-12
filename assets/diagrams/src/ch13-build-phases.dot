@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ lock [label="Lock files,\npinned digests"];
+ fetch [label="Fetch phase\ninternal registry"];
+ build [class="focal", label="Build phase\nno network,\nephemeral runner"];
+ art [label="Artefact"];
+ rebuild [label="Independent rebuild\ncompare digests"];
+ lock -> fetch -> build -> art; rebuild -> art [style=dashed, label="match?"];
+}

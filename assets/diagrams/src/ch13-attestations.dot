@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ img [class="focal", label="Image digest"];
+ prov [label="Provenance\nsigned by build platform"];
+ sbom [label="SBOM\nsigned by SBOM job"];
+ scan [label="Scan result\nsigned by scanner job"];
+ test [label="Test summary\nsigned by test stage"];
+ prov -> img; sbom -> img; scan -> img; test -> img;
+}
