@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ r [label="Report"];
+ ack [label="Acknowledge\n2 working days"];
+ tri [label="Triage outcome\n10 working days"];
+ fix [class="focal", label="Fix and\nembargoed partner\nnotice"];
+ pub [label="Advisory\ndefault 90 days"];
+ r -> ack -> tri -> fix -> pub;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ aware [label="Manufacturer\nbecomes aware"];
+ ew [class="focal", label="Early warning\nwithin 24 h"];
+ notif [label="Vulnerability\nnotification\nwithin 72 h"];
+ measure [label="Corrective measure\navailable"];
+ final [label="Final report\nwithin 14 days"];
+ users [label="Inform users"];
+ aware -> ew -> notif -> measure -> final; notif -> users [style=dashed];
+}

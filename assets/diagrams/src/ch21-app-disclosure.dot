@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rep [label="Bounty report\nday 0"];
+ tri [label="Triage, no\nexploitation found\nday 1"];
+ fix [label="Fixed app\nand SDK\nday 9"];
+ part [class="focal", label="Partners notified\nunder embargo"];
+ adv [label="Advisory, CVE,\nCSAF\nday 30"];
+ minv [label="Minimum app\nversion raised"];
+ rep -> tri -> fix -> part -> adv; fix -> minv [style=dashed];
+}
