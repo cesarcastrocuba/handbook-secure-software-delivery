@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ c [label="Completion\nin the editor"];
+ ch [label="Chat assistant\non request"];
+ ag [label="Editor or terminal\nagent with confirmation"];
+ bg [class="focal", label="Background agent\nissue to pull request"];
+ c -> ch -> ag -> bg [label="more autonomy,\nmore risk"];
+}

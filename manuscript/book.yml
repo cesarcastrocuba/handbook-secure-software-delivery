@@ -10,6 +10,7 @@ chapters:
   - chapters/ch07-static-and-composition-analysis.qmd
   - chapters/ch08-dynamic-interactive-and-api-testing.qmd
   - chapters/ch09-penetration-testing-bug-bounty-and-disclosure.qmd
+  - chapters/ch10-securing-ai-assisted-development.qmd
 back: []
 appendices: []
 references: []

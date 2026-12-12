@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tool [label="Approved tool\ncontract, configuration"];
+ sb [class="focal", label="Sandbox\nlimited egress"];
+ id [label="Agent identity\none repo, short-lived"];
+ pipe [label="Pipeline checks\nsensitive paths, deps"];
+ rev [label="Human review\ndifferent approver"];
+ tool -> sb -> pipe -> rev; id -> sb;
+}
