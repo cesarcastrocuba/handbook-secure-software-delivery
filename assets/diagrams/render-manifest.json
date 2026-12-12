@@ -239,6 +239,26 @@
       "png_sha256": "25859baead4140f5f929a7262effbe0a4603711cb8330cd152ef29babc435ae3",
       "source_sha256": "029d4e062e853b7434e26a003408adf5b7b02ee22dc7460871d60a131362977c",
       "styled_source_sha256": "698340f6a8de356df7008a395c15064b1c02e3982c634216e56b50e2ad8df555"
+    },
+    "ch13-attestations": {
+      "png_sha256": "62280d0c8ab382f13ac9a319b27e0e5d685855ed2067458c71b43c0d3d83f0b6",
+      "source_sha256": "ec824128d408b969f81c05f73a6d9ab7fc74d510e166f436311cb452241814cb",
+      "styled_source_sha256": "97c8dd126566865784e0bdc9b4035c709bc8c3af471d12b8ea84746b9c96d53b"
+    },
+    "ch13-build-phases": {
+      "png_sha256": "f8f4cfa6d12fa7b124476772c3bda9e069070c6b527ff896c66422c443b58dc9",
+      "source_sha256": "284f71891910f719a19143fa467ba9880ebf429a624f4cf79ca82b490d9bb9ec",
+      "styled_source_sha256": "546e0c0d0926e2914ffce5cf8131125a4b9c8bd7ba7e0f95816285e648e836b7"
+    },
+    "ch13-order-slsa3": {
+      "png_sha256": "c9f4b7094cd4f8142f2f6dec2500aaea7df40052b8a8885807bd6adcd708214d",
+      "source_sha256": "ee36e28f293d9a93e95eb1dfadee6740dcb4a285c5f8dd958790833329e5e37d",
+      "styled_source_sha256": "43deed54816eef0d2c32ac1e789e5d2296104e97601a35fe392f02783a0942db"
+    },
+    "ch13-slsa-levels": {
+      "png_sha256": "9de69550e091bcb7b89c7694912f36a953237c18a4758fc212d5a6b5a371e304",
+      "source_sha256": "90a5e6d251eedae9f96a9722b74b36ada1b5b08a9e4a0946252121f52a96a087",
+      "styled_source_sha256": "253b2cd96d7a9d2b2b55db8135ba32153538f4dcd2acc0de49a7855d660e10dc"
     }
   },
   "style": {

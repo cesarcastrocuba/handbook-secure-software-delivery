@@ -112,6 +112,11 @@
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
     },
+    "SW:21.3": {
+      "number": "21.3",
+      "title": "21.3 Packaging and Containers",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-packaging-containers"
+    },
     "SW:25.3": {
       "number": "25.3",
       "title": "25.3 AI-Assisted Development",
