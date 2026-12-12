@@ -19,6 +19,7 @@ chapters:
   - chapters/ch16-infrastructure-as-code-security.qmd
   - chapters/ch17-policy-as-code-and-guardrails.qmd
   - chapters/ch18-container-and-kubernetes-delivery-security.qmd
+  - chapters/ch19-secure-release-deployment-and-runtime-feedback.qmd
 back: []
 appendices: []
 references: []

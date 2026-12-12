@@ -92,6 +92,11 @@
       "title": "15.1 Delivery Pipelines and Release Strategies",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_1"
     },
+    "SA:15.1.2": {
+      "number": "15.1.2",
+      "title": "15.1.2 Progressive Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_1_2"
+    },
     "SA:15.2": {
       "number": "15.2",
       "title": "15.2 Safe Change and Configuration",
@@ -142,6 +147,11 @@
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
     },
+    "SW:21.2": {
+      "number": "21.2",
+      "title": "21.2 Configuration and Environment Parity",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-configuration"
+    },
     "SW:21.3": {
       "number": "21.3",
       "title": "21.3 Packaging and Containers",
@@ -151,6 +161,11 @@
       "number": "21.4",
       "title": "21.4 Trunk-Based Development and Continuous Delivery",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
+    },
+    "SW:21.5": {
+      "number": "21.5",
+      "title": "21.5 Feature Flags and Progressive Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-feature-flags"
     },
     "SW:22.1": {
       "number": "22.1",

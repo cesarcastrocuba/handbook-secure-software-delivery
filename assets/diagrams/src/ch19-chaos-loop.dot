@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ hyp [label="Hypothesis"];
+ exp [class="focal", label="Controlled\nexperiment"];
+ obs [label="Observe controls,\nalerts, people"];
+ fix [label="Improvements\nwith owners"];
+ auto [label="Automated daily\ncontrol test"];
+ hyp -> exp -> obs -> fix -> auto; auto -> exp [style=dashed];
+}

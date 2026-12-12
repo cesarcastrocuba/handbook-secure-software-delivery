@@ -359,6 +359,26 @@
       "png_sha256": "0307afaa607f71038cbe96d07b454d8703fce98beef093ef6bbd2e15bc62935a",
       "source_sha256": "be6468b130b501593aa4c10dc988f9b3a899f61989dc535d11e25fd7204bf673",
       "styled_source_sha256": "62446e0f44eb1be446c2d1acde2eb41997f3aca0448a23a6fad82676ca70568a"
+    },
+    "ch19-canary-signals": {
+      "png_sha256": "e3f32d222542d8ff67b7bf055b252065453dec5ebd35b5533512bf05f37f97f3",
+      "source_sha256": "17e39c6587b8769a51d6f9b6268ae340883ffaccdb0a8a749761b70dd181a89d",
+      "styled_source_sha256": "ea8dd38f9f0e72223dec2ec8be9f50b248b705f4d5b7a70166d95ab5d0a2bde1"
+    },
+    "ch19-chaos-loop": {
+      "png_sha256": "0322a87ed7712b2a0a831acc3d7a3039f16838e1baf495e4139aea64afd6eaa4",
+      "source_sha256": "6c609fc7dfc087947372d4a10a0fc9f46369bbb5c53c5adbbeb6a8f2828b21d3",
+      "styled_source_sha256": "4c4c933d12475b6edc7109a456ef9ed064de6a9958bf2d91e6f0f75a65ee6d3e"
+    },
+    "ch19-payment-release": {
+      "png_sha256": "45d0416f85abd83b18bb26d4a5386d7804a27c2301b2ceeae8838839d67903ab",
+      "source_sha256": "ed76aff7568c5e0afbf2d0987f49bf83190ec67c4ec4b28065fdfa373291e2fa",
+      "styled_source_sha256": "150f5709a882c16a60510746b6647f4b4ef8f78776fc587f244b9ee30bb1df6f"
+    },
+    "ch19-release-gate": {
+      "png_sha256": "0f7b8c34a1c8c1694df0d5b7c8d326767cf0cc9dfd6b23d2d1ab6143628d1ac5",
+      "source_sha256": "f11e5de20b1788fb284322985b5a9c1d9681142582a5d250c2b6b709187b5d74",
+      "styled_source_sha256": "57c04f23ed90a8ee5f941d811ee055c8adcfe92497ff1df0401c18c525f22fd8"
     }
   },
   "style": {

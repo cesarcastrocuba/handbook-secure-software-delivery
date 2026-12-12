@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ dark [label="11 dark\ndeployments"];
+ rec [label="Release record\nand approvals"];
+ staff [label="Flag: staff"];
+ one [label="1%"];
+ ten [label="10%"];
+ all [class="focal", label="100% eligible\ncustomers"];
+ dark -> rec -> staff -> one -> ten -> all;
+}
