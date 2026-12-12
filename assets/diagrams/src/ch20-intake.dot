@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ sca [label="Composition analysis\nand image scans"];
+ test [label="Static, dynamic\nand IaC scans"];
+ ext [label="Pentest, bounty,\nsupplier advisories"];
+ store [class="focal", label="Findings store\ndeduplicate, group\nby root cause"];
+ own [label="Service catalogue\nownership"];
+ team [label="Team backlogs"];
+ sca -> store; test -> store; ext -> store; own -> store [style=dashed]; store -> team;
+}

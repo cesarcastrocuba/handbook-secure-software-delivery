@@ -32,6 +32,11 @@
       "title": "15.2.5 Third-Party and Supply Chain Risk",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_2_5"
     },
+    "EA:15.5": {
+      "number": "15.5",
+      "title": "15.5 Control Frameworks and Compliance Mapping",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-control-frameworks"
+    },
     "EA:18.4.1": {
       "number": "18.4.1",
       "title": "18.4.1 From Gates to Guardrails",
@@ -87,6 +92,11 @@
       "title": "13.5.6 API and Supply-Chain Security",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_6"
     },
+    "SA:13.6": {
+      "number": "13.6",
+      "title": "13.6 Vulnerability Management",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_6"
+    },
     "SA:15.1": {
       "number": "15.1",
       "title": "15.1 Delivery Pipelines and Release Strategies",
@@ -141,6 +151,11 @@
       "number": "18.7",
       "title": "18.7 Verification Standards",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-verification-standards"
+    },
+    "SW:18.7.5": {
+      "number": "18.7.5",
+      "title": "18.7.5 Vulnerability Handling and Customer Disclosure",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec_18_7_5"
     },
     "SW:21": {
       "number": "21",

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ fix [label="Fixed upstream\nversion"];
+ plat [class="focal", label="Platform file and\ninternal libraries\nreleased first"];
+ svc [label="Update PRs on\nall dependants"];
+ build [label="Rebuild, test,\nprogressive deploy"];
+ sbom [label="Close on SBOM of\ndeployed image"];
+ fix -> plat -> svc -> build -> sbom;
+}
