@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ code [label="IaC change"];
+ scan [label="Static scan\nsource"];
+ plan [class="focal", label="Plan-based\npolicy checks"];
+ test [label="Module tests\nin sandbox"];
+ apply [label="Apply pipeline"];
+ adm [label="Admission and\nruntime compliance"];
+ code -> scan -> plan -> apply -> adm; test -> plan [style=dashed];
+}
