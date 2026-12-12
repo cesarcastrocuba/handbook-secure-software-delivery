@@ -240,7 +240,7 @@ For software delivery, red team exercises increasingly target the delivery syste
 build pipelines, package registries and deployment credentials. A red team that compromises a developer
 laptop and reaches production through the pipeline tests the controls described in Part III and Part IV
 of this book in a way no application test can. These exercises are coordinated with the detection team,
-which is the subject of the *Detection and Response Handbook*.
+which is the subject of the *Detection and Incident Response Handbook*.
 
 ### 9.2.4 Specialized Testing
 

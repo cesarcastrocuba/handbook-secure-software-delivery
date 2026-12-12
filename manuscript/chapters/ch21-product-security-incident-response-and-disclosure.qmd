@@ -14,7 +14,7 @@ actively exploited vulnerabilities within hours. A product security incident res
 that handles all of this. This chapter covers PSIRT services, coordinated vulnerability disclosure, advisories and
 CVE records, reporting under the CRA, and the hand-off to incident response. It extends the vulnerability
 management overview in {SA:13.6} and the customer disclosure practices in {SW:18.7.5}; the operational incident
-response it hands off to is covered in the *Detection and Response Handbook*.
+response it hands off to is covered in the *Detection and Incident Response Handbook*.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The organization ships apps, firmware, SDKs or other software that runs outside its own infrastructure.

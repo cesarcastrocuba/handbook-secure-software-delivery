@@ -541,7 +541,7 @@ The response to a malicious package report differs from the response to a vulner
 "is the vulnerable code reachable?" but "where was this installed, and what could it reach?" Logs from the
 internal registry show which machines and pipelines downloaded the package; those machines must be treated as
 compromised, and credentials available to them rotated. This is an incident, handled with the detection team
-as described in the *Detection and Response Handbook*.
+as described in the *Detection and Incident Response Handbook*.
 
 **Example.** The reference retailer published all internal packages under an organization scope reserved on
 the public npm registry and configured the internal registry never to proxy public packages in that scope.
