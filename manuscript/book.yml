@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/product-security-engineer-role.qmd
 chapters:
   - chapters/ch01-secure-software-delivery-foundations.qmd
   - chapters/ch02-secure-development-programmes-and-maturity.qmd

@@ -287,7 +287,7 @@ can see them.
 Agent logs are also valuable for improving the tools. Patterns such as repeated failed attempts to install
 packages from the public registry, or frequent requests for access outside the sandbox, show where agents
 need better instructions or where the sandbox is too strict. Detection of malicious use belongs with the
-detection team, and the *Detection and Response Handbook* covers AI-related incidents.
+detection team, and the *Detection and Incident Response Handbook* covers AI-related incidents.
 
 **Example.** The reference retailer's platform team provided a sandbox image for agents with the checkout
 toolchains, egress limited to source control, the internal package mirror and the approved model

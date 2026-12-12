@@ -13,7 +13,7 @@ fight this shift or use it. This chapter shows how to use it: risk-based release
 security signals and rollback, runtime protection and feedback, security chaos engineering, and secure
 configuration, environments and test data. It builds on the configuration and environment practices in
 {SW:21.2} and the progressive delivery patterns in {SW:21.5} and {SA:15.1.2}, and hands runtime telemetry to the
-*Detection and Response Handbook*.
+*Detection and Incident Response Handbook*.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - A change advisory board approves every production change, and security reviews add days to each release.
@@ -394,7 +394,7 @@ authorization decisions cannot be monitored for abuse.
 
 Delivery teams decide what their services log. A shared logging library that emits security events in a common
 schema, with fields for user, action, resource and decision, saves each team from designing its own and gives the
-detection team consistent data. The *Detection and Response Handbook* describes how that data is collected, analysed
+detection team consistent data. The *Detection and Incident Response Handbook* describes how that data is collected, analysed
 and turned into detections.
 
 **Example.** The reference retailer's storefront team kept an inventory of 26 scripts on checkout and payment pages,

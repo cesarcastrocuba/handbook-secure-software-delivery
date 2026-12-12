@@ -256,7 +256,7 @@ are invisible in responses but visible in traces and logs.
 A test that asserts "the policy service was called and returned deny" is stronger than one that checks
 only for a forbidden status code, because a forbidden status could come from an unrelated failure. Using
 traces in tests also verifies that the security events the detection team relies on are actually emitted,
-connecting delivery to the monitoring described in the *Detection and Response Handbook*.
+connecting delivery to the monitoring described in the *Detection and Incident Response Handbook*.
 
 ### 8.2.5 Choosing Among Testing Approaches
 

@@ -14,7 +14,7 @@ surface. This chapter covers the delivery side of container security: minimal an
 rebuild cadence, workload security settings, cluster and namespace guardrails, and the hand-off to runtime
 detection. It builds on the configuration and safe change practices in {SA:15.2}, treats manifests as code in the
 spirit of {SW:22.1}, and leaves cluster platform architecture to the *Security Architecture Handbook* and runtime
-detection to the *Detection and Response Handbook*.
+detection to the *Detection and Incident Response Handbook*.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Teams build images from many different base images, some unmaintained or unknown.
@@ -545,7 +545,7 @@ Choose cluster tenancy for delivery teams.
 Prevention in the delivery system reduces risk but never removes it. Some attacks exploit vulnerabilities that are
 not yet known; some abuse legitimate functions. Runtime detection watches workloads in production for signs of
 compromise. This section describes what the delivery system should hand over so that detection works well; the
-detection practices themselves are covered in the *Detection and Response Handbook*.
+detection practices themselves are covered in the *Detection and Incident Response Handbook*.
 
 ### 18.5.1 Runtime Sensors and What They See
 

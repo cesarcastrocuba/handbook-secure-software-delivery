@@ -539,7 +539,7 @@ Logs are also an outlet for leakage. Errors that include full request bodies may
 or card data into logs that many people can read. Logging libraries should mask known sensitive fields,
 and error handlers should log identifiers and error types rather than raw payloads. The detection team
 needs enough detail to investigate, which is covered in
-Chapter 19 and in the *Detection and Response Handbook*; the art is to give them context without
+Chapter 19 and in the *Detection and Incident Response Handbook*; the art is to give them context without
 copying secrets.
 
 ### 5.4.4 Resource Limits and Denial of Service

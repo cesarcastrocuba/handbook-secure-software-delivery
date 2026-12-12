@@ -541,7 +541,7 @@ expose private repositories in minutes.
 Audit logs from the source control and CI/CD platform are among the most valuable and least used security logs in
 many organizations. Changes to rulesets, new administrators, new integrations with broad permissions, repository
 visibility changes and mass cloning are all signals that the detection team should see. Chapter 19 and the
-*Detection and Response Handbook* cover how these signals feed detection.
+*Detection and Incident Response Handbook* cover how these signals feed detection.
 
 **Example.** The reference retailer applied organization-level rulesets to all checkout repositories, requiring
 pull requests, one independent approval, the baseline workflow checks and no force pushes on default and release

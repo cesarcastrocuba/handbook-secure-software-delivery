@@ -699,7 +699,7 @@ Automation helps. SBOMs and VEX documents received from suppliers can be loaded 
 as the organization's own, so that a new vulnerability in a supplied component appears as a finding with an
 owner. Supplier incidents should trigger a defined assessment: what the organization uses from the supplier,
 what access the supplier has and what actions to take, connected to the incident response processes of the
-*Detection and Response Handbook*.
+*Detection and Incident Response Handbook*.
 
 **Example.** The reference retailer classified its software suppliers and identified 14 critical ones for
 delivery, including the source control and CI/CD platform, the payment provider's client libraries, the
