@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ req [label="Attestation\nstatements"];
+ map [label="Common\ncontrol set"];
+ ev [label="Evidence store"];
+ rev [class="focal", label="Product security\nand legal review"];
+ sign [label="Signed attestation\nwith plans of action"];
+ art [label="Artefact attestations\nprovenance, SBOM"];
+ req -> map -> ev -> rev -> sign; ev -> art [style=dashed];
+}

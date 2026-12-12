@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ src [label="Source control,\npipelines, registry,\npolicy engines"];
+ store [label="Evidence store\nwrite-once, 13 months"];
+ rr [label="Release records"];
+ q [class="focal", label="Population queries\nmapped to\nrequirement 6"];
+ qsa [label="Assessor samples\nand re-performs"];
+ src -> store -> rr -> q -> qsa;
+}

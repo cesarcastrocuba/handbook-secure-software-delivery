@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ ctl [class="focal", label="Delivery control\nreviewed, protected\nchanges"];
+ ev [label="Evidence\nrelease records,\nruleset history"];
+ ssdf [label="NIST SSDF"];
+ iso [label="ISO/IEC 27001\nAnnex A 8.25-8.31"];
+ pci [label="PCI DSS\nrequirement 6"];
+ cra [label="CRA Annex I"];
+ ev -> ctl; ctl -> ssdf; ctl -> iso; ctl -> pci; ctl -> cra;
+}

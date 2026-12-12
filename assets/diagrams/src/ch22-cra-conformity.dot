@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ cls [label="Classification\ndefault, important,\ncritical"];
+ tm [label="Risk assessment\nfrom threat model"];
+ sbom [label="SBOM and\nprovenance"];
+ tests [label="Test reports"];
+ vh [label="Vulnerability handling\nand PSIRT records"];
+ tf [class="focal", label="Technical\ndocumentation\nper release"];
+ doc [label="Conformity assessment\nand declaration"];
+ cls -> tf; tm -> tf; sbom -> tf; tests -> tf; vh -> tf; tf -> doc;
+}

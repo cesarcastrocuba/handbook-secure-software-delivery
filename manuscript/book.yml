@@ -22,6 +22,7 @@ chapters:
   - chapters/ch19-secure-release-deployment-and-runtime-feedback.qmd
   - chapters/ch20-vulnerability-management-for-software.qmd
   - chapters/ch21-product-security-incident-response-and-disclosure.qmd
+  - chapters/ch22-compliance-and-assurance-for-delivery.qmd
 back: []
 appendices: []
 references: []
