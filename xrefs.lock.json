@@ -62,6 +62,16 @@
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
     },
+    "EA:6.4.2": {
+      "number": "6.4.2",
+      "title": "6.4.2 Paved Roads",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec_6_4_2"
+    },
+    "EA:6.4.4": {
+      "number": "6.4.4",
+      "title": "6.4.4 Measuring Guardrail and Paved Road Effectiveness",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec_6_4_4"
+    },
     "SA:12.5.1": {
       "number": "12.5.1",
       "title": "12.5.1 Infrastructure as Code",
@@ -196,6 +206,11 @@
       "number": "22.1",
       "title": "22.1 Documentation Close to the Code",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-docs-close-to-code"
+    },
+    "SW:23.2": {
+      "number": "23.2",
+      "title": "23.2 Technical Debt: Identify, Classify, Prioritize",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-technical-debt"
     },
     "SW:25.3": {
       "number": "25.3",

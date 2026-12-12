@@ -439,6 +439,26 @@
       "png_sha256": "8b35092b475ffa39fb267c5df0e5fc7855e49b6bdcaa336fd90c14bf87d6e771",
       "source_sha256": "28611f7a599fa1ce60a8fde658e5c3d7b1f7de84fc226821867bd78474a92205",
       "styled_source_sha256": "a692866d214ab783bac47a66611ef1dbfb49e70a32b80dea2f959b33866fa4c1"
+    },
+    "ch23-metrics": {
+      "png_sha256": "64f2ea3c1a4e001a9181a6330d630409ca649dc8f4169087d88a8337d792a957",
+      "source_sha256": "9b3e5bd4960758824e6e684a25a7b68d9819f13958d64097040f4befc85f78dc",
+      "styled_source_sha256": "cda54c880419974cb526889f4d600e4107c4ed98e3ae3fe5a50a7eedae63df8d"
+    },
+    "ch23-paved-road": {
+      "png_sha256": "ed176750baa39457f51364bbea6a2924a656feeb82c83035b1c9c67b74501096",
+      "source_sha256": "e2bb335093200eff331ae57158fec4d2b2c48d987df3e80083eefbb5b8f112ac",
+      "styled_source_sha256": "4945e194288c1c6927bbc08ba8ffec85b6db57a8bd2c8b2281f94a88350ceabe"
+    },
+    "ch23-roadmap": {
+      "png_sha256": "f6977b3569e0b455156296d6b46444ea83baf0e5c96ea8832f76f8959b8bbfdf",
+      "source_sha256": "9a27ea894ce1670d81602c29b251dca5782d7f2e193bc3bebf5be292c7c00d13",
+      "styled_source_sha256": "0e18a2bc0e10622bac3ed76355670df5ec8eb5ec7aa6104f63098b32cc86f57a"
+    },
+    "ch23-two-years": {
+      "png_sha256": "78b6e2855fe2737d8f0a393f24487b8cf1b10614ae4742d21a2c18d068a3cba3",
+      "source_sha256": "fb62e1829e87bf07105fead6dde940034b6c646b354dc0583979bc66b1639b24",
+      "styled_source_sha256": "030d54d852b0af291eb9c53c426560ac2e47f3c150a8db23f2bc438458e475ea"
     }
   },
   "style": {

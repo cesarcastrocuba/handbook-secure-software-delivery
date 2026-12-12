@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ out [label="Scorecard and\nfailure scenarios"];
+ thr [label="Threats and\nregulatory horizon"];
+ mat [label="Maturity\nreassessment"];
+ org [label="Organizational\nchange"];
+ rm [class="focal", label="Revised roadmap\nand budget"];
+ out -> rm; thr -> rm; mat -> rm; org -> rm;
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ plat [label="Platform team"];
+ road [class="focal", label="Paved road"];
+ tpl [label="Service template"];
+ build [label="Trusted build\ntemplate"];
+ chart [label="Workload chart"];
+ mod [label="Infrastructure\nmodules"];
+ pol [label="Policies for\nessentials"];
+ plat -> road; road -> tpl; road -> build; road -> chart; road -> mod; pol -> road [style=dashed];
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ del [label="Delivery\nfrequency, lead time,\nfailure rate, restore"];
+ sec [label="Security outcomes\nremediation time,\nescapes, incidents"];
+ cov [label="Coverage\nprovenance, admission,\nmodules"];
+ dx [label="Developer\nexperience"];
+ card [class="focal", label="Balanced scorecard\nwith counter-metrics"];
+ rev [label="Quarterly review"];
+ del -> card; sec -> card; cov -> card; dx -> card; card -> rev;
+}
