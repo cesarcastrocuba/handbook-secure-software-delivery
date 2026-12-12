@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ pk [label="2,860 packages"];
+ act [class="focal", label="64 pipeline actions\n6 high-reach with\ncloud credentials"];
+ img [label="9 base images"];
+ tl [label="23 runner tools"];
+ lap [label="Developer laptops"];
+ pipe [label="Checkout pipelines\n40 repositories"];
+ prod [label="Production\naccounts"];
+ pk -> pipe; act -> pipe; img -> pipe; tl -> pipe; lap -> pipe; pipe -> prod;
+}

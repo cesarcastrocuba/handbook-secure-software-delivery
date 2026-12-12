@@ -27,6 +27,11 @@
   },
   "schema_version": "1.0",
   "targets": {
+    "EA:15.2.5": {
+      "number": "15.2.5",
+      "title": "15.2.5 Third-Party and Supply Chain Risk",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_2_5"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
@@ -62,6 +67,11 @@
       "title": "13.5.5 Penetration Testing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_5"
     },
+    "SA:13.5.6": {
+      "number": "13.5.6",
+      "title": "13.5.6 API and Supply-Chain Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_6"
+    },
     "SA:16.3.2": {
       "number": "16.3.2",
       "title": "16.3.2 Security Testing in the Strategy",
@@ -86,6 +96,11 @@
       "number": "18.3",
       "title": "18.3 Input Handling and Injection Defenses",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-input-handling"
+    },
+    "SW:18.6": {
+      "number": "18.6",
+      "title": "18.6 Dependencies and Software Supply Chain",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch18-secure-software-design.html#sec-supply-chain"
     },
     "SW:18.7": {
       "number": "18.7",

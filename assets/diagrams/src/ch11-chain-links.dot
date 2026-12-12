@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ dev [label="Producers\ndevelopers, agents"];
+ src [label="Sources"];
+ dep [label="Dependencies\npackages, images,\nactions, tools"];
+ bld [class="focal", label="Build\npipelines, runners"];
+ art [label="Artefacts\nand registries"];
+ dpl [label="Deployment"];
+ run [label="Running services\nand customers"];
+ dev -> src -> bld -> art -> dpl -> run; dep -> bld;
+}

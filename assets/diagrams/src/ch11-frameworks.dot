@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ slsa [label="SLSA 1.2\nbuild and source levels"];
+ s2 [label="S2C2F\nconsumption"];
+ sp161 [label="NIST SP 800-161\nenterprise supplier risk"];
+ sp204 [label="NIST SP 800-204D\nCI/CD integration"];
+ ssdf [label="SSDF and CRA\npractices, obligations"];
+ cs [class="focal", label="One control set\nwith owners and evidence"];
+ slsa -> cs; s2 -> cs; sp161 -> cs; sp204 -> cs; ssdf -> cs;
+}
