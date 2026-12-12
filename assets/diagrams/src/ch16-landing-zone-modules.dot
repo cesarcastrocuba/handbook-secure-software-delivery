@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ reg [label="Module registry\nstorage, database, queue,\nnamespace, identity"];
+ gp [label="Golden path\nnew service in ~2 hours"];
+ team [label="Team IaC"];
+ pol [class="focal", label="Plan policy\n5 blocking conditions"];
+ pipe [label="Per-layer apply pipeline\nscoped federated identity"];
+ st [shape=cylinder, label="Protected state\nper layer"];
+ reg -> team; gp -> team; team -> pol -> pipe; pipe -> st;
+}

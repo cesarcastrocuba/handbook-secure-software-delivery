@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ repo [label="Desired state\nin repository"];
+ real [label="Real infrastructure"];
+ det [class="focal", label="Drift detection\nscheduled plans,\nchange monitoring"];
+ rec [label="Revert or codify"];
+ bg [shape=box, label="Break-glass\ntwo approvers"];
+ repo -> det; real -> det; det -> rec; bg -> real [style=dashed];
+}

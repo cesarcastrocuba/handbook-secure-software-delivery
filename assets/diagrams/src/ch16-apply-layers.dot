@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ lz [class="focal", label="Landing zone and identity\nplatform team, highest protection"];
+ sh [label="Shared services\nper environment"];
+ app [label="Team infrastructure\nown resources only"];
+ prot [shape=box, label="Organization policies protect\nlogging, backup, security accounts"];
+ lz -> sh -> app; prot -> lz [style=dashed];
+}

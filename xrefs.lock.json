@@ -32,10 +32,20 @@
       "title": "15.2.5 Third-Party and Supply Chain Risk",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec_15_2_5"
     },
+    "EA:18.4.1": {
+      "number": "18.4.1",
+      "title": "18.4.1 From Gates to Guardrails",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec_18_4_1"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch06-enterprise-principles-policies-and-standards.html#sec-guardrails-paved-roads"
+    },
+    "SA:12.5.1": {
+      "number": "12.5.1",
+      "title": "12.5.1 Infrastructure as Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_5_1"
     },
     "SA:13.1": {
       "number": "13.1",
