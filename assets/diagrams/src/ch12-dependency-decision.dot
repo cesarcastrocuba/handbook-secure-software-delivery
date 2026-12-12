@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ need [label="Need for functionality"];
+ std [shape=diamond, label="Standard library,\nframework or\napproved package?"];
+ use [label="Use it"];
+ eval [class="focal", label="Evaluate candidate:\nmaintenance, health,\nlicence, tree size"];
+ adopt [label="Adopt and record"];
+ write [label="Write internally"];
+ need -> std; std -> use [label="yes"]; std -> eval [label="no"]; eval -> adopt [label="passes"]; eval -> write [label="trivial or unhealthy"];
+}

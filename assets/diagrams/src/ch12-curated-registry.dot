@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ npm [label="Public npm"];
+ pol [class="focal", label="Curated proxy\nmalicious feeds, 3-day delay,\nscope protection,\nnew-package evaluation"];
+ scripts [shape=note, label="Install scripts off\n14 allowed"];
+ sf [label="Storefront and BFF\n~1,190 packages"];
+ npm -> pol -> sf; scripts -> sf [style=dashed];
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rel [label="New release"];
+ delay [class="focal", label="Minimum release\nage, a few days"];
+ bot [label="Update pull request\ngrouped weekly"];
+ test [label="Tests and\nbehaviour checks"];
+ merge [label="Auto-merge patches\nor human review"];
+ fast [shape=box, label="Security fast path"];
+ rel -> delay -> bot -> test -> merge; rel -> fast [style=dashed]; fast -> bot [style=dashed];
+}

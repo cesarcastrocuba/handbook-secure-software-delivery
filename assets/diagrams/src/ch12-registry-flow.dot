@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pub [label="Public registries"];
+ reg [class="focal", label="Internal registry\npolicies, cache, logs"];
+ int [label="Internal packages\nreserved scope"];
+ pipe [label="Pipelines\nstrict lock file installs"];
+ lap [label="Developer machines"];
+ pub -> reg; int -> reg; reg -> pipe; reg -> lap;
+}

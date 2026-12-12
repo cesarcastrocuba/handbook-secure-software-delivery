@@ -12,6 +12,7 @@ chapters:
   - chapters/ch09-penetration-testing-bug-bounty-and-disclosure.qmd
   - chapters/ch10-securing-ai-assisted-development.qmd
   - chapters/ch11-software-supply-chain-threats.qmd
+  - chapters/ch12-dependency-management.qmd
 back: []
 appendices: []
 references: []
