@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ dep [label="New version\n5% of traffic"];
+ sig [class="focal", label="Canary analysis"];
+ rel [label="Errors, latency"];
+ sec [label="Authorization failures,\ngateway denials,\noutbound connections"];
+ bus [label="Discount and\nrefund rates"];
+ go [label="Widen exposure"];
+ back [label="Automatic rollback\nto previous digest"];
+ dep -> sig; rel -> sig [style=dashed]; sec -> sig [style=dashed]; bus -> sig [style=dashed];
+ sig -> go; sig -> back;
+}

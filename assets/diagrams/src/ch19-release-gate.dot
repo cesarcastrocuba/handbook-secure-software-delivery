@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Merged change"];
+ cls [label="Class computed\nfrom paths, tier,\nchange type"];
+ ev [class="focal", label="Evidence gate\nchecks, findings,\nsignature, SBOM"];
+ std [label="Standard:\nautomatic"];
+ hi [label="High risk:\nnamed approver"];
+ rec [label="Release record"];
+ pr -> cls -> ev; ev -> std -> rec; ev -> hi -> rec;
+}
