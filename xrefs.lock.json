@@ -47,6 +47,11 @@
       "title": "13.5.1 Secure Development Lifecycle and OWASP",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_1"
     },
+    "SW:17.3": {
+      "number": "17.3",
+      "title": "17.3 Code Review as Architecture Practice",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch17-code-quality.html#sec-code-review"
+    },
     "SW:18.1": {
       "number": "18.1",
       "title": "18.1 Threat Modeling at Component Level",
@@ -71,6 +76,11 @@
       "number": "21",
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
+    },
+    "SW:25.4.5": {
+      "number": "25.4.5",
+      "title": "25.4.5 AI-Assisted Code Review",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec_25_4_5"
     }
   }
 }

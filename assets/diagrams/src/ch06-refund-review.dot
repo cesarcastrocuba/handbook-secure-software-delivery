@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ dr [label="Design review\n4 refund rules"];
+ split [label="Five pull requests\n150-300 lines"];
+ chk [label="Refund checklist\nanswered by authors"];
+ rev [class="focal", label="Champion and\nexpert review"];
+ f1 [shape=note, label="Per-item rounding\nabove amount paid"];
+ f2 [shape=note, label="Retry without\nidempotency check"];
+ dr -> split -> chk -> rev; rev -> f1 [style=dashed]; rev -> f2 [style=dashed];
+}

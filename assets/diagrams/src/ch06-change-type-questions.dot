@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Pull request"];
+ lab [label="Labels from\nchanged paths"];
+ q [class="focal", label="Questions for\nthe change type"];
+ ans [label="Author answers\nin the template"];
+ rev [label="Reviewer checks\nanswers and code"];
+ pr -> lab -> q -> ans -> rev;
+}

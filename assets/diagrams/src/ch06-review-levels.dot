@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ chg [label="Change"];
+ cls [shape=diamond, label="Tier, sensitive paths,\nsize, origin"];
+ std [label="Standard review\nteam member"];
+ enh [class="focal", label="Enhanced review\ntrained champion"];
+ exp [label="Expert review\nproduct security"];
+ chg -> cls; cls -> std [label="low"]; cls -> enh [label="sensitive"]; cls -> exp [label="shared security\nlibraries"];
+}
