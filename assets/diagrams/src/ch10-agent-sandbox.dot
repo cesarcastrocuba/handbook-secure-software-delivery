@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ issue [label="Issue from\nteam member"];
+ sb [class="focal", label="Disposable sandbox\ntoolchain image"];
+ egress [shape=box, label="Egress: source control,\npackage mirror, model"];
+ pr [label="Labelled pull request\nno secrets"];
+ chk [label="Check: no workflow,\nownership, instructions edits"];
+ human [label="Human approver\nnot the assigner"];
+ issue -> sb; sb -> egress [style=dashed]; sb -> pr -> chk -> human;
+}

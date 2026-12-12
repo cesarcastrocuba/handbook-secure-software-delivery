@@ -97,10 +97,20 @@
       "title": "21. Designing for Deployment",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-designing-for-deployment"
     },
+    "SW:25.3": {
+      "number": "25.3",
+      "title": "25.3 AI-Assisted Development",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-assisted-development"
+    },
     "SW:25.4.5": {
       "number": "25.4.5",
       "title": "25.4.5 AI-Assisted Code Review",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec_25_4_5"
+    },
+    "SW:25.5": {
+      "number": "25.5",
+      "title": "25.5 Guarding the Architecture Against Generated Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-guarding-architecture"
     }
   }
 }

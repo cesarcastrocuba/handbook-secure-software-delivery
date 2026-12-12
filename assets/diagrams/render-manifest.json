@@ -179,6 +179,26 @@
       "png_sha256": "dcb170105e70da545925119ac78b8d1ed9fdbf206ad6eedf2da4c2aef99167ac",
       "source_sha256": "51ac453a4694bc1ecb82619dc4f7fdcad0a235776453b6dbb08f6463ec002245",
       "styled_source_sha256": "1762004cfb6e039779c81567f3295c521030299f1064e4083fe699403dbc28dc"
+    },
+    "ch10-agent-guardrails": {
+      "png_sha256": "825aeab4f5698c25e2d0ada02c730c35eea96812a82f9191dd29785064929667",
+      "source_sha256": "6b21d3b60528e6d00091937792279839de3be51c78879c62a5de9b1db05aa262",
+      "styled_source_sha256": "63f986409be94a2ac908039c8b50f481dd8f52fc729320a053c978e25928d22f"
+    },
+    "ch10-agent-sandbox": {
+      "png_sha256": "285e8cc269c6dcc582f7dcdef3a0b6286e01fb29a994b8ca0a686b226453a3db",
+      "source_sha256": "0519967912b561a67d93cb02a08a8237997d8f3978ca6b62fa4a027794886eda",
+      "styled_source_sha256": "4a7ab6ffc0a41cff63ac7354a3852cc0ba013e8e6deb072ae73938cc675008f9"
+    },
+    "ch10-autonomy-spectrum": {
+      "png_sha256": "57dad29f38c20e5e0a2cccfc87e6a36944e76da408cb39872454b416f865ce5f",
+      "source_sha256": "ce2bc6431a29079914e0e49a8285280263ad674ace71463131e5c00481c2a5a9",
+      "styled_source_sha256": "6603af485f2e58c69b6338121230a0bcf208551853023ab648ab98ad6923dae1"
+    },
+    "ch10-lethal-combination": {
+      "png_sha256": "07ccae388e01f4f101161a88b044f4483dc7df2158c78282ce19b7163d769a50",
+      "source_sha256": "bc1a0db867993380aafa89f9609462571089385c86d033a613b511415b0b8d91",
+      "styled_source_sha256": "5938d03eae1498ac91e006570160456990c44b58f2e53b965e0588e1c66399c5"
     }
   },
   "style": {
