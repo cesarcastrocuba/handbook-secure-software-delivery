@@ -1,0 +1,110 @@
+# Appendix B — Templates
+
+This appendix gives five templates that recur in the chapters: a threat model for a change, a security requirements
+record for a feature, a vulnerability disclosure policy, a security advisory and a policy or risk exception. Each template
+lists the fields, what goes in them and the section that explains why. They are written to live as Markdown or structured
+files in a repository, next to the code or policies they describe, so that they are reviewed, versioned and searchable
+like any other change (Sections 4.3 and 17.4). Adapt the fields to the organization; keep the ones marked as required.
+
+## B.1 Threat Model for a Change
+
+A threat model for a change records what the change adds or alters, what could go wrong and what the team will do about
+it (Chapter 4). It updates the living model of the system rather than starting from nothing.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Change | Link to the issue or pull request; one-sentence summary | Yes | 4.1 |
+| Trigger | Which trigger questions were answered yes | Yes | 4.1 |
+| Participants | Champion, engineers, product security specialist, domain expert such as fraud | Yes | 4.1 |
+| Model update | New or changed flows, trust boundaries, data stores and external parties, as a diagram or model file | Yes | 4.3 |
+| Threats | Threats found with the technique used, such as STRIDE per flow or abuse cases | Yes | 4.2 |
+| Mitigations | For each threat: mitigation, owner, backlog item, and the test that verifies it | Yes | 4.5 |
+| Accepted risks | Threats not mitigated, with the approver and review date | If any | 20.3 |
+| Open questions | Items needing a decision from architecture, legal or the business | If any | 4.1 |
+| Review date | When the model is revisited, or the next trigger | Yes | 4.5 |
+
+: Threat model for a change
+
+**Example entry.** "Threat: a sign-in code is replayed from another session. Mitigation: bind the code to the requesting
+session and expire it after five minutes. Test: negative test `code_from_other_session_rejected`. Owner: customer
+accounts team" (Section 4.6).
+
+## B.2 Security Requirements Record for a Feature
+
+A security requirements record lists the requirements that apply to a feature, where each comes from and how it is
+verified (Chapter 3).
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Feature | Name, link to the epic, service tier and data classification | Yes | 3.1 |
+| Baseline requirements | Requirements generated from the catalogue, marked as met by the platform or to be implemented | Yes | 3.1 |
+| Feature-specific requirements | Requirements from abuse cases, regulation or contracts | Yes | 3.3 |
+| Abuse cases | Each misuse scenario with the limit or invariant that prevents it | Yes | 3.3 |
+| Acceptance criteria | Testable criteria per requirement, in the Definition of Done | Yes | 3.4 |
+| Verification | Test, scan or review that verifies each criterion | Yes | 3.4 |
+| CRA mapping | For products with digital elements, the Annex I requirement served | If applicable | 3.5 |
+| Exceptions | Requirements not met, with the exception record | If any | B.5 |
+
+: Security requirements record for a feature
+
+## B.3 Vulnerability Disclosure Policy
+
+A disclosure policy tells researchers how to report vulnerabilities and what to expect (Sections 9.3 and 21.2). It is
+published on the website and referenced from security.txt.
+
+| Section of the policy | Content | Section |
+| :--- | :--- | :--- |
+| Introduction | Commitment to security and to working with researchers | 9.3 |
+| Scope | Products, services and domains in scope; what is out of scope, such as denial of service and social engineering | 9.3, 21.1 |
+| How to report | Reporting channel, encryption key, information to include | 21.1 |
+| Our commitments | Acknowledgement within a stated time; triage outcome; status updates; credit with consent | 21.2 |
+| Disclosure | Default disclosure deadline, extension by agreement, coordination with partners and CSIRTs | 21.2 |
+| Safe harbour | Good-faith research authorized within the rules; no legal action for compliant research | 9.3 |
+| Rules for researchers | No access to others' data beyond what is needed to demonstrate; no service disruption; delete retained data | 9.3 |
+| Rewards | Link to the bug bounty programme, if any | 9.3 |
+| Legal and regulatory | Information may be shared with authorities as required by law, including under the CRA | 21.4 |
+
+: Sections of a vulnerability disclosure policy
+
+## B.4 Security Advisory
+
+A security advisory tells users and partners about a vulnerability and what to do (Section 21.3). Publish it as a web page
+and as a CSAF document generated from the same record.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Identifier and title | Advisory identifier; product and short description of the weakness | Yes | 21.3 |
+| Summary | Am I affected, what is the risk, what must I do — in three sentences | Yes | 21.3 |
+| Affected products and versions | Verified against build records and SBOMs | Yes | 21.3 |
+| Fixed versions | Versions containing the fix and how to obtain them | Yes | 21.3 |
+| Description and impact | Weakness class, such as a CWE, and impact without exploit detail | Yes | 21.3 |
+| Severity | Score with method, such as CVSS 4.0, and exploitation status | Yes | 20.2 |
+| Workarounds | Mitigations for users who cannot update yet | If any | 21.3 |
+| Credits | Reporter, with consent | If agreed | 21.2 |
+| References | CVE identifier, CSAF document, related advisories | Yes | 21.3 |
+| Revision history | Date and summary of each change to the advisory | Yes | 21.3 |
+
+: Fields of a security advisory
+
+## B.5 Exception Record
+
+An exception record documents a decision not to meet a requirement, policy or remediation target for a defined period
+(Sections 17.4 and 20.3). Stored as a structured file in the policy repository, it can be read by policy engines, which
+then allow the specific resource until the exception expires.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Identifier | Unique identifier, referenced from policy decisions and findings | Yes | 17.4 |
+| Scope | Policy or finding; precise resource selector such as repository, workload or image digest | Yes | 17.4 |
+| Reason | Why the requirement cannot be met now | Yes | 17.4 |
+| Compensating controls | What reduces the risk in the meantime | Yes | 20.3 |
+| Residual risk | Description and rating, using the organization's risk scale | Yes | 20.3 |
+| Owner and approver | Owner of the resource; approver at the level matching the risk | Yes | 20.3 |
+| Expiry | Date, at most 90 days ahead by default; renewal requires a new justification | Yes | 17.4 |
+| Plan | Steps and date to remove the exception | Yes | 17.4 |
+
+: Fields of an exception record
+
+**Example in a repository.** An exception file for a workload that needs one Linux capability names the policy, the
+namespace and workload, the capability, the reason, a compensating runtime rule, the owner, the product security approver
+and an expiry date 60 days ahead. A scheduled job opens a renewal pull request two weeks before expiry (Section 17.4).

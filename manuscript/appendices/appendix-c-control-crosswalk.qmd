@@ -1,0 +1,138 @@
+# Appendix C — Control Crosswalk
+
+This appendix maps the practices of the handbook to five frameworks that delivery organizations are most often asked to
+show: the NIST Secure Software Development Framework (SSDF), OWASP SAMM, the SLSA build track, OWASP ASVS and the essential
+requirements of the Cyber Resilience Act. It is meant to help a product security engineer answer "where does the
+handbook cover this requirement?" and an auditor answer "which practice implements it?". It is a starting point for the
+organization's own common control set (Section 22.1), not a replacement for it: each organization maps its own controls,
+with its own evidence, to the editions that apply to it.
+
+**Reading the tables.** Each row names the framework element in the maintainer's words, abbreviated where necessary, and
+the chapters and sections of this handbook that treat it in depth. Where a framework element is only partly a delivery
+concern, the table says which sibling book covers the rest. Tables have at most five columns so that they print legibly.
+
+## C.1 NIST SSDF Version 1.1
+
+The SSDF (NIST SP 800-218) groups 19 practices in four groups: prepare the organization (PO), protect the software (PS),
+produce well-secured software (PW) and respond to vulnerabilities (RV).
+
+| Practice | Short name | Main chapters | Key sections |
+| :--- | :--- | :--- | :--- |
+| PO.1 | Define security requirements for software development | 2, 3 | 2.1, 3.1, 3.2 |
+| PO.2 | Implement roles and responsibilities | 2 | 2.2, 2.3 |
+| PO.3 | Implement supporting toolchains | 7, 15 | 7.6, 15.3 |
+| PO.4 | Define and use criteria for software security checks | 7, 17, 19 | 7.5, 17.5, 19.1 |
+| PO.5 | Implement and maintain secure environments for software development | 10, 15 | 10.2, 15.2, 15.4 |
+| PS.1 | Protect all forms of code from unauthorized access and tampering | 15 | 15.4 |
+| PS.2 | Provide a mechanism for verifying software release integrity | 13 | 13.3, 13.4 |
+| PS.3 | Archive and protect each software release | 13, 14, 22 | 13.4, 14.2, 22.3 |
+| PW.1 | Design software to meet security requirements and mitigate security risks | 3, 4 | 3.3, 4.1 |
+| PW.2 | Review the software design to verify compliance with requirements and risk information | 4, 6 | 4.2, 6.2 |
+| PW.4 | Reuse existing, well-secured software | 11, 12 | 11.5, 12.1 |
+| PW.5 | Create source code by adhering to secure coding practices | 5, 10 | 5.3, 5.5, 10.2 |
+| PW.6 | Configure the compilation, interpreter and build processes to improve executable security | 5, 13 | 5.2, 13.1 |
+| PW.7 | Review and/or analyze human-readable code | 6, 7 | 6.1, 7.1 |
+| PW.8 | Test executable code | 8, 9 | 8.1, 8.3, 9.2 |
+| PW.9 | Configure software to have secure settings by default | 16, 18, 19 | 16.4, 18.3, 19.5 |
+| RV.1 | Identify and confirm vulnerabilities on an ongoing basis | 9, 14, 20 | 9.3, 14.4, 20.1 |
+| RV.2 | Assess, prioritize and remediate vulnerabilities | 20 | 20.2, 20.3, 20.4 |
+| RV.3 | Analyze vulnerabilities to identify their root causes | 9, 20, 21 | 9.4, 20.1, 21.5 |
+
+: SSDF practices and the chapters that implement them
+
+## C.2 OWASP SAMM Version 2
+
+SAMM organizes 15 security practices in five business functions, each with maturity levels from 1 to 3. The retailer
+assessed itself against SAMM in Section 2.6.
+
+| Business function | Practice | Main chapters | Notes |
+| :--- | :--- | :--- | :--- |
+| Governance | Strategy and Metrics | 2, 23 | Programme targets and scorecard |
+| Governance | Policy and Compliance | 17, 22 | Policies as code; evidence and attestations |
+| Governance | Education and Guidance | 2, 5 | Champions, standards and training |
+| Design | Threat Assessment | 4, 11 | Threat models per change; supply chain map |
+| Design | Security Requirements | 3, 11 | Requirement catalogue; supplier requirements |
+| Design | Security Architecture | 4, 5 | Secure defaults and frameworks; depth in the *Security Architecture Handbook* |
+| Implementation | Secure Build | 12, 13, 15 | Dependencies, provenance, pipelines |
+| Implementation | Secure Deployment | 16, 18, 19 | IaC, containers, releases, secrets |
+| Implementation | Defect Management | 20 | Findings store, prioritization, targets |
+| Verification | Architecture Assessment | 4, 6 | Design review in delivery |
+| Verification | Requirements-driven Testing | 3, 8 | Abuse case and authorization tests |
+| Verification | Security Testing | 7, 8, 9 | Static, dynamic, API and penetration testing |
+| Operations | Incident Management | 21 | Product incidents; operational depth in the *Detection and Incident Response Handbook* |
+| Operations | Environment Management | 16, 18 | Configuration hardening and patching |
+| Operations | Operational Management | 19, 20 | Data protection in test, retirement of services |
+
+: SAMM practices and the chapters that implement them
+
+## C.3 SLSA Version 1.2 Build Track
+
+The SLSA build track defines levels of assurance that an artefact was built as claimed. Chapter 13 describes the levels
+and the retailer's path to Build Level 3.
+
+| Level | Requirement in summary | Main chapters | Retailer status |
+| :--- | :--- | :--- | :--- |
+| Build L0 | No guarantees | 1, 11 | Most repositories at baseline |
+| Build L1 | Provenance exists, describing how the artefact was built | 13 | All checkout services after the trusted template |
+| Build L2 | Hosted build platform; provenance signed by the platform | 13, 15 | All checkout services within six months |
+| Build L3 | Hardened build platform; runs isolated; signing material not accessible to user-defined steps | 13, 15 | Order, payments, checkout, base images, firmware |
+
+: SLSA build levels and the chapters that implement them
+
+## C.4 OWASP ASVS Version 5.0
+
+ASVS 5.0 groups verification requirements in 17 chapters. The handbook treats requirements as delivery inputs in
+Chapter 3, and their verification in Chapters 6 to 9; the design of the controls behind them is covered in the
+*Security Architecture Handbook*.
+
+| ASVS chapter | Topic | Main chapters | Verified mainly by |
+| :--- | :--- | :--- | :--- |
+| V1 | Encoding and Sanitization | 5 | Static analysis, review |
+| V2 | Validation and Business Logic | 3, 6 | Abuse case tests, review |
+| V3 | Web Frontend Security | 5, 19 | Dynamic testing, content security policy checks |
+| V4 | API and Web Service | 8 | API testing, schema checks |
+| V5 | File Handling | 5, 8 | Dynamic testing, review |
+| V6 | Authentication | 3, 4 | Penetration testing, review |
+| V7 | Session Management | 3, 8 | Dynamic testing |
+| V8 | Authorization | 3, 8 | Authorization model tests |
+| V9 | Self-contained Tokens | 5, 8 | Review, API testing |
+| V10 | OAuth and OIDC | 5, 8 | Review, penetration testing |
+| V11 | Cryptography | 5, 7 | Static analysis rules, review |
+| V12 | Secure Communication | 16, 18 | IaC and admission policies |
+| V13 | Configuration | 16, 19 | Policy checks, configuration as code |
+| V14 | Data Protection | 3, 19 | Review, test data controls |
+| V15 | Secure Coding and Architecture | 5, 12 | Static and composition analysis |
+| V16 | Security Logging and Error Handling | 5, 19 | Review, runtime telemetry checks |
+| V17 | WebRTC | 5 | Review where used |
+
+: ASVS chapters and the chapters that verify them
+
+## C.5 Cyber Resilience Act, Annex I
+
+Annex I sets the essential cybersecurity requirements for products with digital elements: Part I for the properties of
+the product and Part II for the manufacturer's vulnerability handling. Section 22.2 describes conformity; the table
+abbreviates each requirement.
+
+| Requirement | Summary | Main chapters | Key sections |
+| :--- | :--- | :--- | :--- |
+| I(1) | Appropriate level of cybersecurity based on the risks | 3, 4 | 3.5, 4.1 |
+| I(2)(a) | Made available without known exploitable vulnerabilities | 20, 22 | 20.2, 22.2 |
+| I(2)(b) | Secure by default configuration | 16, 18 | 16.4, 18.3 |
+| I(2)(c) | Vulnerabilities addressed through security updates | 20, 21 | 20.4, 21.3 |
+| I(2)(d) | Protection from unauthorized access | 3, 8 | 3.3, 8.5 |
+| I(2)(e)–(f) | Confidentiality and integrity of data and functions | 3, 13 | 3.3, 13.4 |
+| I(2)(g) | Data minimization | 3, 19 | 3.2, 19.5 |
+| I(2)(h)–(i) | Availability of essential functions; limited impact on other devices | 3, 19 | 3.4, 19.4 |
+| I(2)(j)–(k) | Limited attack surface; exploitation mitigation | 5, 18 | 5.2, 18.1 |
+| I(2)(l) | Recording and monitoring of relevant internal activity | 19 | 19.3 |
+| I(2)(m) | Secure removal of data and settings | 3 | 3.5 |
+| II(1) | Identify and document vulnerabilities and components, including an SBOM | 14 | 14.2, 14.5 |
+| II(2) | Address and remediate vulnerabilities without delay | 20 | 20.3, 20.4 |
+| II(3) | Regular tests and reviews of security | 7, 8, 9 | 7.6, 8.1, 9.5 |
+| II(4) | Share and publicly disclose information on fixed vulnerabilities | 21 | 21.3 |
+| II(5) | Coordinated vulnerability disclosure policy | 9, 21 | 9.3, 21.2 |
+| II(6) | Facilitate information sharing and provide a contact address | 21 | 21.1 |
+| II(7) | Secure distribution of updates | 13, 21 | 13.4, 21.3 |
+| II(8) | Updates disseminated without delay and free of charge, with advisories | 20, 21 | 20.4, 21.3 |
+
+: CRA Annex I requirements and the chapters that implement them
