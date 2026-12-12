@@ -27,6 +27,7 @@ chapters:
   - chapters/ch21-product-security-incident-response-and-disclosure.qmd
   - chapters/ch22-compliance-and-assurance-for-delivery.qmd
   - chapters/ch23-measuring-and-scaling-secure-delivery.qmd
-back: []
+back:
+  - back-matter/conclusions.qmd
 appendices: []
 references: []
