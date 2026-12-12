@@ -92,6 +92,11 @@
       "title": "15.1 Delivery Pipelines and Release Strategies",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_1"
     },
+    "SA:15.2": {
+      "number": "15.2",
+      "title": "15.2 Safe Change and Configuration",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_2"
+    },
     "SA:16.3.2": {
       "number": "16.3.2",
       "title": "16.3.2 Security Testing in the Strategy",
@@ -146,6 +151,11 @@
       "number": "21.4",
       "title": "21.4 Trunk-Based Development and Continuous Delivery",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
+    },
+    "SW:22.1": {
+      "number": "22.1",
+      "title": "22.1 Documentation Close to the Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch22-architecture-as-code.html#sec-docs-close-to-code"
     },
     "SW:25.3": {
       "number": "25.3",

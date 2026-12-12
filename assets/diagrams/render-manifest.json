@@ -339,6 +339,26 @@
       "png_sha256": "de57435829d76a677a71706cf8d24fef7fff39bc66a7368ec76e7856f50f2fdc",
       "source_sha256": "ec57ade8d1692f459573917f8debd0a4145960ac23bee057cd30d2617348bfc5",
       "styled_source_sha256": "d7882437e3af20baa8057ec186203c90c9db3f72a232cf2a2351669622779525"
+    },
+    "ch18-48h-rebuild": {
+      "png_sha256": "85e8d76f5ac8fed622fefb9e07ded46a826ebad473ba0c8ccf03c2370abb8739",
+      "source_sha256": "ea15eb3dce7aa2be9af5d571ca7e9399bc61fd2169df0de40bb64c012e984cca",
+      "styled_source_sha256": "947993a76feadd396876fa51cd9f4cb530bb1042d1348fdd8d45701aba94f543"
+    },
+    "ch18-namespace-guardrails": {
+      "png_sha256": "ec1d9d7b3687992c8894a20fd203167925aff0b68040ffbe81dc3a8aec523b82",
+      "source_sha256": "2f8c8b993014574035f1bde003b74b0c0558a2ed1a9ea5f0e8c29b04f5b44200",
+      "styled_source_sha256": "f884ac4103dfe97094b27978de1f1bc24b842345eba0c8ad9e1623c1ccfb4263"
+    },
+    "ch18-rebuild-chain": {
+      "png_sha256": "bd3d78088f8a023f1fc6e8e8dc5f0a528c6e55ab71a32c5a74e54a34165ec803",
+      "source_sha256": "3345653d426141a1f217b856a900e6e6484ca2f433215fdd03df53d5835ab485",
+      "styled_source_sha256": "4d2ffa41c020890429778120f377108b99358494480d27dd77d1ec4d8791df0c"
+    },
+    "ch18-workload-settings": {
+      "png_sha256": "0307afaa607f71038cbe96d07b454d8703fce98beef093ef6bbd2e15bc62935a",
+      "source_sha256": "be6468b130b501593aa4c10dc988f9b3a899f61989dc535d11e25fd7204bf673",
+      "styled_source_sha256": "62446e0f44eb1be446c2d1acde2eb41997f3aca0448a23a6fad82676ca70568a"
     }
   },
   "style": {

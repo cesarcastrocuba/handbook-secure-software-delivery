@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ repo [label="Environment\nrepository"];
+ agent [label="GitOps agent\nscoped to team"];
+ adm [class="focal", label="Admission:\npod security,\nsignatures, labels"];
+ ns [label="Team namespace\nquota, policies"];
+ cluster [label="Shared cluster\nconfigured as code"];
+ repo -> agent -> adm -> ns -> cluster;
+}
