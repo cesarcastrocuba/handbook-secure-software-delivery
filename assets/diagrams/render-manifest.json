@@ -159,6 +159,26 @@
       "png_sha256": "6e227db2a6c31f57b34ea7d00ddc24be146b916c52bbf1bbd1d09e3ebfe09804",
       "source_sha256": "f2b7865b4e1bcb79cb3d4b5bcd351ca66ade6385970796735d0894766b126956",
       "styled_source_sha256": "ae5cc21ed9a8935dc3972be39c9aa47dc127d78536d7a3c19ed99bd916080d30"
+    },
+    "ch09-disclosure-ladder": {
+      "png_sha256": "6523847aec0946a4245ed510119e63df6ba2b8dc05d26842ab424b89cabe8219",
+      "source_sha256": "073263bfcb2ea3f5368473d4527e0503e979d1f42236e764f42f3bfed0d4ac3f",
+      "styled_source_sha256": "4a46aa957226d4d9f18e7871efdca9c9a0eb7f52cdc70e64212690509963fd58"
+    },
+    "ch09-pentest-calendar": {
+      "png_sha256": "549bca58107df8182d591f79b8ed30fccaeb47bbf9de90ffaac6a92cc9d1d628",
+      "source_sha256": "3c84a25951948501530b844f99d80102b8fa02c37c866fc75ea0b9f324fb58e0",
+      "styled_source_sha256": "eff1bc5094cfb8d7ea2822fe99c975e53e1583a93631868dec6787d7038af57a"
+    },
+    "ch09-scope-core-variable": {
+      "png_sha256": "0b52080861d09182ecd42a8562a4117adea0fc4c992462a7f82d933f224ada66",
+      "source_sha256": "0ebf69e218bf7b9ad4bdf523cac20d8b22a29d7a89b68f5afe58b8749e56599d",
+      "styled_source_sha256": "0b290c1ceef2a29a0b20227ac2a287bd02e539d022be95e20dfcd918fecbb4c9"
+    },
+    "ch09-test-types": {
+      "png_sha256": "dcb170105e70da545925119ac78b8d1ed9fdbf206ad6eedf2da4c2aef99167ac",
+      "source_sha256": "51ac453a4694bc1ecb82619dc4f7fdcad0a235776453b6dbb08f6463ec002245",
+      "styled_source_sha256": "1762004cfb6e039779c81567f3295c521030299f1064e4083fe699403dbc28dc"
     }
   },
   "style": {

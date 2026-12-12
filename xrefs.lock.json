@@ -57,6 +57,16 @@
       "title": "13.5.4 Authenticated Dynamic Testing",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_4"
     },
+    "SA:13.5.5": {
+      "number": "13.5.5",
+      "title": "13.5.5 Penetration Testing",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_5"
+    },
+    "SA:16.3.2": {
+      "number": "16.3.2",
+      "title": "16.3.2 Security Testing in the Strategy",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_3_2"
+    },
     "SW:17.3": {
       "number": "17.3",
       "title": "17.3 Code Review as Architecture Practice",

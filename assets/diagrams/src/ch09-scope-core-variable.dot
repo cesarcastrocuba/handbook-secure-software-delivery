@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ core [label="Fixed core\ncheckout, payments,\naccounts, storefront"];
+ var [class="focal", label="Variable part\nrecent changes, open\nthreat model questions"];
+ brief [label="Briefing: specs,\naccounts, threat models"];
+ roe [label="Rules of engagement\nauthorization, third parties"];
+ test [label="Test"];
+ core -> brief; var -> brief; brief -> test; roe -> test;
+}

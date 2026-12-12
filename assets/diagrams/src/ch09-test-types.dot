@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ q [shape=diamond, label="Question"];
+ grey [class="focal", label="Grey or white box\napplication test"];
+ black [label="Black box\nexternal test"];
+ red [label="Red or purple\nteam exercise"];
+ q -> grey [label="what weaknesses exist?"]; q -> black [label="what can an\noutsider see?"]; q -> red [label="would we detect\nand respond?"];
+}

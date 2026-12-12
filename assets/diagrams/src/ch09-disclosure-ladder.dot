@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ vdp [label="Disclosure policy\nsafe harbour, security.txt"];
+ tri [label="Triage capacity\nacknowledge, validate, route"];
+ priv [class="focal", label="Private bounty\ninvited researchers"];
+ pub [label="Public bounty"];
+ vdp -> tri -> priv -> pub;
+}
