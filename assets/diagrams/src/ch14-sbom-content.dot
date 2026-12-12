@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ sbom [class="focal", label="SBOM"];
+ sw [label="Software described\nand supplier"];
+ comp [label="Components:\nname, version, purl, hash"];
+ rel [label="Relationships"];
+ lic [label="Licences"];
+ meta [label="Author, timestamp,\ntool, context"];
+ sbom -> sw; sbom -> comp; sbom -> rel; sbom -> lic; sbom -> meta;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ vuln [label="New vulnerability\nmatches SBOM"];
+ an [label="Analysis:\nreachability, config"];
+ st [shape=diamond, label="Status"];
+ na [class="focal", label="Not affected\nwith justification"];
+ af [label="Affected\nwith actions"];
+ pub [label="Publish VEX\nwith product"];
+ vuln -> an -> st; st -> na; st -> af; na -> pub; af -> pub;
+}
