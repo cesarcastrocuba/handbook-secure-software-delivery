@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ up [label="Upstream patch\nhour 0"];
+ base [label="4 bases published\nhour 4"];
+ auto [class="focal", label="Tier 2 and 3\nauto rebuild and deploy"];
+ t1 [label="Tier 1\nteam-approved PRs"];
+ done [label="68 of 70 images\nby hour 31"];
+ up -> base; base -> auto -> done; base -> t1 -> done;
+}

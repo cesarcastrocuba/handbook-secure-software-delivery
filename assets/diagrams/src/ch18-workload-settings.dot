@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pod [class="focal", label="Workload\nfrom template"];
+ ctx [label="Non-root, no escalation,\ncapabilities dropped,\nread-only file system"];
+ res [label="Resource limits\nand node pool"];
+ id [label="Own service account,\nfederated identity"];
+ net [label="Default deny\nnetwork policy"];
+ pod -> ctx; pod -> res; pod -> id; pod -> net;
+}

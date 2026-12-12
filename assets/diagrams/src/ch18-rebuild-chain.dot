@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ up [label="Upstream patch"];
+ base [class="focal", label="Approved base\nimage rebuilt"];
+ graph1 [label="Dependency graph\nfrom provenance"];
+ svc [label="Service images\nrebuilt and tested"];
+ dep [label="Progressive\ndeployment"];
+ adm [label="Admission:\nsignature, age"];
+ up -> base -> graph1 -> svc -> dep -> adm;
+}

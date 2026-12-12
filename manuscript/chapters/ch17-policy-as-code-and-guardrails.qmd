@@ -86,7 +86,7 @@ gives the platform team expressive power for complex checks across several resou
 product engineers will read it fluently. An expression language embedded in the platform, such as
 the common expression language used by built-in admission policies, is easier to review in a pull
 request and has fewer moving parts, but it handles only checks on a single object. Many
-organisations use both: the embedded language for simple, high-volume rules and the general-purpose
+organizations use both: the embedded language for simple, high-volume rules and the general-purpose
 language for rules that need external data or relationships between resources. Whatever the mix, the
 policy repository should show each rule next to the standard it implements, so that a reviewer can
 judge whether the code says what the standard means.

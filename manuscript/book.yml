@@ -18,6 +18,7 @@ chapters:
   - chapters/ch15-securing-the-ci-cd-system.qmd
   - chapters/ch16-infrastructure-as-code-security.qmd
   - chapters/ch17-policy-as-code-and-guardrails.qmd
+  - chapters/ch18-container-and-kubernetes-delivery-security.qmd
 back: []
 appendices: []
 references: []
