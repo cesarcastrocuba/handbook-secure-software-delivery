@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ job [label="Pipeline job"];
+ tok [label="Identity token\nrepo, branch, workflow,\nenvironment"];
+ tp [class="focal", label="Trust policy\nat cloud provider"];
+ cred [label="Short-lived\ncredentials"];
+ res [label="Cloud resources"];
+ job -> tok -> tp -> cred -> res;
+}

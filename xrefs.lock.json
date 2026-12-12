@@ -72,6 +72,11 @@
       "title": "13.5.6 API and Supply-Chain Security",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_5_6"
     },
+    "SA:15.1": {
+      "number": "15.1",
+      "title": "15.1 Delivery Pipelines and Release Strategies",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_1"
+    },
     "SA:16.3.2": {
       "number": "16.3.2",
       "title": "16.3.2 Security Testing in the Strategy",
@@ -116,6 +121,11 @@
       "number": "21.3",
       "title": "21.3 Packaging and Containers",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-packaging-containers"
+    },
+    "SW:21.4": {
+      "number": "21.4",
+      "title": "21.4 Trunk-Based Development and Continuous Delivery",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch21-designing-for-deployment.html#sec-trunk-based-cd"
     },
     "SW:25.3": {
       "number": "25.3",

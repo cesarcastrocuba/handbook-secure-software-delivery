@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ u [label="Untrusted group\nPR builds, no secrets"];
+ t [label="Trusted group\nprotected branches"];
+ r [label="Release group\nsigning, provenance"];
+ d [class="focal", label="Deployment group\nonly deployment template"];
+ u -> t [style=dashed, label="after review"]; t -> r -> d;
+}

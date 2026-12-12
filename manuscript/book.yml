@@ -15,6 +15,7 @@ chapters:
   - chapters/ch12-dependency-management.qmd
   - chapters/ch13-build-integrity-and-provenance.qmd
   - chapters/ch14-sbom-vex-and-transparency.qmd
+  - chapters/ch15-securing-the-ci-cd-system.qmd
 back: []
 appendices: []
 references: []
