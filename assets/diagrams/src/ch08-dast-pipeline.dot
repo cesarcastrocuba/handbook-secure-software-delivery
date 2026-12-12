@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ e2e [label="End-to-end tests"];
+ proxy [label="Scanning proxy\npassive checks"];
+ env [label="Ephemeral environment\nsynthetic data"];
+ act [class="focal", label="Authenticated\nactive scan, nightly"];
+ st [shape=cylinder, label="Findings store"];
+ reg [label="Regression test\nper confirmed finding"];
+ e2e -> proxy -> env; proxy -> act [label="seeds entry points"]; act -> env; proxy -> st; act -> st; st -> reg;
+}

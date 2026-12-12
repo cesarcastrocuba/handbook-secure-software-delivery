@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ spec [label="Specifications"];
+ gw [label="Gateway\nconfiguration"];
+ tr [label="Observed traffic"];
+ inv [class="focal", label="API inventory"];
+ gap [shape=note, label="Undocumented, old\nand debugging endpoints"];
+ test [label="Specification-driven tests\nand schema checks"];
+ spec -> inv; gw -> inv; tr -> inv; inv -> gap; inv -> test;
+}

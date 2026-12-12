@@ -139,6 +139,26 @@
       "png_sha256": "0416190df018711665dbba38fd872248cf4f8ea2784d09b0ece09db1ac6d9f3c",
       "source_sha256": "28439b351a1598340f8ffb5c5c47ee68191589f80630b02f5faa2830b0e590ba",
       "styled_source_sha256": "916be485d8a04b423f519bcc40222c5782ec8f98f526d101f1af635c21342693"
+    },
+    "ch08-api-inventory": {
+      "png_sha256": "c209eb2c148f72a211f30587f0206a259415c590c2e352c122aaf0c65792f6a0",
+      "source_sha256": "f6cd1723a43964161e01f90ef4bb79e26eab1a2ab7b841e7d9d39a25c7e20194",
+      "styled_source_sha256": "980421d643f3679dd9fa1fa44ea482699d82c2d627db954f90212b35060db339"
+    },
+    "ch08-dast-pipeline": {
+      "png_sha256": "b48f9fe71df1a99fa6c5dcd0abe58130fc4e573038892d9b6b269dfee1ddaa5d",
+      "source_sha256": "08effe8098496f7ef3472844df4a1c1ac16efe82ed57a142f8fabb30392afe29",
+      "styled_source_sha256": "97bc000d4fa01889805235be4d6c5a2f0736e2454b0e951c039850000b9e2784"
+    },
+    "ch08-order-bola": {
+      "png_sha256": "cf21f099259160cbb53e65c9aec59eef918c71dd5c7846aef0ffa9196a189d81",
+      "source_sha256": "ae5b6ee3ae5a1f1aa0dbfabadd3dfb53b936be89a1163f3c5913d1ef541476b9",
+      "styled_source_sha256": "028eea9a6d74d89b3a6a78909ffa0e58f9627d1f1b91f74dcf3ff6020690358c"
+    },
+    "ch08-testing-portfolio": {
+      "png_sha256": "6e227db2a6c31f57b34ea7d00ddc24be146b916c52bbf1bbd1d09e3ebfe09804",
+      "source_sha256": "f2b7865b4e1bcb79cb3d4b5bcd351ca66ade6385970796735d0894766b126956",
+      "styled_source_sha256": "ae5cc21ed9a8935dc3972be39c9aa47dc127d78536d7a3c19ed99bd916080d30"
     }
   },
   "style": {

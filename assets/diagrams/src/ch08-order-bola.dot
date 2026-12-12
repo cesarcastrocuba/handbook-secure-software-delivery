@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ model [shape=folder, label="Authorization model\n5 roles, ownership"];
+ gen [class="focal", label="Test generator\n~1,100 tests"];
+ api [label="Order API\n58 operations"];
+ find [shape=note, label="3 more weaknesses\nfixed in 2 sprints"];
+ gate [label="Gate: operation\nwithout model entry"];
+ ids [label="Random external\nidentifiers"];
+ model -> gen -> api; api -> find [style=dashed]; model -> gate; find -> ids;
+}
