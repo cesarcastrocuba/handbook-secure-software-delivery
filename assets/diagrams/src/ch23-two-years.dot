@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ base [label="Baseline\n14 long-lived creds,\nshared runners,\n27/40 protected,\nno SBOM, 31 days"];
+ y1 [label="Year 1\nfederation, internal\nregistry, trusted\nbuild template"];
+ y2 [class="focal", label="Year 2\n0 long-lived creds,\n40/40 protected,\nSBOM, SLSA L3,\n9 days"];
+ y3 [label="Year 3\nacquired systems\nonto paved road"];
+ base -> y1 -> y2 -> y3;
+}
