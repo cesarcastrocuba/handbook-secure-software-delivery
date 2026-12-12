@@ -37,6 +37,11 @@
       "title": "18.4.1 From Gates to Guardrails",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec_18_4_1"
     },
+    "EA:18.4.2": {
+      "number": "18.4.2",
+      "title": "18.4.2 Policy as Code",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch18-enterprise-architecture-governance.html#sec_18_4_2"
+    },
     "EA:6.4": {
       "number": "6.4",
       "title": "6.4 Guardrails and Paved Roads",
@@ -91,6 +96,11 @@
       "number": "16.3.2",
       "title": "16.3.2 Security Testing in the Strategy",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch16-testing-and-quality-verification.html#sec_16_3_2"
+    },
+    "SA:17.7": {
+      "number": "17.7",
+      "title": "17.7 Guardrails and Compliance by Default",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_17_7"
     },
     "SW:17.3": {
       "number": "17.3",

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ commit [label="Commit and\npull request"];
+ build [label="Build and\nartefact"];
+ deploy [class="focal", label="Deploy and\nadmission"];
+ run [label="Run time and\ncontinuous compliance"];
+ commit -> build -> deploy -> run;
+ bundle [label="Same policy bundle"];
+ bundle -> commit [style=dashed]; bundle -> build [style=dashed];
+ bundle -> deploy [style=dashed]; bundle -> run [style=dashed];
+}
