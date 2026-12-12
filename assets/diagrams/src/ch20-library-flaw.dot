@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ adv [label="Advisory\nhour 0"];
+ q [label="SBOM query\n60 components, 20 min"];
+ mit [label="Gateway rule\nhour 3"];
+ upd [class="focal", label="Ordered updates\nlibraries then services"];
+ t1 [label="14 internet-facing\nfixed by hour 30"];
+ all [label="60 of 60\nby day 6"];
+ adv -> q -> mit; q -> upd -> t1 -> all;
+}

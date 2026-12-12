@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ sev [label="Severity\nCVSS"];
+ exp [label="Exploitation\nKEV, EPSS"];
+ ctx [label="Exposure, reachability,\ntier, data"];
+ tree [class="focal", label="SSVC decision tree"];
+ act [label="Act"]; att [label="Attend"]; trk [label="Track"];
+ sev -> tree; exp -> tree; ctx -> tree; tree -> act; tree -> att; tree -> trk;
+}
