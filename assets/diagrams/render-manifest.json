@@ -319,6 +319,26 @@
       "png_sha256": "3f00aea84fd2dd711a45c7cb43a73c30ef2ae169f221974edb22e9ae329c72bc",
       "source_sha256": "b34d5d7e8e1cbd14cf2b701871007ea185468d730adf9d7fa6b43801c4f288d5",
       "styled_source_sha256": "6c37177ad1de2626fe8446a79f4f667a579dbe4aabe90e758b1a0bfeed6eebf1"
+    },
+    "ch17-admission": {
+      "png_sha256": "e5d6a206fcdb7ff88bfdeb3efeb52562f0c7e4f3ce11323d9ca17ac754a32df9",
+      "source_sha256": "a7abb434ce7696c119c47e6f9370cc9daa541d6e95f129dc04a0b4b871458855",
+      "styled_source_sha256": "9fe42d3ddae4a48e86fe87fafa742610c69c502ff73143fe306b67c5230f2480"
+    },
+    "ch17-enforcement-points": {
+      "png_sha256": "a9b9e204ccb8842145dbc5c0058a4d8430b426446739fd0b2b4975863215ed37",
+      "source_sha256": "5498f5c95c64e66d8303af67cce16bd3418566ede07c9520cf3757dbf5e08096",
+      "styled_source_sha256": "bb2998a13190aca865893344feff9f0828007d9e10997bcf61b842879ab1765d"
+    },
+    "ch17-policy-repo": {
+      "png_sha256": "7065792ecbad1794b4a6b4990af6fa8646a85c2a732442cb80d12b27473b6c8f",
+      "source_sha256": "567551b59b907f17525eddf2e5f535a35e35ece6673eb8748fa4564bf7f7cbd4",
+      "styled_source_sha256": "c179bfa2b2107ac4cc17cc08c6821e147a8167c0da13c37a7fe9d04833a6aaea"
+    },
+    "ch17-warn-to-enforce": {
+      "png_sha256": "de57435829d76a677a71706cf8d24fef7fff39bc66a7368ec76e7856f50f2fdc",
+      "source_sha256": "ec57ade8d1692f459573917f8debd0a4145960ac23bee057cd30d2617348bfc5",
+      "styled_source_sha256": "d7882437e3af20baa8057ec186203c90c9db3f72a232cf2a2351669622779525"
     }
   },
   "style": {

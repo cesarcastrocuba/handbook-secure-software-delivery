@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ req [label="API request\ncreate workload"];
+ mut [label="Mutating\nadmission"];
+ schema [label="Schema\nvalidation"];
+ val [class="focal", label="Validating admission\npod security, policies,\nsignature check"];
+ store [label="Cluster state"];
+ deny [label="Denied with\nreason"];
+ req -> mut -> schema -> val -> store; val -> deny [style=dashed];
+}

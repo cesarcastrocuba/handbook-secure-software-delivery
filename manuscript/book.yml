@@ -17,6 +17,7 @@ chapters:
   - chapters/ch14-sbom-vex-and-transparency.qmd
   - chapters/ch15-securing-the-ci-cd-system.qmd
   - chapters/ch16-infrastructure-as-code-security.qmd
+  - chapters/ch17-policy-as-code-and-guardrails.qmd
 back: []
 appendices: []
 references: []

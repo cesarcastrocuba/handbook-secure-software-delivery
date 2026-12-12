@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ std [label="18 standards\n34 policies"];
+ waves [label="Four waves by\nimpact and readiness"];
+ audit [label="Audit\ntwo weeks"];
+ warn [label="Warn\ntwo weeks"];
+ enf [class="focal", label="Enforce"];
+ dash [label="Dashboard by owner"];
+ exc [label="Exceptions as code\nwith expiry"];
+ std -> waves -> audit -> warn -> enf;
+ audit -> dash [style=dashed]; warn -> dash [style=dashed]; exc -> enf [style=dashed];
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ std [label="Written standards"];
+ repo [class="focal", label="Policy repository\nrules, data, tests"];
+ exc [label="Exceptions\nas data"];
+ rel [label="Versioned\npolicy bundles"];
+ eng [label="Engines at\ncommit, build,\ndeploy, run"];
+ std -> repo -> rel -> eng; exc -> repo [style=dashed];
+ eng -> repo [label="decision logs", style=dashed];
+}

@@ -186,7 +186,7 @@ Admission Control · 17.4 Exceptions as Code · 17.5 Testing and Releasing Polic
 Example — From Warn to Enforce for 18 Standards
 
 *Sources:* Open Policy Agent documentation as labelled example; Kubernetes admission control
-documentation; Policy as Code (Ruiz-Ruiz and others).
+documentation; Policy as Code (Ray, 2024).
 
 ### Chapter 18 — Container and Kubernetes Delivery Security ⚠ SA 15.2, SwA 22 · → SEC 13.2, DIR 7.4
 
