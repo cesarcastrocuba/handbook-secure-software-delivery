@@ -256,7 +256,7 @@ are invisible in responses but visible in traces and logs.
 A test that asserts "the policy service was called and returned deny" is stronger than one that checks
 only for a forbidden status code, because a forbidden status could come from an unrelated failure. Using
 traces in tests also verifies that the security events the detection team relies on are actually emitted,
-connecting delivery to the monitoring described in the *Detection and Incident Response Handbook*.
+connecting delivery to the monitoring described in the [*Detection and Incident Response Handbook*]({DIR:5.1}).
 
 ### 8.2.5 Choosing Among Testing Approaches
 
@@ -306,7 +306,7 @@ APIs are now the main attack surface of most applications. Mobile apps, single-p
 partners and internal services all talk through them, and attackers do too. API weaknesses differ from
 classic web weaknesses: they are more often about authorization and data exposure than about injection.
 This section covers how to test APIs systematically. The architecture of API security is covered in the
-*Security Architecture Handbook*.
+[*Security Architecture Handbook*]({SEC:17.2}).
 
 ![Figure 8.3 — Building the API inventory from three sources](../../assets/diagrams/rendered/ch08-api-inventory.png){#fig-8-3 width="100%"}
 
@@ -405,7 +405,7 @@ them; testing checks that they enforce their own authorization and validation.
 and with malformed input; tests that publish invalid or malicious events to topics a consumer reads; and
 checks that each service validates caller identity and message schemas.
 
-**Why it is needed.** In a zero trust architecture, as described in the *Security Architecture Handbook*,
+**Why it is needed.** In a zero trust architecture, as described in the [*Security Architecture Handbook*]({SEC:10.1}),
 every service must defend itself; tests are how delivery teams verify that they do.
 
 Event consumers deserve particular attention because their input arrives indirectly. A consumer that
@@ -663,7 +663,7 @@ Token validation tests deserve a fixed suite that every service runs. A service 
 reject a token with the signature removed, a token signed with the wrong key, a token for another
 audience, an expired token and a token whose algorithm header has been changed. These tests can be
 packaged by the platform team and run against every service, because the expected behaviour is the same
-everywhere. Token architecture itself is covered in the *Security Architecture Handbook*.
+everywhere. Token architecture itself is covered in the [*Security Architecture Handbook*]({SEC:6.4}).
 
 ### 8.5.5 Authorization Tests in the Pipeline
 

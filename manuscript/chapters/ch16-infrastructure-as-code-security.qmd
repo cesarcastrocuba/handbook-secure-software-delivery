@@ -15,7 +15,7 @@ holds the power to delete production. This chapter covers security for infrastru
 threats and common misconfigurations, scanning and testing, drift and immutable change, secure modules that
 make the right configuration the easy one, and the protection of state and secrets. It extends the
 infrastructure automation overview in {SA:12.5.1} and the move from gates to guardrails in {EA:18.4.1}, and
-applies to the landing zones described in the *Security Architecture Handbook*.
+applies to the landing zones described in the [*Security Architecture Handbook*]({SEC:12.2}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Cloud misconfigurations, such as public storage or open security groups, appear in audits and incidents.
@@ -140,7 +140,7 @@ IaC cannot delete.
 **Why it is needed.** A mistaken or malicious change can delete a production database or a backup vault in seconds,
 and IaC makes it easy to do at scale.
 
-The resilience design of the *Security Architecture Handbook* protects logging, security and backup accounts with
+The resilience design of the [*Security Architecture Handbook*]({SEC:21.3}) protects logging, security and backup accounts with
 organization policies and two-person controls, precisely so that a compromised pipeline or administrator cannot
 delete them. IaC pipelines should not have the rights to remove those protections. This is defence in depth: even if
 the pipeline is fully compromised, the most critical resources survive.

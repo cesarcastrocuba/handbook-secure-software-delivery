@@ -287,7 +287,7 @@ can see them.
 Agent logs are also valuable for improving the tools. Patterns such as repeated failed attempts to install
 packages from the public registry, or frequent requests for access outside the sandbox, show where agents
 need better instructions or where the sandbox is too strict. Detection of malicious use belongs with the
-detection team, and the *Detection and Incident Response Handbook* covers AI-related incidents.
+detection team, and the [*Detection and Incident Response Handbook*]({DIR:21.3}) covers AI-related incidents.
 
 **Example.** The reference retailer's platform team provided a sandbox image for agents with the checkout
 toolchains, egress limited to source control, the internal package mirror and the approved model
@@ -586,7 +586,7 @@ Organizations increasingly download models and datasets, for use in their produc
 to fine-tune their own. These artefacts are dependencies like any other, with their own risks: code that
 runs on load, poisoned training data, unclear licences and unknown provenance. This section extends the
 supply chain controls of Part III to them. Securing AI features in production is covered in the
-*Security Architecture Handbook*.
+[*Security Architecture Handbook*]({SEC:20.2}).
 
 ### 10.5.1 Models as Dependencies
 

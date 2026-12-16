@@ -148,8 +148,8 @@ owners and expiry dates.
 can answer questions such as "which releases contain this vulnerable library?" or "who approved this
 exception?" in minutes instead of weeks.
 
-The outputs also feed the sibling books. The *Security Architecture Handbook* sets the requirements
-that delivery must meet; the *Detection and Incident Response Handbook* consumes the telemetry and
+The outputs also feed the sibling books. The [*Security Architecture Handbook*]({SEC:5.1}) sets the requirements
+that delivery must meet; the [*Detection and Incident Response Handbook*]({DIR:5.1}) consumes the telemetry and
 the advisories that delivery produces. The *Solutions Architecture Handbook* introduces secure
 development as part of a solution's security design in {SA:13.5}; this book provides the delivery
 depth.
@@ -247,7 +247,7 @@ environment; and monitoring of their use.
 **Why it is needed.** A stored, long-lived cloud credential in a pipeline is equivalent to an
 administrator password written in a shared file. Attackers who obtain it bypass every code review.
 
-The *Security Architecture Handbook* designs workload identity and the elimination of long-lived
+The [*Security Architecture Handbook*]({SEC:9.3}) designs workload identity and the elimination of long-lived
 secrets for the whole estate; Chapter 15 of this book applies that design to pipelines, using
 federation between the pipeline platform and the cloud so that a job receives a credential only for
 the repository, branch and environment it runs for.
