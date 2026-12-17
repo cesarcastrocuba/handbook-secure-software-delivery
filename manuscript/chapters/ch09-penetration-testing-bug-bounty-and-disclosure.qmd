@@ -240,7 +240,7 @@ For software delivery, red team exercises increasingly target the delivery syste
 build pipelines, package registries and deployment credentials. A red team that compromises a developer
 laptop and reaches production through the pipeline tests the controls described in Part III and Part IV
 of this book in a way no application test can. These exercises are coordinated with the detection team,
-which is the subject of the *Detection and Incident Response Handbook*.
+which is the subject of the [*Detection and Incident Response Handbook*]({DIR:20.2}).
 
 ### 9.2.4 Specialized Testing
 
@@ -421,7 +421,7 @@ worst case, legal threats against people who were trying to help.
 Reports that reveal that personal data was accessible may trigger data protection obligations, such as
 notification to authorities under the GDPR, even if only the researcher saw the data. The triage process
 should include a step to assess this, with the data protection officer, as part of the decision tree
-described for incidents in the *Security Architecture Handbook*. Handling of demands for payment outside
+described for incidents in the [*Security Architecture Handbook*]({SEC:22.2}). Handling of demands for payment outside
 the programme, sometimes called beg bounties or extortion depending on tone, should be decided in advance.
 
 **Example.** The reference retailer published a VDP with safe harbour language and a security.txt file,

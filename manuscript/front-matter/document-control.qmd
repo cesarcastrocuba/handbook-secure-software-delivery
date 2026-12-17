@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.1.0 | December 2026 | Links edition: each worked example links to its worked case on the companion DocForge case site, and the references to the sibling security books link to the section they mean |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario of the architecture trilogy |
 
 : Version history

@@ -14,7 +14,7 @@ delivery controls to standards and regulations, meeting the Cyber Resilience Act
 digital elements, collecting evidence from pipelines, producing secure development attestations, and auditing
 continuous delivery. It applies the control framework and continuous compliance practices in {EA:15.5.2} and
 {EA:15.5.4} to software delivery, uses the security reference in Appendix G of the *Solutions Architecture
-Handbook*, and leaves enterprise security governance to the *Security Architecture Handbook*.
+Handbook*, and leaves enterprise security governance to the [*Security Architecture Handbook*]({SEC:22}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Audit preparation takes weeks of engineers' time for screenshots and narratives.

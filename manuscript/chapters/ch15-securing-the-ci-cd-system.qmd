@@ -16,7 +16,7 @@ CI/CD system as production infrastructure of the highest sensitivity. It covers 
 pipeline, runner isolation, pipeline identity and federation, source control protection and secrets in
 pipelines. It builds on the delivery pipeline and release governance view of {SA:15.1} and the continuous
 delivery practices of {SW:21.4}, and its identity design follows the workload identity architecture of the
-*Security Architecture Handbook*.
+[*Security Architecture Handbook*]({SEC:9.2}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Pipelines hold long-lived cloud or registry credentials as secrets.
@@ -143,7 +143,7 @@ incident response planning; and regular review of permissions and integrations.
 **Why it is needed.** A platform classified as a developer tool receives developer-tool controls, which do not
 match its privileges.
 
-The tiering model of the *Security Architecture Handbook* places identity providers, PKI and secrets management in
+The tiering model of the [*Security Architecture Handbook*]({SEC:6.5}) places identity providers, PKI and secrets management in
 the most protected tier, because every other service depends on them. The CI/CD platform belongs with them: it
 holds the keys to deployment and signing for every service. In practice, this means administrators of the
 source control and CI/CD platform use separate privileged accounts, platform configuration changes are reviewed,
@@ -541,7 +541,7 @@ expose private repositories in minutes.
 Audit logs from the source control and CI/CD platform are among the most valuable and least used security logs in
 many organizations. Changes to rulesets, new administrators, new integrations with broad permissions, repository
 visibility changes and mass cloning are all signals that the detection team should see. Chapter 19 and the
-*Detection and Incident Response Handbook* cover how these signals feed detection.
+[*Detection and Incident Response Handbook*]({DIR:9.4}) cover how these signals feed detection.
 
 **Example.** The reference retailer applied organization-level rulesets to all checkout repositories, requiring
 pull requests, one independent approval, the baseline workflow checks and no force pushes on default and release
@@ -609,7 +609,7 @@ any repository.
 
 Retrieving secrets from an external secrets manager using the job's federated identity combines the two
 approaches: the pipeline stores no secret, but obtains one at run time based on its verified identity, and the
-secrets manager logs every access. This is the pattern the *Security Architecture Handbook* recommends for
+secrets manager logs every access. This is the pattern the [*Security Architecture Handbook*]({SEC:9.3}) recommends for
 workloads in general, and it applies to pipelines as workloads.
 
 ### 15.5.3 Preventing Exposure in Logs and Artefacts

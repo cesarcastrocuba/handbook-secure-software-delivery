@@ -151,7 +151,7 @@ versioned releases consumed by enforcement points.
 standards is lost.
 
 The mapping from policies to standards is what makes policy as code useful for compliance. The control framework
-repository described in the *Security Architecture Handbook* holds the organization's standards; the policy repository
+repository described in the [*Security Architecture Handbook*]({SEC:5.3}) holds the organization's standards; the policy repository
 implements the automatable parts of them. When an auditor asks how a standard is enforced, the answer is a link to the
 policy, its tests and its decision logs, as discussed in Chapter 22.
 
@@ -495,7 +495,7 @@ acceptance process.
 **Why it is needed.** If every exception needs senior approval, the process is too slow; if any engineer can approve
 anything, exceptions become a bypass.
 
-The governance described in the *Security Architecture Handbook* sends risk acceptances above an executive threshold to
+The governance described in the [*Security Architecture Handbook*]({SEC:22.4}) sends risk acceptances above an executive threshold to
 the board's risk committee. Policy exceptions that fall into that category, such as an exception allowing a payment
 service to run without provenance verification, should follow the same path. Most exceptions are far below that level
 and should take minutes, not weeks.
@@ -687,7 +687,7 @@ Choose how new policies are introduced.
 ## 17.6 Worked Example — From Warn to Enforce for 18 Standards {#sec-policy-worked-example}
 
 **Context and constraints.** The reference retailer's control framework contained 31 security standards, described in the
-*Security Architecture Handbook*. An analysis found that 18 of them contained requirements that could be checked
+[*Security Architecture Handbook*]({SEC:22.1}). An analysis found that 18 of them contained requirements that could be checked
 automatically in the delivery system, such as image provenance, workload privileges, storage exposure, encryption,
 logging, network policy and dependency sources. These were checked by quarterly audits of samples, with findings
 arriving months after changes. The CISO wanted the 18 standards enforced as code in checkout within a year, without

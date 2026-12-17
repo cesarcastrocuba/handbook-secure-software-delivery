@@ -511,7 +511,7 @@ internal team can fix them.
 The owner of each bought product, from the asset inventory, is responsible for driving supplier response. The
 vulnerability management process of Chapter 20 should include supplier findings, with timelines that reflect the
 supplier's contractual obligations. Supplier responsiveness, measured over time, informs renewal decisions and the
-supplier risk assessments of the *Security Architecture Handbook*.
+supplier risk assessments of the [*Security Architecture Handbook*]({SEC:19.1}).
 
 ### 14.4.5 Open Source Without SBOMs
 
@@ -656,7 +656,7 @@ regulations; customer contract trends; and updates to format specifications and 
 **Why it is needed.** SBOM requirements are evolving quickly; requirements discovered late become emergency
 projects.
 
-The compliance function described in the *Security Architecture Handbook* owns regulatory monitoring, but delivery
+The compliance function described in the [*Security Architecture Handbook*]({SEC:22.2}) owns regulatory monitoring, but delivery
 teams should know which changes affect them. A short quarterly note from product security on SBOM-related changes,
 with any actions for the platform team, keeps the two connected.
 

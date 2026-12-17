@@ -507,7 +507,7 @@ value.
 **Why it is needed.** Programmes that prioritize by the loudest stakeholder or the newest tool spend
 early budget on low-value work.
 
-Quantitative estimates of risk reduction, as described in the *Security Architecture Handbook*, are
+Quantitative estimates of risk reduction, as described in the [*Security Architecture Handbook*]({SEC:4.2}), are
 useful for the largest initiatives. For most, a simple scale of high, medium and low, justified in one
 sentence each, is enough.
 

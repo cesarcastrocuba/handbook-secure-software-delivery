@@ -56,7 +56,7 @@ and adherence to the API security standard.
 **Why it is needed.** Requirements written project by project lead to as many security designs as
 projects, which cannot be operated or audited efficiently.
 
-The *Security Architecture Handbook* designs these controls and keeps them in a common control set
+The [*Security Architecture Handbook*]({SEC:5.3}) designs these controls and keeps them in a common control set
 mapped to the organization's obligations. Delivery teams should not re-derive them: they receive them
 as a short, versioned list of platform and architecture requirements that applies to every service,
 and most of the list is met by using the paved road. The remaining requirements are the ones that
@@ -376,7 +376,7 @@ opportunistic attackers scanning for known vulnerabilities.
 Personas anchor them in what actually happens.
 
 Personas should be maintained centrally, with input from fraud, security operations and threat
-intelligence, and refreshed when attacks change. The *Detection and Incident Response Handbook*
+intelligence, and refreshed when attacks change. The [*Detection and Incident Response Handbook*]({DIR:3.3})
 describes the threat profile for retail that security operations maintains; delivery teams can use a
 short version of the same profile, so that what they design against matches what operations sees.
 
@@ -399,7 +399,7 @@ happy path of the official client.
 
 Each API abuse case should be checked for whether the defence belongs in the service (for example
 object-level authorization and invariants), in the gateway (rate limits and schema validation) or in a
-shared bot defence. The *Security Architecture Handbook* designs these shared defences; the delivery team
+shared bot defence. The [*Security Architecture Handbook*]({SEC:8.2}) designs these shared defences; the delivery team
 must still state which abuse cases its API depends on them for, and test that the dependency holds.
 
 ### 3.3.5 From Abuse Cases to Controls and Tests

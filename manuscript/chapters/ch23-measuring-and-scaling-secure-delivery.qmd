@@ -469,7 +469,7 @@ effect of controls on likelihood and impact.
 
 Quantification does not need false precision. Ranges and calibrated estimates are enough to show, for example, that a
 control reducing the likelihood of a payment page skimming attack is worth more than one reducing a low-impact risk. The
-*Security Architecture Handbook* covers risk quantification methods in more depth.
+[*Security Architecture Handbook*]({SEC:4.2}) covers risk quantification methods in more depth.
 
 ### 23.4.4 Choosing Where to Invest
 

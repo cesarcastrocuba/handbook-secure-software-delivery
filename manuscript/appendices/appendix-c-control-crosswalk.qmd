@@ -83,7 +83,7 @@ and the retailer's path to Build Level 3.
 
 ASVS 5.0 groups verification requirements in 17 chapters. The handbook treats requirements as delivery inputs in
 Chapter 3, and their verification in Chapters 6 to 9; the design of the controls behind them is covered in the
-*Security Architecture Handbook*.
+[*Security Architecture Handbook*]({SEC:5}).
 
 | ASVS chapter | Topic | Main chapters | Verified mainly by |
 | :--- | :--- | :--- | :--- |

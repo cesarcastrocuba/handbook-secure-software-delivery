@@ -75,7 +75,7 @@ each time. Most changes affect only a small part of the system's security.
 
 Change-level modelling needs a system-level baseline to refer to, otherwise each change is analysed in
 isolation and cumulative effects are missed. The two levels complement each other: the system model
-says what is there, the change model says what is different. The *Security Architecture Handbook*
+says what is there, the change model says what is different. The [*Security Architecture Handbook*]({SEC:4.3})
 covers threat modelling at system-of-systems scale, across many systems and trust domains; this chapter
 works at the level of one team's service and its changes.
 
@@ -253,7 +253,7 @@ and a catalogue of mitigation strategies, from minimization to transparency and 
 **Why it is needed.** A system can be secure against attackers and still harm privacy, for example by
 linking data sets in ways customers do not expect.
 
-The *Security Architecture Handbook* uses LINDDUN in the same session as STRIDE for privacy engineering;
+The [*Security Architecture Handbook*]({SEC:16.1}) uses LINDDUN in the same session as STRIDE for privacy engineering;
 delivery teams can do the same for changes that touch personal data, using the same data flow diagram.
 The privacy questions often lead to the simplest mitigation of all: not collecting the data.
 
@@ -406,7 +406,7 @@ a new feature creates a fraud opportunity.
 learn to ignore.
 
 Generative AI assistants can help draft a model from a design description or code and suggest threats
-from catalogues. The *Security Architecture Handbook* reports such drafts halving the time to produce
+from catalogues. The [*Security Architecture Handbook*]({SEC:4.3}) reports such drafts halving the time to produce
 tier 2 models, while about one draft in five was flagged by reviewers for errors. The human review step
 remains the essential one.
 
@@ -456,7 +456,7 @@ Attackers use other clients.
 
 For each endpoint, the most useful questions are: who may call it, on whose data, how often, in which
 order, and what happens if any of those assumptions is violated. The answers become authorization rules,
-rate limits, sequence checks and tests. The *Security Architecture Handbook* designs the API gateway and
+rate limits, sequence checks and tests. The [*Security Architecture Handbook*]({SEC:17.2}) designs the API gateway and
 inventory; teams still own object-level authorization in their services.
 
 ### 4.4.2 Threats to Events and Messaging
@@ -501,7 +501,7 @@ The central question for an AI feature is: what can it do, on whose behalf, if i
 replaced by an attacker's? The answer drives mitigations such as limiting tools, delegating the user's
 permissions rather than a service's, separating components that read untrusted content from those that
 act, and keeping a human in the loop for consequential actions. Chapter 10 covers AI in development; the
-*Security Architecture Handbook* designs the AI platform and tool gateway.
+[*Security Architecture Handbook*]({SEC:20.3}) designs the AI platform and tool gateway.
 
 Features that call a large language model add threats that STRIDE alone describes poorly:
 instructions hidden in retrieved content, outputs that trigger tool calls with the feature's
@@ -701,7 +701,7 @@ sign in with a one-time code sent by text message as an alternative to a passwor
 resets before the sale season. The customer identity service was tier 1. The service had a system-level
 threat model, written a year earlier and updated twice. The change touched authentication, added a new
 external dependency (a text message provider) and changed recovery flows. The team had three sprints;
-the identity architecture of the *Security Architecture Handbook* favoured passkeys for customers and
+the identity architecture of the [*Security Architecture Handbook*]({SEC:8.5}) favoured passkeys for customers and
 treated text message codes as a weaker method.
 
 **Alternatives considered.** Three ways to model the change were compared.
