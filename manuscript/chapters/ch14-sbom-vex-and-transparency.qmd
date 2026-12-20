@@ -274,6 +274,12 @@ library in the image running in production checkout is. Linking SBOMs to deploym
 from the platform, provides this. The findings store of [Chapter 7](ch07-static-and-composition-analysis.qmd)
 and tools such as OWASP Dependency-Track (a labelled example) provide this capability.
 
+The inventory should answer the same questions for models as for packages. When a model is withdrawn by its
+publisher, found to be poisoned or released with a licence change, the team needs to know within minutes which
+services and products use it, at which version and from which source. Recording models and datasets in the machine
+learning bill of materials at build time, and loading them into the same inventory as other SBOMs, gives that
+answer; without it, model use is discovered by asking around, as library use was before SBOMs.
+
 **Example.** The reference retailer's trusted build template generated a CycloneDX SBOM for every image,
 covering application dependencies and base image layers, attested it with the SBOM job's identity and stored it
 in the registry. The inventory ingested SBOMs automatically and linked them to running workloads through the

@@ -84,6 +84,14 @@ for example through private vulnerability reporting on the code hosting platform
 advisories are coordinated, so that the project's own process and the organization's PSIRT do not
 contradict each other.
 
+Features built on AI are inside that scope. A report that a product's assistant can be made to reveal hidden context,
+or steered by text in a product review, reaches the PSIRT through the same channels as any other and follows the same
+timelines. Two points need deciding in advance: whether model behaviour without security impact, such as an off-topic
+or embarrassing answer, is in scope of the disclosure policy or goes to the product team, and how a fix that changes a
+prompt, a filter or a tool permission rather than shipping a release is recorded and announced. Where an AI system is
+high-risk under the AI Act, serious incidents have their own reporting route under Article 73, which the PSIRT should
+map next to the Cyber Resilience Act's.
+
 ### 21.1.3 Organization and Staffing
 
 **Definition.** PSIRT organization is how the PSIRT function is staffed, where it sits and how it relates to product

@@ -33,7 +33,8 @@ edition before relying on a specific clause.
 | Application Security Verification Standard (ASVS) | OWASP, 5.0 (2025) | Verification requirements for web applications and APIs | 3, 6, 8 |
 | OWASP Top 10 | OWASP, 2025 edition | Awareness of the main web application risk categories | 3, 5, Appendix E |
 | OWASP API Security Top 10 | OWASP, 2023 edition | Main API risk categories | 3, 8, Appendix E |
-| OWASP Top 10 for LLM Applications | OWASP, 2025 edition (2024) | Risks of applications built on language models | 4, 10 |
+| OWASP Top 10 for LLM Applications | OWASP, 2026 edition | Risks of applications built on language models | 3, 4, 5, 10 |
+| OWASP Top 10 for Agentic Applications | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 3, 4, 10 |
 | CWE and CWE Top 25 | MITRE, 2025 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
 | OWASP Web Security Testing Guide | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
 | Penetration Testing Execution Standard | PTES working group, current | Phases of a penetration test | 9 |
@@ -111,6 +112,9 @@ edition before relying on a specific clause.
 | ISO/IEC 27001 | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |
 | Secure Software Development Attestation Form | CISA (2024) | Attestation of secure development practices | 2, 22 |
 | AI RMF Generative AI Profile | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
+| SSDF Community Profile for Generative AI | NIST, SP 800-218A (2024) | AI-specific secure development practices for model and AI system producers and acquirers | 10, 22 |
+| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system | 22 |
+| EU AI Act | EU, Regulation (EU) 2024/1689; Annex III high-risk obligations from 2 December 2027 | Obligations of providers and deployers of AI systems; serious incident reporting | 10, 21, 22 |
 
 : Regulation, compliance and assurance references
 

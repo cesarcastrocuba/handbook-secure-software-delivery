@@ -488,11 +488,13 @@ machine learning model, especially a large language model, to produce output or 
 **Purpose.** It covers threats that traditional techniques do not name, because the component's
 behaviour depends on its inputs in ways no specification fully describes.
 
-**What it includes.** Prompts based on the OWASP Top 10 for LLM Applications 2025: prompt injection,
-direct and indirect; sensitive information disclosure; supply chain risks of models and data; data and
-model poisoning; improper output handling; excessive agency; system prompt leakage; vector and
-embedding weaknesses; misinformation; and unbounded consumption. MITRE ATLAS provides a complementary
-catalogue of adversary techniques against AI systems.
+**What it includes.** Prompts based on the OWASP Top 10 for LLM Applications 2026: prompt injection,
+direct and indirect; sensitive information disclosure; excessive agency; supply chain risks of models and
+data; data and model poisoning; unbounded consumption; misinformation; hidden context exposure, which
+covers system prompts and everything else placed in the model's context; vector and embedding weaknesses;
+and improper output handling. For features that plan and call tools, prompts from the OWASP Top 10 for
+Agentic Applications 2026, such as goal hijack, tool misuse and memory poisoning. MITRE ATLAS provides a
+complementary catalogue of adversary techniques against AI systems.
 
 **Why it is needed.** An AI feature that reads untrusted content and can call tools turns any text it
 reads into a possible instruction to act.
@@ -756,5 +758,6 @@ in clients" to the threat library's authentication checklist.
 - Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: A Privacy Threat Modeling Framework*. KU Leuven, current
   edition.
 - OWASP Foundation. *OWASP API Security Top 10*. OWASP, 2023.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. OWASP, 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.

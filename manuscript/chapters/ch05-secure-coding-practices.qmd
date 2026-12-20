@@ -114,6 +114,15 @@ tests that call each endpoint as the wrong user. The abuse cases of [Chapter 3](
 and the threat models of [Chapter 4](ch04-threat-modelling-in-delivery-teams.qmd) are the main source of
 these tests.
 
+Integrating a language model adds a class that looks new but follows old rules: model output is untrusted
+input. Text returned by a model can contain markup, links, query fragments or shell commands, because an
+attacker steered it through prompt injection or because the model simply produced them. Code that renders
+model output in a page must encode it like any user content; code that passes it to a query, a template,
+a file path or a command must first validate it against a strict schema; and no code should execute it.
+The OWASP Top 10 for LLM Applications 2026 calls this improper output handling. Structured output modes,
+in which the model is asked to return data matching a schema, help, but the schema check belongs in the
+calling code, not in the prompt.
+
 ### 5.1.4 Classes That Matter Most for Clients and Devices
 
 **Definition.** Browser applications, mobile apps and embedded devices have their own dominant classes:

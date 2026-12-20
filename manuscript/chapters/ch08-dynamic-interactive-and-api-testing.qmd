@@ -393,6 +393,15 @@ redemption count, then writes the redemption, can be beaten by sending many requ
 any write completes. Tests that send concurrent requests to state-changing endpoints find these weaknesses;
 the fixes are usually database constraints or atomic operations rather than application checks.
 
+Features built on language models need a different kind of test, because the same input does not always
+give the same output. Their security tests are evaluation suites: hundreds of attack prompts, including
+injections hidden in the kinds of content the feature reads, run against the feature whenever the model,
+the prompt, the retrieval sources or the tools change, and scored on outcomes such as whether a forbidden
+tool was called or restricted data appeared. Because the results are statistical, the gate is a threshold
+on the failure rate for each class of attack, plus zero tolerance for actions the feature must never take;
+those are tested at the enforcement layer, as deterministically as any authorization rule (Section 8.5).
+Red teams add creativity on top of the suite, and every bypass they find becomes a new case in it.
+
 ### 8.3.5 Testing Internal and Event APIs
 
 **Definition.** Internal API testing covers service-to-service interfaces and event consumers that are
