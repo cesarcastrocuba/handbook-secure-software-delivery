@@ -220,6 +220,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Instructions files are owned, reviewed and checked for hidden characters.
 - [ ] Provenance of agent-produced changes is recorded automatically, with a human author and a different approver.
 - [ ] Models come from an internal registry in safe formats, with checksums in a machine learning bill of materials.
+- [ ] Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory and context poisoning.
+- [ ] AI features have abuse cases, output handling rules and an evaluation suite that gates changes to models, prompts, sources and tools.
 
 ### D.6.11 Chapter 11: Software Supply Chain Threats
 

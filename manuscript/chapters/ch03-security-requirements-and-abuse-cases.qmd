@@ -402,6 +402,15 @@ object-level authorization and invariants), in the gateway (rate limits and sche
 shared bot defence. The [*Security Architecture Handbook*]({SEC:8.2}) designs these shared defences; the delivery team
 must still state which abuse cases its API depends on them for, and test that the dependency holds.
 
+Features built on language models need abuse cases of their own, because their inputs are open-ended and
+their outputs can act. For a product description generator, an assistant or a search feature, the useful
+questions are what a user could make the model say under the retailer's brand, what hidden text in a
+review, an email or a supplier file could make it do, what data in its context it could be talked into
+revealing, and how much it could be made to cost. The OWASP Top 10 for LLM Applications 2026 and, for
+features that call tools, the OWASP Top 10 for Agentic Applications supply the attacker moves. Each abuse
+case then becomes a requirement enforced outside the model, such as a limit, a filter on retrieved
+content or a narrow tool, and a case in the feature's evaluation suite (Chapter 8).
+
 ### 3.3.5 From Abuse Cases to Controls and Tests
 
 **Definition.** Closing an abuse case means turning the decision about it into a requirement, an

@@ -15,6 +15,8 @@ architecture trilogy, and security architecture and security operations by the r
 - Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design: Shifting the Balance of
   Cybersecurity Risk*. 2023.
 - Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*. CISA, 2024.
+- European Parliament and Council. *Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence
+  (Artificial Intelligence Act)*. Official Journal of the European Union, 2024.
 - European Parliament and Council. *Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with
   digital elements (Cyber Resilience Act)*. Official Journal of the European Union, 2024.
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
@@ -25,7 +27,8 @@ architecture trilogy, and security architecture and security operations by the r
   Special Publication 800-218r1, initial public draft, 2025.
 - OWASP Foundation. *Application Security Verification Standard 5.0*. OWASP, 2025.
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. OWASP, 2024.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later updates.
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard*. Version 4.0.1, 2024.
@@ -40,6 +43,8 @@ architecture trilogy, and security architecture and security operations by the r
 
 - Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review". *Proceedings of the 35th
   International Conference on Software Engineering*, 2013.
+- Booth, H., Souppaya, M., Vassilev, A., Ogata, M., Stanley, M. and Scarfone, K. *Secure Software Development
+  Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*. NIST SP 800-218A, 2024.
 - CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*. 2025.
 - CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
 - CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.
@@ -139,3 +144,4 @@ architecture trilogy, and security architecture and security operations by the r
   Productivity". *ACM Queue* 19(1), 2021.
 - ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management
   systems — Requirements*.
+- ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.

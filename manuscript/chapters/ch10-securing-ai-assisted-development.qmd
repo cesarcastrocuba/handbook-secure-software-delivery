@@ -102,7 +102,7 @@ calling external services.
 **Why it is needed.** Models do not reliably distinguish instructions from data. An agent that reads an
 issue written by an outsider and has permission to push code can be steered by that outsider.
 
-Prompt injection is the first entry in the OWASP Top 10 for LLM Applications 2025, and no complete
+Prompt injection is the first entry in the OWASP Top 10 for LLM Applications, in its 2025 and 2026 editions alike, and no complete
 technical defence exists. Detection filters help but can be bypassed. The reliable controls limit
 consequences: the agent cannot reach secrets, cannot push to protected branches, cannot merge, cannot
 make arbitrary network calls and runs in a disposable environment. The design principle is that whatever
@@ -130,6 +130,13 @@ credentials, source control tokens and access to internal systems. An agent runn
 command permissions has access to all of it. Sandboxing, as described in section 10.2, and separate,
 narrowly scoped credentials for agents reduce this exposure. The delivery system's own credential
 practices, described in Chapter 15, apply to agents as to any other non-human identity.
+
+The OWASP Top 10 for Agentic Applications 2026, published in December 2025, catalogues these risks for
+agents in general. For coding agents the entries that matter most are goal hijack through content the agent
+reads, tool misuse, identity and privilege abuse, unexpected code execution, and memory and context
+poisoning, in which instructions planted in an agent's notes or instructions files persist across sessions.
+Each maps onto a control in this chapter: sandboxes, the agent's own narrow identity, limited egress, and
+instructions files reviewed as code (Section 10.3.3).
 
 ### 10.1.5 Supply Chain Risks Specific to AI
 
@@ -676,8 +683,9 @@ requirements.
 
 **What it includes.** An approval process for new models and AI services; risk classification under the
 EU AI Act and similar regulations; links to the organization's AI security architecture and to the NIST AI
-Risk Management Framework and its Generative AI Profile (NIST AI 600-1); records of decisions; and periodic
-review.
+Risk Management Framework and its Generative AI Profile (NIST AI 600-1); the secure development practices
+for AI models of NIST SP 800-218A, the SSDF community profile for generative AI; records of decisions;
+and periodic review.
 
 **Why it is needed.** Without governance, AI components enter products through individual choices, and the
 organization discovers its obligations only when a customer or regulator asks.
@@ -766,7 +774,10 @@ added the case to agent instructions and to reviewer training.
 
 ## 10.7 Further Reading
 
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. OWASP, 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
+- Booth, H., Souppaya, M., Vassilev, A., Ogata, M., Stanley, M. and Scarfone, K. *Secure Software Development
+  Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*. NIST SP 800-218A, 2024.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework:
   Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - Open Source Security Foundation. Guidance on secure use of AI code assistants. OpenSSF, current edition.

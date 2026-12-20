@@ -1,44 +1,44 @@
 {
   "books": {
     "DIR": {
-      "edition": "1.0.0",
+      "edition": "1.1.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.0.0/book-source.zip",
-      "source_sha256": "e5edf9c6ef59fbd319a3890bce94ea5bec574252b0291a7e6b12d6e6ce827518",
-      "tag": "v1.0.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "12667dafa2d68a7cc7cd9498ee1bcae7e21494ed9b9fe0c5b7d08fe51aaedf0b",
+      "tag": "v1.1.0"
     },
     "EA": {
-      "edition": "1.0.5",
+      "edition": "1.0.6",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.0.5/book-source.zip",
-      "source_sha256": "c9d3190fb3c44dd71f0708bb5e0c9b5f0d05b9e6bd0ad8e5f5039b20f9b51f67",
-      "tag": "v1.0.5"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.0.6/book-source.zip",
+      "source_sha256": "f2d7948b144104131ef19fdf62b9ba0ff4ae3813de02f8a262f35fa40a98a333",
+      "tag": "v1.0.6"
     },
     "SA": {
-      "edition": "6.1.4",
+      "edition": "6.1.5",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.4/book-source.zip",
-      "source_sha256": "e20c66ff71538b32b6733bea6f0cfe107a50353de3b5fea50818791e07a03662",
-      "tag": "v6.1.4"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.5/book-source.zip",
+      "source_sha256": "19335ed4a2e532ae6c53712d08820d022f780c8ef29b81f2ec354b4b3d72481f",
+      "tag": "v6.1.5"
     },
     "SEC": {
-      "edition": "1.0.0",
+      "edition": "1.1.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.0.0/book-source.zip",
-      "source_sha256": "f1e13c12e3872fba6abe46bd3e28911a0a76aea8e797f8ffeb2b4b32be631056",
-      "tag": "v1.0.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "17640cbfbeb19e506c19c65147a835d60a4088807be6447786dd94a357ee66da",
+      "tag": "v1.1.0"
     },
     "SW": {
-      "edition": "1.0.4",
+      "edition": "1.0.5",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.4/book-source.zip",
-      "source_sha256": "6e92f4f878ac3b04bd119c7dff170d99eeeaa05da0955850cc77e28577bd8c29",
-      "tag": "v1.0.4"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.5/book-source.zip",
+      "source_sha256": "28af3c03621940b768f5872a37c0caa5720ba0481aaa5cf62cd4c954bd7ece05",
+      "tag": "v1.0.5"
     }
   },
   "companions": [

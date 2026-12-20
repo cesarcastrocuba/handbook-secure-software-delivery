@@ -60,6 +60,14 @@ secure coding (8.28), security testing in development and acceptance (8.29), out
 separation of development, test and production environments (8.31). PCI DSS requirement 6 covers similar ground with
 more prescriptive detail for payment environments. The SSDF provides a vocabulary that most of these map to.
 
+AI adds three references for teams that build or embed models. NIST SP 800-218A, published in July 2024, is an SSDF
+community profile for generative AI and dual-use foundation models; it adds AI-specific practices, tasks and
+considerations to SSDF 1.1 for producers of AI models, producers of AI systems that use them and acquirers of those
+systems. ISO/IEC 42001 sets requirements for an AI management system. The EU AI Act places obligations on providers and
+deployers of high-risk AI systems, with the main obligations for Annex III systems applying from 2 December 2027. For
+delivery teams that embed third-party models in their features, SP 800-218A is closest to daily practice, and it fits
+the common control set as additional tasks under existing SSDF practices rather than as a separate framework.
+
 ### 22.1.2 A Common Control Set
 
 **Definition.** A common control set is a single list of the organization's own delivery controls, each mapped to the

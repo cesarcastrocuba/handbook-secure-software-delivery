@@ -296,6 +296,15 @@ vulnerability databases may never see them. Feeds of known malicious packages, t
 which packages can be installed, which are described in Chapters 11 and 12, address this risk better than
 scanning after the fact.
 
+Models and datasets are components too, and composition analysis is starting to cover them. Scanners can
+flag model files in serialization formats that run code when loaded, such as pickle-based formats, and
+some report known issues in widely used models. Because the retailer's registry accepts only safetensors
+files with recorded checksums ([Chapter 10](ch10-securing-ai-assisted-development.qmd)), the scanner's
+job in pipelines is to catch model files committed to repositories or fetched at build time from outside
+the registry. Licence terms matter as much for models as for libraries: several open-weight models carry
+use restrictions that their names do not reveal, and the licence review should read them before a model
+reaches a product.
+
 **Example.** The reference retailer's checkout repositories received about 2,300 open dependency alerts
 when composition analysis was first enabled across all 40 repositories. After adding function-level
 reachability, known exploitation and service tier to the prioritization, 96 findings were classed as
