@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.1.0 |
+| Version | 1.2.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.2.0 | December 2026 | AI edition: AI risks are covered in the chapters outside Chapter 10 where they apply, and the AI frameworks are brought up to date (NIST SP 800-218A, OWASP Top 10 for LLM Applications 2026 and for Agentic Applications 2026) |
 | 1.1.0 | December 2026 | Links edition: each worked example links to its worked case on the companion DocForge case site, and the references to the sibling security books link to the section they mean |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario of the architecture trilogy |
 
@@ -35,7 +36,7 @@ The handbook follows a single-maintainer model: the maintainer is the author and
 - **Substantive changes**, including the maintainer's own, are published as proposals open for comments and independently reviewed before approval.
 - **Contributions** from engineers, product security specialists and other practitioners are welcome as proposals with a short rationale and supporting sources. Contributions are accepted under the same CC BY-SA 4.0 license.
 
-Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Secure delivery standards move quickly: the text reflects the editions in force in December 2026, including NIST SP 800-218 (SSDF) version 1.1, OWASP SAMM 2, OWASP ASVS 5.0, the OWASP Top 10:2025, SLSA 1.2, CycloneDX and SPDX, CSAF 2.0, CVSS 4.0, PCI DSS v4.0.1, ISO/IEC 27001:2022 and the Cyber Resilience Act, whose reporting obligations apply from September 2026 and main obligations from December 2027.
+Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Secure delivery standards move quickly: the text reflects the editions in force in December 2026, including NIST SP 800-218 (SSDF) version 1.1, OWASP SAMM 2, OWASP ASVS 5.0, the OWASP Top 10:2025, SLSA 1.2, CycloneDX and SPDX, CSAF 2.0, CVSS 4.0, PCI DSS v4.0.1, ISO/IEC 27001:2022 and the Cyber Resilience Act, whose reporting obligations apply from September 2026 and main obligations from December 2027; for AI, NIST SP 800-218A, the OWASP Top 10 for LLM Applications 2026 and the OWASP Top 10 for Agentic Applications 2026.
 
 #### License and Usage Notice
 
