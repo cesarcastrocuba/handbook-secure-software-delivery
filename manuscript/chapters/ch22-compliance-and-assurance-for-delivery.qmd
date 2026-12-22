@@ -264,6 +264,15 @@ requirements, such as internal control, EU-type examination by a notified body, 
 simplify assessment for important class I products; third-party assessment for important class II products; and
 certification for critical products where required.
 
+The conformity route depends on the product's class, as the table summarizes.
+
+| Product class | Route |
+| :--- | :--- |
+| Default | Internal control by the manufacturer |
+| Important, class I | Internal control simplified by harmonized standards or certification schemes; otherwise third-party assessment |
+| Important, class II | Third-party assessment |
+| Critical | Certification where required |
+
 **Why it is needed.** Placing a product on the market without the correct assessment is a breach of the regulation.
 
 For default products under internal control, the manufacturer assesses itself, but the assessment must still be
@@ -578,6 +587,16 @@ automated releases, such as lack of segregation of duties, lack of approval and 
 **What it includes.** Concerns that developers can deploy their own code to production; that no one approves changes;
 that automated tests replace human testing; that emergency changes bypass controls; and that evidence is hard to
 sample.
+
+Each auditor concern has an answer in an automated delivery system, as the table shows.
+
+| Concern | Answer | Evidence |
+| :--- | :--- | :--- |
+| Developers deploy their own code | Required review by someone other than the author; deployment only from pipelines | Branch rulesets, review records |
+| No one approves changes | Approval on the pull request and, for some classes, on the release | Approval records per change |
+| Tests replace human testing | Risk-based human testing alongside automated tests | Test plans, penetration test reports |
+| Emergency changes bypass controls | Emergency path through the same pipelines with after-the-fact review | Break-glass logs and reviews |
+| Evidence is hard to sample | Queries over complete populations | Continuous control monitoring results |
 
 **Why it is needed.** Unaddressed concerns lead auditors to recommend change boards and release windows that slow
 delivery without improving control.

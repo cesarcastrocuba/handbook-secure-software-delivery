@@ -187,6 +187,17 @@ subject to all six, data stores mainly to tampering, information disclosure and 
 the specific threats in each category, and the mitigations. Each category corresponds to a security
 property: authentication, integrity, non-repudiation, confidentiality, availability and authorization.
 
+Each STRIDE category violates one security property, as the table summarizes with retail examples.
+
+| Category | Property violated | Retail example |
+| :--- | :--- | :--- |
+| Spoofing | Authentication | A bot signs in with a customer's leaked password |
+| Tampering | Integrity | A price is changed in a request to the basket service |
+| Repudiation | Non-repudiation | An employee denies issuing a manual refund |
+| Information disclosure | Confidentiality | An order API returns another customer's address |
+| Denial of service | Availability | Checkout is flooded during a promotion |
+| Elevation of privilege | Authorization | A store user reaches head-office administration functions |
+
 **Why it is needed.** It is easy to learn, works with any diagram and finds a broad range of technical
 threats.
 
@@ -206,6 +217,15 @@ cheapest attack path and the best place to break it.
 **What it includes.** For attack trees: the goal (such as "obtain a refund without returning goods"),
 AND and OR branches, and attributes on leaves such as cost, skill or detectability. For kill chains: the
 stages and, for each, the controls that prevent or detect it.
+
+Attack trees and kill chains look at the same attacker from different angles, as the table compares.
+
+| Aspect | Attack tree | Kill chain |
+| :--- | :--- | :--- |
+| Starts from | The attacker's goal | The stages of an intrusion |
+| Structure | AND and OR branches down to concrete steps | A sequence of stages |
+| Attributes | Cost, skill or detectability on each leaf | Controls that prevent or detect each stage |
+| Best for | Business logic and fraud goals, such as a refund without returning goods | Multi-stage technical attacks |
 
 **Why it is needed.** Element-by-element techniques may list many threats without showing which
 combinations lead to serious harm.

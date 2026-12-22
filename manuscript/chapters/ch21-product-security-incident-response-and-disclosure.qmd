@@ -373,6 +373,16 @@ to act, beyond publishing it on a web page.
 registered owners; partner security contact lists with advance notice; developer portal notices for SDK and API
 consumers; and support scripts.
 
+Each kind of user is reached through its own channel, as the table summarizes.
+
+| Audience | Channel |
+| :--- | :--- |
+| App users | In-app messages and forced minimum versions |
+| Device owners | Device update notifications and email to registered owners |
+| Partners | Security contact lists with advance notice |
+| SDK and API consumers | Developer portal notices |
+| Customers who call support | Support scripts |
+
 **Why it is needed.** Few users read advisory pages; without active notification, vulnerable versions remain in use for
 months.
 
@@ -464,6 +474,14 @@ vulnerability notification within 72 hours with general information, including t
 corrective measures taken or available; and a final report no later than 14 days after a corrective or mitigating
 measure is available. Severe incidents follow a similar early warning and 72-hour notification, with a final report
 within one month.
+
+The Cyber Resilience Act sets three reporting stages, as the table summarizes.
+
+| Stage | Actively exploited vulnerability | Severe incident |
+| :--- | :--- | :--- |
+| Early warning | Within 24 hours of becoming aware | Within 24 hours of becoming aware |
+| Notification | Within 72 hours, with the nature of the exploit and corrective measures | Within 72 hours |
+| Final report | No later than 14 days after a corrective or mitigating measure is available | Within one month |
 
 **Why it is needed.** A 24-hour deadline cannot be met by a process that starts with finding out who should write the
 report.

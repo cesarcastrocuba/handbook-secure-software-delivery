@@ -77,6 +77,16 @@ protection by design and by default; the Cyber Resilience Act for products with 
 NIS2 obligations where the organization is an essential or important entity; and security clauses in
 contracts with partners, marketplaces and payment providers.
 
+Each external source of requirements applies to a different scope of software, as the table summarizes.
+
+| Source | Applies to | Typical requirements |
+| :--- | :--- | :--- |
+| PCI DSS | Software that stores, processes or transmits card data, or can affect its security | Protection of card data, secure development, testing |
+| GDPR | Software that processes personal data | Data protection by design and by default |
+| Cyber Resilience Act | Products with digital elements placed on the EU market | Annex I essential requirements, vulnerability handling |
+| NIS2 | Systems of essential or important entities | Risk-management measures, including secure development |
+| Contracts | Integrations with partners, marketplaces and payment providers | Security clauses agreed with each party |
+
 **Why it is needed.** Regulatory requirements carry penalties and can stop a product from being sold.
 They must be identified before design, not discovered in an audit.
 
@@ -371,6 +381,18 @@ at all.
 credential-stuffing operators using leaked passwords; scalper bots buying limited stock; competitors
 scraping prices; malicious or compromised partners; insiders with legitimate access; and
 opportunistic attackers scanning for known vulnerabilities.
+
+Each persona has its own goal and capability, so each suggests different abuse cases, as the table shows.
+
+| Persona | Goal | Typical method |
+| :--- | :--- | :--- |
+| Organized fraud group | Money from promotions and refunds | Abuse of business rules across many accounts |
+| Credential-stuffing operator | Access to customer accounts | Leaked passwords tried at scale |
+| Scalper bot | Limited stock for resale | Automated checkout faster than customers |
+| Competitor scraper | Prices and product data | Automated crawling of catalogue and APIs |
+| Malicious or compromised partner | Data or actions beyond the agreement | Misuse of legitimate integration access |
+| Insider | Personal gain or harm | Misuse of legitimate access |
+| Opportunistic attacker | Any exploitable system | Scanning for known vulnerabilities |
 
 **Why it is needed.** Abuse cases written without personas tend to be either trivial or fantastical.
 Personas anchor them in what actually happens.

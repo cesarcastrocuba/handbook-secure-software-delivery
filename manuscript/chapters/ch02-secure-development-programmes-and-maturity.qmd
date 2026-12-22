@@ -52,6 +52,15 @@ Software (PW): secure design, reuse of secure software, secure coding, review, t
 default configuration. Respond to Vulnerabilities (RV): identification, assessment and remediation of
 vulnerabilities and analysis of their root causes.
 
+The four SSDF groups each answer one question about secure development, as the table summarizes.
+
+| Group | Question | Main practices |
+| :--- | :--- | :--- |
+| Prepare the Organization (PO) | Are people, processes and tools ready? | Requirements, roles, toolchains, criteria for checks, secure environments |
+| Protect the Software (PS) | Can code and releases be tampered with? | Code protection, release integrity verification, archiving of releases |
+| Produce Well-Secured Software (PW) | Is the software built securely? | Secure design, reuse, coding, review, testing, secure defaults |
+| Respond to Vulnerabilities (RV) | Are vulnerabilities found and fixed for good? | Identification, assessment, remediation, root cause analysis |
+
 **Why it is needed.** A structured list prevents gaps: organizations that grow their practices
 ad hoc often have strong testing and no release integrity, or strong review and no vulnerability
 response.
@@ -200,6 +209,16 @@ guidance); Design (threat assessment, security requirements, secure architecture
 (secure build, secure deployment, defect management); Verification (architecture assessment,
 requirements-driven testing, security testing); and Operations (incident management, environment
 management, operational management).
+
+The five SAMM business functions group fifteen security practices, as the table lists.
+
+| Business function | Security practices |
+| :--- | :--- |
+| Governance | Strategy and metrics; policy and compliance; education and guidance |
+| Design | Threat assessment; security requirements; secure architecture |
+| Implementation | Secure build; secure deployment; defect management |
+| Verification | Architecture assessment; requirements-driven testing; security testing |
+| Operations | Incident management; environment management; operational management |
 
 **Why it is needed.** Organizations tend to invest in what is visible, such as scanners. A model that
 covers 15 practices exposes neglected areas, such as defect management or environment hardening.

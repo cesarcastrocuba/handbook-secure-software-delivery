@@ -187,6 +187,17 @@ SBOMs generated during the build with knowledge of exactly what was included; an
 a finished artefact; deployed SBOMs describing what is installed in an environment; and runtime SBOMs from
 observing what is loaded.
 
+SBOMs produced at different stages describe different things and serve different uses, as the table summarizes.
+
+| Type | Source | Best use |
+| :--- | :--- | :--- |
+| Design | Planned components | Early licence and risk review |
+| Source | Manifests and lock files | Dependency checks in pull requests |
+| Build | The build itself | The authoritative record of what a release contains |
+| Analysed | Inspection of a finished artefact | Third-party artefacts without a build SBOM |
+| Deployed | What is installed in an environment | Finding where a vulnerable component runs |
+| Runtime | Observation of what is loaded | Separating installed components from those in use |
+
 **Why it is needed.** A source SBOM may list development dependencies that never ship; an analysed SBOM may
 miss components that are statically linked; consumers need to know which they hold.
 
@@ -323,6 +334,15 @@ action, reducing wasted effort on both sides.
 as not affected, affected, fixed or under investigation; for "not affected", a justification, such as the
 component not being present, the vulnerable code not being present, the code not being in the execution path,
 or the attacker being unable to control the input; and for "affected", recommended actions.
+
+Each VEX status tells consumers something different and carries its own detail, as the table shows.
+
+| Status | Meaning | Detail required |
+| :--- | :--- | :--- |
+| Not affected | The vulnerability cannot be exploited in this product | Justification, such as the vulnerable code not being in the execution path |
+| Affected | The product is exploitable | Recommended actions |
+| Fixed | A version of the product contains the fix | The fixed versions |
+| Under investigation | Analysis is not complete | An update when analysis ends |
 
 **Why it is needed.** Composition analysis of an SBOM typically reports many vulnerabilities that do not affect
 the product, as discussed for reachability in [Chapter 7](ch07-static-and-composition-analysis.qmd); without VEX,

@@ -178,6 +178,15 @@ layers, with vulnerability databases and advisories.
 registry; scanning of images running in clusters; and matching against VEX statements to suppress findings shown
 not to affect the image.
 
+Each scanning point finds a different kind of problem, as the table summarizes.
+
+| Point | Finds | Action |
+| :--- | :--- | :--- |
+| Build pipeline | Known vulnerabilities before promotion | Block or warn by policy |
+| Registry, continuously | New vulnerabilities in images already built | Rebuild and redeploy |
+| Running clusters | Images that run but are no longer rebuilt | Find owners and replace |
+| VEX matching | Findings shown not to affect the image | Suppress with the VEX statement as evidence |
+
 **Why it is needed.** A scan only at build time misses the vulnerabilities disclosed during the weeks or months an
 image runs in production.
 
@@ -304,6 +313,17 @@ Linux capabilities, file system and kernel features available to a container.
 **What it includes.** Running as a non-root user; disallowing privilege escalation; dropping all Linux capabilities
 and adding back only those required; a read-only root file system; a default seccomp profile; and no host
 namespaces, host paths or privileged mode.
+
+Each security context setting removes one capability an attacker could use after compromising a container, as the table shows.
+
+| Setting | Value | Attacker capability removed |
+| :--- | :--- | :--- |
+| User | Non-root | Root rights inside the container |
+| Privilege escalation | Disallowed | Gaining more privileges through setuid binaries |
+| Linux capabilities | Drop all, add back only those required | Privileged kernel operations |
+| Root file system | Read-only | Writing tools or changing the application |
+| Seccomp profile | Runtime default | Unusual system calls |
+| Host namespaces, host paths, privileged mode | Not allowed | Escape to the node |
 
 **Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
 easier, and many public incidents have followed that path.

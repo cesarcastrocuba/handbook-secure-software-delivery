@@ -120,6 +120,15 @@ a trusted build zone for reviewed changes on protected branches; a release zone 
 happen; a deployment zone with credentials for environments; and boundaries enforced by runner groups,
 identities and network rules.
 
+Each trust zone runs different work with different privileges, as the table summarizes.
+
+| Zone | Runs | Privileges |
+| :--- | :--- | :--- |
+| Untrusted | Builds of unreviewed changes, including from forks and agents | No secrets, no write access |
+| Trusted build | Builds of reviewed changes on protected branches | Read access to internal registries, push to build registry |
+| Release | Signing and provenance generation | Signing identity |
+| Deployment | Rollout to environments | Environment-scoped credentials |
+
 **Why it is needed.** If all jobs run in one zone with the same privileges, the least trusted code has the most
 access.
 
@@ -362,6 +371,16 @@ all jobs in a pipeline the same credentials.
 **What it includes.** Separate identities or roles for test, build, publish, sign and deploy jobs; minimal default
 permissions for the CI/CD platform's own token, with elevation only where needed; environment-scoped credentials;
 and review of permissions when pipelines change.
+
+Each job gets only the permissions its step needs, as the table illustrates.
+
+| Job | Needs | Must not have |
+| :--- | :--- | :--- |
+| Test | Read access to source and internal registries | Any write access or production credentials |
+| Build | Read access to inputs, push to the build registry | Signing or deployment rights |
+| Publish | Push to the release registry | Deployment credentials |
+| Sign | The signing identity | Source write access |
+| Deploy | Credentials for one environment | Rights in other environments |
 
 **Why it is needed.** If every job can deploy, a compromised test dependency can deploy; if every job can push to
 the registry, a compromised linter can replace images.

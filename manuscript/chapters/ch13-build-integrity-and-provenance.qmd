@@ -97,6 +97,14 @@ the published one, detecting tampering in the original build.
 and build paths embedded in outputs; fixed timestamps, for example through a source date convention;
 documented build environments; and independent rebuilders that compare results.
 
+Ephemeral, hermetic and reproducible builds are three distinct properties, each answering a different threat, as the table compares.
+
+| Property | Means | Protects against | Main technique |
+| :--- | :--- | :--- | :--- |
+| Ephemeral and isolated | Each job runs in a fresh environment | One build tampering with a later one | Fresh virtual machine or container per job |
+| Hermetic | The build uses only declared inputs | Unexpected or swapped inputs | Hashed lock files, pinned toolchains, no network |
+| Reproducible | The same inputs give the same output, bit for bit | A compromised builder going unnoticed | Removing non-determinism, independent rebuilders |
+
 **Why it is needed.** Provenance and signatures prove who built an artefact and how, but not that the build
 was not compromised. An independent rebuild that produces the same bytes does.
 
@@ -602,6 +610,15 @@ however they arrive.
 registry; verification in deployment pipelines before rollout; admission control in the runtime platform,
 such as a Kubernetes admission controller, that rejects non-compliant workloads; and verification by
 customers or devices for distributed artefacts.
+
+Each verification point stops a different path for an unverified artefact, as the table shows.
+
+| Point | Who verifies | What it stops |
+| :--- | :--- | :--- |
+| Promotion between registries | Promotion pipeline | Unverified artefacts reaching the production registry |
+| Deployment pipeline | Pipeline before rollout | Unverified artefacts deployed through the normal path |
+| Runtime admission | Platform admission controller | Workloads started by any path, including manual ones |
+| Customer or device | The receiving system | Tampered artefacts in distribution |
 
 **Why it is needed.** If verification happens only in the deployment pipeline, anyone who can deploy directly
 to the platform bypasses it.

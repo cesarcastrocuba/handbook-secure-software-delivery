@@ -79,6 +79,16 @@ untrusted data into a page without context-aware encoding; broken access control
 checks that each handler must remember to perform; memory corruption from manual memory management;
 server-side request forgery from services that fetch any URL a caller supplies.
 
+Each class has a root cause and a structural fix that removes it, as the table summarizes.
+
+| Class | Root cause | Structural fix |
+| :--- | :--- | :--- |
+| Injection | Code or queries built by joining strings with untrusted data | Parameterized queries and safe query builders |
+| Cross-site scripting | Untrusted data written into a page without context-aware encoding | Templates that encode automatically |
+| Broken access control | Checks that each handler must remember to perform | Authorization enforced centrally by the framework |
+| Memory corruption | Manual memory management | Memory-safe languages for new code |
+| Server-side request forgery | Services that fetch any URL a caller supplies | Allow-listed destinations behind a fetch service |
+
 **Why it is needed.** A team that fixes a reported SQL injection by escaping one parameter has removed
 one instance and left the pattern that produced it. The same pattern will appear again in the next
 query written under time pressure.
@@ -212,6 +222,16 @@ that often lead to remote code execution.
 **What it includes.** Garbage-collected languages such as Java, Kotlin, C#, Go, Python and JavaScript or
 TypeScript; Rust, which achieves memory safety through ownership rules checked by the compiler; and the
 explicit unsafe escape hatches each of these languages provides for interoperability and performance.
+
+Languages reach memory safety in different ways, and each keeps an unsafe escape hatch, as the table compares.
+
+| Language family | How memory safety is achieved | Escape hatch |
+| :--- | :--- | :--- |
+| Java, Kotlin, C# | Garbage collection and bounds checks at run time | Native interfaces and unsafe blocks |
+| Go | Garbage collection and bounds checks at run time | The unsafe package and calls into C |
+| Python, JavaScript, TypeScript | Managed runtime | Native extensions and modules |
+| Rust | Ownership rules checked by the compiler | Unsafe blocks |
+| C and C++ | Not memory safe | Not applicable: hardening and sanitizers reduce risk |
 
 **Why it is needed.** Memory corruption bugs are hard to find by review and testing, and when found by
 attackers they often give full control of the process.

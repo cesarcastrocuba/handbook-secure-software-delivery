@@ -188,6 +188,15 @@ compatible versions; exact versions in lock files for applications and services;
 integrity values in lock files; and pinning by commit hash for pipeline actions and other references to
 source repositories.
 
+How a reference is pinned depends on what it is, as the table shows.
+
+| Reference | Pinning | Reason |
+| :--- | :--- | :--- |
+| Library that others consume | Version range in the manifest | Consumers can resolve compatible versions |
+| Application or service | Exact versions in the lock file | Every build installs the same code |
+| Any locked package | Content hash or integrity value | A changed file with the same version is rejected |
+| Pipeline action or source reference | Commit hash | Tags can be moved; hashes cannot |
+
 **Why it is needed.** Without pinning, a malicious or broken new version published to a registry can enter
 the next build automatically, without any change in the repository.
 
@@ -609,6 +618,15 @@ the open source community.
 distribution model, since obligations differ for internal services, web applications, mobile apps and device
 firmware; automated licence checks in composition analysis; review by legal counsel for unusual licences; and
 records of notices and source offers for distributed products.
+
+Licence obligations depend on the category and on how the software is distributed, as the table summarizes.
+
+| Category | Examples | Main obligation | Watch for |
+| :--- | :--- | :--- | :--- |
+| Permissive | MIT, Apache 2.0, BSD | Keep notices | Notice files in distributed products |
+| Weak copyleft | LGPL, MPL | Share changes to the licensed component | Linking rules in mobile apps and firmware |
+| Strong copyleft | GPL | Share the source of the combined work when distributed | Device firmware and distributed apps |
+| Network copyleft | AGPL | Share the source when users interact over a network | Web applications and services |
 
 **Why it is needed.** Distributed products, such as mobile apps and firmware, carry obligations that can
 require publishing source code or notices; failing to meet them creates legal and reputational risk.
