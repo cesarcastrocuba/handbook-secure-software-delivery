@@ -717,7 +717,31 @@ and moved the vendored library to the internal registry.
   policies.
 :::
 
-## 18.7 Further Reading
+## 18.7 Chapter Review
+
+### 18.7.1 Key Takeaways
+
+- The image is the unit of delivery, and its contents decide how many vulnerabilities a workload
+  carries and what an attacker finds after a compromise.
+- An image is secure only on the day it is built, so scanning and a rebuild cadence keep it current.
+- Workload settings in the manifest limit what a compromised container can do on its node and in the
+  cluster.
+- Clusters shared by several teams need boundaries on who deploys where, what may run and how the
+  cluster changes.
+- Prevention never removes all risk, so the delivery system hands expected behaviour to runtime
+  detection.
+
+### 18.7.2 Review Questions
+
+1. What are the trade-offs of public general-purpose bases, pinned public minimal bases and
+   internally built minimal bases (Section 18.1)?
+2. What rebuild policy keeps images current without surprising teams (Section 18.2)?
+3. How should workload security settings be applied (Section 18.3)?
+4. How should cluster tenancy be chosen for delivery teams (Section 18.4)?
+5. In rebuilding every image within 48 hours, why did one batch job keep the vulnerable library, and
+   which check was added (Section 18.6)?
+
+## 18.8 Further Reading
 
 - Souppaya, M., Morello, J. and Scarfone, K. *Application Container Security Guide*. NIST SP 800-190, 2017.
 - Center for Internet Security. *CIS Kubernetes Benchmark*. Current version.

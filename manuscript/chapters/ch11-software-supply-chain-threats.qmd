@@ -782,7 +782,31 @@ supply chain map as a link in their own right.
 - [ ] Contracts with critical suppliers require attestations, transparency artefacts and notification times.
 :::
 
-## 11.7 Further Reading
+## 11.7 Chapter Review
+
+### 11.7.1 Key Takeaways
+
+- A taxonomy of supply chain attacks by where the attacker intervenes helps check that controls
+  cover each link.
+- Public incidents are the best teachers of supply chain security because they show what attackers
+  actually do.
+- SLSA, NIST SP 800-161, SP 800-204D and S2C2F differ in scope and audience, and an organization's
+  own control set can map to several.
+- Not every link carries the same risk; reach and health signals decide how a component is handled.
+- Suppliers are part of the supply chain, so requirements for them range from questionnaires to
+  attestations, artefacts, provenance and audit rights.
+
+### 11.7.2 Review Questions
+
+1. What scope should supply chain security cover, and what does each scope leave out (Section 11.1)?
+2. How can public incidents be used beyond responding to each one as it happens (Section 11.2)?
+3. When should SLSA or S2C2F be the main reference, and when an own control set mapped to several
+   frameworks (Section 11.3)?
+4. How should a high-reach third-party component with weak health signals be handled (Section 11.4)?
+5. In mapping the checkout's supply chain, how did a malicious package reach developer laptops, and
+   what changed for developer machines (Section 11.6)?
+
+## 11.8 Further Reading
 
 - Open Source Security Foundation. *Supply-chain Levels for Software Artifacts (SLSA)*, version 1.2. 2025.
 - Boyens, J. and others. *Cybersecurity Supply Chain Risk Management Practices for Systems and

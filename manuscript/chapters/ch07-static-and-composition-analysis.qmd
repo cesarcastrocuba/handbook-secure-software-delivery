@@ -779,7 +779,34 @@ repository registration checklist.
 - [ ] Every repository runs the shared baseline workflow, and repositories without it are reported.
 :::
 
-## 7.7 Further Reading
+## 7.7 Chapter Review
+
+### 7.7.1 Key Takeaways
+
+- Static analysis ranges from pattern matchers with custom rules to whole-program taint engines, and
+  each fits different places in delivery.
+- Most code comes from open source, so composition analysis is essential, and reachability,
+  exploitation and exposure sharpen its priorities.
+- Credentials in repositories, logs and artefacts are among the most exploited weaknesses; push
+  protection and federation stop them better than scanning after commit.
+- A scanner is only as useful as the triage decisions made about its findings, with clear owners and
+  criteria.
+- Gates enforce standards, but badly designed gates stop delivery or are switched off; new gates
+  should be introduced in stages.
+
+### 7.7.2 Review Questions
+
+1. When is a pattern-based tool with custom rules preferable to a whole-program taint engine
+   (Section 7.1)?
+2. How should dependency findings be prioritized, and what does reachability add to severity
+   (Section 7.2)?
+3. Where should secrets be stopped, and why is removing long-lived secrets the strongest option
+   (Section 7.3)?
+4. Who should triage findings, and when should central security take part (Section 7.4)?
+5. In bringing 40 repositories under one baseline, how did a new repository run without scans for
+   seven weeks, and which checks were added (Section 7.6)?
+
+## 7.8 Further Reading
 
 - National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version
   1.1*. NIST SP 800-218, 2022 (practices PW.7 and PW.8).

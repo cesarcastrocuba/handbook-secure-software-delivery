@@ -761,7 +761,34 @@ definition of significant change that requires testing before release, even duri
 - [ ] Significant changes, including new payment methods, are tested before release.
 :::
 
-## 9.7 Further Reading
+## 9.7 Chapter Review
+
+### 9.7.1 Key Takeaways
+
+- The value of a penetration test is decided before it starts, by a scope that covers what changed
+  and what attackers would target.
+- Published methodologies give tests structure, make results comparable and help the organization
+  judge whether a test was thorough.
+- A vulnerability disclosure policy tells outside researchers how to report safely; a bug bounty
+  pays them for valid findings.
+- A finding that is not fixed is only a record of risk, so test and bounty findings must enter the
+  backlogs where teams plan work.
+- Retesting confirms fixes, and evidence of the whole cycle answers auditors, customers and
+  regulators.
+
+### 9.7.2 Review Questions
+
+1. What are the trade-offs of a fixed annual scope, a change-driven scope and a fixed core with a
+   variable part (Section 9.1)?
+2. Which kind of test answers which question, from a white box application test to a purple team
+   exercise (Section 9.2)?
+3. When should an organization move from a disclosure policy to a private or public bounty
+   (Section 9.3)?
+4. Who should rate the severity of findings from human testers (Section 9.4)?
+5. In the pre-sale pentest, how did an untested payment option reach the sale, and what rule
+   followed for late changes (Section 9.6)?
+
+## 9.8 Further Reading
 
 - PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current version.
 - Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*. NIST SP

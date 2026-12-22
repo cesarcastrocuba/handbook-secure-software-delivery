@@ -713,7 +713,33 @@ onto the paved road the first priority for the third year.
 - [ ] Reviews report failures and gaps as openly as successes.
 :::
 
-## 23.7 Further Reading
+## 23.7 Chapter Review
+
+### 23.7.1 Key Takeaways
+
+- Security programmes often measure activity and delivery teams measure flow; a balanced scorecard
+  looks at both.
+- If security tools are slow, noisy or confusing, engineers find ways around them and controls exist
+  only on paper.
+- Practices spread when the secure way is also the easy way, through paved roads supported by the
+  platform team.
+- Leaders reasonably ask what secure delivery buys, and own data with quantified scenarios is more
+  persuasive and comparable, at the cost of analysis effort.
+- Secure delivery is not a project with an end date; the roadmap adopts emerging practices at a
+  deliberate pace.
+
+### 23.7.2 Review Questions
+
+1. What should a secure delivery scorecard cover, and why balance delivery, security and experience
+   (Section 23.1)?
+2. How should a noisy but important check be handled (Section 23.2)?
+3. How do paved roads, mandates and policy for essentials combine to spread secure practices
+   (Section 23.3)?
+4. How can security investment be justified (Section 23.4)?
+5. In two years of the programme, which gap did the scorecard hide, and how was it reported and
+   fixed (Section 23.6)?
+
+## 23.8 Further Reading
 
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.
 - DORA. *Accelerate State of DevOps Report*. Google Cloud, current edition.
@@ -721,3 +747,5 @@ onto the paved road the first priority for the third year.
   Productivity". *ACM Queue* 19(1), 2021.
 - Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM)*. Version 2.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly,
+  2024.

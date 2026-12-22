@@ -719,7 +719,31 @@ identified directly.
 - [ ] Each valid report leads to at least one change in threat models, standards, tests or tools.
 :::
 
-## 21.7 Further Reading
+## 21.7 Chapter Review
+
+### 21.7.1 Key Takeaways
+
+- A PSIRT focuses on the organization's products and their users, not on its own infrastructure.
+- Coordinated vulnerability disclosure lets reporter and vendor work together so that a fix exists
+  before details are published.
+- Advisories tell users what to do, CVE identifiers give vulnerabilities a common name and CSAF
+  makes advisories machine-readable.
+- The Cyber Resilience Act adds obligations to report actively exploited vulnerabilities in products
+  with digital elements.
+- A product vulnerability can become an incident, so PSIRT and incident response need clear
+  hand-off.
+
+### 21.7.2 Review Questions
+
+1. How should a PSIRT be staffed (Section 21.1)?
+2. What default disclosure deadline should an organization set, and why (Section 21.2)?
+3. When should an organization become a CNA rather than request CVE identifiers from another
+   (Section 21.3)?
+4. Who should decide on CRA reporting of an exploited vulnerability (Section 21.4)?
+5. In disclosing the mobile app flaw, why did one partner keep the vulnerable SDK for three weeks,
+   and what changed for partner contacts (Section 21.6)?
+
+## 21.8 Further Reading
 
 - FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
 - ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.

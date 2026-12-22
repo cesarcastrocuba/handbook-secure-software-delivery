@@ -772,7 +772,32 @@ added the case to agent instructions and to reviewer training.
 - [ ] Models come from an internal registry in safe formats, with checksums in a machine learning bill of materials.
 :::
 
-## 10.7 Further Reading
+## 10.7 Chapter Review
+
+### 10.7.1 Key Takeaways
+
+- AI coding tools range from autocomplete to autonomous agents, and each step along that range adds
+  capability and risk.
+- Guardrails sit around the tool, around the environment where an agent runs and around what it
+  produces.
+- What an assistant sees determines both the quality of its output and what it can leak, so context,
+  prompts and credentials need hygiene.
+- When a weakness is found, the organization needs to know which tool, configuration and person
+  produced and approved the code.
+- Models and datasets are dependencies like any other, with their own supply chain risks.
+
+### 10.7.2 Review Questions
+
+1. What stance can an organization take on AI coding tools, and what does each one cost
+   (Section 10.1)?
+2. Where should coding agents run, and why does a sandbox change their risk (Section 10.2)?
+3. How much context should assistants receive, and what risks come with connected tools
+   (Section 10.3)?
+4. How should the provenance of generated code be recorded (Section 10.4)?
+5. In letting a coding agent open pull requests, how did a changelog lead the agent to add a
+   malicious script, and which controls contained it (Section 10.6)?
+
+## 10.8 Further Reading
 
 - OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.

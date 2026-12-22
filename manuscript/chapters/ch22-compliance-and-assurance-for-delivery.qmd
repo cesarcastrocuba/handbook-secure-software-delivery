@@ -736,7 +736,30 @@ evidence export is missing for more than a day.
 - [ ] Auditors are engaged early, with agreed evidence and queries.
 :::
 
-## 22.7 Further Reading
+## 22.7 Chapter Review
+
+### 22.7.1 Key Takeaways
+
+- Mapping delivery controls once to several standards avoids parallel compliance programmes.
+- CRA conformity for products with digital elements can draw its technical documentation from
+  delivery evidence.
+- The delivery system already records almost everything an auditor needs; the work is to collect it,
+  keep it trustworthy and present it.
+- Secure development attestations can be offered at practice level, artefact level or both, from the
+  same evidence.
+- Continuous delivery can look like the absence of control to an auditor, so segregation of duties
+  must be shown in the platform.
+
+### 22.7.2 Review Questions
+
+1. Which framework should be the backbone of the common control set (Section 22.1)?
+2. How should CRA technical documentation be produced (Section 22.2)?
+3. How should auditors access evidence from pipelines (Section 22.3)?
+4. What should be offered to customers as assurance about secure development (Section 22.4)?
+5. In the PCI DSS Requirement 6 evidence, why were some scan results missing, and how did the
+   assessor accept the gap (Section 22.6)?
+
+## 22.8 Further Reading
 
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard*. Version 4.0.1, 2024.
 - European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*, Annex I and conformity

@@ -715,7 +715,31 @@ exist, and a release record field listing test accounts and their removal.
 - [ ] Non-production environments are separated, use synthetic data and are checked for test leftovers in production.
 :::
 
-## 19.7 Further Reading
+## 19.7 Chapter Review
+
+### 19.7.1 Key Takeaways
+
+- A release gate decides before production; the question is what it checks and who decides, not
+  whether to have gates.
+- Progressive delivery exposes a change to a small part of production first, and it also limits the
+  impact of security defects.
+- Some protection must run in production, and what production learns must flow back into delivery.
+- Security chaos engineering tests controls deliberately instead of waiting for attackers to test
+  them.
+- Configuration, environments and test data can each undermine security if they differ from what was
+  reviewed.
+
+### 19.7.2 Review Questions
+
+1. What are the trade-offs of a change board, peer review only and risk-based classes with evidence
+   gates (Section 19.1)?
+2. Which progressive delivery technique suits tier 1 services, and why (Section 19.2)?
+3. Where should runtime protection rules be managed (Section 19.3)?
+4. Where should security experiments run (Section 19.4)?
+5. In releasing a payment change under PCI DSS, why were test accounts left in production, and which
+   gate was added (Section 19.6)?
+
+## 19.8 Further Reading
 
 - PCI Security Standards Council. *Payment Card Industry Data Security Standard*. Version 4.0.1, 2024, Requirement 6.
 - Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software and Systems*.

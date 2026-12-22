@@ -814,7 +814,34 @@ of active suppressions to the champions' meeting.
 - [ ] Each language family has a short standard with owners, and most rules have automated checks.
 :::
 
-## 5.7 Further Reading
+## 5.7 Chapter Review
+
+### 5.7.1 Key Takeaways
+
+- Working at the level of vulnerability classes, families of weaknesses with a common cause, lets
+  teams remove whole classes rather than chase individual bugs.
+- Memory-safe languages remove a large share of serious vulnerabilities in C and C++ codebases, and
+  memory-unsafe components can be hardened, fuzzed or rewritten in part.
+- Modern frameworks prevent many vulnerability classes when used as intended; vulnerabilities appear
+  where teams step outside their defaults.
+- Errors are where assumptions break, so each control must have a defined behaviour when its
+  dependency fails.
+- A secure coding standard turns choices about classes, languages, frameworks and errors into short
+  rules that developers follow and tools check.
+
+### 5.7.2 Review Questions
+
+1. What are the options for responding to a recurring vulnerability class, and why does structural
+   removal last longest (Section 5.1)?
+2. When should a memory-unsafe component be hardened and fuzzed rather than rewritten (Section 5.2)?
+3. Where should security settings live so that framework defaults hold across services
+   (Section 5.3)?
+4. When should a security control fail closed, fail closed with a local cache or fail open with
+   limits (Section 5.4)?
+5. In removing a class of injection bugs, how did a concatenated query return, and why did moving
+   the suppression policy into the shared package fix it (Section 5.6)?
+
+## 5.8 Further Reading
 
 - MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.

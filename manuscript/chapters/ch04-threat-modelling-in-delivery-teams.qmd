@@ -751,7 +751,32 @@ in clients" to the threat library's authentication checklist.
 - [ ] Coverage and outcome measures are reported together.
 :::
 
-## 4.7 Further Reading
+## 4.7 Chapter Review
+
+### 4.7.1 Key Takeaways
+
+- Delivery teams need threat models that are smaller and more frequent than the classic design-time
+  document.
+- Each technique finds some kinds of threats well and others poorly, so the depth of analysis should
+  match the change.
+- A threat model kept as code can be reviewed, versioned, tested and generated alongside the system
+  it describes.
+- APIs, events and AI components bring threats that classic web application models underweight.
+- A practice that works for one motivated team must also scale to fifty, with clear facilitation and
+  measures of whether it works.
+
+### 4.7.2 Review Questions
+
+1. What does modelling a change add to a living model of the whole system (Section 4.1)?
+2. How should the depth of threat analysis for a change be chosen, from a short checklist
+   conversation to a facilitated workshop (Section 4.2)?
+3. What are the trade-offs of keeping threat models as documents, as code in the repository or as a
+   generated skeleton with human threats (Section 4.3)?
+4. What should an event carry, and how does the choice change its threats (Section 4.4)?
+5. In the one-time code sign-in change, why could the mobile app bypass the phone verification rule,
+   and where was the rule moved (Section 4.6)?
+
+## 4.8 Further Reading
 
 - Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.
 - Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.

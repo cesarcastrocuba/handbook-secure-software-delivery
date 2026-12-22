@@ -738,10 +738,34 @@ version, and used the registry's consumer list to update the four teams using th
 - [ ] Secrets are kept out of IaC code and state through secrets managers and managed identities.
 :::
 
-## 16.7 Further Reading
+## 16.7 Chapter Review
+
+### 16.7.1 Key Takeaways
+
+- One line of infrastructure code can make a database public or grant administrator rights, so IaC
+  carries its own threats.
+- Checking infrastructure code before it is applied, by scanning source and plans, is far cheaper
+  than finding problems in running infrastructure.
+- Real infrastructure drifts from its code through manual changes, automation or attacks, and drift
+  needs a defined response.
+- Secure modules and golden paths prevent mistakes that scanning would only catch.
+- State files often contain sensitive values and need protection, or secrets should be kept out of
+  them altogether.
+
+### 16.7.2 Review Questions
+
+1. How should apply pipelines be scoped, and why do broad rights matter (Section 16.1)?
+2. Where should IaC policy be evaluated, and what does each stage catch (Section 16.2)?
+3. What are the trade-offs of periodic detection, continuous detection and automatic reconciliation
+   of drift (Section 16.3)?
+4. How strongly should secure modules be required (Section 16.4)?
+5. In the landing zone modules, how did a replication option grant access to all buckets, and which
+   test was added (Section 16.6)?
+
+## 16.8 Further Reading
 
 - Center for Internet Security. *CIS Benchmarks* for cloud providers and Kubernetes. Current versions.
-- Morris, K. *Infrastructure as Code: Dynamic Systems for the Cloud Age*. 2nd edition, O'Reilly, 2020.
+- Morris, K. *Infrastructure as Code*. 3rd edition, O'Reilly, 2025.
 - Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in DevSecOps
   CI/CD Pipelines*. NIST SP 800-204D, 2024.
 - Kubernetes project. *Pod Security Standards*. Current version.

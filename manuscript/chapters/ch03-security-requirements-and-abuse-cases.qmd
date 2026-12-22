@@ -768,7 +768,34 @@ integration carrying a capability token is reviewed by the token's owning team.
 - [ ] Products with digital elements have Annex I requirements mapped, a support period and evidence.
 :::
 
-## 3.7 Further Reading
+## 3.7 Chapter Review
+
+### 3.7.1 Key Takeaways
+
+- Security requirements arrive from standards, regulations, contracts, threat models, incidents and
+  verification standards, and a clear list of sources keeps them from being missed.
+- Requirements that live outside the backlog are not planned, estimated or tested; they can enter as
+  stories, definition-of-done items or acceptance criteria.
+- Abuse and misuse cases describe what attackers and careless users will try, beside the user
+  stories for legitimate users.
+- Security acceptance criteria make requirements precise enough for a test, a pipeline check or a
+  reviewer to decide whether they are met.
+- The Cyber Resilience Act's essential requirements can live in the shared requirements catalogue,
+  with reuse and traceability, rather than in a separate compliance project per product.
+
+### 3.7.2 Review Questions
+
+1. What are the trade-offs of letting teams select from a full standard, giving central per-tier
+   subsets or keeping a requirements catalogue as data (Section 3.1)?
+2. When should a security requirement enter delivery as a story, a definition-of-done item or an
+   acceptance criterion (Section 3.2)?
+3. When should abuse cases be written, and what does each choice cost (Section 3.3)?
+4. How should a security acceptance criterion be verified when an automated test is not possible
+   (Section 3.4)?
+5. In the saved carts feature, how did share tokens reach the marketing tracking system, and what
+   did the gap show about the scope of requirements (Section 3.6)?
+
+## 3.8 Further Reading
 
 - OWASP Foundation. *Application Security Verification Standard 5.0*. OWASP, 2025.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.

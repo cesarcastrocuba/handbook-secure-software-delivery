@@ -743,7 +743,30 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 - [ ] The "are we affected?" query is rehearsed, and SBOM coverage of production workloads is measured.
 :::
 
-## 14.7 Further Reading
+## 14.7 Chapter Review
+
+### 14.7.1 Key Takeaways
+
+- An SBOM is useful only if machines can read it and people agree on what it contains; SPDX and
+  CycloneDX dominate.
+- SBOMs can describe software as designed, written, built, deployed or running, and each stage sees
+  different things.
+- VEX statements tell consumers whether a known vulnerability actually affects a product.
+- Supplier SBOMs extend the inventory to software the organization runs but did not build.
+- SBOMs have moved from good practice to legal requirement for some products, with obligations that
+  differ by jurisdiction and sector.
+
+### 14.7.2 Review Questions
+
+1. Which SBOM formats should an organization produce, and why (Section 14.1)?
+2. When should SBOMs be generated, and what does runtime observation add to build-time SBOMs
+   (Section 14.2)?
+3. How should VEX statements be published, and what do they add to an SBOM (Section 14.3)?
+4. What can be required from suppliers who resist sharing full SBOMs (Section 14.4)?
+5. In answering "are we affected?" in one hour, why was a reporting tool missed, and which SBOM
+   requirements followed (Section 14.6)?
+
+## 14.8 Further Reading
 
 - Linux Foundation. *SPDX Specification*, version 3.0. 2024; ISO/IEC 5962:2021 for version 2.2.1.
 - Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
