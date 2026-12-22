@@ -752,7 +752,31 @@ security fix.
 - [ ] A short open source policy maps each rule to a tool, has owners and reports adherence.
 :::
 
-## 12.7 Further Reading
+## 12.7 Chapter Review
+
+### 12.7.1 Key Takeaways
+
+- Every dependency is a long-term commitment whose risks become the organization's, so new
+  dependencies deserve vetting.
+- Lock files, pinning and controlled registries make builds produce the same result from the same
+  source.
+- Dependencies not updated accumulate vulnerabilities, while instant updates can bring malicious or
+  broken versions; update policy balances the two.
+- Dependency confusion and typosquatting exploit names rather than code, and install scripts widen
+  the damage.
+- A short open source policy that developers know and tools enforce makes these practices stick.
+
+### 12.7.2 Review Questions
+
+1. How should new dependencies be approved, and what does a strict allow-list cost (Section 12.1)?
+2. What are the trade-offs of public registries, an internal proxy registry and vendored
+   dependencies (Section 12.2)?
+3. How should dependency updates be merged to balance speed and safety (Section 12.3)?
+4. How should install scripts be handled to limit name-based attacks (Section 12.4)?
+5. In the curated registry, why was an urgent security fix held for 26 hours, and how was the fast
+   path made usable (Section 12.6)?
+
+## 12.8 Further Reading
 
 - Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF, 2023.
 - Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF, 2023.

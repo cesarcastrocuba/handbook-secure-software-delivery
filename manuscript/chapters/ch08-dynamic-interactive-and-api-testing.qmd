@@ -775,7 +775,32 @@ attributes" to the review questions for new operations.
 - [ ] The pipeline fails when a new operation has no authorization entry.
 :::
 
-## 8.7 Further Reading
+## 8.7 Chapter Review
+
+### 8.7.1 Key Takeaways
+
+- Moving dynamic testing from a pre-release event into pipelines changes how it is configured, where
+  it runs and how its findings are handled.
+- Interactive testing observes data flows inside the application during tests and suits well-tested
+  services.
+- APIs are the main attack surface of most applications, and API testing needs an inventory built
+  from specifications, gateway and traffic.
+- Fuzzing feeds programs large numbers of generated inputs and finds defects that humans and other
+  tools rarely find, especially in parsers.
+- Broken access control is found poorly by scanners, so authorization needs its own tests, ideally
+  generated from an authorization model.
+
+### 8.7.2 Review Questions
+
+1. Where should active dynamic scans run, and what does each place cost in time and coverage
+   (Section 8.1)?
+2. When is interactive testing worth adding to static and dynamic testing (Section 8.2)?
+3. What is the right source of truth for API testing, and why (Section 8.3)?
+4. When should a component be fuzzed from outside, in process or both (Section 8.4)?
+5. In testing the order API, why did the authorization model miss a store-level restriction for
+   pickup lookups, and how was it extended (Section 8.6)?
+
+## 8.8 Further Reading
 
 - OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.

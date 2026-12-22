@@ -792,7 +792,33 @@ findings separately from fixed ones.
 - [ ] Risk acceptances need approval and expire, and are reported separately from fixes.
 :::
 
-## 2.7 Further Reading
+## 2.7 Chapter Review
+
+### 2.7.1 Key Takeaways
+
+- The SSDF states secure development outcomes, but it leaves open how well each practice is done and
+  what the next step is.
+- OWASP SAMM is a prescriptive maturity model that answers those questions practice by practice.
+- BSIMM is descriptive: it reports what participating organizations do, and it should inform choices
+  without being copied blindly.
+- An assessment is useful only when it becomes a funded roadmap that leadership will pay for and
+  teams can follow.
+- Security champions bring security into teams that specialists cannot reach, and their effect
+  depends on the time they are given.
+
+### 2.7.2 Review Questions
+
+1. What does each depth of SSDF assessment show, from practice-level self-assessment to continuous
+   evidence from pipelines (Section 2.1)?
+2. How should the scope of a SAMM assessment be chosen (Section 2.2)?
+3. How can BSIMM be used for peer comparison without copying other organizations blindly
+   (Section 2.3)?
+4. What are the trade-offs of central, engineering and mixed funding for a secure delivery programme
+   (Section 2.4)?
+5. In the 18-month plan, why did the share of accepted findings rise from 6% to 31%, and how was
+   risk acceptance changed (Section 2.6)?
+
+## 2.8 Further Reading
 
 - Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1*.
   NIST Special Publication 800-218, 2022.

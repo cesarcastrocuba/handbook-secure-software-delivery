@@ -1,12 +1,14 @@
 # References {.unnumbered}
 
-Sources are grouped by part, in the order of the handbook. They are the works recommended in the Further Reading sections
-of the chapters; a source that serves several chapters is listed once, under the part where it is first used. Books are
-cited with the edition and year of the copy used for this handbook. Standards, frameworks, specifications and regulations
-are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that use them. Secure
-delivery standards and tools change often; consult the maintainer for the current version before relying on specific
-clauses. Topics that belong to the enterprise, solution and system levels are covered by the references of the
-architecture trilogy, and security architecture and security operations by the references of the sibling security books.
+Sources are grouped by part, in the order of the handbook. They are the works recommended in the Further Reading
+sections of the chapters; a source that serves several chapters is listed once, under the part where it is first used.
+Books are cited with the edition and year of the copy used for this handbook; books marked "Recommended acquisition" are
+further reading added after this handbook was written, not sources of its text. Standards, frameworks, specifications
+and regulations are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that
+use them. Secure delivery standards and tools change often; consult the maintainer for the current version before
+relying on specific clauses. Topics that belong to the enterprise, solution and system levels are covered by the
+references of the architecture trilogy, and security architecture and security operations by the references of the
+sibling security books.
 
 ## Part I — Foundations and Programme
 
@@ -123,7 +125,7 @@ architecture trilogy, and security architecture and security operations by the r
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
 - Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current version.
 - Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
-- Morris, K. *Infrastructure as Code: Dynamic Systems for the Cloud Age*. 2nd edition, O'Reilly, 2020.
+- Morris, K. *Infrastructure as Code*. 3rd edition, O'Reilly, 2025.
 - National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*. Version
   1.2, 2022.
 - Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.
@@ -142,6 +144,7 @@ architecture trilogy, and security architecture and security operations by the r
 - FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of Developer
   Productivity". *ACM Queue* 19(1), 2021.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly, 2024. Recommended acquisition.
 - ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management
   systems — Requirements*.
 - ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.

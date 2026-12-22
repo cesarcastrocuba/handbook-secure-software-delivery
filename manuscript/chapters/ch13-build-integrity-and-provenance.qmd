@@ -772,7 +772,31 @@ namespaces' policies against the generator.
 - [ ] Devices and customers can verify distributed artefacts.
 :::
 
-## 13.7 Further Reading
+## 13.7 Chapter Review
+
+### 13.7.1 Key Takeaways
+
+- A build is trustworthy if its inputs are known and its process cannot be influenced from outside;
+  hermetic builds control inputs and reproducible builds let anyone check outputs.
+- SLSA build levels organize build integrity into levels of increasing assurance, each addressing
+  specific threats.
+- Provenance is one kind of attestation; others describe tests, scans, SBOMs or reviews.
+- Signatures bind artefacts to identities, and keyless signing avoids long-lived keys that are hard
+  to protect.
+- Provenance and signatures protect nothing until they are verified, most effectively at admission
+  to production.
+
+### 13.7.2 Review Questions
+
+1. How far should build determinism go, and what does each step cost (Section 13.1)?
+2. Which SLSA build level suits which class of artefacts (Section 13.2)?
+3. Which attestations should production artefacts carry (Section 13.3)?
+4. What are the trade-offs between a long-lived key and keyless signing with public or private
+   infrastructure (Section 13.4)?
+5. In reaching SLSA Build Level 3 for the order service, how was an image from another repository
+   admitted to staging, and how was the admission policy tightened (Section 13.6)?
+
+## 13.8 Further Reading
 
 - Open Source Security Foundation. *SLSA Specification*, version 1.2, build and source tracks. 2025.
 - in-toto project. *in-toto Attestation Framework*. Current specification.

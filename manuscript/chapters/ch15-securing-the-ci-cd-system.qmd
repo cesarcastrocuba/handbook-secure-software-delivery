@@ -752,7 +752,31 @@ change process.
 - [ ] Platform administrators use separate privileged accounts, and audit logs reach security operations.
 :::
 
-## 15.7 Further Reading
+## 15.7 Chapter Review
+
+### 15.7.1 Key Takeaways
+
+- A pipeline has entry points, privileges and assets like any system, and a threat model reveals
+  risks invisible from inside one repository.
+- Every pipeline job runs code, sometimes an attacker's, so runner isolation and ephemeral builders
+  limit what a job can reach.
+- Pipelines should authenticate through federation rather than stored secrets.
+- Source control settings decide who can change code, which changes need review and whether history
+  can be rewritten.
+- The secrets that remain in pipelines need a controlled store, scope and rotation.
+
+### 15.7.2 Review Questions
+
+1. Who should own the delivery platform's security, and why might it be treated as tier 0
+   (Section 15.1)?
+2. What are the trade-offs of hosted runners, ephemeral self-hosted runners and a mix
+   (Section 15.2)?
+3. How should deployment to production be authorized (Section 15.3)?
+4. Where should branch protection be configured so that no repository escapes it (Section 15.4)?
+5. In hardening the shared build platform, how did an imported repository escape branch protection,
+   and how was it found (Section 15.6)?
+
+## 15.8 Further Reading
 
 - OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
 - NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*. 2023.

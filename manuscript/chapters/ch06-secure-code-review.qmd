@@ -765,7 +765,33 @@ paid for any offer type, and added a question about refund effects to the promot
 - [ ] Escape reviews feed checklists, rules and training, and review quality is sampled.
 :::
 
-## 6.7 Further Reading
+## 6.7 Chapter Review
+
+### 6.7.1 Key Takeaways
+
+- A review without a goal becomes a skim and an approval; reviewers need the questions that matter
+  for each kind of change.
+- Review depth should follow the risk of the change, because a help text and a refund rule pass
+  through the same pull request interface.
+- Generated code looks fluent and plausible, so its review needs labels and extra checks, and
+  sensitive paths may need a higher level.
+- Every check a tool can do reliably should run before a human looks, leaving review time for
+  questions only humans can answer.
+- Whether review improves security is an empirical question that escape reviews and quality sampling
+  can answer.
+
+### 6.7.2 Review Questions
+
+1. How should security questions reach reviewers, and why are questions per change type more useful
+   than one generic checklist (Section 6.1)?
+2. Who should approve high-risk changes, and what are the trade-offs of each option (Section 6.2)?
+3. What makes generated code hard to review, and how should generated changes be reviewed
+   (Section 6.3)?
+4. When can automated dependency updates merge without human review (Section 6.4)?
+5. In the refund flow review, how did a new offer type let customers refund paid items at full
+   price, and what did it show about review scope (Section 6.6)?
+
+## 6.8 Further Reading
 
 - OWASP Foundation. *OWASP Code Review Guide*, version 2.0. OWASP, 2017.
 - Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly, 2020 (chapter on

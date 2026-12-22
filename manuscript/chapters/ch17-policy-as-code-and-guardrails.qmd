@@ -737,7 +737,33 @@ real-input test set, fixed the policy for the analytics service, and re-enforced
 - [ ] Coverage of standards by enforced policies, denials and exceptions are measured.
 :::
 
-## 17.7 Further Reading
+## 17.7 Chapter Review
+
+### 17.7.1 Key Takeaways
+
+- A policy engine evaluates plans, manifests or requests against rules in a policy language, and
+  engines and languages should be chosen deliberately.
+- Guardrails are most useful where they give early feedback and where they cannot be bypassed, which
+  are often different places.
+- Admission control is the strongest guardrail for workloads, because it evaluates every request to
+  create or change resources.
+- Exceptions granted as code keep policy as code trusted instead of a source of friction and
+  workarounds.
+- Policies can block every deployment, so they need tests, versioning and staged release like
+  critical software.
+
+### 17.7.2 Review Questions
+
+1. What are the trade-offs of built-in mechanisms, one general-purpose engine and a mix
+   (Section 17.1)?
+2. Where should a production-critical rule be enforced (Section 17.2)?
+3. When should Kubernetes admission rules use built-in policies and when an external engine
+   (Section 17.3)?
+4. Who should approve policy exceptions (Section 17.4)?
+5. In moving 18 standards from warn to enforce, why did a policy block the data team's reporting
+   run, and how was it rolled back (Section 17.6)?
+
+## 17.8 Further Reading
 
 - Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.
 - Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current version.
