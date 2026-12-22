@@ -165,6 +165,8 @@ Choose the scope of the secure delivery scorecard.
 Secure delivery depends on engineers. If security tools are slow, noisy or confusing, engineers find ways around them,
 and the controls exist only on paper. Developer experience is therefore a security concern, not a matter of comfort.
 
+![Figure 23.2 — Friction, workarounds and the feedback that removes them](../../assets/diagrams/rendered/ch23-friction.png){#fig-23-2 width="100%"}
+
 ### 23.2.1 Friction as a Security Risk
 
 **Definition.** Security friction is the time, effort and frustration that security controls add to engineers' work.
@@ -287,7 +289,7 @@ Practices spread when the secure way is also the easy way. Paved roads, sometime
 pre-built ways of doing common tasks with security built in. A platform team builds and maintains them, and product teams
 choose them because they save time.
 
-![Figure 23.2 — Paved road components maintained by the platform team](../../assets/diagrams/rendered/ch23-paved-road.png){#fig-23-2 width="100%"}
+![Figure 23.3 — Paved road components maintained by the platform team](../../assets/diagrams/rendered/ch23-paved-road.png){#fig-23-3 width="100%"}
 
 ### 23.3.1 What a Paved Road Is
 
@@ -536,7 +538,7 @@ Choose how to justify security investment.
 Secure delivery is not a project with an end date. Threats evolve, regulations arrive, tools and practices change. This
 section describes how to keep the roadmap current and which developments are likely to shape the next years.
 
-![Figure 23.3 — Yearly roadmap review cycle](../../assets/diagrams/rendered/ch23-roadmap.png){#fig-23-3 width="100%"}
+![Figure 23.4 — Yearly roadmap review cycle](../../assets/diagrams/rendered/ch23-roadmap.png){#fig-23-4 width="100%"}
 
 ### 23.5.1 Maturity Models as a Guide
 
@@ -685,7 +687,7 @@ three-page open source policy with an internal registry. Median time to fix crit
 31 to 9 days. Delivery held at about 120 deployments a week, while lead time from merge to production fell from three days
 to under four hours.
 
-![Figure 23.4 — Two years from baseline to current state](../../assets/diagrams/rendered/ch23-two-years.png){#fig-23-4 width="100%"}
+![Figure 23.5 — Two years from baseline to current state](../../assets/diagrams/rendered/ch23-two-years.png){#fig-23-5 width="100%"}
 
 **Costs and measures.** Over the two years, the programme cost about 1.4 million euros for checkout, mostly platform and
 product security time, plus external testing and the bug bounty. Measured savings included the response to a critical
@@ -749,3 +751,5 @@ onto the paved road the first priority for the third year.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM)*. Version 2.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly,
   2024.
+- Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in
+  the AI Era*. Shift Key Press, 2025.

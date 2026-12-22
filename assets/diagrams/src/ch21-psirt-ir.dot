@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ psirt [label="PSIRT\nanalysis, fixes,\nadvisories"];
+ crit [shape=diamond, label="Exploited, data\nexposed or build\ncompromised?"];
+ ic [class="focal", label="Joint handling\nincident commander,\nshared case record"];
+ com [label="Single communication\nowner, CRA reports"];
+ learn [label="Root cause and\ndelivery actions"];
+ psirt -> crit; crit -> ic [label=" yes"]; crit -> psirt [style=dashed, label=" no"]; ic -> com; ic -> learn;
+}

@@ -453,6 +453,8 @@ hangs and other failures. It finds defects that humans and other tools rarely fi
 that parses complex input. This section covers how fuzzing works, where to apply it and how to run it
 continuously.
 
+![Figure 8.4 — The coverage-guided fuzzing loop](../../assets/diagrams/rendered/ch08-fuzzing-loop.png){#fig-8-4 width="100%"}
+
 ### 8.4.1 How Fuzzing Works
 
 **Definition.** Fuzzing is automated testing that generates inputs, executes the target with them and
@@ -746,7 +748,7 @@ within two sprints. The team replaced sequential order numbers in external inter
 identifiers, kept the old numbers for customer service display only, and added the gate that fails the
 pipeline when an operation has no entry in the model.
 
-![Figure 8.4 — Authorization tests generated from the order API model](../../assets/diagrams/rendered/ch08-order-bola.png){#fig-8-4 width="100%"}
+![Figure 8.5 — Authorization tests generated from the order API model](../../assets/diagrams/rendered/ch08-order-bola.png){#fig-8-5 width="100%"}
 
 **Costs and measures.** Building the model and test generator took about 15 person-days, the fixes about
 10, and the identifier migration about 20, spread over the quarter. The generated tests added about 90
@@ -809,3 +811,6 @@ attributes" to the review questions for new operations.
 - Google. *OSS-Fuzz documentation*. Current version.
 - Lodderstedt, T. and others. *Best Current Practice for OAuth 2.0 Security*. RFC 9700, IETF, 2025.
 - Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725, IETF, 2020.
+- Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification of Software*.
+  NIST Interagency Report 8397, 2021.
+- Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.

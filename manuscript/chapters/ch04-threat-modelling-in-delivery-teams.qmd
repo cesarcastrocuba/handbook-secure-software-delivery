@@ -438,6 +438,8 @@ Choose how threat models are stored and maintained.
 Modern systems are made of APIs, asynchronous events and, increasingly, AI components. Each brings
 threats that classic web application models underweight. This section gives specific prompts for each.
 
+![Figure 4.4 — Threat prompts for APIs, events, AI features and third parties in a reusable library](../../assets/diagrams/rendered/ch04-threat-prompts.png){#fig-4-4 width="100%"}
+
 ### 4.4.1 Threats to APIs
 
 **Definition.** API threat modelling examines the threats to an application programming interface,
@@ -725,7 +727,7 @@ second factor for changes to email, password or payment methods after a code sig
 share, which led to per-number, per-account and per-country limits and a daily spending cap with the
 provider. The session produced 12 mitigations, each linked to a backlog item and a test.
 
-![Figure 4.4 — Threats found in the text message sign-in change](../../assets/diagrams/rendered/ch04-sms-signin-change.png){#fig-4-4 width="100%"}
+![Figure 4.5 — Threats found in the text message sign-in change](../../assets/diagrams/rendered/ch04-sms-signin-change.png){#fig-4-5 width="100%"}
 
 **Costs and measures.** The modelling took about one hour of five people's time plus half a day for the
 champion to update the model and backlog, about 1.5 person-days in total. The 12 mitigations added about
@@ -786,3 +788,5 @@ in clients" to the threat library's authentication checklist.
 - OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
+- Madden, N. *API Security in Action*. Manning, 2020.
+- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.

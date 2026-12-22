@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ vul [label="Confirmed product\nvulnerability"];
+ cve [label="CVE record\nassigned as CNA"];
+ adv [class="focal", label="Advisory\naffected and fixed\nversions, mitigations"];
+ csaf [label="CSAF document\nsigned, in provider\nmetadata"];
+ not [label="Notify users\nand partners"];
+ vul -> cve -> adv; adv -> csaf; adv -> not;
+}

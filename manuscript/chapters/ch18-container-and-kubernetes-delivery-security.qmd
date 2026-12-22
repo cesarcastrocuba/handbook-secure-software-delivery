@@ -37,6 +37,8 @@ The image is the unit of delivery. Its contents decide how many vulnerabilities 
 attacker finds after a compromise and how quickly a fix can be shipped. This section describes how to build images
 that contain only what the workload needs.
 
+![Figure 18.1 — A multi-stage build onto an approved minimal base](../../assets/diagrams/rendered/ch18-multistage.png){#fig-18-1 width="100%"}
+
 ### 18.1.1 What an Image Contains
 
 **Definition.** A container image is a layered file system plus metadata, including the entry point, user,
@@ -163,7 +165,7 @@ An image is secure only on the day it is built. New vulnerabilities are publishe
 components it contains. This section covers scanning images, deciding which findings matter and rebuilding often
 enough that the answer to most findings is "already fixed in the next build".
 
-![Figure 18.1 — Base image change triggers rebuild, test and redeploy of dependent images](../../assets/diagrams/rendered/ch18-rebuild-chain.png){#fig-18-1 width="100%"}
+![Figure 18.2 — Base image change triggers rebuild, test and redeploy of dependent images](../../assets/diagrams/rendered/ch18-rebuild-chain.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 Where to Scan
 
@@ -290,7 +292,7 @@ The manifest decides what a container may do on its node and in the cluster. Sec
 a compromised application; permissive settings can turn a bug in one service into control of a node or a cluster.
 This section describes the settings that matter most and how to make them the default.
 
-![Figure 18.2 — Workload settings that limit a compromised container](../../assets/diagrams/rendered/ch18-workload-settings.png){#fig-18-2 width="100%"}
+![Figure 18.3 — Workload settings that limit a compromised container](../../assets/diagrams/rendered/ch18-workload-settings.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 Security Context
 
@@ -417,7 +419,7 @@ A cluster shared by several teams needs boundaries: who may deploy where, what m
 changed. This section covers the guardrails that the delivery system depends on, leaving the design of the cluster
 platform to the [*Security Architecture Handbook*]({SEC:13.2}).
 
-![Figure 18.3 — Guardrails between a team's deployment and the shared cluster](../../assets/diagrams/rendered/ch18-namespace-guardrails.png){#fig-18-3 width="100%"}
+![Figure 18.4 — Guardrails between a team's deployment and the shared cluster](../../assets/diagrams/rendered/ch18-namespace-guardrails.png){#fig-18-4 width="100%"}
 
 ### 18.4.1 Namespaces as Team Boundaries
 
@@ -546,6 +548,8 @@ Prevention in the delivery system reduces risk but never removes it. Some attack
 not yet known; some abuse legitimate functions. Runtime detection watches workloads in production for signs of
 compromise. This section describes what the delivery system should hand over so that detection works well; the
 detection practices themselves are covered in the [*Detection and Incident Response Handbook*]({DIR:7.4}).
+
+![Figure 18.5 — Runtime detection handing off through the delivery system](../../assets/diagrams/rendered/ch18-runtime-handoff.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 Runtime Sensors and What They See
 
@@ -687,7 +691,7 @@ triggered rebuilds when a base changed. Tier 2 and 3 services with passing tests
 progressive delivery; tier 1 services opened pull requests that the owning team approved. An admission policy on
 image age, 30 days, ensured that every service kept a working pipeline.
 
-![Figure 18.4 — Upstream patch to redeployed fleet in under 48 hours](../../assets/diagrams/rendered/ch18-48h-rebuild.png){#fig-18-4 width="100%"}
+![Figure 18.6 — Upstream patch to redeployed fleet in under 48 hours](../../assets/diagrams/rendered/ch18-48h-rebuild.png){#fig-18-6 width="100%"}
 
 **Costs and measures.** The programme took about 55 person-days of platform time and about three days per product
 team over two quarters, much of it spent improving tests for low-change services. Six months later, a critical

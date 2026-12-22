@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ fr [label="Friction\nslow, noisy,\nunclear checks"];
+ wa [label="Workarounds\ncontrols only\non paper"];
+ meas [label="Measure\nsurveys, durations,\nfalse positive rates"];
+ fix [class="focal", label="Fast, clear feedback\nin editor and pull\nrequest, tuned rules"];
+ fr -> wa; fr -> meas -> fix; fix -> fr [style=dashed, label=" reduces"];
+}

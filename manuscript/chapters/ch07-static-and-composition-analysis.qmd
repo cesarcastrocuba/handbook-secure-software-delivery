@@ -603,6 +603,8 @@ but badly designed gates stop delivery or are switched off. This section describ
 conditions, place gates, handle exceptions and measure their effect so that they protect without
 blocking the flow of work.
 
+![Figure 7.4 — Introducing a security gate gradually](../../assets/diagrams/rendered/ch07-gate-rollout.png){#fig-7-4 width="100%"}
+
 ### 7.5.1 What Makes a Good Gate
 
 **Definition.** A good security gate blocks only on conditions that are high-confidence, clearly actionable
@@ -751,7 +753,7 @@ section 7.5, starting with secrets. Teams kept the option to run additional tool
 results counted for gates and measures. Adoption took 14 weeks; the last repositories migrated after the
 second sale period.
 
-![Figure 7.4 — One baseline workflow across 40 repositories](../../assets/diagrams/rendered/ch07-one-baseline.png){#fig-7-4 width="100%"}
+![Figure 7.5 — One baseline workflow across 40 repositories](../../assets/diagrams/rendered/ch07-one-baseline.png){#fig-7-5 width="100%"}
 
 **Costs and measures.** The work took about 70 person-days of platform team time and about two days per
 product team for adoption and baseline triage. Licence costs fell by about a third after two tools were

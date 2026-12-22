@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ rep [label="Report only"];
+ warn [label="Warning with\nblocking date"];
+ blk [class="focal", label="Blocking on new,\nhigh-confidence\nfindings"];
+ exc [label="Exception with\nexpiry, or\nbreak-glass"];
+ met [label="Gate measures\ntrue positives,\ntime added"];
+ rep -> warn -> blk; blk -> exc [style=dashed]; blk -> met; met -> blk [style=dashed, label=" tune"];
+}

@@ -613,6 +613,8 @@ Specialists cannot be present in every team. Security champions are developers, 
 who take a security role within their own team. This section covers how to make the role work and
 how to train everyone else.
 
+![Figure 2.4 — The security champion between the team, the community and specialists](../../assets/diagrams/rendered/ch02-champions.png){#fig-2-4 width="100%"}
+
 ### 2.5.1 The Security Champion Role
 
 **Definition.** A security champion is a member of a delivery team who spends part of their time on
@@ -766,7 +768,7 @@ and level 3 for secure build because of the payment service. The 22 gaps were gr
 initiatives and sequenced in three phases of six months. A mapping to the SSDF showed which initiatives
 closed attestation gaps, which allowed the retailer to give the partner a dated plan of action.
 
-![Figure 2.4 — Current and target SAMM maturity for the commerce product line](../../assets/diagrams/rendered/ch02-samm-targets.png){#fig-2-4 width="100%"}
+![Figure 2.5 — Current and target SAMM maturity for the commerce product line](../../assets/diagrams/rendered/ch02-samm-targets.png){#fig-2-5 width="100%"}
 
 **Costs and measures.** The assessment cost about 80 person-days. The 18-month plan cost about 1.1
 million euros: a fifth product security specialist, the champions' protected time, platform

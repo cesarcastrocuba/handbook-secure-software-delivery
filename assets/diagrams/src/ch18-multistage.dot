@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ bimg [label="Build image\ncompilers, package\nmanagers"];
+ bst [label="Build stage\ncompile and test"];
+ base [label="Approved minimal base\nsigned, with SBOM"];
+ fin [class="focal", label="Final image\napp and runtime only,\nnon-root, read-only"];
+ reg [label="Internal registry"];
+ bimg -> bst; bst -> fin [label=" copy artefact"]; base -> fin; fin -> reg;
+}

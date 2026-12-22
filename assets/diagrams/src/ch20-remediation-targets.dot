@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ dec [label="Decision outcome"];
+ act [class="focal", label="Act\nmitigate 48 h,\nfix 7 days"];
+ att [label="Attend\n30 days"];
+ trk [label="Track\nnext update cycle"];
+ ra [label="Risk acceptance\napprover, expiry"];
+ esc [label="Escalation of\noverdue findings"];
+ dec -> act; dec -> att; dec -> trk; act -> ra [style=dashed]; att -> ra [style=dashed]; act -> esc [style=dashed];
+}

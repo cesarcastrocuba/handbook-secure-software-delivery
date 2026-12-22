@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tpl [class="focal", label="Golden path\nservice template"];
+ mod [label="Secure modules\nencryption, private\naccess, logging, backup"];
+ reg [label="Private module\nregistry, pinned versions"];
+ svc [label="New service\nrepository, pipeline,\ninfrastructure"];
+ esc [label="Escape hatch\nsame scans, recorded\nexceptions"];
+ tpl -> svc; mod -> tpl; reg -> mod [style=dashed]; esc -> svc [style=dashed];
+}

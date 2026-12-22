@@ -441,6 +441,8 @@ The organization runs software it did not build: commercial applications, applia
 software-as-a-service agents. Supplier SBOMs extend the inventory to them. This section covers how to request,
 validate, store and use SBOMs from suppliers.
 
+![Figure 14.4 — Consuming supplier SBOMs](../../assets/diagrams/rendered/ch14-supplier-sbom.png){#fig-14-4 width="100%"}
+
 ### 14.4.1 Requesting SBOMs
 
 **Definition.** SBOM requests are the contractual and procurement steps by which the organization obtains SBOMs
@@ -717,7 +719,7 @@ affected versions, 9 of them in checkout, and 2 supplied products; VEX analysis 
 14 images as not affected because the vulnerable feature was disabled, and the remaining 9 were patched within
 three days.
 
-![Figure 14.4 — From vulnerability announcement to owners in under an hour](../../assets/diagrams/rendered/ch14-are-we-affected.png){#fig-14-4 width="100%"}
+![Figure 14.5 — From vulnerability announcement to owners in under an hour](../../assets/diagrams/rendered/ch14-are-we-affected.png){#fig-14-5 width="100%"}
 
 **Costs and measures.** Completing SBOM coverage, deployment links and supplier ingestion took about 45 person-days
 over two quarters, plus about two days per quarter for rehearsals. Time to answer "are we affected?" for built
@@ -777,3 +779,8 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 - OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
 - European Union. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official Journal of the European Union,
   2024.
+- Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency: Establishing a Common
+  Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
+- OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP, 2020.
+- Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*.
+  Wiley, 2023.

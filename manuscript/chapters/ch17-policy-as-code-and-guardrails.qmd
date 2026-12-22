@@ -437,6 +437,8 @@ Every policy will meet a legitimate case it did not anticipate. How exceptions a
 code remains trusted or becomes a source of friction and workarounds. This section describes handling exceptions as
 code: reviewed, owned, scoped and expiring.
 
+![Figure 17.4 — Policy exceptions as code, approved by risk level and expiring automatically](../../assets/diagrams/rendered/ch17-exceptions-as-code.png){#fig-17-4 width="100%"}
+
 ### 17.4.1 Why Exceptions Need Structure
 
 **Definition.** A policy exception is a recorded decision to allow a specific resource or change to violate a policy,
@@ -708,7 +710,7 @@ in warn and then enforced, with a dashboard of affected resources by owner. Exce
 The last wave, network policy for every namespace, needed a new egress gateway module before enforcement, as described
 in section 17.4.
 
-![Figure 17.4 — Each wave of policies moves from audit to warn to enforce](../../assets/diagrams/rendered/ch17-warn-to-enforce.png){#fig-17-4 width="100%"}
+![Figure 17.5 — Each wave of policies moves from audit to warn to enforce](../../assets/diagrams/rendered/ch17-warn-to-enforce.png){#fig-17-5 width="100%"}
 
 **Costs and measures.** The programme took about 90 person-days of platform and security time over ten months, plus
 about four days per product team for remediation. All 34 policies were enforced by month ten. Policy denials after

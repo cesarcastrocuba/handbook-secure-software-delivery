@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ dev [label="Build or\ndeveloper install"];
+ int [class="focal", label="Internal registry\nscoped names,\nnever proxies own scope"];
+ pub [label="Public registry\nconfusion and\nlookalike names"];
+ feed [label="Malicious package\nfeeds and checks"];
+ scr [label="Install scripts\noff by default"];
+ dev -> int; int -> pub [label=" approved\npackages only"]; feed -> int [style=dashed]; scr -> dev [style=dashed];
+}

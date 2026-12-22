@@ -440,6 +440,8 @@ the name of an internal one, or a name that differs from a popular package by on
 installation itself, through scripts that run when a package is installed. This section covers defences
 against these attacks.
 
+![Figure 12.4 — Defences against dependency confusion and lookalike packages](../../assets/diagrams/rendered/ch12-name-attacks.png){#fig-12-4 width="100%"}
+
 ### 12.4.1 Dependency Confusion
 
 **Definition.** Dependency confusion occurs when a package manager, configured to look in both internal and
@@ -722,7 +724,7 @@ Before switching, the team removed 23 unused and 15 redundant or unmaintained de
 section 12.1. Automated updates resolved through the registry, grouped weekly, with patch updates merging
 automatically when tests passed.
 
-![Figure 12.4 — The curated registry between public npm and the storefront](../../assets/diagrams/rendered/ch12-curated-registry.png){#fig-12-4 width="100%"}
+![Figure 12.5 — The curated registry between public npm and the storefront](../../assets/diagrams/rendered/ch12-curated-registry.png){#fig-12-5 width="100%"}
 
 **Costs and measures.** Setting up and tuning the registry policies took about 20 person-days of platform
 team time, plus about five days for the storefront team to clean up dependencies and switch configurations.
@@ -783,3 +785,5 @@ security fix.
 - Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.
 - Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.
 - Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies". 2021.
+- Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package
+  Repository Security*. OpenSSF, 2024.

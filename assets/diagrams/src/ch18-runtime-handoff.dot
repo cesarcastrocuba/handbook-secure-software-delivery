@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; exp; sen; soc;}
+ {rank=same; act; loop;}
+ sen [label="Runtime sensor\nshells, writes\nto binaries"];
+ exp [label="Expected behaviour\nprofile"];
+ soc [class="focal", label="Responder with\ndeployment context\ndigest, commit, owner"];
+ act [label="Act through delivery\nisolate, roll back,\nrebuild"];
+ loop [label="New admission\npolicies and tests"];
+ exp -> sen; sen -> soc -> act; act -> loop [style=dashed];
+}

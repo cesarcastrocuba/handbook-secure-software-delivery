@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ req [label="Request"];
+ pdp [label="Authorization\npolicy service"];
+ ok [shape=diamond, label="Decision\nreceived?"];
+ allow [label="Allow or deny\nas decided"];
+ deny [class="focal", label="Deny, generic error\nwith correlation id"];
+ log [label="Detailed internal\nlog and alert"];
+ req -> pdp -> ok; ok -> allow [label=" yes"]; ok -> deny [label=" timeout\nor error"]; deny -> log;
+}

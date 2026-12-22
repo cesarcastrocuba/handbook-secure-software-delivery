@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ dev [label="Developer directs\nassistant or agent"];
+ ch [label="Change with tool\ntrailer and session link"];
+ ci [class="focal", label="Pipeline checks\ntrailer, labels\nthe pull request"];
+ rev [label="Independent review\nfor sensitive changes"];
+ met [label="Findings per labelled\nand unlabelled change"];
+ dev -> ch -> ci -> rev; ci -> met [style=dashed];
+}

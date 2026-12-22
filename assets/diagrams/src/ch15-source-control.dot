@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Pull request"];
+ rules [class="focal", label="Organization rulesets\nreview, status checks,\nno force push"];
+ own [label="Code owners for\nworkflow files"];
+ untr [label="Untrusted pull requests\nno secrets,\nread-only token"];
+ main [label="Protected\ndefault branch"];
+ pr -> rules -> main; own -> rules [style=dashed]; untr -> rules [style=dashed];
+}

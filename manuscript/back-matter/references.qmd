@@ -12,8 +12,12 @@ sibling security books.
 
 ## Part I — Foundations and Programme
 
+- Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and
+  Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
 - Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly, 2017.
 - Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product Security Bad
+  Practices*. Version 2, CISA, 2025.
 - Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design: Shifting the Balance of
   Cybersecurity Risk*. 2023.
 - Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*. CISA, 2024.
@@ -23,6 +27,8 @@ sibling security books.
   digital elements (Cyber Resilience Act)*. Official Journal of the European Union, 2024.
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
+- Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021. Recommended acquisition.
+- Madden, N. *API Security in Action*. Manning, 2020. Recommended acquisition.
 - McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
 - National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version 1.2*. NIST
@@ -38,6 +44,8 @@ sibling security books.
 - Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
 - Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1: Recommendations
   for Mitigating the Risk of Software Vulnerabilities*. NIST Special Publication 800-218, 2022.
+- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.
+  Recommended acquisition.
 - Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.
 - Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: A Privacy Threat Modeling Framework*. KU Leuven, current edition.
 
@@ -45,6 +53,10 @@ sibling security books.
 
 - Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review". *Proceedings of the 35th
   International Conference on Software Engineering*, 2013.
+- Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022. Recommended
+  acquisition.
+- Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification of Software*.
+  NIST Interagency Report 8397, 2021.
 - Booth, H., Souppaya, M., Vassilev, A., Ogata, M., Stanley, M. and Scarfone, K. *Secure Software Development
   Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*. NIST SP 800-218A, 2024.
 - CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*. 2025.
@@ -59,6 +71,7 @@ sibling security books.
 - Google. *OSS-Fuzz documentation*. Current version.
 - ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
 - ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling processes*.
+- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
 - Lodderstedt, T. and others. *Best Current Practice for OAuth 2.0 Security*. RFC 9700, IETF, 2025.
 - MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
@@ -94,8 +107,17 @@ sibling security books.
 - CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
 - CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
 - Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by Demand Guide: How
+  Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.
+- Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency: Establishing a Common
+  Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
 - Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
+- ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
 - ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
+- Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*.
+  Wiley, 2023. Recommended acquisition.
+- ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise Consumers:
+  Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA, 2024.
 - in-toto project. *in-toto Attestation Framework*. Current specification.
 - Linux Foundation. *SPDX Specification*, version 3.0. 2024; ISO/IEC 5962:2021 for version 2.2.1.
 - National Telecommunications and Information Administration. *The Minimum Elements for a Software Bill of Materials
@@ -107,9 +129,12 @@ sibling security books.
 - Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF, 2023.
 - Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF, 2023.
 - Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.
+- Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package
+  Repository Security*. OpenSSF, 2024.
 - Open Source Security Foundation. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2, build
   and source tracks. 2025.
 - OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
+- OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP, 2020.
 - Reproducible Builds project. *Reproducible Builds documentation*. Current version.
 - Sigstore project. *Sigstore documentation*. Current version.
 - Torres-Arias, S. and others. "in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes". *USENIX Security
@@ -142,9 +167,17 @@ sibling security books.
 - DORA. *Accelerate State of DevOps Report*. Google Cloud, current edition.
 - FIRST. *Common Vulnerability Scoring System Version 4.0 Specification*. FIRST, 2023.
 - FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
+- Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in
+  the AI Era*. Shift Key Press, 2025. Recommended acquisition.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of Developer
   Productivity". *ACM Queue* 19(1), 2021.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly, 2024. Recommended acquisition.
+- Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem*.
+  Wiley, 2024. Recommended acquisition.
 - ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management
   systems — Requirements*.
 - ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
+- Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution,
+  2021. Recommended acquisition.
+- Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk*. No Starch Press,
+  2020. Recommended acquisition.

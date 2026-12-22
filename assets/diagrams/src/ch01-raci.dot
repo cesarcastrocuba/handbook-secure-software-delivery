@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ prod [label="Product teams\nrequirements, threat\nmodels, fixes"];
+ plat [label="Platform team\npipeline, signing,\nbase images"];
+ sec [label="Product security\nstandards, triage,\ntesting"];
+ sup [label="Suppliers and\nopen source\nSBOMs, contracts"];
+ m [class="focal", label="Responsibility matrix\none row per control,\nRACI and evidence"];
+ prod -> m; plat -> m; sec -> m; sup -> m;
+}
