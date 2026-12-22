@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ req [label="Security\nrequirement"];
+ pos [label="Positive criterion\nwhat must work"];
+ neg [label="Negative criteria\nabuse cases,\nauthorization limits"];
+ auto [class="focal", label="Pipeline checks\ntests, static rules,\nconfiguration policies"];
+ man [label="Review or\npenetration test"];
+ ev [label="Evidence in the\nrequirements catalogue"];
+ req -> pos; req -> neg; pos -> auto; neg -> auto; neg -> man; auto -> ev; man -> ev;
+}

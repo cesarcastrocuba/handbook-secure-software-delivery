@@ -454,6 +454,8 @@ Security that depends on every engineer making the right choice every time fails
 design and secure by default move the right choice into the design of products, frameworks and
 platforms. This section explains the principles and what they demand of a delivery organization.
 
+![Figure 1.4 — From secure by design principles to the paved road](../../assets/diagrams/rendered/ch01-secure-defaults.png){#fig-1-4 width="100%"}
+
 ### 1.4.1 Secure by Design Principles
 
 **Definition.** Secure by design is the principle that products are designed from the start so that
@@ -578,6 +580,8 @@ Choose how to address a recurring vulnerability class.
 
 Secure delivery involves product teams, the platform team, security specialists and suppliers. When
 responsibilities are implicit, each assumes another covers a control. This section divides them.
+
+![Figure 1.5 — Shared responsibilities gathered in one responsibility matrix](../../assets/diagrams/rendered/ch01-raci.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Product Teams
 
@@ -734,7 +738,7 @@ enforced authentication and structured logging. The team ranked the gaps by the 
 Section 1.2 and produced a 12-month plan: federation for all pipeline identities and ephemeral runners
 first, then branch and workflow protection, then a curated registry, SBOM and provenance.
 
-![Figure 1.4 — Paths to production in the checkout delivery system](../../assets/diagrams/rendered/ch01-checkout-delivery-paths.png){#fig-1-4 width="100%"}
+![Figure 1.6 — Paths to production in the checkout delivery system](../../assets/diagrams/rendered/ch01-checkout-delivery-paths.png){#fig-1-6 width="100%"}
 
 **Costs and measures.** The baseline took 5 weeks and about 60 person-days. The 12-month plan was
 estimated at about 0.6 million euros, mostly platform engineering time. Four measures were chosen and
@@ -801,3 +805,8 @@ following quarter.
   requirements for products with digital elements (Cyber Resilience Act). 2024.
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
+- Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and
+  Reliable Systems*. O'Reilly, 2020.
+- Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product Security Bad
+  Practices*. Version 2, CISA, 2025.

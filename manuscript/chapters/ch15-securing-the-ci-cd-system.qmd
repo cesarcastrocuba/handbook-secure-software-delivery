@@ -440,6 +440,8 @@ Source control is where the delivery system begins. Its settings decide who can 
 need review and whether history can be rewritten. An attacker who can change those settings can remove every
 control downstream. This section covers protecting the source control platform and its repositories.
 
+![Figure 15.4 — Source control protections around the default branch](../../assets/diagrams/rendered/ch15-source-control.png){#fig-15-4 width="100%"}
+
 ### 15.4.1 Branch Protection and Rulesets
 
 **Definition.** Branch protection rules, or rulesets, enforce conditions on changes to important branches and
@@ -572,6 +574,8 @@ Choose where branch protection is configured.
 Even with federation, pipelines still need some secrets: tokens for services that do not support federation,
 credentials for test environments, API keys for third parties. How these are stored, scoped, exposed and rotated
 determines how much damage a compromised job can do. This section covers secrets management in pipelines.
+
+![Figure 15.5 — Remaining pipeline secrets, retrieved at run time and rotated](../../assets/diagrams/rendered/ch15-pipeline-secrets.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Reducing Secrets First
 
@@ -720,7 +724,7 @@ replaced by federated roles generated from templates. Fifth, remaining secrets m
 manager. Throughout, repositories adopted the shared build and deployment templates, which carried most of the new
 controls.
 
-![Figure 15.4 — Trust zones of the hardened checkout delivery platform](../../assets/diagrams/rendered/ch15-hardened-platform.png){#fig-15-4 width="100%"}
+![Figure 15.6 — Trust zones of the hardened checkout delivery platform](../../assets/diagrams/rendered/ch15-hardened-platform.png){#fig-15-6 width="100%"}
 
 **Costs and measures.** The work took about 110 person-days of platform team time over two quarters and about two
 days per product team. Deployments continued at about 120 a week with no outage caused by the changes. At the end,

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ corp [label="Seed corpus\nreal samples"];
+ eng [class="focal", label="Fuzzing engine\nmutation guided\nby coverage"];
+ tgt [label="Fuzz target\nwith sanitizers"];
+ crash [label="Crash or hang\nwith reproducer"];
+ fix [label="Fix and\nregression test"];
+ corp -> eng -> tgt; tgt -> eng [style=dashed, label=" coverage"]; tgt -> crash -> fix; fix -> corp [style=dashed];
+}

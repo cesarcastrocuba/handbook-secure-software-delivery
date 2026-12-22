@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pr [label="CISA secure by\ndesign principles"];
+ lang [label="Eliminate classes\nmemory-safe languages,\nsafe frameworks"];
+ def [label="Secure defaults\nno default passwords,\nlogging on"];
+ road [class="focal", label="Paved road\ntemplates, pipeline,\nbase images"];
+ cra [label="CRA Annex I\nsecure by default\nproducts"];
+ pr -> lang -> road; pr -> def -> road; road -> cra [style=dashed, label=" evidence"];
+}

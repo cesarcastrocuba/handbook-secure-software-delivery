@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ sup [label="Supplier SBOM\nper release"];
+ val [label="Validation\nschema, minimum\nelements, analysed SBOM"];
+ inv [class="focal", label="Central inventory\nlinked to deployed\nsystems"];
+ vex [label="Vulnerability data\nand supplier VEX"];
+ act [label="Update, compensate\nor ask the supplier"];
+ sup -> val -> inv; vex -> inv; inv -> act;
+}

@@ -23,6 +23,7 @@ edition before relying on a specific clause.
 | Secure by Design | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
 | Memory safe roadmaps | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
 | DORA metrics and SPACE | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |
+| Product Security Bad Practices | CISA and FBI, version 2 (2025) | Practices manufacturers should avoid, such as default passwords and missing patches | 1 |
 
 : Secure development frameworks and maturity models
 
@@ -39,6 +40,7 @@ edition before relying on a specific clause.
 | OWASP Web Security Testing Guide | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
 | Penetration Testing Execution Standard | PTES working group, current | Phases of a penetration test | 9 |
 | NIST SP 800-115 | NIST (2008) | Planning and conducting security tests | 9 |
+| Guidelines on Minimum Standards for Developer Verification of Software | NIST, NISTIR 8397 (2021) | Minimum verification techniques for developers, from threat modelling to fuzzing | 8 |
 
 : Requirements, verification and vulnerability class references
 
@@ -71,6 +73,12 @@ edition before relying on a specific clause.
 | OpenSSF Scorecard | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |
 | OWASP Top 10 CI/CD Security Risks | OWASP (2022) | Main risks of CI/CD systems | 15 |
 | Defending CI/CD Environments | NSA and CISA (2023) | Hardening guidance for pipelines | 15 |
+| Secure by Demand Guide | CISA and FBI (2024) | Questions customers ask software manufacturers before buying | 11 |
+| Software Acquisition Guide for Government Enterprise Consumers | CISA ICT Supply Chain Risk Management Task Force (2024) | Supplier questions across the acquisition lifecycle | 11 |
+| Good Practices for Supply Chain Cybersecurity | ENISA (2023) | Supply chain security practices for organizations in the EU | 11 |
+| Principles for Package Repository Security | OpenSSF and CISA (2024) | Security capabilities expected of package registries | 12 |
+| Framing Software Component Transparency | CISA, 3rd edition (2024) | Common SBOM terms and minimum and recommended practices | 14 |
+| Software Component Verification Standard (SCVS) | OWASP, version 1.0 (2020) | Verification requirements for component analysis and SBOMs | 14 |
 
 : Supply chain, build integrity and transparency references
 

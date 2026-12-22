@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ req [label="Exception record\nin policy repository\nscope, owner, reason"];
+ appr [shape=diamond, label="Risk level"];
+ ch [label="Champion or\nplatform engineer"];
+ ps [label="Product security"];
+ own [label="Risk owner"];
+ exp [class="focal", label="Automatic expiry\nat most 90 days"];
+ rep [label="Monthly report\npolicies with\nmany exceptions"];
+ req -> appr; appr -> ch [label=" low"]; appr -> ps [label=" higher"]; appr -> own [label=" above\nthreshold"];
+ ch -> exp; ps -> exp; own -> exp; exp -> rep;
+}

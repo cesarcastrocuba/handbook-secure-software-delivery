@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ sc [label="Source control\nreviews, rulesets"];
+ pl [label="Pipelines and\nattestations"];
+ pol [label="Policy decisions\nand registry"];
+ fs [label="Findings store"];
+ ev [class="focal", label="Evidence store\nwrite-once, release\nrecords link all"];
+ ccm [label="Continuous control\nmonitoring queries"];
+ aud [label="Auditors\nread-only access"];
+ sc -> ev; pl -> ev; pol -> ev; fs -> ev; ev -> ccm; ev -> aud;
+}

@@ -441,6 +441,8 @@ Scanning catches mistakes; good modules prevent them. A secure module packages a
 organization's standards built in, so that teams get a secure configuration by default. This section covers how
 to design, publish and govern secure modules as part of golden paths.
 
+![Figure 16.4 — A golden path built on secure modules](../../assets/diagrams/rendered/ch16-golden-path.png){#fig-16-4 width="100%"}
+
 ### 16.4.1 Modules as Secure Defaults
 
 **Definition.** A secure IaC module is a reusable, versioned unit of infrastructure code that creates a resource
@@ -710,7 +712,7 @@ IaC tool's import features to adopt resources into module-managed state without 
 pull request showed a plan with no destructive changes. Apply pipelines were split by layer and environment, with
 federated identities limited to each team's resources, and state moved to protected per-layer storage.
 
-![Figure 16.4 — Secure modules and policy checks in the landing zone](../../assets/diagrams/rendered/ch16-landing-zone-modules.png){#fig-16-4 width="100%"}
+![Figure 16.5 — Secure modules and policy checks in the landing zone](../../assets/diagrams/rendered/ch16-landing-zone-modules.png){#fig-16-5 width="100%"}
 
 **Costs and measures.** Module development and testing took about 50 person-days; migration support about 30
 person-days of platform time and about three days per product team. High misconfigurations in checkout accounts fell

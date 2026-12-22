@@ -302,6 +302,8 @@ An advisory tells users and partners about a vulnerability and what they must do
 vulnerability a common name across tools and organizations. A machine-readable advisory lets customers' tools act on it
 automatically. This section covers all three.
 
+![Figure 21.3 — From a confirmed vulnerability to a published advisory](../../assets/diagrams/rendered/ch21-advisory-pipeline.png){#fig-21-3 width="100%"}
+
 ### 21.3.1 Writing Advisories
 
 **Definition.** A security advisory is a public notice that describes a vulnerability in a product, the affected and
@@ -429,7 +431,7 @@ The Cyber Resilience Act introduces, from 11 September 2026, obligations for man
 elements to report actively exploited vulnerabilities and severe incidents affecting the security of their products.
 The deadlines are short, which means the process must exist and be rehearsed before the first case.
 
-![Figure 21.3 — CRA reporting timeline for an actively exploited vulnerability](../../assets/diagrams/rendered/ch21-cra-timeline.png){#fig-21-3 width="100%"}
+![Figure 21.4 — CRA reporting timeline for an actively exploited vulnerability](../../assets/diagrams/rendered/ch21-cra-timeline.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 What Must Be Reported
 
@@ -557,6 +559,8 @@ Choose who decides on CRA reporting.
 A product vulnerability can become an incident: when it is exploited against the organization's own systems or
 customers, when it exposes customer data, or when the build and update infrastructure is compromised. This section
 describes how the PSIRT and the incident response team work together.
+
+![Figure 21.5 — When a product vulnerability becomes an incident](../../assets/diagrams/rendered/ch21-psirt-ir.png){#fig-21-5 width="100%"}
 
 ### 21.5.1 When a Vulnerability Becomes an Incident
 
@@ -692,7 +696,7 @@ within nine days; a server-side change rejected token use from unbound clients f
 minimum supported version was raised two weeks later. Partners were notified under embargo with the fixed SDK, and the
 advisory with a CVE identifier and CSAF document was published 30 days after the report.
 
-![Figure 21.4 — Coordinated disclosure of the app and SDK flaw](../../assets/diagrams/rendered/ch21-app-disclosure.png){#fig-21-4 width="100%"}
+![Figure 21.6 — Coordinated disclosure of the app and SDK flaw](../../assets/diagrams/rendered/ch21-app-disclosure.png){#fig-21-6 width="100%"}
 
 **Costs and measures.** The case took about 25 person-days across the mobile team, the PSIRT and partner management.
 The researcher received a bounty in the high band and was credited in the advisory. Within 30 days of the fixed release,

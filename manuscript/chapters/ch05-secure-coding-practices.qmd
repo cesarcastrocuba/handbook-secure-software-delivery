@@ -485,6 +485,8 @@ fall back to an insecure mode. The OWASP Top 10:2025 lists mishandling of except
 own category. This section covers how to design error handling that fails closed and reveals nothing
 useful to attackers.
 
+![Figure 5.4 — Failing closed when the authorization decision does not arrive](../../assets/diagrams/rendered/ch05-fail-closed.png){#fig-5-4 width="100%"}
+
 ### 5.4.1 Failing Closed
 
 **Definition.** A system fails closed when, on an error or an unexpected condition, it denies the
@@ -786,7 +788,7 @@ endpoints reachable from outside the staff network, and switched the rule to blo
 reached zero. Suppressions required a reason, an expiry date and approval from the champion, recorded in
 the repository.
 
-![Figure 5.4 — Removing string-built SQL from the order service](../../assets/diagrams/rendered/ch05-injection-removal.png){#fig-5-4 width="100%"}
+![Figure 5.5 — Removing string-built SQL from the order service](../../assets/diagrams/rendered/ch05-injection-removal.png){#fig-5-5 width="100%"}
 
 **Costs and measures.** Migration took about 25 person-days spread over two quarters, plus three days
 for the platform team to package the rule for other repositories. Injection findings from static
@@ -850,3 +852,4 @@ of active suppressions to the champions' meeting.
   Java*. Carnegie Mellon University, current editions.
 - CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
 - CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*. 2025.
+- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.

@@ -317,6 +317,8 @@ Choose how CRA technical documentation is produced.
 The delivery system already records almost everything an auditor needs. The work is to collect it, keep it
 trustworthy and present it in a form auditors can use.
 
+![Figure 22.3 — Pipeline evidence gathered in one evidence store](../../assets/diagrams/rendered/ch22-evidence-store.png){#fig-22-3 width="100%"}
+
 ### 22.3.1 Evidence as a By-Product
 
 **Definition.** By-product evidence is audit evidence generated automatically by the systems that perform controls,
@@ -441,7 +443,7 @@ Customers and public buyers increasingly ask suppliers to attest that their soft
 attestation is a formal statement, often signed by an officer of the company, that carries legal weight. It should
 be backed by evidence, not by hope.
 
-![Figure 22.3 — Attestation backed by evidence from the delivery system](../../assets/diagrams/rendered/ch22-attestation.png){#fig-22-3 width="100%"}
+![Figure 22.4 — Attestation backed by evidence from the delivery system](../../assets/diagrams/rendered/ch22-attestation.png){#fig-22-4 width="100%"}
 
 ### 22.4.1 What Attestations Are
 
@@ -563,6 +565,8 @@ Choose what to offer customers as assurance.
 Many audit approaches were designed for infrequent, manually approved releases. Continuous delivery, with many small
 changes each day, can look to an auditor like the absence of control. This section describes how to show that it is the
 opposite.
+
+![Figure 22.5 — Segregation of duties in automated delivery](../../assets/diagrams/rendered/ch22-segregation.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 The Auditor's Concerns
 
@@ -708,7 +712,7 @@ of in-scope services to pull request reviews, scans, signatures and test leftove
 read-only access to exports from the evidence store, walked through the collection pipeline, and selected samples
 directly from complete populations, re-performing three of the population queries.
 
-![Figure 22.4 — From release records to assessor-tested evidence for requirement 6](../../assets/diagrams/rendered/ch22-pci-evidence.png){#fig-22-4 width="100%"}
+![Figure 22.6 — From release records to assessor-tested evidence for requirement 6](../../assets/diagrams/rendered/ch22-pci-evidence.png){#fig-22-6 width="100%"}
 
 **Costs and measures.** Building the evidence store, the mappings and the queries took about 40 person-days of platform
 and product security time, reused for ISO/IEC 27001 surveillance audits and CRA documentation. Preparation for the next
@@ -769,3 +773,5 @@ evidence export is missing for more than a day.
   systems — Requirements*, Annex A controls 8.25 to 8.31.
 - Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1*. NIST SP
   800-218, 2022.
+- Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution,
+  2021.

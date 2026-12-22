@@ -464,6 +464,8 @@ When a weakness is found, the organization needs to know how the code came to ex
 that means knowing which tool, configuration and context produced it, and which human accepted it.
 This section covers how to record provenance without burdening developers.
 
+![Figure 10.4 — Recording the provenance of generated code](../../assets/diagrams/rendered/ch10-generated-provenance.png){#fig-10-4 width="100%"}
+
 ### 10.4.1 Why Provenance Matters
 
 **Definition.** Provenance of generated code is the record of which AI tool, model and configuration
@@ -594,6 +596,8 @@ to fine-tune their own. These artefacts are dependencies like any other, with th
 runs on load, poisoned training data, unclear licences and unknown provenance. This section extends the
 supply chain controls of Part III to them. Securing AI features in production is covered in the
 [*Security Architecture Handbook*]({SEC:20.2}).
+
+![Figure 10.5 — Models and datasets entering through an internal registry](../../assets/diagrams/rendered/ch10-model-supply-chain.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Models as Dependencies
 
@@ -744,7 +748,7 @@ workflow files, ownership files or instructions files. Agent pull requests ran w
 labelled, and needed approval from a human other than the person who assigned the issue. Only issues created
 or approved by team members could be assigned to the agent; issues from external contributors could not.
 
-![Figure 10.4 — Boundaries around the background coding agent](../../assets/diagrams/rendered/ch10-agent-sandbox.png){#fig-10-4 width="100%"}
+![Figure 10.6 — Boundaries around the background coding agent](../../assets/diagrams/rendered/ch10-agent-sandbox.png){#fig-10-6 width="100%"}
 
 **Costs and measures.** Building the sandbox, identity and checks took about 35 person-days; model and
 compute costs were about 4,000 euros a month. In the first quarter, the agent opened 520 pull requests, of

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ reg [label="Build registry"];
+ prom [label="Promotion check"];
+ adm [class="focal", label="Admission controller\nsigner, provenance,\nattestations"];
+ run [label="Production\ncluster"];
+ exc [label="Scoped exception or\ntwo-person break-glass"];
+ reg -> prom -> adm -> run; exc -> adm [style=dashed];
+}

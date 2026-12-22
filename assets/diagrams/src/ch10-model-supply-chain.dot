@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ src [label="Public model\nand dataset sources"];
+ scan [label="Scan for embedded code\nchecksums, licences,\npersonal data"];
+ reg [class="focal", label="Internal model\nregistry\napproved, versioned"];
+ card [label="Model card and\nfine-tune provenance"];
+ use [label="Products and\ninternal tools"];
+ src -> scan -> reg -> use; card -> reg [style=dashed];
+}

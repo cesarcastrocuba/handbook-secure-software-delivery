@@ -466,6 +466,8 @@ Not every link carries the same risk. A compromise of a pipeline component used 
 reaches further than a compromise of a library used by one internal tool. This section describes how to
 map an organization's supply chain, identify the links with the widest reach and rank risks for action.
 
+![Figure 11.4 — From the supply chain map to risk scenarios](../../assets/diagrams/rendered/ch11-supply-chain-map.png){#fig-11-4 width="100%"}
+
 ### 11.4.1 Mapping the Chain
 
 **Definition.** Supply chain mapping is the identification of every component, tool, service and identity
@@ -753,7 +755,7 @@ actions; replace long-lived credentials with federation; install packages only t
 generate provenance and SBOMs for all artefacts; and add supplier requirements for the 14 critical delivery
 suppliers.
 
-![Figure 11.4 — The checkout supply chain ranked by reach and privilege](../../assets/diagrams/rendered/ch11-checkout-chain-map.png){#fig-11-4 width="100%"}
+![Figure 11.5 — The checkout supply chain ranked by reach and privilege](../../assets/diagrams/rendered/ch11-checkout-chain-map.png){#fig-11-5 width="100%"}
 
 **Costs and measures.** The assessment took about 30 person-days. The plan was funded at about 0.8 million
 euros over 12 months, mostly platform team time and an internal registry and mirror. Within six months, all
@@ -816,3 +818,8 @@ supply chain map as a link in their own right.
 - Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.
 - Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
 - ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
+- ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise Consumers:
+  Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA, 2024.
+- ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by Demand Guide: How
+  Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.

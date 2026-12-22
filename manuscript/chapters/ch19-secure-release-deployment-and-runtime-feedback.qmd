@@ -303,6 +303,8 @@ Some protection must operate at run time, in front of or inside the application.
 learns from production, from attacks blocked to vulnerabilities exploited, should flow back into design, code and
 pipelines. This section covers both.
 
+![Figure 19.3 — Runtime protection feeding changes back to delivery](../../assets/diagrams/rendered/ch19-runtime-feedback.png){#fig-19-3 width="100%"}
+
 ### 19.3.1 Runtime Protection Layers
 
 **Definition.** Runtime protection is the set of controls that detect or block attacks against running applications,
@@ -425,7 +427,7 @@ Security controls are usually tested only when an attacker tests them. Security 
 deliberately: it injects controlled failures and attack-like conditions into systems to verify that controls,
 detections and responses work as expected.
 
-![Figure 19.3 — A security chaos experiment becomes an automated control test](../../assets/diagrams/rendered/ch19-chaos-loop.png){#fig-19-3 width="100%"}
+![Figure 19.4 — A security chaos experiment becomes an automated control test](../../assets/diagrams/rendered/ch19-chaos-loop.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Principles of Security Chaos Engineering
 
@@ -688,7 +690,7 @@ security specialist. The code was deployed dark in 11 small releases; the featur
 pull request to the configuration repository, first for staff accounts, then 1 percent, 10 percent and 100 percent of
 eligible customers, with canary analysis on authorization failures, step-up challenge rates and payment declines.
 
-![Figure 19.4 — Payment change from dark deployment to full exposure with evidence at each step](../../assets/diagrams/rendered/ch19-payment-release.png){#fig-19-4 width="100%"}
+![Figure 19.5 — Payment change from dark deployment to full exposure with evidence at each step](../../assets/diagrams/rendered/ch19-payment-release.png){#fig-19-5 width="100%"}
 
 **Costs and measures.** The release tooling, release record generator and security signals for payments took about
 35 person-days of platform and payments team time, reused afterwards for all tier 1 services. The feature reached all

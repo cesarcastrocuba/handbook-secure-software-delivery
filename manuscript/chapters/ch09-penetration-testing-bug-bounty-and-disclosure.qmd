@@ -455,6 +455,8 @@ sit in documents and inboxes, separate from the backlogs where teams plan work. 
 to turn human findings into tracked work with the same discipline as automated findings, and how to learn
 from them.
 
+![Figure 9.4 — Human findings flowing into one backlog and back into the programme](../../assets/diagrams/rendered/ch09-findings-backlog.png){#fig-9-4 width="100%"}
+
 ### 9.4.1 One Backlog for All Findings
 
 **Definition.** A unified findings process treats penetration test, bounty and disclosure findings like
@@ -732,7 +734,7 @@ continuously. In September, a short, focused test verified the changes made for 
 queue for traffic peaks and new promotion types, and retested open high findings. All findings were
 imported into the findings store and tracked with the same timeframes as other work.
 
-![Figure 9.4 — Human testing spread across the year before the sale](../../assets/diagrams/rendered/ch09-pentest-calendar.png){#fig-9-4 width="100%"}
+![Figure 9.5 — Human testing spread across the year before the sale](../../assets/diagrams/rendered/ch09-pentest-calendar.png){#fig-9-5 width="100%"}
 
 **Costs and measures.** Total spend on human testing rose by about 15%, to about 210,000 euros a year
 including bounty rewards. The April core test reported 22 findings, 7 high or critical, all fixed and

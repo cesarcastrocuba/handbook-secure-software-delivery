@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ vol [label="Volunteer with\nmanager agreement"];
+ ch [class="focal", label="Security champion\n10% protected time"];
+ team [label="Own team\nthreat models, triage,\nreviews"];
+ com [label="Champions community\nmonthly meetings"];
+ ps [label="Product security\nspecialists"];
+ vol -> ch -> team; ch -> com; com -> ps [dir=both]; ch -> ps [style=dashed, label=" escalate"];
+}

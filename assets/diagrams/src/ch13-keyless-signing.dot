@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; build; ca; sign;}
+ {rank=same; log; ver;}
+ build [label="Trusted build\nworkload identity token"];
+ ca [label="Certificate authority\ncertificate valid\nfor minutes"];
+ sign [class="focal", label="Sign artefact with\nephemeral key"];
+ log [label="Transparency log\nrecords signature\nand certificate"];
+ ver [label="Verifier checks\nidentity and\ninclusion proof"];
+ build -> ca -> sign -> log -> ver;
+}

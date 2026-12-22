@@ -458,6 +458,8 @@ Choose when abuse cases are written.
 A requirement that cannot be tested will be argued about. Acceptance criteria make security
 requirements precise enough that a test, a pipeline check or a reviewer can decide whether they are met.
 
+![Figure 3.4 — Positive and negative acceptance criteria and how they are verified](../../assets/diagrams/rendered/ch03-acceptance-criteria.png){#fig-3-4 width="100%"}
+
 ### 3.4.1 Writing Testable Security Criteria
 
 **Definition.** A security acceptance criterion is a specific, observable condition that a feature must
@@ -742,7 +744,7 @@ them automated as tests: share links used 128-bit random tokens and expired afte
 showed only items and quantities, never personal data; conversion re-priced every item and re-validated
 every promotion; saved carts did not reserve stock; and each customer could hold at most 20 saved carts.
 
-![Figure 3.4 — From abuse cases to tested acceptance criteria for saved carts](../../assets/diagrams/rendered/ch03-saved-carts.png){#fig-3-4 width="100%"}
+![Figure 3.5 — From abuse cases to tested acceptance criteria for saved carts](../../assets/diagrams/rendered/ch03-saved-carts.png){#fig-3-5 width="100%"}
 
 **Costs and measures.** Requirements work took about four person-days across the team, the champion and
 the specialists, against a feature estimate of 40 person-days. The penetration test before the sale found

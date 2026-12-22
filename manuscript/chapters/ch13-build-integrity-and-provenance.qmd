@@ -449,6 +449,8 @@ that it has not changed. Traditional signing relies on long-lived keys, which ar
 Newer approaches use short-lived certificates tied to workload identities. This section covers both and
 how to choose.
 
+![Figure 13.4 — Keyless signing with short-lived certificates and a transparency log](../../assets/diagrams/rendered/ch13-keyless-signing.png){#fig-13-4 width="100%"}
+
 ### 13.4.1 Why Sign
 
 **Definition.** Artefact signing applies a cryptographic signature to an artefact or its digest using a
@@ -585,6 +587,8 @@ Choose how artefacts are signed.
 Provenance and signatures protect nothing until someone checks them. The most effective place to check is
 the point where artefacts enter production: the deployment platform. This section covers how to verify
 artefacts at admission, how to write policies and how to handle exceptions.
+
+![Figure 13.5 — Verification at promotion and admission](../../assets/diagrams/rendered/ch13-admission.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Where to Verify
 
@@ -741,7 +745,7 @@ were added by their own jobs. The admission controller required, for the order s
 from the template identity with the order service repository and main branch. The long-lived signing key was
 revoked.
 
-![Figure 13.4 — The trusted build template for the order service](../../assets/diagrams/rendered/ch13-order-slsa3.png){#fig-13-4 width="100%"}
+![Figure 13.6 — The trusted build template for the order service](../../assets/diagrams/rendered/ch13-order-slsa3.png){#fig-13-6 width="100%"}
 
 **Costs and measures.** Building and testing the template took about 40 person-days of platform team time;
 migrating the order service took about five days. Build time rose from about 9 to about 10 minutes, then

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ttr [label="Time to remediate\nmedian and 90th\npercentile"];
+ adh [label="Target adherence\nand backlog age"];
+ cov [label="Coverage and\nescapes"];
+ rep [class="focal", label="Monthly report to\nleadership and\nevidence for audits"];
+ ttr -> rep; adh -> rep; cov -> rep;
+}

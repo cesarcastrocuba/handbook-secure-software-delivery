@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ api [label="APIs\nOWASP API Top 10"];
+ ev [label="Events\nspoofing, replay,\npoison messages"];
+ ai [label="AI features\nOWASP LLM Top 10"];
+ tp [label="Third-party\nboundaries"];
+ lib [class="focal", label="Threat library\nthreats, mitigations,\ntests per pattern"];
+ tm [label="Team threat\nmodel"];
+ api -> lib; ev -> lib; ai -> lib; tp -> lib; lib -> tm;
+}

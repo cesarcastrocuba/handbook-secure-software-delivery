@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ pt [label="Penetration\ntest reports"];
+ bb [label="Bug bounty\nreports"];
+ store [class="focal", label="Findings store\nowner, contextual\nseverity, target date"];
+ bl [label="Team backlog"];
+ rc [label="Root cause and\nclass analysis"];
+ prog [label="Programme\nimprovements"];
+ pt -> store; bb -> store; store -> bl; store -> rc -> prog;
+}

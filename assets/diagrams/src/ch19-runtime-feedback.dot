@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ waf [label="WAF rules and\nAPI gateway schemas"];
+ pay [label="Payment page\nscript inventory\nand CSP"];
+ tel [label="Security events\nwith correlation ids"];
+ rev [class="focal", label="Reviews of blocked\nattacks and incidents"];
+ del [label="Delivery changes\ntests, policies,\ntemplate defaults"];
+ waf -> rev; pay -> rev; tel -> rev; rev -> del;
+}
