@@ -46,6 +46,15 @@ that hurt both. This section describes a combined view.
 deployments that cause failures needing remediation; and time to restore after failures, with later research adding
 reliability and rework measures.
 
+The delivery measures pair speed with stability, as the table summarizes.
+
+| Measure | Kind | What it shows |
+| :--- | :--- | :--- |
+| Deployment frequency | Throughput | How often a service reaches production |
+| Lead time for changes | Throughput | Time from commit or merge to production |
+| Change failure rate | Stability | Share of deployments that need remediation |
+| Time to restore | Stability | Time to recover from a failed deployment |
+
 **Why it is needed.** A security programme that halves deployment frequency may reduce some risks but increases others,
 such as slower fixes, larger releases and frustrated teams.
 
@@ -113,6 +122,14 @@ metric improves without the underlying goal improving.
 **What it includes.** Watching for suppression of findings to improve counts; risk acceptances to meet targets;
 reclassification of changes to avoid review; and pairing each metric with a counter-metric, such as remediation time with
 acceptance rate.
+
+Each common distortion has a sign to watch and a counter-metric, as the table shows.
+
+| Distortion | Sign | Counter-metric |
+| :--- | :--- | :--- |
+| Suppressing findings | Counts fall while scanners change little | Suppressions per team, with review |
+| Accepting risks to meet targets | Remediation times improve as acceptances grow | Acceptance rate beside remediation time |
+| Reclassifying changes to avoid review | Fewer high-risk changes with no change in content | Sampled classification checks |
 
 **Why it is needed.** Every metric used for targets will be optimized; without counter-metrics, optimization may work
 against security.

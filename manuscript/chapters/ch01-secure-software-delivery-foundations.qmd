@@ -102,6 +102,15 @@ tests. *What we used* is trustworthy: dependencies, base images and tools. *How 
 trustworthy: source control, build and pipeline integrity. *What we shipped* is known and supported:
 provenance, inventory, vulnerability handling and disclosure.
 
+The four assurances cover different parts of delivery and are shown by different evidence, as the table summarizes.
+
+| Assurance | Covers | Typical evidence |
+| :--- | :--- | :--- |
+| What we wrote is secure | Requirements, design, code and tests | Threat models, review records, test results |
+| What we used is trustworthy | Dependencies, base images and tools | Dependency policy results, approved image list |
+| How we built it is trustworthy | Source control, build and pipeline integrity | Branch protection settings, build provenance |
+| What we shipped is known and supported | Provenance, inventory, vulnerability handling and disclosure | SBOM per release, signatures, advisories |
+
 **Why it is needed.** Attackers who cannot break the code attack its inputs and its build. An
 organization that secures only what it wrote leaves the other three assurances to chance.
 
@@ -264,6 +273,15 @@ to higher trust unchecked.
 **What it includes.** Typical boundaries and their checks: review and branch protection on merge;
 dependency policy at the build; provenance and signature verification at admission to production;
 approval for changes to the pipeline definition itself.
+
+Each boundary in the delivery flow has its own check, as the table shows.
+
+| Boundary | Check | What it stops |
+| :--- | :--- | :--- |
+| Merge into a protected branch | Review and branch protection | Unreviewed or unauthorized changes to source |
+| Dependencies entering the build | Dependency policy | Malicious, vulnerable or unapproved packages |
+| Artifacts entering production | Provenance and signature verification at admission | Artifacts built outside the trusted pipeline |
+| Changes to the pipeline definition | Separate approval | Tampering with the build itself |
 
 **Why it is needed.** Controls placed away from boundaries check things that may still change
 afterwards. A scan of source code is of limited value if the build can fetch a different version.

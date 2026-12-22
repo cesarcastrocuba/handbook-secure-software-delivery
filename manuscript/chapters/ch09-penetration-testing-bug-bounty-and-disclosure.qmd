@@ -192,6 +192,15 @@ and reporting; NIST SP 800-115, a technical guide to information security testin
 Testing Guide for web applications; and the OWASP Mobile Application Security Testing Guide for mobile
 apps.
 
+The published methodologies differ in scope and in what they are best used for, as the table summarizes.
+
+| Methodology | Scope | Best used for |
+| :--- | :--- | :--- |
+| PTES | Whole engagement, from pre-engagement to reporting | Agreeing phases and deliverables with a tester |
+| NIST SP 800-115 | Technical security testing in general | Planning and governing a testing programme |
+| OWASP Web Security Testing Guide | Web applications | Test cases for web and API applications |
+| OWASP Mobile Application Security Testing Guide | Mobile apps | Test cases for app storage, communication and platform use |
+
 **Why it is needed.** Without a methodology, the scope of a test depends on what each tester happens to
 try, and two tests of the same system cannot be compared.
 
@@ -212,6 +221,15 @@ they find.
 **What it includes.** Black box tests that simulate an outsider with no knowledge; grey box tests with
 accounts, specifications and architecture; white box tests with source code access, often combined with
 code review; and hybrid approaches that start black box and add information later.
+
+The amount of information given to testers changes what a test can show, as the table compares.
+
+| Approach | Testers receive | Shows best | Limitation |
+| :--- | :--- | :--- | :--- |
+| Black box | Nothing beyond the target | What an outsider can find | Time spent on discovery instead of depth |
+| Grey box | Accounts, specifications and architecture | Authorization and business logic flaws | Less realistic as an outsider view |
+| White box | Source code, often with code review | Weaknesses deep in the code | Needs more skill and time per line |
+| Hybrid | Information added during the test | Outsider view first, then depth | Harder to plan and compare |
 
 **Why it is needed.** Each level answers a different question; choosing the wrong one wastes the test.
 

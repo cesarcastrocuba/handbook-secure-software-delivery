@@ -70,6 +70,17 @@ administrative ports; databases with public endpoints; encryption disabled or us
 customer-managed keys are required; logging and monitoring disabled; identity policies with wildcards; workloads
 with administrator roles; missing backups or retention; and Kubernetes clusters with public control planes.
 
+Each common misconfiguration has a check that catches it before apply, as the table shows.
+
+| Misconfiguration | Risk | Check |
+| :--- | :--- | :--- |
+| Publicly readable or writable storage | Data exposure or tampering | Block public access settings |
+| Administrative ports open to the internet | Direct attack on management interfaces | Deny rules for administrative ports from any address |
+| Databases with public endpoints | Data exposure | Require private endpoints |
+| Missing customer-managed keys where required | Weaker control of encryption | Require the approved key type by data class |
+| Identity policies with wildcards | Excessive privilege | Reject wildcard actions and resources |
+| Logging disabled | Attacks go unseen | Require logging on supported resources |
+
 **Why it is needed.** Most of these can be detected automatically, and most can be prevented by secure defaults in
 modules.
 
@@ -272,6 +283,15 @@ changes, with gates proportionate to risk.
 **What it includes.** Static scanning on every pull request; plan generation and policy checks before approval;
 module tests on module changes; blocking gates for high-confidence, high-impact conditions such as public storage or
 administrator roles; and advisory findings for the rest.
+
+Each IaC check runs at the point where its input exists, as the table summarizes.
+
+| Stage | Check | Mode |
+| :--- | :--- | :--- |
+| Pull request | Static scan of IaC source | Blocking for high-confidence, high-impact rules |
+| Before approval | Plan generation and policy checks on the plan | Blocking for conditions such as public storage or administrator roles |
+| Module change | Module tests in ephemeral environments | Blocking for the module's release |
+| Running environment | Drift detection and configuration monitoring | Alerts and reconciliation |
 
 **Why it is needed.** Checks run outside the flow, such as periodic audits, find problems after they are deployed.
 

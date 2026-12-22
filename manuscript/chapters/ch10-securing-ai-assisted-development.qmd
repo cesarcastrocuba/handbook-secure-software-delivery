@@ -54,6 +54,15 @@ answer questions and generate code on request; agents in the editor or terminal 
 commands with confirmation; and background agents that work from an issue or a schedule and deliver a
 pull request.
 
+Each step along the spectrum gives the tool more autonomy and calls for stronger controls, as the table shows.
+
+| Kind of tool | What it does | Human in the loop | Main controls |
+| :--- | :--- | :--- | :--- |
+| Completion | Suggests code as the developer types | Every suggestion accepted by hand | Review and pipeline checks |
+| Chat assistant | Answers questions and generates code on request | The developer copies what they use | Approved tools, context hygiene |
+| Editor or terminal agent | Edits files and runs commands | Confirmation of commands | Sandbox, least-privilege credentials |
+| Background agent | Works from an issue or schedule and opens a pull request | Review of the finished change | Own identity, sandbox, labelled changes, required review |
+
 **Why it is needed.** Rules designed for autocomplete are inadequate for agents, and rules designed for
 agents are excessive for autocomplete.
 
@@ -149,6 +158,16 @@ that assistants use, and from packages that assistants suggest.
 malicious or vulnerable plug-ins and tool servers connected to assistants; poisoned instruction or rules
 files in repositories; model files that execute code when loaded; and datasets with poisoned or
 unlicensed content.
+
+Each AI-specific supply chain risk has a matching control, as the table summarizes.
+
+| Risk | How it happens | Control |
+| :--- | :--- | :--- |
+| Slopsquatting | An attacker registers a package name that assistants invent | Internal registry, checks on new dependencies |
+| Malicious plug-ins and tool servers | An assistant connects to untrusted code with access to data | Approved list and review of servers |
+| Poisoned instruction files | A repository file steers the assistant | Instructions files reviewed as code |
+| Unsafe model files | Loading a model executes code | Formats that store only tensors and metadata, scanning |
+| Poisoned or unlicensed datasets | Training or tuning data carries harm or legal risk | Dataset records, licence and source review |
 
 **Why it is needed.** Each of these can introduce malicious code or behaviour into the delivery system
 through a channel that traditional controls do not watch.

@@ -317,6 +317,16 @@ attacks.
 detection for login and checkout; runtime application self-protection agents where justified; and protection of
 payment page scripts.
 
+Each runtime protection layer stops a different kind of attack, as the table summarizes.
+
+| Layer | Stops | Managed as |
+| :--- | :--- | :--- |
+| Web application firewall | Known attack patterns in requests | Rules as code |
+| API gateway | Requests outside the schema; excessive request rates | Schemas and rate limits |
+| Bot detection | Automated abuse of login and checkout | Detection settings per flow |
+| Runtime self-protection | Attacks inside the application, where justified | Agent configuration |
+| Payment page protection | Changed or unexpected scripts on payment pages | Script inventory, content security policy, integrity checks |
+
 **Why it is needed.** Even well-built applications have unknown vulnerabilities, and some attacks, such as credential
 stuffing, abuse correct functionality rather than defects.
 
@@ -458,6 +468,17 @@ admission controls and deployment paths.
 **What it includes.** Attempting to deploy an unsigned image; pushing a workflow change that requests broader
 permissions; using a revoked credential; deploying a workload with a privileged security context; disabling audit
 logging in a test account; and introducing a dependency from an unapproved source.
+
+Each experiment tests one delivery control, as the table shows.
+
+| Experiment | Control tested | Expected result |
+| :--- | :--- | :--- |
+| Deploy an unsigned image | Signature verification at admission | Rejected and logged |
+| Push a workflow change asking for broader permissions | Ownership rules on workflow files | Review by the platform team required |
+| Use a revoked credential | Revocation | Access denied and alert raised |
+| Deploy a privileged workload | Admission policy | Rejected |
+| Disable audit logging in a test account | Configuration monitoring | Alert raised and change reverted |
+| Add a dependency from an unapproved source | Internal registry policy | Install fails |
 
 **Why it is needed.** Delivery controls are configured once and rarely tested; a policy left in warn mode or an
 alert routed to an old mailbox can go unnoticed for months.

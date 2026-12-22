@@ -265,6 +265,17 @@ probability scores such as the Exploit Prediction Scoring System (EPSS); the app
 exposure, such as internet-facing or internal; the data it handles; and compensating controls such as a
 web application firewall rule.
 
+Each signal answers a different question about a vulnerability, as the table summarizes.
+
+| Signal | Question it answers | Example source |
+| :--- | :--- | :--- |
+| Severity score | How bad could exploitation be? | CVSS base score |
+| Known exploitation | Is it being exploited now? | CISA Known Exploited Vulnerabilities catalogue |
+| Exploitation probability | How likely is exploitation soon? | EPSS score |
+| Reachability | Does our code call the vulnerable function? | Call-graph analysis |
+| Exposure and data | What would an attacker reach? | Service tier, internet exposure, data handled |
+| Compensating controls | Is exploitation already blocked? | Web application firewall rule |
+
 **Why it is needed.** A critical-severity vulnerability in an internal batch job with no network input
 may matter less than a high-severity one being actively exploited in an internet-facing service.
 
@@ -484,6 +495,15 @@ severe it is in context, and what action follows: fix, mitigate, accept or dismi
 **What it includes.** A small set of outcomes with clear meanings; criteria for severity in context, such
 as exposure and data sensitivity; required evidence for dismissals and acceptances; owners for each
 outcome; and expiry dates for acceptances.
+
+Each triage outcome has its own meaning, evidence and owner, as the table shows.
+
+| Outcome | Meaning | Required evidence | Owner |
+| :--- | :--- | :--- | :--- |
+| Fix | The weakness is real and will be removed | Linked work item with a due date | Owning team |
+| Mitigate | Another control reduces the risk until a fix | The control and how it was verified | Owning team |
+| Accept | The risk is understood and tolerated for a time | Rationale, approver and expiry date | Risk owner |
+| False positive | The finding is not a real weakness | Reason the code is safe | Reviewer who dismissed it |
 
 **Why it is needed.** Untriaged findings accumulate until the dashboard is ignored; triage without
 criteria becomes inconsistent across teams.

@@ -54,6 +54,17 @@ their hosting); dependencies (packages, images, actions, tools, models); the bui
 compilers); artefacts (packages, images, binaries) and their registries; distribution and deployment; and
 consumers, including the organization's own services and its customers.
 
+Each link of the chain can be attacked in its own way, as the table summarizes.
+
+| Link | Examples | Typical attack |
+| :--- | :--- | :--- |
+| Producers | Developers and agents | Stolen credentials or tokens |
+| Sources | Repositories and their hosting | Unauthorized or malicious changes |
+| Dependencies | Packages, images, actions, tools, models | Typosquatting, dependency confusion, maintainer takeover |
+| Build | Pipelines, runners, compilers | Code injected during compilation, poisoned caches |
+| Artefacts and registries | Packages, images, binaries | Replaced or tampered artefacts |
+| Distribution and deployment | Release channels, update servers | Malicious updates |
+
 **Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
 and attackers choose the weakest link.
 
@@ -410,6 +421,17 @@ maturity levels for consuming open source; the OWASP Software Component Verifica
 Secure Software Development Framework (NIST SP 800-218) practices on protecting software and verifying
 third-party components; and regulatory frameworks such as the EU Cyber Resilience Act, which requires
 manufacturers to exercise due diligence on third-party components.
+
+The main supply chain frameworks focus on different parts of the chain, as the table compares.
+
+| Framework | Focus | Form |
+| :--- | :--- | :--- |
+| SLSA | Build and source integrity | Tracks with levels |
+| OpenSSF S2C2F | Consuming open source | Maturity levels of practices |
+| OWASP SCVS | Verifying components and their supply chain | Verification requirements |
+| NIST SP 800-218 (SSDF) | Secure development as a whole | Practices and tasks |
+| NIST SP 800-204D | Supply chain security in CI/CD pipelines | Strategies for build, artefacts and attestations |
+| EU Cyber Resilience Act | Products placed on the EU market | Legal duties, including due diligence on components |
 
 **Why it is needed.** No single framework covers consumption, production, verification and regulation;
 organizations combine them.

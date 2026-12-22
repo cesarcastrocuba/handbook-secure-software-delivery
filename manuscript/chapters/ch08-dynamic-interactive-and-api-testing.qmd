@@ -269,6 +269,16 @@ runtime techniques chosen for a service or a class of services.
 each one; a default portfolio per service tier; criteria for adding interactive or runtime protection;
 and a periodic review against penetration test and incident findings.
 
+Each testing approach sees the application differently and finds different classes, as the table compares.
+
+| Approach | What it sees | Finds well | Misses |
+| :--- | :--- | :--- | :--- |
+| Static analysis | Source code, without running it | Injection with clear sources and sinks, banned functions | Business logic, configuration at run time |
+| Dynamic scanning | The running application from outside | Headers, cookies, exposed endpoints, injection | Code paths its requests do not reach |
+| Interactive testing | Code from inside while tests run | Tainted data flows exercised by tests | Code the tests do not cover |
+| Fuzzing | Parsers and handlers with generated input | Crashes, memory errors, unexpected states | Logic flaws without a crash |
+| Runtime self-protection | Production requests inside the process | Attacks in progress | Weaknesses not yet attacked |
+
 **Why it is needed.** Tools are often bought one at a time in response to an audit finding or a vendor
 pitch, resulting in overlap in some classes and no coverage in others.
 
@@ -342,6 +352,16 @@ covering excessive data exposure and mass assignment; unrestricted resource cons
 function-level authorization; unrestricted access to sensitive business flows; server-side request
 forgery; security misconfiguration; improper inventory management; and unsafe consumption of
 third-party APIs.
+
+The OWASP API Security Top 10 (2023) risks map to concrete tests, as the table shows for the authorization and business-flow risks.
+
+| Risk | What goes wrong | Test |
+| :--- | :--- | :--- |
+| Broken object-level authorization | A caller reads another customer's order by changing an identifier | Call each operation with one user's token and another user's object |
+| Broken object property-level authorization | A response exposes too many fields, or a request sets a protected field | Send extra fields such as a role or a price; check responses for unexpected fields |
+| Broken function-level authorization | A customer calls an administrative operation | Call administrative operations with customer credentials |
+| Unrestricted access to sensitive business flows | A bot buys limited stock at scale | Repeat the flow at volume and check limits |
+| Unrestricted resource consumption | A request causes unbounded work | Send oversized pages, bodies and query depths |
 
 **Why it is needed.** Generic web scanners were built for classic web weaknesses and find few of these,
 especially the authorization classes at the top of the list.

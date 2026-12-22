@@ -196,6 +196,15 @@ within it; a gate is a checkpoint where work stops until someone or something ap
 need human judgement; conversion of manual gates into automated guardrails where rules are clear; and fast exception
 paths.
 
+Guardrails and gates differ in who decides and how fast feedback comes, as the table compares.
+
+| Aspect | Guardrail | Gate |
+| :--- | :--- | :--- |
+| Decision made by | An automated policy | A person |
+| Feedback | Immediate, in the tool the team uses | When the approver responds |
+| Best for | Clear rules, such as no public storage | Judgement, such as accepting a risk |
+| Exceptions | Fast, recorded as code | Part of the approval |
+
 **Why it is needed.** Organizations that rely on manual gates slow delivery and get inconsistent results; those that
 rely only on trust miss known risks.
 
@@ -344,6 +353,15 @@ defaults that can be applied safely.
 **What it includes.** Validation for security requirements, such as no privileged containers or images from approved
 registries only; mutation for safe defaults, such as adding a security context, labels or resource requests; and rules
 about ordering and interaction between mutations.
+
+Validating and mutating admission do different jobs, as the table compares.
+
+| Aspect | Validating admission | Mutating admission |
+| :--- | :--- | :--- |
+| Effect | Accepts or rejects a request | Changes a request before it is stored |
+| Typical rules | No privileged containers; images from approved registries only | Add a security context, labels or resource requests |
+| Risk | Blocks deployments when rules are wrong | Hides from teams what actually runs |
+| Order | Runs after mutation, on the final request | Needs rules about ordering between mutations |
 
 **Why it is needed.** Mutation can fix many small issues automatically, but it can also hide problems and surprise teams.
 

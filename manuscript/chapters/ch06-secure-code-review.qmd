@@ -191,6 +191,15 @@ most.
 authorization, payment, cryptography and security configuration; the size of the change; and whether
 the change came from a new contributor, an external party or an AI assistant.
 
+Risk factors combine into a review level, as the table illustrates.
+
+| Risk factor | Lower risk | Higher risk |
+| :--- | :--- | :--- |
+| Service tier | Lower-tier internal tool | Tier 1 service, such as checkout |
+| Paths touched | Display text, styling, tests | Authentication, authorization, payment, cryptography, security configuration |
+| Size | A few dozen lines | Hundreds of lines across modules |
+| Origin | Established team member | New contributor, external party or AI assistant |
+
 **Why it is needed.** Without classification, either every change gets a deep review, which is
 impossible at scale, or every change gets a light one, which misses the risky few.
 
@@ -507,6 +516,17 @@ reports without preventing the merge.
 **What it includes.** Blocking for secrets, high-confidence security rules, critical vulnerable
 dependencies with a fix available, and failing tests; advisory for lower-confidence rules and new checks
 being evaluated; a documented path from advisory to blocking; and an exception process for urgent fixes.
+
+Checks are blocking or advisory according to their confidence and the harm they prevent, as the table shows.
+
+| Check | Mode | Reason |
+| :--- | :--- | :--- |
+| Secrets in the change | Blocking | High confidence and immediate harm |
+| High-confidence security rules | Blocking | Few false positives |
+| Critical vulnerable dependency with a fix available | Blocking | The fix is ready to apply |
+| Failing tests | Blocking | The change does not meet its own criteria |
+| Lower-confidence rules | Advisory | Too many false positives to stop merges |
+| New checks under evaluation | Advisory, with a date for blocking | Teams adjust before they are blocked |
 
 **Why it is needed.** Blocking on noisy checks trains teams to bypass them; never blocking means known
 problems merge.
