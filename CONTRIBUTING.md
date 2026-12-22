@@ -45,7 +45,7 @@ or this table drift.
 | Quarto | 1.11.9 |
 | Runner | ubuntu-24.04 |
 | CoreForge | v0.24.0 |
-| HandbookForge | v0.44.0 |
+| HandbookForge | v0.44.1 |
 <!-- coreforge:stack:end -->
 
 ## Versions, links and tests
