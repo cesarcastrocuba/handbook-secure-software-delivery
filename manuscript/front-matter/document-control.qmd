@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.6.0 |
+| Version | 1.6.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, in 22 of the 23 chapters (Chapter 6 already had a figure in every section), such as failing closed (Chapter 5), keyless signing (Chapter 13), exceptions as code (Chapter 17) and the evidence store (Chapter 22), for 122 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 19 sources, among them CISA's *Product Security Bad Practices* and *Secure by Demand Guide*, NISTIR 8397, the OpenSSF *Principles for Package Repository Security*, *Framing Software Component Transparency* and books on threat modelling, secure coding, SBOMs and vulnerability management; Appendix G lists the new standards and guides; toolkit 0.44.1: on a phone, the table of contents opens on the left |
+| 1.6.1 | December 2026 | Web reference cards sit on the page colour: the light card no longer draws a white background of its own; PDF and Word are unchanged (toolkit 0.46.0) |
 | 1.6.0 | December 2026 | Reference cards: the Introduction opens the book with a card of its parts and chapters, and every chapter has a card after "When to Use This Chapter" (one of nine shapes chosen from what the chapter holds, such as its worked example, review checklist, options compared, main table, sections as steps, levels or the cycle of its Key Takeaway), each quoting the chapter word for word; in the PDF and Word editions each card has a page of its own (toolkit 0.45.0) |
 | 1.5.0 | December 2026 | Tables edition: 46 new comparison tables, two per chapter, set side by side the assurances, frameworks, personas, testing approaches, pinning rules, build properties, VEX statuses, trust zones, policies and reporting stages each chapter describes (tables grow from 146 to 192) |
 | 1.3.0 | December 2026 | Chapter review edition: every chapter closes with Key Takeaways and five Review Questions, each naming the section that answers it, before Further Reading, which moves one number on; *Infrastructure as Code* is cited in its 3rd edition (2025) and Chapter 23 adds *Platform Engineering* (standard profile 1.2.0, toolkit 0.43.0) |
