@@ -10,7 +10,7 @@
 | Date | December 2026 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Product Security Engineer Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Product Security Engineer Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture trilogy — *Enterprise Architecture Handbook*, *Solutions Architecture Handbook* and *Software Architecture Handbook* — and the sibling security books, *Security Architecture Handbook* and *Detection and Incident Response Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least annually, and whenever a referenced standard, framework or regulation publishes a new version |
 
