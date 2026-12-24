@@ -788,7 +788,8 @@ added the case to agent instructions and to reviewer training.
 - [ ] Approved tools have contracts covering retention, training and data location, and central configuration.
 - [ ] Agents run in sandboxes with limited egress and their own short-lived, narrowly scoped identities.
 - [ ] Agents cannot approve, merge, read pipeline secrets or change workflow, ownership or instructions files.
-- [ ] No agent combines untrusted input, sensitive data and external communication.
+- [ ] No agent combines untrusted input, sensitive data and external communication without a control that
+  breaks the path, such as egress limited to named hosts.
 - [ ] Secrets and sensitive data are excluded from assistant context.
 - [ ] Instructions files are owned, reviewed and checked for hidden characters.
 - [ ] Provenance of agent-produced changes is recorded automatically, with a human author and a different approver.
