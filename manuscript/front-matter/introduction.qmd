@@ -141,7 +141,7 @@ The chapters are grouped in five parts, each answering one question.
   disclosure, compliance and assurance for delivery, and measuring and scaling secure delivery.
 - **Conclusions** draw the cross-cutting principles together. **Appendices** provide the worked cases and the canonical
   facts of the reference scenario, templates, a control crosswalk, secure delivery checklists, a vulnerability and test
-  catalog, a decision catalog, the standards, frameworks and regulations cited, and the glossary. **References** list
+  catalog, a decision catalog, the standards, frameworks and regulations cited, the glossary, and the answers to the review questions. **References** list
   the sources cited and recommended for further reading.
 
 Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a
