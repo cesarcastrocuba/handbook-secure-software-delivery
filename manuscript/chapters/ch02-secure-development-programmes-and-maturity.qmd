@@ -783,16 +783,18 @@ million euros over 18 months, including people time.
 external facilitator interviewed 38 people over four weeks. The baseline averaged 1.1 across streams,
 with level 2 in secure deployment and security testing and below level 1 in threat assessment,
 security requirements and defect management. Targets were set for nine streams, at level 2 for most
-and level 3 for secure build because of the payment service. The 22 gaps were grouped into six
+and level 3 for secure build because of the payment service. The 22 gaps, which are the streams below
+level 2, nine with a target and 13 without, were grouped into six
 initiatives and sequenced in three phases of six months. A mapping to the SSDF showed which initiatives
 closed attestation gaps, which allowed the retailer to give the partner a dated plan of action.
 
 ![Figure 2.5 — Current and target SAMM maturity for the commerce product line](../../assets/diagrams/rendered/ch02-samm-targets.png){#fig-2-5 width="100%"}
 
 **Costs and measures.** The assessment cost about 80 person-days. The 18-month plan cost about 1.1
-million euros: a fifth product security specialist, the champions' protected time, platform
+million euros for the product line, including the 0.6 million of the checkout baseline plan (Section 1.6): a fifth product security specialist, the champions' protected time, platform
 engineering for security defaults and a training platform. After 18 months a reassessment averaged 1.8
-across streams, with all nine targets met except threat assessment, which reached level 1.5. The median
+across streams, because the shared initiatives also raised streams without a target. All nine targets
+were met except threat assessment, which reached level 1.5. The median
 time to remediate critical findings fell from 34 to 9 days, and the retailer signed the SSDF attestation
 for the loyalty platform without exceptions.
 

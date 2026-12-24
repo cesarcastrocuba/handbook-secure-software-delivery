@@ -706,8 +706,9 @@ to under four hours.
 
 ![Figure 23.5 — Two years from baseline to current state](../../assets/diagrams/rendered/ch23-two-years.png){#fig-23-5 width="100%"}
 
-**Costs and measures.** Over the two years, the programme cost about 1.4 million euros for checkout, mostly platform and
-product security time, plus external testing and the bug bounty. Measured savings included the response to a critical
+**Costs and measures.** Over the two years, the programme cost about 1.4 million euros for checkout: the 0.6 million of the
+first 12-month plan (Section 1.6), about 0.4 million for a second year of platform and product security time, and about
+0.4 million for external testing and the bug bounty, which that plan did not contain. Measured savings included the response to a critical
 library flaw in 12 person-days instead of an estimated 60, PCI DSS preparation in 8 person-days instead of 30, and audit
 evidence produced continuously. Vulnerability escapes to production fell from 23 to 13 a year, 37 malicious package
 versions were blocked in the first year of the internal registry, and the share of engineers who agreed that security

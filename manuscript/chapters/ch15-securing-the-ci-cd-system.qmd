@@ -739,7 +739,7 @@ administrators moved to privileged accounts with hardware keys, audit logs strea
 default job token became read-only. Second, organization rulesets protected default and release branches and
 workflow files in all 40 repositories. Third, pull request builds were moved to an untrusted runner group without
 secrets, and shared runners were replaced by ephemeral ones. Fourth, the 14 long-lived cloud credentials were
-replaced by federated roles generated from templates. Fifth, remaining secrets moved to the external secrets
+replaced by federated roles generated from templates, except three for a legacy registry. Fifth, remaining secrets moved to the external secrets
 manager. Throughout, repositories adopted the shared build and deployment templates, which carried most of the new
 controls.
 
@@ -747,7 +747,8 @@ controls.
 
 **Costs and measures.** The work took about 110 person-days of platform team time over two quarters and about two
 days per product team. Deployments continued at about 120 a week with no outage caused by the changes. At the end,
-all 40 repositories had organization rulesets, no long-lived cloud credentials remained, pull request builds had no
+all 40 repositories had organization rulesets, only the three credentials of the legacy registry remained until it was retired in the following quarter
+(Section 15.3), pull request builds had no
 secrets, all runners were ephemeral, and the security operations team received platform audit logs. A purple team
 exercise that started from a compromised developer laptop, the year after, could not reach production through the
 pipeline; it was stopped at the deployment trust policy.
