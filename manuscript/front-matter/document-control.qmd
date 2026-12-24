@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.6.2 |
+| Version | 1.7.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, in 22 of the 23 chapters (Chapter 6 already had a figure in every section), such as failing closed (Chapter 5), keyless signing (Chapter 13), exceptions as code (Chapter 17) and the evidence store (Chapter 22), for 122 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 19 sources, among them CISA's *Product Security Bad Practices* and *Secure by Demand Guide*, NISTIR 8397, the OpenSSF *Principles for Package Repository Security*, *Framing Software Component Transparency* and books on threat modelling, secure coding, SBOMs and vulnerability management; Appendix G lists the new standards and guides; toolkit 0.44.1: on a phone, the table of contents opens on the left |
+| 1.7.0 | December 2026 | Reference cards redrawn: every card stands upright in every edition and is followed by its boxes as text (What it is, Key Takeaways and When to Use This Chapter; for the book card, the Objectives and where to start), and a box that does not fit moves whole to the next page; in Word the card is drawn with native shapes and text boxes laid out as in the PDF, so every word can be searched and edited; the book card prints at the full text width (toolkit 0.48.0) |
 | 1.6.2 | December 2026 | Corrections: provenance written by the build's own steps is SLSA build level 1 (13.6); three legacy-registry credentials remained for one more quarter (15.6); the 22 gaps are defined and the programme costs reconciled (2.6, 23.6); the agent checklist asks for a control that breaks the path (10.6) |
 | 1.6.1 | December 2026 | Web reference cards sit on the page colour: the light card no longer draws a white background of its own; PDF and Word are unchanged (toolkit 0.46.0) |
 | 1.6.0 | December 2026 | Reference cards: the Introduction opens the book with a card of its parts and chapters, and every chapter has a card after "When to Use This Chapter" (one of nine shapes chosen from what the chapter holds, such as its worked example, review checklist, options compared, main table, sections as steps, levels or the cycle of its Key Takeaway), each quoting the chapter word for word; in the PDF and Word editions each card has a page of its own (toolkit 0.45.0) |
