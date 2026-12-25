@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.8.0 |
+| Version | 1.9.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, in 22 of the 23 chapters (Chapter 6 already had a figure in every section), such as failing closed (Chapter 5), keyless signing (Chapter 13), exceptions as code (Chapter 17) and the evidence store (Chapter 22), for 122 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 19 sources, among them CISA's *Product Security Bad Practices* and *Secure by Demand Guide*, NISTIR 8397, the OpenSSF *Principles for Package Repository Security*, *Framing Software Component Transparency* and books on threat modelling, secure coding, SBOMs and vulnerability management; Appendix G lists the new standards and guides; toolkit 0.44.1: on a phone, the table of contents opens on the left |
+| 1.9.0 | December 2026 | Reference cards gathered on one Reference Cards page at the end of the book (on the web, under Study this book), no longer inside the Introduction and each chapter, and without the boxes that repeated the chapter's text (toolkit 0.50.0) |
 | 1.8.0 | December 2026 | Learning inside the book: Appendix I, Answers to the Review Questions (one short answer per review question, each restating the section it cites); a "Practice this chapter" box after each chapter's Review Questions (with a QR code in the PDF, Word and EPUB editions); a "Study this book" section with an overview, practice by chapter (flashcards, quiz, mind map with its own control bar, guided tour and per-chapter downloads), reading paths by role, a final exam and the book's flashcards as Anki and CSV downloads. No chapter text changes. |
 | 1.7.0 | December 2026 | Reference cards redrawn: every card stands upright in every edition and is followed by its boxes as text (What it is, Key Takeaways and When to Use This Chapter; for the book card, the Objectives and where to start), and a box that does not fit moves whole to the next page; in Word the card is drawn with native shapes and text boxes laid out as in the PDF, so every word can be searched and edited; the book card prints at the full text width (toolkit 0.48.0) |
 | 1.6.2 | December 2026 | Corrections: provenance written by the build's own steps is SLSA build level 1 (13.6); three legacy-registry credentials remained for one more quarter (15.6); the 22 gaps are defined and the programme costs reconciled (2.6, 23.6); the agent checklist asks for a control that breaks the path (10.6) |
