@@ -172,10 +172,10 @@ Choose how penetration tests are scoped.
 
 ## 9.2 Testing Methodologies {#sec-testing-methodologies}
 
-Penetration testing is a craft, but it benefits from method. Published methodologies give structure,
-make results comparable and help the organization judge whether a test was thorough. Different questions
-also need different kinds of test. This section covers methodologies, test types and how to judge the
-quality of a test.
+Penetration testing is a craft, but it benefits from method. Published methodologies give structure, make
+results comparable and help the organization judge whether a test was thorough. Different questions also
+need different kinds of test. This section covers methodologies, test types, how to judge the quality of
+a test, and tests of resistance to reverse engineering.
 
 ![Figure 9.2 — Choosing the kind of test for the question](../../assets/diagrams/rendered/ch09-test-types.png){#fig-9-2 width="100%"}
 
@@ -301,6 +301,39 @@ bounty programme or an internal tester finds serious weaknesses in a system shor
 penetration test, the test was probably shallow. Some organizations also include a known weakness in the
 scope, with the testers' agreement in advance, to calibrate coverage. Over a few years, these comparisons
 show which firms and testers deliver.
+
+### 9.2.6 Testing Resistance to Reverse Engineering
+
+**Definition.** A test of resistance to reverse engineering examines what a skilled person can learn from
+the delivered app, or change in it, within a fixed time.
+
+**Purpose.** The test shows whether anything in the app depends on nobody looking inside.
+
+**What it includes.** The release build from the store, plus a build without protections so that the time
+is not spent only on removing them; a fixed effort, such as five days; a search for keys, internal
+addresses and hidden functions; removal of checks in the app; requests to the server from a changed app;
+and, if the app claims them, the resilience controls of the OWASP Mobile Application Security
+Verification Standard, tested with the cases of its Testing Guide (Section 9.2.1).
+
+The value of the test lies in how the results are judged.
+
+| Result | Judgement |
+| :--- | :--- |
+| The code can be read | Expected; no finding |
+| A secret in the app gives access to data or functions | High or critical, depending on what it opens; revoke it and move the function to the server |
+| An identifier that is meant to be public, such as a restricted map key | No finding if its restrictions work |
+| The server accepts a forbidden action from a changed app | Severity according to the action (Section 9.4.2); the check is missing on the server |
+| A protection that was meant to hold for five days was removed in two | Finding only if the app relies on the protection |
+
+**Why it is needed.** Functional tests use the app as it was built, and everything works as intended. An
+attacker changes the app or sends requests without it. A changed copy leaves out the check of the
+discount and sends the result.
+
+Testers and attackers now both use AI tools to read compiled code. The test should therefore allow the
+tester such tools; otherwise the result understates what an attacker can do today. Agreements on tools
+and on confidential code belong in the rules of engagement (Section 9.1.3). Which parts belong on the
+server at all is an architecture decision, described in the [*Security Architecture
+Handbook*]({SEC:17.3}).
 
 **Example.** The reference retailer asked its testing firms to report against the OWASP Web Security
 Testing Guide test cases and to state which cases were not performed. For the kitchen scales, it selected a
@@ -779,6 +812,8 @@ definition of significant change that requires testing before release, even duri
 - [ ] Human findings are imported as data into the findings store and owning teams' backlogs.
 - [ ] Every fix has a regression test, and high and critical findings are retested.
 - [ ] Significant changes, including new payment methods, are tested before release.
+- [ ] Mobile apps are also tested with a changed client, and no secret shared by all copies is in the
+  app.
 :::
 
 ## 9.7 Chapter Review
@@ -820,3 +855,5 @@ definition of significant change that requires testing before release, even duri
 - CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.
 - Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*. RFC 9116,
   IETF, 2022.
+- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP,
+  current version.

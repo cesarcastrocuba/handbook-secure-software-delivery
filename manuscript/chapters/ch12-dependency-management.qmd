@@ -445,9 +445,9 @@ Choose how dependency updates are merged.
 ## 12.4 Dependency Confusion and Typosquatting {#sec-dependency-confusion}
 
 Some of the most effective dependency attacks exploit names rather than code: a public package that takes
-the name of an internal one, or a name that differs from a popular package by one character. Others exploit
-installation itself, through scripts that run when a package is installed. This section covers defences
-against these attacks.
+the name of an internal one, or a name that differs from a popular package by one character. Others
+exploit installation itself, through scripts that run when a package is installed. This section covers
+defences against these attacks, including packages that spread themselves.
 
 ![Figure 12.4 — Defences against dependency confusion and lookalike packages](../../assets/diagrams/rendered/ch12-name-attacks.png){#fig-12-4 width="100%"}
 
@@ -553,6 +553,46 @@ The response to a malicious package report differs from the response to a vulner
 internal registry show which machines and pipelines downloaded the package; those machines must be treated as
 compromised, and credentials available to them rotated. This is an incident, handled with the detection team
 as described in the [*Detection and Incident Response Handbook*]({DIR:16.5}).
+
+### 12.4.6 Packages That Spread Themselves
+
+**Definition.** A self-spreading package steals the publishing rights of its victims and uses them to
+publish infected versions of their packages.
+
+**Purpose.** Knowing the mechanism shows which control stops the chain, and what must be done first in an
+incident.
+
+**What it includes.** Theft of registry, source control and cloud tokens during installation; new
+versions of all packages that the victim may publish; copies of the stolen data in public repositories;
+and spread to everyone who installs the new versions.
+
+**Why it is needed.** A single careless installation turns the organization from a victim into a
+distributor. In September 2025, the United States agency CISA warned of a worm that had compromised more
+than 500 packages in the largest JavaScript registry. Further waves followed in November and December
+2025 and in 2026.
+
+Each link of the chain has a control. The delay for new versions (Section 12.3.3) and disabled install
+scripts (Section 12.4.3) prevent most first infections; code that runs only when the package is imported
+gets past the second. Some variants also write themselves into agent hooks and editor tasks, where they
+survive the removal of the package (Section 10.3.6). Restricted outbound connections make it harder to
+send stolen tokens away, but not impossible, because these worms also use the source control platform,
+which is normally allowed. An alert for new public repositories and unexpected pushes closes part of this
+gap. Phishing-resistant sign-in protects the accounts of the maintainers.
+
+Publishing through the pipeline's identity (Section 15.3.1) removes the long-lived token that these worms
+look for first. It does not protect a pipeline that itself runs infected code: in May 2026, a variant
+took short-lived tokens from the memory of a build runner and published infected versions with valid
+provenance. The publishing job therefore runs separately from build and test, installs no unreviewed
+dependencies, accepts only one named workflow and environment, and waits for an approval.
+
+In an incident, the order matters. The infected machine is disconnected from the network first, but not
+cleaned, and its disk is preserved. Tokens are then revoked and reissued from a clean machine. On the
+infected machine, the malware would read the new tokens, and some variants delete the user's files as
+soon as a stolen token stops working. Then the team lists every package that the affected accounts and
+pipelines may publish, compares the published versions with the source, withdraws infected versions and
+reports them to the registry. It also searches repositories for added workflows, hooks and agent
+settings. The machine is rebuilt, not cleaned. Customers of an infected version are informed as described
+in Chapter 21.
 
 **Example.** The reference retailer published all internal packages under an organization scope reserved on
 the public npm registry and configured the internal registry never to proxy public packages in that scope.
@@ -770,6 +810,8 @@ security fix.
 - [ ] Install scripts are disabled by default, with an allow-list.
 - [ ] The organization's own packages are published from CI with federated credentials and provenance.
 - [ ] A short open source policy maps each rule to a tool, has owners and reports adherence.
+- [ ] The response to a self-spreading package is rehearsed: disconnect, preserve, revoke from a clean
+  machine, compare published versions, rebuild.
 :::
 
 ## 12.7 Chapter Review
@@ -805,3 +847,7 @@ security fix.
 - Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies". 2021.
 - Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package
   Repository Security*. OpenSSF, 2024.
+- Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting npm
+  Ecosystem". CISA alert, 23 September 2025.
+- Akamai Security Intelligence Group. "Mini Shai-Hulud: The Worm Returns and Goes Public". Akamai, 15 May
+  2026.

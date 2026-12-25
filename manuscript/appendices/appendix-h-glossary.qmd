@@ -69,6 +69,7 @@ Where a framework, standard or specification is named, the definition gives its 
 | Golden path | See paved road. | 16.4.2 |
 | Guardrail | A control that keeps teams within safe limits while letting them move fast, often automated. | 17.2.1 |
 | Hermetic build | A build whose inputs are all declared and fetched before the build, which then runs without network access. | 13.1.2 |
+| Hook (agent) | A command that runs automatically at a fixed point of an agent's work. | 10.3.6 |
 | IaC | Infrastructure as code: defining infrastructure in declarative, version-controlled files applied by tools. | 16.1.1 |
 | in-toto | A framework and format for signed attestations about the steps and artefacts of a software supply chain. | 13.3.2 |
 | Install script | Code that a package manager runs when installing a package; a common vector for malicious packages. | 12.4.3 |
@@ -87,6 +88,7 @@ Where a framework, standard or specification is named, the definition gives its 
 | Network policy | A declaration of which pods may connect to which destinations in a cluster. | 18.3.4 |
 | Non-human identity | An identity used by software, such as a pipeline, workload, bot or agent. | 15.3.5 |
 | OpenVEX | A lightweight format for VEX statements. | 14.3.2 |
+| Patch gap | The time between the publication of a fix and its installation, during which the fix shows attackers where the flaw is. | 20.3.6 |
 | Paved road | A supported, opinionated path for a common engineering task that includes security controls by default. | 1.4.4, 23.3.1 |
 | Penetration test | A time-boxed attempt by skilled testers to find and exploit weaknesses within agreed rules. | 9.1.1 |
 | Pipeline | An automated sequence of jobs that builds, tests and deploys software. | 1.2.1 |
@@ -120,8 +122,10 @@ Where a framework, standard or specification is named, the definition gives its 
 | Security context | Pod and container settings controlling user, privileges, capabilities and file system. | 18.3.1 |
 | Security signal | A runtime measure indicating whether a change has weakened security, used in canary analysis. | 19.2.2 |
 | Segregation of duties | Ensuring no single person can make and release a change without independent review. | 22.5.2 |
+| Self-spreading package | A malicious package that steals publishing rights and uses them to publish infected versions of other packages. | 12.4.6 |
 | Shift left | Moving security activities earlier in delivery, where feedback is cheaper. | 1.3.1 |
 | Signature verification | Checking that an artefact was signed by a trusted identity before using it. | 13.5.1 |
+| Skill (agent) | A package of instructions, often with scripts, that an agent loads for a task. | 10.3.6 |
 | SLSA | Supply-chain Levels for Software Artifacts: an OpenSSF framework of levels for build and source integrity. | 11.3.1, 13.2 |
 | SPDX | Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962. | 14.1.2 |
 | SSDF | Secure Software Development Framework: NIST SP 800-218, a set of outcome-based secure development practices. | 2.1.1 |

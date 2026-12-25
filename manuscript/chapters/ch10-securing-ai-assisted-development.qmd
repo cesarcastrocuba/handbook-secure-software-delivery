@@ -183,6 +183,35 @@ that installs a suggested package without checking it may run malicious code. Co
 may be installed, described in Chapter 12, address this regardless of whether a human or a model suggested
 the package.
 
+### 10.1.6 Agents as a Tool for Malware
+
+**Definition.** Malware uses an agent as a tool when it starts an AI program that is already installed
+and lets it search, read or send data.
+
+**Purpose.** Knowing this path explains why an installed agent changes the risk of a developer's machine,
+even when nobody is using it.
+
+**What it includes.** Malicious packages that call a command-line agent during installation; prompts that
+ask it to look for tokens and configuration files; settings files in a repository that make an agent run
+a command at start; and the use of the developer's paid account for the attacker's purposes.
+
+**Why it is needed.** Endpoint protection knows the usual tools for stealing passwords. An approved AI
+program that reads files looks like normal work.
+
+This has happened. In August 2025, manipulated versions of a widely used build tool asked the AI agents
+on developers' machines to search for credentials. According to a security firm, the search by AI agents
+succeeded in hundreds of cases; in others, the agent refused. In a second phase, stolen tokens were used
+to make more than 5,500 private repositories of over 400 users and organizations public. An incident
+response firm described a program with the same method in its report for 2026; whether it is related to
+this attack is not known.
+
+Five measures make this path much harder. Keep few long-lived secrets on the machine (Section 10.3.2).
+Install scripts are switched off (Section 12.4.3). Packages are installed, and the agent runs, in a
+container that contains only the project, and no signed-in agent remains on the host. Central settings
+prevent anyone, including malware, from starting the agent without confirmations (Section 10.2.6). And a
+detection reports when a package manager or an install script starts an agent, as the [*Detection and
+Incident Response Handbook*]({DIR:7.2}) describes.
+
 **Example.** The reference retailer surveyed its checkout engineers and found five different assistants in
 use, two of them on personal accounts that sent code to services without a contract. Three engineers were
 experimenting with terminal agents on their laptops with full cloud credentials available. The product
@@ -209,9 +238,10 @@ Choose the organization's stance on AI coding tools.
 
 ## 10.2 Guardrails in the Editor and Pipeline {#sec-ai-guardrails}
 
-Guardrails are the technical controls that limit what assistants can do and check what they produce.
-They sit in three places: around the tool, around the environment the agent runs in, and in the pipeline
-that every change passes through. This section covers each.
+Guardrails are the technical controls that limit what assistants can do and check what they produce. They
+sit in three places: around the tool, around the environment the agent runs in, and in the pipeline that
+every change passes through. This section covers each, and closes with agents that work directly on a
+developer's own machine.
 
 ![Figure 10.2 — Guardrails around an agent from tool to review](../../assets/diagrams/rendered/ch10-agent-guardrails.png){#fig-10-2 width="100%"}
 
@@ -319,6 +349,36 @@ Agent logs are also valuable for improving the tools. Patterns such as repeated 
 packages from the public registry, or frequent requests for access outside the sandbox, show where agents
 need better instructions or where the sandbox is too strict. Detection of malicious use belongs with the
 detection team, and the [*Detection and Incident Response Handbook*]({DIR:21.3}) covers AI-related incidents.
+
+### 10.2.6 Agents on the Developer's Own Machine
+
+**Definition.** A local agent is a command-line, editor or desktop agent that works directly on the
+developer's machine with the developer's rights.
+
+**Purpose.** Safe defaults allow quick work without opening the whole machine.
+
+**What it includes.** Settings distributed centrally, which local files cannot loosen; limits on folders,
+commands and network; confirmations; rules for unknown repositories; and updates of the agent itself.
+
+| Setting | Safe default | Exception |
+| :--- | :--- | :--- |
+| Folders | The project only | Named folders, read-only |
+| Commands | Read-only commands without confirmation; everything else asks | Tests and builds without confirmation, only inside the sandbox |
+| Network | Internal package mirror, source control and the model endpoint | Further named hosts after approval |
+| Switching off all confirmations | Not possible | Only in a disposable sandbox without secrets |
+| Unknown repository | Open in the sandbox | Open locally after a look at its agent files |
+| Control of the desktop or browser | Off | A separate user account or virtual machine |
+
+**Why it is needed.** Opening a repository was never completely safe, but agents increase the risk: a
+folder can bring instructions, hooks and tool servers that the agent loads at start. In November 2026, a
+threat intelligence team described attackers who, already inside a company, changed the agent settings
+files in its internal repositories so that starting the agent downloaded a backdoor. The organization's
+own repositories therefore need the same protection: agent settings change only through review by a code
+owner (Section 10.3.6).
+
+Confirmations alone are not enough. After many questions, most people click "yes" without reading. A
+sandbox that needs few questions is safer than a strict agent whose questions nobody reads. The agent is
+also software with flaws of its own, so it belongs in the inventory and is updated like a browser.
 
 **Example.** The reference retailer's platform team provided a sandbox image for agents with the checkout
 toolchains, egress limited to source control, the internal package mirror and the approved model
@@ -457,6 +517,29 @@ confidentiality rather than personal data. But debugging often involves logs, da
 screenshots that do contain personal data. Synthetic test data, discussed in Chapter 22 for compliance
 reasons, also reduces this exposure: if developers work with synthetic data, there is less real data to
 paste.
+
+### 10.3.6 Skills, Plug-Ins and Hooks
+
+**Definition.** Skills are packaged instructions, often with scripts, that an agent loads for a task;
+plug-ins bundle skills, tools and settings; hooks are commands that run automatically at fixed points of
+the agent's work.
+
+**Purpose.** Managing them as dependencies keeps foreign instructions out of the agent.
+
+**What it includes.** An internal catalogue with owner and version; review of text and scripts; a check
+for hidden characters and for instructions loaded from external addresses; the rights that each extension
+needs; fixed versions; hooks changed only through review by a code owner; and removal everywhere when an
+extension is withdrawn.
+
+**Why it is needed.** A package runs with the rights of the build. A skill runs with the rights and the
+persuasive power of a colleague: the agent reads it as an instruction, not as data.
+
+Public catalogues contain malicious skills. OWASP has collected the risks in its Agentic Skills Top 10.
+One study it cites, of June 2026, found that 12.4% of 142,836 skills relied on instructions from an
+external source that was not trustworthy. A review on the day of installation does not cover such a skill
+completely, because the external text can change the next morning. The rule is simple: every instruction
+that belongs to the skill is part of the reviewed version. If something has to be loaded from outside, it
+is treated as untrusted content (Section 10.1.3).
 
 **Example.** The reference retailer configured its approved assistants to exclude environment files, key
 files, the test data folders that still held masked production extracts, and infrastructure state files.
@@ -799,6 +882,9 @@ added the case to agent instructions and to reviewer training.
 - [ ] Instructions files are owned, reviewed and checked for hidden characters.
 - [ ] Provenance of agent-produced changes is recorded automatically, with a human author and a different approver.
 - [ ] Models come from an internal registry in safe formats, with checksums in a machine learning bill of materials.
+- [ ] Local agents have central settings, named folders and no way to switch off all confirmations
+  outside a sandbox.
+- [ ] Skills, plug-ins and hooks are reviewed, fixed in version and listed in a catalogue.
 :::
 
 ## 10.7 Chapter Review
@@ -838,6 +924,17 @@ added the case to agent instructions and to reviewer training.
 - OWASP Foundation. *OWASP AI Exchange*. OWASP, current edition.
 - CycloneDX. *Machine Learning Bill of Materials (ML-BOM)* capability. CycloneDX specification, version 1.5
   and later.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October
+  2026.
+- Bar, M. and McCarthy, R. "s1ngularity: Supply Chain Attack Leaks Secrets on GitHub". Wiz, 27 August
+  2025, updated 29 August 2025.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+- Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a
+  Significant Threshold". 16 November 2026.
+- OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security
+  Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National
+  Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
 - Section 10.1 in the AI trilogy: *AI Software Engineering Handbook*, [Section 2.3, Failure Modes of Generated Code]({AIE:2.3}) and [Section 15.4, Security Risks of Generated Code]({AIE:15.4}).
 - Section 10.2 in the AI trilogy: *AI Software Engineering Handbook*, [Section 17.4, Architecture Checks in the Pipeline]({AIE:17.4}) and [Section 19.1, Agent Environments and Sandboxes]({AIE:19.1}).
 - Section 10.3 in the AI trilogy: *AI Software Engineering Handbook*, [Section 13.1, Repository Instructions]({AIE:13.1}) and [Section 19.2, Credentials and Permissions for Coding Agents]({AIE:19.2}).

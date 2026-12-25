@@ -208,6 +208,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Human findings are imported as data into the findings store and owning teams' backlogs.
 - [ ] Every fix has a regression test, and high and critical findings are retested.
 - [ ] Significant changes, including new payment methods, are tested before release.
+- [ ] Mobile apps are also tested with a changed client, and no secret shared by all copies is in the app.
 
 ### D.6.10 Chapter 10: Securing AI-Assisted Development
 
@@ -222,6 +223,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Models come from an internal registry in safe formats, with checksums in a machine learning bill of materials.
 - [ ] Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory and context poisoning.
 - [ ] AI features have abuse cases, output handling rules and an evaluation suite that gates changes to models, prompts, sources and tools.
+- [ ] Local agents have central settings, named folders and no way to switch off all confirmations outside a sandbox.
+- [ ] Skills, plug-ins and hooks are reviewed, fixed in version and listed in a catalogue.
 
 ### D.6.11 Chapter 11: Software Supply Chain Threats
 
@@ -247,6 +250,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Install scripts are disabled by default, with an allow-list.
 - [ ] The organization's own packages are published from CI with federated credentials and provenance.
 - [ ] A short open source policy maps each rule to a tool, has owners and reports adherence.
+- [ ] The response to a self-spreading package is rehearsed: disconnect, preserve, revoke from a clean machine,
+  compare published versions, rebuild.
 
 ### D.6.13 Chapter 13: Build Integrity and Provenance
 
@@ -349,6 +354,10 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Most fixes flow through automated updates and rebuilds, ordered by the dependency graph.
 - [ ] Findings close only on evidence from the deployed artefact.
 - [ ] Reports show time to remediate, adherence and coverage, not only counts.
+- [ ] For exposed systems, remediation clocks start when the fix is available, and own fixes stay private until the
+  release and advisory appear.
+- [ ] An emergency update of a runtime or framework is rehearsed yearly and confirmed on the running process, not only
+  in the package list.
 
 ### D.6.21 Chapter 21: Product Security Incident Response and Disclosure
 
