@@ -18,6 +18,11 @@ the architectural treatment of AI-assisted development in {SW:25.3} and of guard
 against generated code in {SW:25.5}. Review of generated code was covered in
 [Chapter 6](ch06-secure-code-review.qmd).
 
+The AI trilogy develops the subject of this chapter in three books. The *Enterprise AI Governance
+Handbook* covers the enterprise level from {AIG:1.1}. The *AI Systems Architecture Handbook* covers
+the design of one AI system from {AIS:1.1}. The *AI Software Engineering Handbook* covers the
+software and the work with coding agents from {AIE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Developers use AI assistants, but nobody has decided which ones, with what data and under what rules.
 - Coding agents are being given access to repositories, terminals or pipelines.
@@ -833,3 +838,8 @@ added the case to agent instructions and to reviewer training.
 - OWASP Foundation. *OWASP AI Exchange*. OWASP, current edition.
 - CycloneDX. *Machine Learning Bill of Materials (ML-BOM)* capability. CycloneDX specification, version 1.5
   and later.
+- Section 10.1 in the AI trilogy: *AI Software Engineering Handbook*, [Section 2.3, Failure Modes of Generated Code]({AIE:2.3}) and [Section 15.4, Security Risks of Generated Code]({AIE:15.4}).
+- Section 10.2 in the AI trilogy: *AI Software Engineering Handbook*, [Section 17.4, Architecture Checks in the Pipeline]({AIE:17.4}) and [Section 19.1, Agent Environments and Sandboxes]({AIE:19.1}).
+- Section 10.3 in the AI trilogy: *AI Software Engineering Handbook*, [Section 13.1, Repository Instructions]({AIE:13.1}) and [Section 19.2, Credentials and Permissions for Coding Agents]({AIE:19.2}).
+- Section 10.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 4.3, Accountability for Generated Work]({AIE:4.3}) and [Section 15.5, Ownership and Comprehension]({AIE:15.5}).
+- Section 10.5 in the AI trilogy: *AI Software Engineering Handbook*, [Section 19.4, Supply Chain Controls for Agents]({AIE:19.4}); *Enterprise AI Governance Handbook*, [Section 18.2, Vendor and Model Due Diligence]({AIG:18.2}).
