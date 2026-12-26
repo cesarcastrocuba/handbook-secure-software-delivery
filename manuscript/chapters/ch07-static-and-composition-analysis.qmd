@@ -122,6 +122,26 @@ set of high-confidence rules; pull request analysis that reports on changed code
 branch for deeper analysis and for the baseline; and a standard results format, such as SARIF, that lets
 different tools report into the same interfaces.
 
+**Market examples (as of December 2026).** Tools by kind of analysis:
+
+| Kind | Open source | Commercial or hosted |
+| :--- | :--- | :--- |
+| Static analysis (SAST) | CodeQL (free for public code), Semgrep Community Edition, SonarQube Community Build | Checkmarx One, GitHub Advanced Security, Snyk Code, Veracode |
+| Composition analysis (SCA) and updates | Dependabot, OSV-Scanner, OWASP Dependency-Check, Renovate | Black Duck, Mend, Snyk Open Source, Sonatype Lifecycle |
+| Secrets detection | Gitleaks, TruffleHog | GitGuardian, GitHub secret scanning |
+| Images and SBOM generation | cdxgen, Grype, Syft, Trivy | Scanners of the container registries and cloud platforms |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Static analysers differ in the languages they understand, how easily custom rules are written and
+how many false positives they produce on the organization's code; a trial on real repositories
+answers this better than a feature list. Composition analysis tools differ in their data sources
+(Section 7.2.2) and in reachability analysis (Section 7.2.3). Update bots such as Dependabot and
+Renovate open pull requests for new versions, which turns findings into fixes. Secrets scanners
+differ in their detectors and in whether they check validity with the issuer. Many platforms now
+bundle several kinds, which simplifies integration; SARIF output keeps results portable between
+them.
+
 **Why it is needed.** A finding seen in the editor costs seconds to fix; the same finding seen in a
 quarterly report costs a context switch, a ticket and often a negotiation.
 
@@ -217,6 +237,24 @@ databases to find components with known weaknesses.
 **What it includes.** Public sources such as the CVE programme, the National Vulnerability Database, the
 OSV database and ecosystem advisories; commercial databases with additional analysis; version range data
 for each vulnerability; and severity ratings, usually based on the Common Vulnerability Scoring System.
+
+The sources differ in who maintains them and what they add:
+
+| Source | Maintained by | What it adds |
+| :--- | :--- | :--- |
+| CVE records | CVE Program, with numbering authorities | The identifier and a first description |
+| National Vulnerability Database (NVD) | NIST, United States | Scores and product names (CPE); enrichment has lagged since 2024 |
+| European Vulnerability Database (EUVD) | ENISA, under NIS2, since May 2025 | European identifiers, links to national advisories, exploited vulnerabilities |
+| OSV and ecosystem advisories | Open source, GitHub Advisory Database and package registries | Exact affected package versions per ecosystem |
+| Known Exploited Vulnerabilities and EPSS | CISA; FIRST | Evidence and probability of exploitation (Chapter 20) |
+
+No single source is complete or always current. NVD enrichment fell months behind from 2024, and in
+April 2025 the contract that funds the CVE Program came within a day of lapsing before it was
+extended. The episode showed how much of the ecosystem depends on one programme. OSV-style ecosystem
+data is the most precise for open-source packages, NVD and EUVD cover commercial products, and
+exploitation data decides priority. A composition analysis tool should draw on several sources and
+show which one produced each match, so that a gap in one source does not become a gap in the
+inventory.
 
 **Why it is needed.** Known vulnerabilities in dependencies are one of the most common ways applications
 are attacked, because exploits are often public once a vulnerability is announced.

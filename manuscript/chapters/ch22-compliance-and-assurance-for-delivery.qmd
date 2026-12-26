@@ -321,6 +321,48 @@ Choose how CRA technical documentation is produced.
 | Hybrid: generated evidence, written narrative | Most manufacturers | Balances effort and readability; narrative needs review per release |
 :::
 
+### 22.2.6 Product Liability for Software
+
+**Definition.** Product liability for software makes the manufacturer of a product with software
+liable, without proof of fault, for damage caused by a defect in that software.
+
+**Purpose.** It adds a civil-law consequence to the security and update duties that the CRA sets
+as product requirements.
+
+**What it includes.** The revised Product Liability Directive, (EU) 2024/2853, had to be transposed
+by 9 December 2026 and applies to products placed on the market after that date. Software is a
+product, however it is supplied, including software as a service. Free and open-source software
+developed or supplied outside a commercial activity is excluded. A product is defective when it does
+not provide the safety a person may expect, and the Directive names a lack of security updates and
+non-compliance with cybersecurity requirements as relevant circumstances. Manufacturers remain
+liable for updates they supply or should have supplied. Damage includes death, personal injury,
+including recognised psychological harm, damage to property and the destruction or corruption of
+data not used for professional purposes. Courts can order disclosure of evidence, and defectiveness
+is presumed in some cases, such as when the manufacturer fails to disclose. Claims expire ten years
+after the product was placed on the market, or 25 years for latent personal injury.
+
+For delivery, the consequences are practical. The evidence of Section 22.3 becomes the defence: it
+shows which version was released, which vulnerabilities were known and when updates were offered.
+The support period declared under the CRA defines how long updates are expected. Components from
+suppliers need contracts that pass liability back where their defect caused the damage.
+
+**Why it is needed.** Under the old Directive, software was rarely treated as a product, and
+victims had to prove fault. Now a missing security update can found a claim without proof of
+negligence. Organizations that sell software or devices with software must keep their delivery
+evidence for at least as long as claims can be made.
+
+**Example.** The reference retailer sells own-brand smart scales and a mobile app for its loyalty
+programme. Its legal team classified the scales' firmware and the app as products under the new
+Directive. The delivery team extended the retention of release evidence for these two products from
+three years to eleven, and the supplier contract for the scales' firmware was amended to cover
+security updates for the declared support period.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Deleting evidence on the usual schedule. Pipelines keep logs and attestations for months, while
+claims can come years later. Set retention for products under the Directive from the liability
+period, not from the storage budget.
+:::
+
 ## 22.3 Evidence From Pipelines {#sec-pipeline-evidence}
 
 The delivery system already records almost everything an auditor needs. The work is to collect it, keep it

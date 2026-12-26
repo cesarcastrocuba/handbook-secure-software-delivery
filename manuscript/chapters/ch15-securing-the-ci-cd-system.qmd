@@ -200,6 +200,28 @@ the organization operates and registers with the service.
 runners for jobs that need special hardware, network access to internal systems, larger resources or specific
 compliance; and hybrid models with hosted runners for most jobs and self-hosted for exceptions.
 
+**Market examples (as of December 2026).** Delivery platforms and their security features:
+
+| Platform | Hosted and self-hosted runners | Workload identity federation | Notes |
+| :--- | :--- | :--- | :--- |
+| Azure DevOps (Azure Pipelines) | Both | Yes, to Azure and other clouds | Integrated with Azure Boards and Repos |
+| GitHub Actions | Both | Yes (OIDC) | Marketplace of third-party actions to pin and review |
+| GitLab CI/CD | Both | Yes (OIDC) | Self-managed edition for full control |
+| Jenkins | Self-hosted only | Through plug-ins | Largest plug-in ecosystem; plug-ins are a supply chain |
+| Buildkite, CircleCI | Both or hosted | Yes (OIDC) | Hosted control plane with own agents |
+| Argo CD, Flux, Tekton | Self-hosted, on Kubernetes | Through Kubernetes identities | Pull-based deployment (GitOps) and pipelines as Kubernetes resources |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Platforms bundled with source hosting, such as GitHub Actions, GitLab CI/CD and Azure DevOps, share
+identity and permissions with the repositories, which simplifies access control and concentrates
+risk in one tier 0 system (Section 15.1.5). Jenkins gives full control and a large plug-in
+ecosystem, and each plug-in is code with the platform's privileges. Hosted services with own agents,
+such as Buildkite and CircleCI, separate the control plane from the machines that hold secrets.
+Pull-based deployment tools let the cluster fetch its desired state, so that the pipeline needs no
+credentials for production. Whatever the platform, the controls of this chapter apply: ephemeral
+runners, federation instead of stored keys, protected workflow files and least privilege per job.
+
 **Why it is needed.** Self-hosted runners are often set up for convenience and then run untrusted code with
 access to internal networks, a combination attackers have exploited in public projects.
 
@@ -472,6 +494,23 @@ tags, such as required reviews, required status checks and restrictions on force
 required status checks; dismissal of approvals on new commits; restrictions on force pushes, deletion and
 history rewriting; protection of release tags; and rules applied at organization level so that new repositories
 inherit them.
+
+**Market examples (as of December 2026).** The same controls carry different names on each hosting
+platform:
+
+| Platform | Branch protection | Required reviewers | Required checks |
+| :--- | :--- | :--- | :--- |
+| Azure Repos | Branch policies | Required reviewers, automatically included reviewers | Build validation |
+| Bitbucket | Branch restrictions | Default reviewers, merge checks | Required builds |
+| GitHub | Rulesets and branch protection | CODEOWNERS with required review | Required status checks |
+| GitLab | Protected branches, push rules | CODEOWNERS, approval rules | Pipelines must succeed |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The concepts are the same everywhere: nobody pushes directly to the main branch, owners review
+changes to their code, and checks must pass before a merge. Differences lie in scope (repository,
+project or organization), in whether administrators can bypass the rules, and in audit logging.
+Organization-wide rules, where the platform offers them, prevent each repository from drifting.
 
 **Why it is needed.** Without protection, a developer or a stolen token can push directly to the default branch,
 bypassing review and checks.

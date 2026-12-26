@@ -179,6 +179,10 @@ sibling security books.
 
 ## Part V — Vulnerabilities, Compliance and Performance
 
+- European Union. *Directive (EU) 2024/2853 on liability for defective products*. 2024.
+- ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.
+- The Record. "CISA extends CVE program contract with MITRE for 11 months amid alarm over potential
+  lapse". April 2025.
 - CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
 - Cybersecurity and Infrastructure Security Agency. *Stakeholder-Specific Vulnerability Categorization Guide*. CISA, 2022.
 - DORA. *Accelerate State of DevOps Report*. Google Cloud, current edition.
@@ -206,3 +210,20 @@ sibling security books.
 - React Team. "Critical Security Vulnerability in React Server Components". React Blog, 3 December 2025.
 - Vijayan, J. "AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties". *Dark Reading*, 8 April 2026.
 - Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8 June 2026.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products as examples, not as
+recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps
+  (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security,
+  Copilot, secret scanning), GitLab, Jenkins.
+- Cloud Native Computing Foundation and open-source projects: Argo CD, cdxgen, Checkov, CodeQL,
+  Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent,
+  OSV-Scanner, OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy,
+  TruffleHog.
+- Cedar policy language. *Cedar documentation*.
+- Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
+  Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
+  Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.

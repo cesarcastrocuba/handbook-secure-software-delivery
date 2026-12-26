@@ -258,6 +258,25 @@ training use and data location; central configuration, such as disabling suggest
 code where licensing matters and restricting connected plug-ins; enforcement through single sign-on and
 device management; and a request process for new tools.
 
+**Market examples (as of December 2026).** Approval looks different for each mode of use:
+
+| Mode | Examples | Controls to decide |
+| :--- | :--- | :--- |
+| Assistant in the editor | Cursor, GitHub Copilot, JetBrains AI Assistant, Windsurf | Data terms, public-code filter, connected tools |
+| Agent in the terminal | Claude Code, Codex CLI, Gemini CLI | Command permissions, sandbox (Section 10.2.2), credentials in reach |
+| Agent in the cloud that opens pull requests | Copilot coding agent, Devin, Jules | Repository scope, pipeline checks (Section 10.2.4), identity |
+| Review bot | Code review features of the hosting platforms and assistant vendors | What it may approve: comments only, never merges |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Assistants in the editor suggest and edit code while a person watches; the main risks are data
+exposure and plausible but insecure code. Agents in the terminal run commands on the developer's
+machine with the developer's rights, which makes sandboxing and permissions the central control.
+Cloud agents work unattended in a provider's environment and deliver pull requests, so repository
+scope and the checks on generated changes matter most. Review bots add a reader, never an approver.
+The *AI Software Engineering Handbook* describes these modes from the developer's side in
+{AIE:11.1}.
+
 **Why it is needed.** Unapproved tools may retain or train on source code and customer data; approved
 tools with default settings may connect to services the organization has not assessed.
 
