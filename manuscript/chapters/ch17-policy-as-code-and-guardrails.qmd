@@ -121,6 +121,27 @@ enforcement points.
 **What it includes.** Criteria such as coverage of input types, language accessibility, testing support, performance,
 operational footprint and community; a default engine per enforcement domain; and rules for introducing new ones.
 
+**Market examples (as of December 2026).**
+
+| Engine | Language | Typical domain |
+| :--- | :--- | :--- |
+| Open Policy Agent, with Conftest and Gatekeeper | Rego | General purpose: configuration files, Kubernetes, APIs |
+| Kyverno | YAML policies with CEL | Kubernetes admission and mutation |
+| Kubernetes validating admission policies | CEL | Built-in admission rules without an extra engine |
+| Checkov, KICS | Built-in rules, Python or YAML | Infrastructure as code scanning (Chapter 16) |
+| Cedar | Cedar | Application authorization |
+| HashiCorp Sentinel | Sentinel | Policies in HashiCorp products |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+Open Policy Agent covers the most domains with one language, which suits a central policy team
+that can learn Rego. Kyverno and the built-in admission policies are easier for platform engineers
+who already read Kubernetes manifests, and they cover only Kubernetes. Infrastructure scanners come
+with large rule libraries and fit the pull request stage. Cedar is designed for application
+permissions with formal analysis of policies. Sentinel is tied to one vendor's products. A common
+choice is one general engine, one Kubernetes engine and one scanner, which matches the advice to keep
+the set small.
+
 **Why it is needed.** Each tool brings its own policy mechanism; without a choice, the organization ends up with many
 languages and duplicated rules.
 

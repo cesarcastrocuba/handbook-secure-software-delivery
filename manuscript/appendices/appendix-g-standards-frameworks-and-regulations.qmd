@@ -99,6 +99,7 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
+| European Vulnerability Database (EUVD) | ENISA, under NIS2, since May 2025 | European vulnerability identifiers and exploited vulnerabilities | 7.2.2 |
 | CVSS | FIRST, version 4.0 (2023) | Severity scoring | 20 |
 | EPSS | FIRST, current | Probability of exploitation | 7, 20 |
 | SSVC | CISA guide (2022) | Decision tree for vulnerability prioritization | 20 |
@@ -115,6 +116,7 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
+| Product Liability Directive | EU, Directive (EU) 2024/2853; transposition by 9 December 2026 | No-fault liability for defective products, software included; missing security updates as a defect | 22.2.6 |
 | Cyber Resilience Act | EU, Regulation (EU) 2024/2847; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
 | PCI DSS | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
 | ISO/IEC 27001 | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |

@@ -169,6 +169,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Changes are classified by risk, and ownership rules enforce the required review level.
 - [ ] Large high-risk changes are split, and high-risk designs are reviewed before coding.
 - [ ] Generated code is labelled where it dominates a change and reviewed at least as critically.
+- [ ] Security agents run isolated under agreed data terms, feed the shared backlog, and skill packs are reviewed and pinned before use.
 - [ ] Automated findings appear only on changed lines, with a short, published list of blocking checks.
 - [ ] Merge policies require independent approval and cannot be bypassed without an audit trail.
 - [ ] Escape reviews feed checklists, rules and training, and review quality is sampled.

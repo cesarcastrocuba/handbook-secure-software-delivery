@@ -53,6 +53,7 @@ Where a framework, standard or specification is named, the definition gives its 
 | Ephemeral runner | A build runner created for a single job and destroyed afterwards, so no state survives between jobs. | 15.2.2 |
 | EPSS | Exploit Prediction Scoring System: FIRST's estimate of the probability that a vulnerability will be exploited. | 20.2.2 |
 | Escape | A vulnerability found late, in production or by external parties, that an earlier control should have caught. | 6.5.2 |
+| EUVD | European Vulnerability Database: ENISA's database of vulnerabilities, set up under NIS2. | 7.2.2 |
 | Evidence store | The system that collects delivery records into tamper-evident, retained, queryable storage for assurance. | 22.3.2 |
 | Exception as code | A policy or risk exception stored as structured data in a repository, with owner, scope and expiry. | 17.4.2 |
 | Evaluation suite | A set of scored test prompts, including attacks, run against an AI feature whenever its model, prompt, sources or tools change. | 8.3.4 |
@@ -97,6 +98,7 @@ Where a framework, standard or specification is named, the definition gives its 
 | Pod Security Standards | Kubernetes profiles — privileged, baseline and restricted — for workload security settings. | 18.3.1 |
 | Policy as code | Expressing rules as code that engines evaluate automatically, with tests and versioning. | 17.1.1 |
 | Policy engine | A component that evaluates policies against inputs and returns decisions. | 17.1.1 |
+| Product liability | No-fault liability of a manufacturer for damage caused by a defective product, which under Directive (EU) 2024/2853 includes software. | 22.2.6 |
 | Product with digital elements | Under the CRA, a software or hardware product and its remote data processing solutions. | 3.5.1 |
 | Progressive delivery | Releasing a change gradually to increasing shares of users or traffic. | 19.2.1 |
 | Prompt injection | Instructions hidden in content an AI system processes that cause it to act against its user's intent. | 10.1.3 |
