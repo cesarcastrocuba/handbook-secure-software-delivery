@@ -223,6 +223,9 @@ recommendations. Their documentation is updated continuously and is cited withou
   Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent,
   OSV-Scanner, OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy,
   TruffleHog.
+- Security agents and skill packs, from their documentation: Anthropic Claude Security, Google
+  CodeMender, OpenAI Codex Security; Anthropic-Cybersecurity-Skills (community project on GitHub,
+  not affiliated with Anthropic).
 - Cedar policy language. *Cedar documentation*.
 - Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
   Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,

@@ -438,6 +438,57 @@ an agent were labelled and required the same review level as human changes. In a
 changes, reviewers raised security comments on 14%, compared with 9% for unlabelled changes; the most
 frequent were missing object-level authorization and overly broad exception handling.
 
+### 6.3.6 Security Agents and Skill Packs
+
+**Definition.** A security agent is an AI agent that reads a codebase, looks for weaknesses, tries to
+confirm each finding and proposes a patch. A skill pack is a collection of instructions and scripts
+that a general coding agent loads to perform security tasks such as code review, threat modelling or
+testing.
+
+**Purpose.** Both promise review at a depth and speed that people cannot reach alone. Placing them
+in the review process deliberately keeps that promise from weakening the controls around them.
+
+**What it includes.** The repositories an agent may read and the data terms that apply to them; the
+environment in which it runs proofs of concept; who triages its findings and who approves its
+patches; how its findings enter the same backlog as those of other analysers (Chapter 7); and, for
+skill packs, the review, pinning and approved catalogue that apply to any other extension of an
+agent (Section 10.3).
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What to check |
+| :--- | :--- | :--- |
+| Security agents from model makers | Claude Security (Anthropic), CodeMender (Google), Codex Security (OpenAI) | Preview or beta status; how a finding is confirmed; where proofs of concept run; data terms for the code read |
+| Community skill packs | Anthropic-Cybersecurity-Skills, an independent collection of about 800 skills that is not affiliated with Anthropic, and similar collections | Publisher and licence; what each skill runs or downloads; dual-use offensive content |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The two kinds solve different problems. Security agents from model makers scan a repository, trace
+data across files and try to prove a finding before reporting it: one builds the code and runs a
+proof-of-concept exploit in a sandbox, another passes every finding through an adversarial check.
+Each proposes a patch that a person reviews and approves. Confirmation cuts the false positives that
+make teams ignore classic scanners, but the agent reads the whole repository and runs code, so it
+needs the data terms, the isolation and the access limits of any agent with those rights
+({AIE:19.1} in the *AI Software Engineering Handbook*). A patch from the same family of models that
+wrote the code is not an independent review (Section 6.3.4).
+
+Skill packs work the other way: they turn a general coding agent into a security assistant by adding
+hundreds of playbooks. Their risk is the one described in Section 10.3.6. A skill is code that runs
+with the developer's rights, a pack name can suggest a maker that has nothing to do with it, and
+offensive playbooks are meant for authorized testing only. Teams install the few skills they need
+from a reviewed and pinned copy, not the whole pack from its public source.
+
+**Why it is needed.** These tools arrive through individual developers before any policy exists.
+Without one, the same repository is scanned by several agents under different data terms, findings
+sit outside the backlog and nobody knows which skills run on which laptop.
+
+**Example.** The reference retailer tried a security agent on the checkout service for four weeks. It
+reported 31 findings; 9 were confirmed by a proof of concept in an isolated environment, and 7 of the
+proposed patches were merged after review by the champion. The findings were imported into the same
+backlog as the static analysis results. A review of a public skill pack that developers had
+installed found three skills that downloaded scripts at run time; the pack was removed, and twelve
+skills were copied into the internal catalogue after review.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Trust by fluency. Generated code reads cleanly, has comments and comes with passing tests, so reviewers
 approve it faster than human code. The tests check nothing important and an authorization check is
