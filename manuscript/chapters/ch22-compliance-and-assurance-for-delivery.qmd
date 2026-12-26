@@ -305,22 +305,6 @@ build assembled, per firmware release, the risk assessment from the threat model
 test reports from the pipeline, the vulnerability handling procedure and PSIRT records. A gap review against Annex I
 found three items to strengthen, including documented secure-by-default settings for the scales' companion app.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-CRA as a document project. The organization hires consultants to write a technical file once, disconnected from the
-delivery system. The file is outdated by the next release. Generate as much of the technical documentation as possible
-from the repositories and pipelines, per release.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how CRA technical documentation is produced.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Written manually per product | Few, rarely changing products | Simple start; goes stale quickly |
-| Generated per release from delivery evidence | Frequent releases; mature pipelines | Current and consistent; tooling investment |
-| Hybrid: generated evidence, written narrative | Most manufacturers | Balances effort and readability; narrative needs review per release |
-:::
-
 ### 22.2.6 Product Liability for Software
 
 **Definition.** Product liability for software makes the manufacturer of a product with software
@@ -361,6 +345,22 @@ security updates for the declared support period.
 Deleting evidence on the usual schedule. Pipelines keep logs and attestations for months, while
 claims can come years later. Set retention for products under the Directive from the liability
 period, not from the storage budget.
+:::
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+CRA as a document project. The organization hires consultants to write a technical file once, disconnected from the
+delivery system. The file is outdated by the next release. Generate as much of the technical documentation as possible
+from the repositories and pipelines, per release.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how CRA technical documentation is produced.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Written manually per product | Few, rarely changing products | Simple start; goes stale quickly |
+| Generated per release from delivery evidence | Frequent releases; mature pipelines | Current and consistent; tooling investment |
+| Hybrid: generated evidence, written narrative | Most manufacturers | Balances effort and readability; narrative needs review per release |
 :::
 
 ## 22.3 Evidence From Pipelines {#sec-pipeline-evidence}
