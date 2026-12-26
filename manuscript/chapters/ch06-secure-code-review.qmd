@@ -401,6 +401,26 @@ or suggest security issues to human reviewers.
 issues, labelled as machine-generated; answers to reviewer questions about the code; and rules that a
 human still approves the change.
 
+Review bots have become common on public repositories. Counts of review events by bot accounts in
+2025 and 2026 put a handful of them far ahead of the rest.
+
+**Market examples (as of December 2026).**
+
+| Kind | Examples | What differs |
+| :--- | :--- | :--- |
+| Review in the platform or the coding agent | Codex (OpenAI), Copilot code review (GitHub), Devin (Cognition) | Part of a tool the team already licenses; reviews on request or for every pull request, often with a suggested fix |
+| Dedicated review services | CodeRabbit, Greptile | Review of every pull request with context from the whole repository, learned team rules and summaries; a separate supplier that reads the code |
+| Open-source review agents | PR-Agent | Run in the team's own pipeline with a model of its choice; review, description and suggestions as comments |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The kinds differ mainly in who reads the code and how much context they have. A review service
+receives every change and often an index of the whole repository, which makes it a supplier with
+access to the source and, through its application, to the hosting platform (Section 10.3). An
+open-source agent in the team's own pipeline keeps the code where the model is chosen, at the cost
+of operating it; PR-Agent is now maintained by its community after its maker gave it away. None of
+them is an approval: the rules of Section 6.3.3 still require a person for the change.
+
 **Why it is needed.** Reviewers face growing volumes of code, partly because of generated code. Tools
 that help them find the right places to look can improve review if they do not replace it.
 

@@ -223,6 +223,9 @@ recommendations. Their documentation is updated continuously and is cited withou
   Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent,
   OSV-Scanner, OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy,
   TruffleHog.
+- Review of pull requests by AI, from their documentation: CodeRabbit, Codex (OpenAI), Copilot code
+  review (GitHub), Devin (Cognition), Greptile, PR-Agent. Shares of review events by bot accounts:
+  Star History, "The Year in AI Code Review", December 2026.
 - Security agents and skill packs, from their documentation: Anthropic Claude Security, Google
   CodeMender, OpenAI Codex Security; Anthropic-Cybersecurity-Skills (community project on GitHub,
   not affiliated with Anthropic).
