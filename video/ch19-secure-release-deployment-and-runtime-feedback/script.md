@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 80
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Secure Software Delivery Handbook: chapter 19, Secure Release, Deployment and Runtime Feedback

@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 80
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Secure Software Delivery Handbook: chapter 14, SBOM, VEX and Transparency
