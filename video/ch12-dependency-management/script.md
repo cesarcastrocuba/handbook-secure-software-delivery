@@ -67,7 +67,7 @@ support. The chapter review has more questions, answered in Appendix I.
 - screen: Worked example: a curated registry for the storefront @example | Practice: flashcards,
   quiz, mind map, guided tour @practice | *Study this book @study
 
-To see it applied, the worked example puts the storefront's sixteen hundred packages behind a
+To see it applied, the worked example puts the storefront's packages behind a
 curated proxy that holds new versions for three days. Then practice the chapter with its flashcards,
 quiz, mind map and guided tour, then Study this book.
 

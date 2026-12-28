@@ -24,7 +24,7 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Model threats of changes, not only of systems.
 
-Threat modeling in delivery teams. Teams need threat models smaller and more frequent than the
+Threat modeling within delivery teams. Teams need threat models smaller and more frequent than the
 classic design document.
 
 ## 2. The chapter at a glance
