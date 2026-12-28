@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.820
+Most delivery organizations
+do not lack security tools.
+
+00:00:05.060 --> 00:00:08.580
+They lack a delivery system
+in which those tools fit: fast
+
+00:00:08.580 --> 00:00:11.880
+checks, findings that reach the
+people who can fix them, and
+
+00:00:11.880 --> 00:00:15.060
+pipelines an attacker cannot
+turn into a distribution channel.
+
+00:00:15.786 --> 00:00:18.866
+The Secure Software Delivery
+Handbook follows a change from the
+
+00:00:18.866 --> 00:00:22.746
+requirements and threat models that
+shape it, through the code, reviews
+
+00:00:22.746 --> 00:00:26.446
+and tests that verify it, the supply
+chain and pipelines that build
+
+00:00:26.446 --> 00:00:30.286
+it, to the vulnerability management
+and assurance that keep it secure.
+
+00:00:31.026 --> 00:00:33.546
+It is the second book
+of a security trilogy.
+
+00:00:33.746 --> 00:00:36.686
+The first decides which
+controls are needed and where.
+
+00:00:36.846 --> 00:00:39.126
+This one shows how software
+is built and shipped
+
+00:00:39.126 --> 00:00:42.146
+so that it implements
+them, commit by commit.
+
+00:00:42.306 --> 00:00:45.886
+The third detects, contains
+and recovers when they fail.
+
+00:00:46.665 --> 00:00:47.405
+Five parts.
+
+00:00:47.405 --> 00:00:51.165
+Foundations and program, from risks
+to requirements and threat models.
+
+00:00:51.165 --> 00:00:53.965
+Writing, reviewing and
+testing code, including
+
+00:00:53.965 --> 00:00:55.885
+with artificial intelligence assistants.
+
+00:00:55.885 --> 00:01:00.065
+The software supply chain:
+dependencies, builds and pipelines.
+
+00:01:00.065 --> 00:01:02.405
+Infrastructure, containers and release.
+
+00:01:02.405 --> 00:01:06.625
+Then vulnerabilities, disclosure,
+compliance, and measuring the program.
+
+00:01:07.326 --> 00:01:10.946
+Every chapter has the same
+anatomy: a decision table with its
+
+00:01:10.946 --> 00:01:15.286
+tradeoffs, a worked example with
+its costs and a failure scenario, a
+
+00:01:15.286 --> 00:01:19.106
+review checklist, and review questions,
+each answered in an appendix.
+
+00:01:19.776 --> 00:01:25.376
+Examples share one retailer's checkout:
+five delivery teams and a platform team,
+
+00:01:25.376 --> 00:01:29.616
+about forty repositories, and a hundred
+and twenty production deployments a week.
+
+00:01:29.716 --> 00:01:32.396
+The retailer also makes
+connected products, with
+
+00:01:32.396 --> 00:01:35.216
+firmware and apps, under
+new product regulation.
+
+00:01:35.937 --> 00:01:38.637
+It is written for product
+security engineers,
+
+00:01:38.897 --> 00:01:41.737
+application security leads
+and security champions.
+
+00:01:42.257 --> 00:01:47.477
+Software and platform engineers use it to
+secure their own changes and pipelines,
+
+00:01:47.477 --> 00:01:52.317
+and managers, risk and audit professionals
+to sponsor and assess the program.
+
+00:01:53.080 --> 00:01:57.280
+The handbook is free to read online,
+with two siblings: the Security
+
+00:01:57.280 --> 00:02:01.280
+Architecture and the Detection
+and Incident Response Handbooks.
+
+00:02:01.740 --> 00:02:05.580
+This voice was generated with
+artificial intelligence from my own.

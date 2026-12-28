@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.560
+Software bills of
+materials and transparency.
+
+00:00:04.020 --> 00:00:06.120
+A bill of materials is
+useful only if machines
+
+00:00:06.120 --> 00:00:08.980
+can read it and people
+agree on what it contains.
+
+00:00:09.810 --> 00:00:11.790
+Here is the chapter at a glance.
+
+00:00:12.030 --> 00:00:14.890
+At its center, the parts
+of the chapter: formats,
+
+00:00:15.070 --> 00:00:18.030
+generation across the
+lifecycle, exploitability
+
+00:00:18.030 --> 00:00:21.610
+statements, supplier bills,
+and regulatory obligations.
+
+00:00:22.190 --> 00:00:27.090
+In short, generate them at build time for
+every artifact, and keep them searchable.
+
+00:00:27.090 --> 00:00:30.590
+The key ideas: each lifecycle
+stage sees different things, and
+
+00:00:30.590 --> 00:00:34.330
+exploitability statements tell
+consumers which vulnerabilities matter.
+
+00:00:35.022 --> 00:00:38.942
+A question from the chapter review: when
+should bills of materials be generated?
+
+00:00:39.142 --> 00:00:40.062
+Think about it.
+
+00:00:40.062 --> 00:00:43.522
+From source manifests is easy
+but misses system packages.
+
+00:00:43.822 --> 00:00:47.922
+At build time per artifact, they
+are accurate and tied to digests.
+
+00:00:48.042 --> 00:00:50.182
+Runtime observation adds reachability.
+
+00:00:50.462 --> 00:00:53.922
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.482 --> 00:00:58.602
+To see it applied, the worked example
+links bills of materials to running
+
+00:00:58.602 --> 00:01:03.042
+workloads, so one query answers whether
+a new flaw affects the retailer.
+
+00:01:03.362 --> 00:01:06.102
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:06.102 --> 00:01:09.042
+mind map and guided tour,
+then Study this book.
+
+00:01:09.793 --> 00:01:12.773
+The full chapter, with its
+tables and its sources,
+
+00:01:12.773 --> 00:01:15.573
+is in the Secure Software
+Delivery Handbook.

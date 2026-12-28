@@ -1,0 +1,90 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.860
+Secure release, deployment
+and runtime feedback.
+
+00:00:05.080 --> 00:00:07.800
+A release gate decides
+before production; the
+
+00:00:07.800 --> 00:00:10.140
+question is what it
+checks and who decides.
+
+00:00:10.840 --> 00:00:12.840
+Here is the chapter at a glance.
+
+00:00:12.980 --> 00:00:16.580
+At its center, each experiment
+and the control it tests, such
+
+00:00:16.580 --> 00:00:20.220
+as deploying an unsigned image
+and expecting it to be refused.
+
+00:00:20.520 --> 00:00:23.800
+In short, replace manual
+approval with gates by risk
+
+00:00:23.800 --> 00:00:26.900
+that read evidence the
+pipeline already produces.
+
+00:00:27.280 --> 00:00:30.740
+The key ideas: progressive
+delivery limits the impact of
+
+00:00:30.740 --> 00:00:34.680
+security defects, and some
+protection must run in production.
+
+00:00:34.960 --> 00:00:36.640
+Six sections cover it.
+
+00:00:37.123 --> 00:00:40.803
+A question from the chapter review:
+where should security experiments run?
+
+00:00:40.903 --> 00:00:41.783
+Think about it.
+
+00:00:41.783 --> 00:00:44.303
+Test environments are safe but
+may not reflect production.
+
+00:00:44.303 --> 00:00:46.943
+Announced experiments in
+production are realistic.
+
+00:00:47.143 --> 00:00:50.343
+Partly unannounced ones also
+test how people respond.
+
+00:00:50.603 --> 00:00:54.063
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.663 --> 00:00:58.423
+To see it applied, the worked example
+classifies a payment change as
+
+00:00:58.423 --> 00:01:02.623
+high risk, updates its threat model,
+and releases it progressively.
+
+00:01:03.043 --> 00:01:05.763
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:05.763 --> 00:01:08.723
+mind map and guided tour,
+then Study this book.
+
+00:01:09.473 --> 00:01:12.453
+The full chapter, with its
+tables and its sources,
+
+00:01:12.453 --> 00:01:15.253
+is in the Secure Software
+Delivery Handbook.

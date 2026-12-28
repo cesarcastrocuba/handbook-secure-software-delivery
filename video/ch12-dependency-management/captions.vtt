@@ -1,0 +1,95 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.300
+Dependency management.
+
+00:00:02.300 --> 00:00:05.200
+Every dependency is a
+long term commitment whose
+
+00:00:05.200 --> 00:00:08.340
+risks become yours, so
+new ones deserve vetting.
+
+00:00:09.110 --> 00:00:11.090
+Here is the chapter at a glance.
+
+00:00:11.390 --> 00:00:15.710
+At its center, how new dependencies
+are approved: developer judgment with a
+
+00:00:15.710 --> 00:00:20.330
+checklist, an approved list with light
+exceptions, or a strict allow list.
+
+00:00:20.550 --> 00:00:22.890
+In short, lock every version and install
+
+00:00:22.890 --> 00:00:25.450
+only through a controlled
+internal registry.
+
+00:00:25.650 --> 00:00:29.250
+The key ideas: update in small
+automated steps with a short delay
+
+00:00:29.250 --> 00:00:33.130
+for new releases, and protect
+internal names from confusion attacks.
+
+00:00:33.130 --> 00:00:34.890
+Six sections cover it.
+
+00:00:35.373 --> 00:00:38.633
+A question from the chapter
+review: public registries,
+
+00:00:38.693 --> 00:00:42.113
+an internal proxy registry,
+or vendored dependencies?
+
+00:00:42.293 --> 00:00:43.073
+Think about it.
+
+00:00:43.073 --> 00:00:45.593
+Public registries give
+no control or record.
+
+00:00:45.753 --> 00:00:48.153
+An internal proxy suits
+most organizations,
+
+00:00:48.313 --> 00:00:50.413
+adding policy, caching and logging.
+
+00:00:50.693 --> 00:00:52.753
+Vendoring suits embedded
+products with long support.
+
+00:00:52.753 --> 00:00:56.693
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.263 --> 00:01:01.003
+To see it applied, the worked example
+puts the storefront's packages
+
+00:01:01.003 --> 00:01:05.063
+behind a curated proxy that holds
+new versions for three days.
+
+00:01:05.363 --> 00:01:08.103
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.103 --> 00:01:11.043
+mind map and guided tour,
+then Study this book.
+
+00:01:11.783 --> 00:01:14.763
+The full chapter, with its
+tables and its sources,
+
+00:01:14.763 --> 00:01:17.563
+is in the Secure Software
+Delivery Handbook.

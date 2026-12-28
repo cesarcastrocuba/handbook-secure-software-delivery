@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.920
+Secure software delivery foundations.
+
+00:00:04.200 --> 00:00:07.540
+The systems that build software
+hold the keys to production,
+
+00:00:07.540 --> 00:00:10.820
+so the delivery system is
+itself an attack surface.
+
+00:00:11.670 --> 00:00:13.730
+Here is the chapter at a glance.
+
+00:00:13.890 --> 00:00:18.530
+At its center, the backbone of the
+approach: a phased lifecycle with gates,
+
+00:00:19.130 --> 00:00:23.170
+continuous checks with review by
+risk, or practices each team chooses.
+
+00:00:23.550 --> 00:00:27.170
+In short, treat the delivery
+system as part of the product.
+
+00:00:27.570 --> 00:00:31.870
+The key ideas: shift left is only
+half the picture, since some checks
+
+00:00:31.870 --> 00:00:36.330
+belong in test or production, and
+secure defaults beat fixing instances.
+
+00:00:36.730 --> 00:00:38.490
+Six sections cover it.
+
+00:00:38.973 --> 00:00:44.013
+A question from the chapter review: where
+should a slow or noisy security check run?
+
+00:00:44.093 --> 00:00:45.033
+Think about it.
+
+00:00:45.033 --> 00:00:49.013
+On every pull request only when
+it is precise and the flaw severe.
+
+00:00:49.413 --> 00:00:53.633
+Slow or noisy checks run nightly,
+with findings triaged in batches.
+
+00:00:53.853 --> 00:00:56.473
+Some need a running system,
+in test or production.
+
+00:00:56.473 --> 00:01:00.793
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:01.273 --> 00:01:05.573
+To see it applied, the worked example
+maps every path from a change to
+
+00:01:05.573 --> 00:01:10.013
+production for the checkout's forty
+repositories, and checks each one.
+
+00:01:10.273 --> 00:01:13.653
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:13.653 --> 00:01:16.733
+mind map and guided tour,
+then Study this book.
+
+00:01:17.516 --> 00:01:20.496
+The full chapter, with its
+tables and its sources,
+
+00:01:20.496 --> 00:01:23.296
+is in the Secure Software
+Delivery Handbook.

@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.340
+Static and composition analysis.
+
+00:00:03.520 --> 00:00:06.020
+The advice is to run few tools well.
+
+00:00:06.360 --> 00:00:10.660
+Most code comes from open source, so
+composition analysis is essential.
+
+00:00:11.530 --> 00:00:13.530
+Here is the chapter at a glance.
+
+00:00:13.790 --> 00:00:16.990
+At its center, which signal
+answers which question about a
+
+00:00:16.990 --> 00:00:21.310
+vulnerability: severity, exploitation,
+exposure, and reachability.
+
+00:00:21.590 --> 00:00:25.210
+In short, static analysis
+ranges from pattern matchers
+
+00:00:25.210 --> 00:00:29.210
+to whole program engines, each
+fit for a different place.
+
+00:00:29.510 --> 00:00:33.810
+The key ideas: credentials in
+repositories are among the most exploited
+
+00:00:33.810 --> 00:00:38.150
+weaknesses, and push protection and
+federation stop them better than scanning.
+
+00:00:38.270 --> 00:00:39.930
+Six sections cover it.
+
+00:00:40.433 --> 00:00:44.053
+A question from the chapter review:
+where should secrets be stopped?
+
+00:00:44.193 --> 00:00:44.893
+Think about it.
+
+00:00:44.893 --> 00:00:47.193
+Scanning after commit
+means every finding needs
+
+00:00:47.193 --> 00:00:51.013
+rotation, and push protection
+misses generic secrets.
+
+00:00:51.013 --> 00:00:53.493
+Removing long lived
+secrets with federation is
+
+00:00:53.493 --> 00:00:56.273
+strongest, because it
+leaves the fewest to leak.
+
+00:00:56.533 --> 00:00:59.873
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:00.493 --> 00:01:04.893
+To see it applied, the worked example
+replaces four analyzers and two
+
+00:01:04.893 --> 00:01:09.573
+composition tools with one reusable
+pipeline baseline for forty repositories.
+
+00:01:10.033 --> 00:01:12.753
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:12.753 --> 00:01:15.693
+mind map and guided tour,
+then Study this book.
+
+00:01:16.463 --> 00:01:19.443
+The full chapter, with its
+tables and its sources,
+
+00:01:19.443 --> 00:01:22.243
+is in the Secure Software
+Delivery Handbook.

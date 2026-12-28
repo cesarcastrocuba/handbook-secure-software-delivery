@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.100
+Container and cluster delivery security.
+
+00:00:04.240 --> 00:00:07.160
+The image is the unit of
+delivery, and its contents
+
+00:00:07.160 --> 00:00:10.480
+decide what an attacker
+finds after a compromise.
+
+00:00:11.410 --> 00:00:13.550
+Here is the chapter at a glance.
+
+00:00:13.810 --> 00:00:18.170
+At its center, a base image strategy:
+public general purpose bases,
+
+00:00:18.230 --> 00:00:22.070
+public minimal bases pinned, or
+minimal bases built internally.
+
+00:00:22.470 --> 00:00:24.830
+In short, build every image from a few
+
+00:00:24.830 --> 00:00:27.370
+minimal, hardened,
+frequently rebuilt bases.
+
+00:00:27.430 --> 00:00:30.410
+The key ideas: an image is
+secure only on the day it is
+
+00:00:30.410 --> 00:00:33.930
+built, and workload settings
+limit what a compromise can do.
+
+00:00:34.110 --> 00:00:35.850
+Six sections cover it.
+
+00:00:36.333 --> 00:00:38.573
+A question from the chapter review: how
+
+00:00:38.573 --> 00:00:41.073
+should workload security
+settings be applied?
+
+00:00:41.133 --> 00:00:42.293
+Think about it.
+
+00:00:42.293 --> 00:00:46.153
+Guidance alone drifts, and template
+defaults can be edited away.
+
+00:00:46.373 --> 00:00:49.733
+For shared clusters, template
+defaults plus admission
+
+00:00:49.733 --> 00:00:53.473
+enforcement keep settings consistent,
+with an exception process.
+
+00:00:53.473 --> 00:00:58.153
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.643 --> 00:01:02.823
+To see it applied, the worked example
+consolidates to four approved bases
+
+00:01:02.823 --> 00:01:07.843
+and an automated rebuild chain that
+refreshes every image within two days.
+
+00:01:08.103 --> 00:01:10.843
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:10.843 --> 00:01:13.803
+mind map and guided tour,
+then Study this book.
+
+00:01:14.543 --> 00:01:17.523
+The full chapter, with its
+tables and its sources,
+
+00:01:17.523 --> 00:01:20.323
+is in the Secure Software
+Delivery Handbook.

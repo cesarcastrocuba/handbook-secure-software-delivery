@@ -1,0 +1,727 @@
+{
+  "schema": "mediaforge.media-lock/1",
+  "videos": [
+    {
+      "id": "en/ch01-secure-software-delivery-foundations",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch01-secure-software-delivery-foundations.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 1, Secure Software Delivery Foundations",
+      "seconds": 84.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch01-secure-software-delivery-foundations.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch01-secure-software-delivery-foundations.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch01-secure-software-delivery-foundations.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch01-secure-software-delivery-foundations.mp3"
+      },
+      "sha256": {
+        "mp4": "d5e1217e36c14f4829596de5a0b126b9c12d0e8083622ceb6a7bdc6afa9a30fd",
+        "poster": "29f301e3c2fbd319e5e67ff644bb9072117cad85c70cccadfbef7c6726385fab",
+        "vtt": "353d4d58402eeaf5d97a2d57dfea029434a7d16e8964546b9e77dab54196a127",
+        "mp3": "396adf0f7f56ec01ee3ed249f48d42fa3e7e01f71c18c7b0e4d9014d85d9faca"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7716891,
+        "poster": 114464,
+        "vtt": 2020,
+        "mp3": 982335
+      },
+      "published": "2026-12-28T12:20:12+00:00"
+    },
+    {
+      "id": "en/ch02-secure-development-programmes-and-maturity",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch02-secure-development-programmes-and-maturity.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 2, Secure Development Programmes and Maturity",
+      "seconds": 77.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch02-secure-development-programmes-and-maturity.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch02-secure-development-programmes-and-maturity.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch02-secure-development-programmes-and-maturity.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch02-secure-development-programmes-and-maturity.mp3"
+      },
+      "sha256": {
+        "mp4": "ba3c0beaaaf03380ec1b37e1f2e28fe5b3af891f8cb4ebcb240ae06bad2b3e6a",
+        "poster": "b75a303e8b3277570be205ab05d2ad9afc97bb1b35e2ea6106486b4e6a6efe6b",
+        "vtt": "bed40f77c011261fb6b65579f5fc0d6864eadfdc73a05f1c507aef578e0ce605",
+        "mp3": "71233190a5db06fa2a7a2c5d6682076f090e9c4089d616371893ab540e1aab9d"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7589521,
+        "poster": 119455,
+        "vtt": 2009,
+        "mp3": 902406
+      },
+      "published": "2026-12-28T12:20:32+00:00"
+    },
+    {
+      "id": "en/ch03-security-requirements-and-abuse-cases",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch03-security-requirements-and-abuse-cases.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 3, Security Requirements and Abuse Cases",
+      "seconds": 79.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch03-security-requirements-and-abuse-cases.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch03-security-requirements-and-abuse-cases.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch03-security-requirements-and-abuse-cases.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch03-security-requirements-and-abuse-cases.mp3"
+      },
+      "sha256": {
+        "mp4": "10321bd5113d77ef2ba53b806f8300989bbe7f0e65a1614065149777d1857ef9",
+        "poster": "cac21dac987a8c4d98656b9990a7dbdd5d45933446037091cdcd21043f625ae1",
+        "vtt": "56cd4afada17ed9936ecf088698846afd4cd83bc3b31eab63e906aa56858a621",
+        "mp3": "027315437d8ff5f18f984e5af1fb3f3be136fb8be3a42aa1881cd7db33d417a5"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 8290654,
+        "poster": 118155,
+        "vtt": 1996,
+        "mp3": 925912
+      },
+      "published": "2026-12-28T12:20:41+00:00"
+    },
+    {
+      "id": "en/ch04-threat-modelling-in-delivery-teams",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch04-threat-modelling-in-delivery-teams.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 4, Threat Modelling in Delivery Teams",
+      "seconds": 78.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch04-threat-modelling-in-delivery-teams.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch04-threat-modelling-in-delivery-teams.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch04-threat-modelling-in-delivery-teams.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch04-threat-modelling-in-delivery-teams.mp3"
+      },
+      "sha256": {
+        "mp4": "e11436e3fe2cba8a1d1b58a3735b54b6addd9cc13eb416e6ef2dc8ffb08b52ee",
+        "poster": "f49f87e4505eaab90028f3eabdc297af4bd043f5c46c03101c1c43d25e89c4ce",
+        "vtt": "db1e2cd42cd7ed959954f887b2ae65fa486f97ae4290c52fe5a74ceece6fac4c",
+        "mp3": "3ac9bf1f687c235f581d2c7703cf707b1171c53e25ebd82dd9b6ed2f46a26739"
+      },
+      "script_commit": "9cb43d904b7486ba2bbf9cc6d78aaaf0043f6fab",
+      "bytes": {
+        "mp4": 7212079,
+        "poster": 111069,
+        "vtt": 2046,
+        "mp3": 905847
+      },
+      "published": "2026-12-28T12:20:47+00:00"
+    },
+    {
+      "id": "en/ch05-secure-coding-practices",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch05-secure-coding-practices.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 5, Secure Coding Practices",
+      "seconds": 80.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch05-secure-coding-practices.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch05-secure-coding-practices.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch05-secure-coding-practices.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch05-secure-coding-practices.mp3"
+      },
+      "sha256": {
+        "mp4": "c2613ff255028a469942201c4a529f4f8ca650a9511124e6831b22232aab688e",
+        "poster": "4848284c394377f2e176a94aa9f1fa26d5d917ca45baffd5f5eee6211d444434",
+        "vtt": "0c4af1aabc910c31cbbb9abe1f20177b89a923b29e64bce388bc5f7057a9597a",
+        "mp3": "0e708cd37fe8a3cbc24538a2796ac79f18a2cb96b0b68bfc0e6e10ebf8fb21ec"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7681339,
+        "poster": 100140,
+        "vtt": 2049,
+        "mp3": 928405
+      },
+      "published": "2026-12-28T12:20:53+00:00"
+    },
+    {
+      "id": "en/ch06-secure-code-review",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch06-secure-code-review.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 6, Secure Code Review",
+      "seconds": 79.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch06-secure-code-review.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch06-secure-code-review.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch06-secure-code-review.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch06-secure-code-review.mp3"
+      },
+      "sha256": {
+        "mp4": "1376036e950c3b870ed9335ba9d618f855ac67fe834dec9f9f428b2cfaef400a",
+        "poster": "d303581566a53d32a70899c08cf329f096bb8dd6e7f37c4048c77a8146cb51bb",
+        "vtt": "2bf9e78c99eff1086acf526dbe0983f2d7f2dd7285446dc3b987bc8d9c448b42",
+        "mp3": "d940af5f68e5def86cc430b0a519ee2a682019d85fa773bc799439c9cea3df2e"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 6927263,
+        "poster": 94250,
+        "vtt": 1999,
+        "mp3": 917742
+      },
+      "published": "2026-12-28T12:21:00+00:00"
+    },
+    {
+      "id": "en/ch07-static-and-composition-analysis",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch07-static-and-composition-analysis.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 7, Static and Composition Analysis",
+      "seconds": 83.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch07-static-and-composition-analysis.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch07-static-and-composition-analysis.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch07-static-and-composition-analysis.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch07-static-and-composition-analysis.mp3"
+      },
+      "sha256": {
+        "mp4": "c510c3021c714f740d01e88dc778a9c9608609527e3e3d540a56cbdbcaccd2e1",
+        "poster": "1a18fecb8983ee621c87b8cec4ef80d6f73eabb4f1235f3c9a544332fc88afbb",
+        "vtt": "2414f8acdf46298042948cbf012bff04e586a800c0a95b8bdcf44216aa27dcfe",
+        "mp3": "d38a959be2acec4ed8f9502ead7205b7a897e1a3d4abd381e240b619bdd37e99"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7535549,
+        "poster": 101336,
+        "vtt": 2122,
+        "mp3": 969791
+      },
+      "published": "2026-12-28T12:21:16+00:00"
+    },
+    {
+      "id": "en/ch08-dynamic-interactive-and-api-testing",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch08-dynamic-interactive-and-api-testing.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 8, Dynamic, Interactive and API Testing",
+      "seconds": 81.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch08-dynamic-interactive-and-api-testing.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch08-dynamic-interactive-and-api-testing.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch08-dynamic-interactive-and-api-testing.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch08-dynamic-interactive-and-api-testing.mp3"
+      },
+      "sha256": {
+        "mp4": "8f78de4bcd5bd08497f0f7575c93cef110040684bee8cf0edbff3673be9eafb6",
+        "poster": "5dcba0c720da0330d69c2cf1cc0576deaa18bedb513f2ba90276248ff4484a5f",
+        "vtt": "6116d0cc88cbbc39268f5a5c0ff929015321881b31c814a866ca20f5728b4762",
+        "mp3": "07a1328223a3e362f4573adaccbeaf883200eeb3c08dec8bab94ec02fbe3f4bd"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7735566,
+        "poster": 109650,
+        "vtt": 2008,
+        "mp3": 948794
+      },
+      "published": "2026-12-28T12:21:22+00:00"
+    },
+    {
+      "id": "en/ch09-penetration-testing-bug-bounty-and-disclosure",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch09-penetration-testing-bug-bounty-and-disclosure.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 9, Penetration Testing, Bug Bounty and Disclosure Programmes",
+      "seconds": 78.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch09-penetration-testing-bug-bounty-and-disclosure.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch09-penetration-testing-bug-bounty-and-disclosure.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch09-penetration-testing-bug-bounty-and-disclosure.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch09-penetration-testing-bug-bounty-and-disclosure.mp3"
+      },
+      "sha256": {
+        "mp4": "779f9d524b4eced8969640f587da954d3f028481516915538af6bb447d28fdc2",
+        "poster": "a29ee611bcf5db2913147fe1ddeb661254503216f23272f5cbb24c5a79019be6",
+        "vtt": "765227bad5d43c3098618e594d92663caedb74519d07ab373f2e424e94f3d944",
+        "mp3": "302286dc0dd0141a7bfc971c723ff107aec2b9f1a4ddca17f27e3e2eec2a3980"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 8120196,
+        "poster": 138100,
+        "vtt": 2003,
+        "mp3": 913079
+      },
+      "published": "2026-12-28T12:21:28+00:00"
+    },
+    {
+      "id": "en/ch10-securing-ai-assisted-development",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch10-securing-ai-assisted-development.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 10, Securing AI-Assisted Development",
+      "seconds": 78.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch10-securing-ai-assisted-development.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch10-securing-ai-assisted-development.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch10-securing-ai-assisted-development.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch10-securing-ai-assisted-development.mp3"
+      },
+      "sha256": {
+        "mp4": "a5202df1f260d48b4eed3664605987cbfdfa416015a6d4ddc2fbdc839310a3bf",
+        "poster": "20bde260e83140bcd82d76fed975e34ad7e2c6694e09025a943944ab1d22389f",
+        "vtt": "feb2d2826cf5e890701389bae91fc427e97d0f4d52ba2b80fd9dc21a23fdbc41",
+        "mp3": "b4d1da4dd08ee032e7d100f6bf4361e3338facc33ee37422a3967922692ad07b"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7981697,
+        "poster": 115726,
+        "vtt": 2041,
+        "mp3": 905532
+      },
+      "published": "2026-12-28T12:21:34+00:00"
+    },
+    {
+      "id": "en/ch11-software-supply-chain-threats",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch11-software-supply-chain-threats.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 11, Software Supply Chain Threats",
+      "seconds": 75.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch11-software-supply-chain-threats.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch11-software-supply-chain-threats.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch11-software-supply-chain-threats.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch11-software-supply-chain-threats.mp3"
+      },
+      "sha256": {
+        "mp4": "9754c5cc0f6fee1fefd8b12bb1f7edf37c1ecb8fa1951dacc386209a20d8d741",
+        "poster": "f0dcdd3fbab376ebb18fd96eec8c75aece24eeef7ba112d6b0953ec599772148",
+        "vtt": "4d9e93b973c2d3ab96bcfcef6eb251be383779d3d0efec7bdb29622218caf85d",
+        "mp3": "cda73c6cbf7d5e4f77c9669973c5ccdc011e1f86ff953c3eb31c40a1adf6b911"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7346812,
+        "poster": 102757,
+        "vtt": 2009,
+        "mp3": 873555
+      },
+      "published": "2026-12-28T12:21:51+00:00"
+    },
+    {
+      "id": "en/ch12-dependency-management",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch12-dependency-management.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 12, Dependency Management",
+      "seconds": 78.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch12-dependency-management.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch12-dependency-management.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch12-dependency-management.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch12-dependency-management.mp3"
+      },
+      "sha256": {
+        "mp4": "6bcbc7cf1ad922b5ff21b92dc03023eff64b52b906038091b28b96db21a4c5de",
+        "poster": "e6c8143e8930eafc4689b2b3326823058001dd61ef31a9158761906998e08c08",
+        "vtt": "124f2c6f7590663f9fed067b8ab38cdbf92f584eac0121714351972f4c7d3153",
+        "mp3": "459b3a4dd251ac0f3b0b4ef79b231203a844f4a79ab2275a976899166c7737c4"
+      },
+      "script_commit": "9cb43d904b7486ba2bbf9cc6d78aaaf0043f6fab",
+      "bytes": {
+        "mp4": 8100939,
+        "poster": 103985,
+        "vtt": 2121,
+        "mp3": 913671
+      },
+      "published": "2026-12-28T12:21:59+00:00"
+    },
+    {
+      "id": "en/ch13-build-integrity-and-provenance",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch13-build-integrity-and-provenance.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 13, Build Integrity and Provenance",
+      "seconds": 76.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch13-build-integrity-and-provenance.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch13-build-integrity-and-provenance.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch13-build-integrity-and-provenance.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch13-build-integrity-and-provenance.mp3"
+      },
+      "sha256": {
+        "mp4": "578dc3c87f02632828a99036b9acd06938d99280b5bb1aa83650eb8fc9cfd035",
+        "poster": "df783156c739b5fb3f4d0a22f698412b327e54bf4aa4f07cfc85812c8e784618",
+        "vtt": "0d2fa25cb43349a19a0aaae912989fc0e92ba66513b79fa74527694aadf3b190",
+        "mp3": "db46d91e9052b1bda92320e3ca350c29b1e3618a04ebf31b5de56dbdac9df914"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7361125,
+        "poster": 106863,
+        "vtt": 2041,
+        "mp3": 890484
+      },
+      "published": "2026-12-28T12:22:18+00:00"
+    },
+    {
+      "id": "en/ch14-sbom-vex-and-transparency",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch14-sbom-vex-and-transparency.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 14, SBOM, VEX and Transparency",
+      "seconds": 76.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch14-sbom-vex-and-transparency.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch14-sbom-vex-and-transparency.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch14-sbom-vex-and-transparency.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch14-sbom-vex-and-transparency.mp3"
+      },
+      "sha256": {
+        "mp4": "213c0515c283db5873ff174dcdbc125d54f48a65cb72fe481dbb9cb230a223e1",
+        "poster": "842741f17745ddbb5e7974db47c369052129b16396d156c4b50ea3d86ec2b767",
+        "vtt": "b4127561b8fa36e0f584a2740abf8c627f64835693a0a88e4f21dbb3dbb9fbe2",
+        "mp3": "e4381d66a046daacd68ce5241a130996fda9f181ecf0d73e697c40c127a30081"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 8364442,
+        "poster": 103603,
+        "vtt": 1991,
+        "mp3": 889539
+      },
+      "published": "2026-12-28T12:22:25+00:00"
+    },
+    {
+      "id": "en/ch15-securing-the-ci-cd-system",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch15-securing-the-ci-cd-system.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 15, Securing the CI/CD System",
+      "seconds": 84.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch15-securing-the-ci-cd-system.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch15-securing-the-ci-cd-system.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch15-securing-the-ci-cd-system.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch15-securing-the-ci-cd-system.mp3"
+      },
+      "sha256": {
+        "mp4": "f2efc263748d3910d0e06d87026e92bca2520205220dc28723a4613c26cdcf7f",
+        "poster": "4524b557b92ec6acc1d438ec7151fe1be878f257a04f38b7e2799e96fc18e12d",
+        "vtt": "d9dd82ec73fc1efa6321d1461d4b1eb02b838845db24a4f6155f04e3805f8f54",
+        "mp3": "824cbe698038ab5329a7b0b81da7e6659dcb37e50125d1c89bb2d0b39dcb747a"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 8018522,
+        "poster": 103020,
+        "vtt": 2094,
+        "mp3": 980758
+      },
+      "published": "2026-12-28T12:22:45+00:00"
+    },
+    {
+      "id": "en/ch16-infrastructure-as-code-security",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch16-infrastructure-as-code-security.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 16, Infrastructure as Code Security",
+      "seconds": 78.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch16-infrastructure-as-code-security.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch16-infrastructure-as-code-security.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch16-infrastructure-as-code-security.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch16-infrastructure-as-code-security.mp3"
+      },
+      "sha256": {
+        "mp4": "c5cd605b72cc322dad88879053d472b27a79f384e38d8ab67a2b584889bb2230",
+        "poster": "eefdc5d56f56a805eac936a26d89fc1e013125de321e7d3420e33f8dee6f7699",
+        "vtt": "f1e457add2a8188b478295f14d8a47c8992d6505017ff857d5db85677cc0b249",
+        "mp3": "fb8dd9a540db998280ec340605bc8d74d770482840ddbb12295dcbc696bf5b07"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7861241,
+        "poster": 107578,
+        "vtt": 1976,
+        "mp3": 904904
+      },
+      "published": "2026-12-28T12:22:51+00:00"
+    },
+    {
+      "id": "en/ch17-policy-as-code-and-guardrails",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch17-policy-as-code-and-guardrails.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 17, Policy as Code and Guardrails",
+      "seconds": 77.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch17-policy-as-code-and-guardrails.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch17-policy-as-code-and-guardrails.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch17-policy-as-code-and-guardrails.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch17-policy-as-code-and-guardrails.mp3"
+      },
+      "sha256": {
+        "mp4": "65ee889f7c8c6d860c3182a14009bff55e7348fe266b691dd84145e034f4ca35",
+        "poster": "4d93672e2bac5e1e8a82e5cedcbf66edd36d8a8c7db170752efcb2705fdc7cd7",
+        "vtt": "10dd833129a6c7d69b51c21214ed6d5145452082a4ad6587ab7521e5679f30c7",
+        "mp3": "39b7c32d7b8851701a50d46fa396f8232472129d874be01412e7480f6bd8790a"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7066246,
+        "poster": 106123,
+        "vtt": 2064,
+        "mp3": 900827
+      },
+      "published": "2026-12-28T12:22:56+00:00"
+    },
+    {
+      "id": "en/ch18-container-and-kubernetes-delivery-security",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch18-container-and-kubernetes-delivery-security.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 18, Container and Kubernetes Delivery Security",
+      "seconds": 81.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch18-container-and-kubernetes-delivery-security.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch18-container-and-kubernetes-delivery-security.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch18-container-and-kubernetes-delivery-security.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch18-container-and-kubernetes-delivery-security.mp3"
+      },
+      "sha256": {
+        "mp4": "fae0834eb810926f82a8968eb978cb61f76181a37138278843b0fbe78c42071c",
+        "poster": "b02ce406563ab30adf0b7c625f2a9491032983719dade0e2e40ac68761a16ff6",
+        "vtt": "7bbd96f84ef637e6fa023bd77b73d9d842bf71adb53eab67c0d0a649f659b482",
+        "mp3": "287d8641542bdfff70effa1bf8b98c19db679b4401531cfdb15a1569eaa175fd"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7413444,
+        "poster": 123472,
+        "vtt": 2069,
+        "mp3": 946607
+      },
+      "published": "2026-12-28T12:23:02+00:00"
+    },
+    {
+      "id": "en/ch19-secure-release-deployment-and-runtime-feedback",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch19-secure-release-deployment-and-runtime-feedback.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 19, Secure Release, Deployment and Runtime Feedback",
+      "seconds": 76.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch19-secure-release-deployment-and-runtime-feedback.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch19-secure-release-deployment-and-runtime-feedback.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch19-secure-release-deployment-and-runtime-feedback.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch19-secure-release-deployment-and-runtime-feedback.mp3"
+      },
+      "sha256": {
+        "mp4": "6ea4bb9fe0af8a79a0b34a11b46cbca6db0b03b55656d0bbb8fa14705d1b32bf",
+        "poster": "d25316270195eba8ca4d41d746ad3a267b781bf845eb9c30d75f9c8eefa80aa4",
+        "vtt": "95ba760806206e97774391c7adfd9cf0265f647a732e3b7aa47c85c58168795a",
+        "mp3": "1e68ab8c7e384a1f4ed6a79b716b58c492efce16a2e23534d385e59070f0b7aa"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7417455,
+        "poster": 128284,
+        "vtt": 2004,
+        "mp3": 885799
+      },
+      "published": "2026-12-28T12:23:08+00:00"
+    },
+    {
+      "id": "en/ch20-vulnerability-management-for-software",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch20-vulnerability-management-for-software.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 20, Vulnerability Management for Software",
+      "seconds": 80.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch20-vulnerability-management-for-software.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch20-vulnerability-management-for-software.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch20-vulnerability-management-for-software.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch20-vulnerability-management-for-software.mp3"
+      },
+      "sha256": {
+        "mp4": "5303c1f41054f05b5c21c29c080d00f56c2ab8bbd8da358dde38af1054bbb876",
+        "poster": "e0decbc859db4e9da5027071d8b92e16df0df271be423768a7cf146b5102b0ea",
+        "vtt": "4f7e71b06940e7d8f38262725344fcc34291113e4079c1b3068dbdfebd9ed49f",
+        "mp3": "9488330dca7e86e1890e0d7c9e8c510b39d9483cde8cb26071ba07e23f63c456"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7106043,
+        "poster": 118063,
+        "vtt": 1985,
+        "mp3": 930928
+      },
+      "published": "2026-12-28T12:23:14+00:00"
+    },
+    {
+      "id": "en/ch21-product-security-incident-response-and-disclosure",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch21-product-security-incident-response-and-disclosure.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 21, Product Security Incident Response and Disclosure",
+      "seconds": 76.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch21-product-security-incident-response-and-disclosure.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch21-product-security-incident-response-and-disclosure.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch21-product-security-incident-response-and-disclosure.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch21-product-security-incident-response-and-disclosure.mp3"
+      },
+      "sha256": {
+        "mp4": "b44112e94d7b8965a0bdce159c4b04248d692acedc0a33316ddef9ab81500c2f",
+        "poster": "447c2b36776a0a2fdd6d901a560c17c1bbbfee075b8b888a5086f61ef5abdf4f",
+        "vtt": "c4a4bb250d44bf718922833f688507543770aa5a346f1372326f6c2ee545f0c5",
+        "mp3": "f65abb2f78fcb71427abdbb9207f01ceda974986831dabe45c6f8061e612f282"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7424556,
+        "poster": 126938,
+        "vtt": 2043,
+        "mp3": 881412
+      },
+      "published": "2026-12-28T12:23:20+00:00"
+    },
+    {
+      "id": "en/ch22-compliance-and-assurance-for-delivery",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch22-compliance-and-assurance-for-delivery.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 22, Compliance and Assurance for Delivery",
+      "seconds": 76.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch22-compliance-and-assurance-for-delivery.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch22-compliance-and-assurance-for-delivery.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch22-compliance-and-assurance-for-delivery.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch22-compliance-and-assurance-for-delivery.mp3"
+      },
+      "sha256": {
+        "mp4": "ba147b8cf139c2fef59f149f04eeb610560cbecc9567a9aef820ba2a62d2a67d",
+        "poster": "2515e3bc505d882e1d7e9105d7f4a5bb316369dca90575501b60ccb1acd8a4fd",
+        "vtt": "a0b3153fb919a837a936c6ddedaca5fcb3a6fb6d929754e509aa7be1970d16c4",
+        "mp3": "e5b8f73cb771a73b6dc5123d49c32cb105818512a00f7f3ade5db89eaa31d71f"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7041072,
+        "poster": 110984,
+        "vtt": 2011,
+        "mp3": 887983
+      },
+      "published": "2026-12-28T12:23:26+00:00"
+    },
+    {
+      "id": "en/ch23-measuring-and-scaling-secure-delivery",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch23-measuring-and-scaling-secure-delivery.qmd"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: chapter 23, Measuring and Scaling Secure Delivery",
+      "seconds": 75.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch23-measuring-and-scaling-secure-delivery.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch23-measuring-and-scaling-secure-delivery.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch23-measuring-and-scaling-secure-delivery.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-ch23-measuring-and-scaling-secure-delivery.mp3"
+      },
+      "sha256": {
+        "mp4": "f04091be500fe7e0ad7df7830125e4e7169e27d183e40a959129295e28d10f8f",
+        "poster": "29596d3fbbde4d037dc4eb29ce9ccda2ded5895cd95dfabefd218c74fe3d1193",
+        "vtt": "d8e2e7d7734fd39c2890548b29b11fb6751e87a4989690e041b8debad728feba",
+        "mp3": "e4d8f82ea54f5ff4c0c8f1f7528eef7bf0eb70a4bd0f9d41611bfac29914070a"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 7881062,
+        "poster": 117886,
+        "vtt": 2001,
+        "mp3": 868861
+      },
+      "published": "2026-12-28T12:23:31+00:00"
+    },
+    {
+      "id": "en/overview",
+      "subject": {
+        "kind": "overview"
+      },
+      "language": "en",
+      "title": "Secure Software Delivery Handbook: overview",
+      "seconds": 127.0,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-overview.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-overview.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-overview.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.0/en-overview.mp3"
+      },
+      "sha256": {
+        "mp4": "cf43c3aafd17e31dce8dcab6beff59c371788650a0c2b62c19e96bb20d39383b",
+        "poster": "a02546fd1ed2c5958872fa1ff05cf7a87c7839828ed0da724b49e3f699399af8",
+        "vtt": "49ee1ec2750a41e60a85810941d56fb38e6dca8768932dd20d7bf4c1749e8e59",
+        "mp3": "b46206539da4e169d0c37e66a7cb351c5a22c8c88203cf6c46e3799410399633"
+      },
+      "script_commit": "18716256901f5100df95aa042fb5b6bb3ddcbfe5",
+      "bytes": {
+        "mp4": 5542803,
+        "poster": 159575,
+        "vtt": 3227,
+        "mp3": 1492311
+      },
+      "published": "2026-12-28T12:19:52+00:00"
+    }
+  ],
+  "links": {
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-secure-software-delivery/HEAD/podcast/en.xml"
+  }
+}

@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.560
+Measuring and scaling secure delivery.
+
+00:00:03.700 --> 00:00:06.540
+Security programs often
+measure activity and delivery
+
+00:00:06.540 --> 00:00:10.360
+teams measure flow; a balanced
+scorecard looks at both.
+
+00:00:11.160 --> 00:00:13.200
+Here is the chapter at a glance.
+
+00:00:13.420 --> 00:00:17.140
+At its center, a review checklist:
+outcome, coverage, delivery and
+
+00:00:17.140 --> 00:00:21.340
+experience measured together, each
+headline metric with a counter metric.
+
+00:00:21.520 --> 00:00:25.720
+In short, improve neither security
+nor delivery at the other's expense.
+
+00:00:26.160 --> 00:00:29.620
+The key ideas: slow, noisy
+tools get worked around, and
+
+00:00:29.620 --> 00:00:32.640
+practices spread when the
+secure way is also the easy way.
+
+00:00:32.640 --> 00:00:34.040
+Six sections cover it.
+
+00:00:34.512 --> 00:00:36.752
+A question from the chapter review: how
+
+00:00:36.752 --> 00:00:39.352
+should a noisy but
+important check be handled?
+
+00:00:39.672 --> 00:00:40.412
+Think about it.
+
+00:00:40.412 --> 00:00:43.912
+Keep it blocking when the risk
+is severe and a fix is near.
+
+00:00:43.932 --> 00:00:45.752
+Make it warn while you tune it.
+
+00:00:45.752 --> 00:00:49.432
+Or move it to a later stage with
+triage, so engineers are unblocked.
+
+00:00:49.432 --> 00:00:52.652
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:53.362 --> 00:00:57.622
+To see it applied, the worked example
+reports two years of the program,
+
+00:00:57.622 --> 00:01:01.362
+with long lived pipeline credentials
+down from fourteen to none.
+
+00:01:01.622 --> 00:01:04.382
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:04.382 --> 00:01:07.322
+mind map and guided tour,
+then Study this book.
+
+00:01:08.063 --> 00:01:11.043
+The full chapter, with its
+tables and its sources,
+
+00:01:11.043 --> 00:01:13.843
+is in the Secure Software
+Delivery Handbook.

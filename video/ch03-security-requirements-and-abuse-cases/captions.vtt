@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.080
+Security requirements and abuse cases.
+
+00:00:04.640 --> 00:00:09.380
+Requirements that live outside the backlog
+are not planned, estimated or tested.
+
+00:00:10.190 --> 00:00:12.150
+Here is the chapter at a glance.
+
+00:00:12.230 --> 00:00:14.710
+At its center, the parts
+of the chapter: sources of
+
+00:00:14.710 --> 00:00:17.690
+requirements, the backlog
+and definition of done, abuse
+
+00:00:17.690 --> 00:00:20.890
+cases, acceptance criteria,
+and product obligations.
+
+00:00:21.430 --> 00:00:26.090
+In short, select requirements by risk
+tier and make every one testable.
+
+00:00:26.450 --> 00:00:30.030
+The key ideas: abuse cases describe
+what attackers and careless
+
+00:00:30.030 --> 00:00:33.590
+users will try, beside the
+stories for legitimate users.
+
+00:00:34.383 --> 00:00:37.923
+A question from the chapter review:
+should a requirement enter as
+
+00:00:37.923 --> 00:00:42.263
+a story, a definition of done
+item, or an acceptance criterion?
+
+00:00:42.543 --> 00:00:43.503
+Think about it.
+
+00:00:43.503 --> 00:00:45.843
+A story when someone must build it.
+
+00:00:45.843 --> 00:00:49.423
+A definition of done item when
+it applies to every change.
+
+00:00:49.603 --> 00:00:52.303
+An acceptance criterion when
+it constrains one feature.
+
+00:00:52.303 --> 00:00:56.523
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.072 --> 00:01:01.312
+To see it applied, the worked example
+derives eighteen requirements for shared
+
+00:01:01.312 --> 00:01:06.152
+saved carts, thirteen already met by the
+template, plus an abuse case session.
+
+00:01:06.352 --> 00:01:09.112
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.112 --> 00:01:12.072
+mind map and guided tour,
+then Study this book.
+
+00:01:12.813 --> 00:01:15.793
+The full chapter, with its
+tables and its sources,
+
+00:01:15.793 --> 00:01:18.593
+is in the Secure Software
+Delivery Handbook.

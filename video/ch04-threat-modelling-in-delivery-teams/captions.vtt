@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.480
+Threat modeling within delivery teams.
+
+00:00:03.600 --> 00:00:07.980
+Teams need threat models smaller and more
+frequent than the classic design document.
+
+00:00:08.730 --> 00:00:10.790
+Here is the chapter at a glance.
+
+00:00:10.970 --> 00:00:15.110
+At its center, a review checklist: a
+living threat model stored with the code
+
+00:00:15.110 --> 00:00:19.670
+of each important service, and triggers
+that decide when a change needs one.
+
+00:00:19.910 --> 00:00:23.770
+In short, model the threats of
+changes, not only of systems.
+
+00:00:24.110 --> 00:00:27.630
+The key ideas: match the technique
+to the change, keep the model
+
+00:00:27.630 --> 00:00:31.450
+as code, and remember that events
+and agents bring new threats.
+
+00:00:31.450 --> 00:00:32.950
+Six sections cover it.
+
+00:00:33.442 --> 00:00:35.762
+A question from the chapter
+review: what does modeling
+
+00:00:35.762 --> 00:00:38.762
+a change add to a living
+model of the whole system?
+
+00:00:38.942 --> 00:00:39.842
+Think about it.
+
+00:00:39.842 --> 00:00:42.962
+A periodic system model is
+complete but soon outdated.
+
+00:00:43.362 --> 00:00:45.942
+Modeling each change,
+on a living model kept
+
+00:00:45.942 --> 00:00:49.102
+with the code, keeps pace
+with frequent delivery.
+
+00:00:49.262 --> 00:00:51.142
+Important services need both.
+
+00:00:51.442 --> 00:00:55.082
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.562 --> 00:01:00.042
+To see it applied, the worked example
+models one change: signing in with a
+
+00:01:00.042 --> 00:01:04.342
+code sent by text message, updating
+the living model with three new flows.
+
+00:01:04.702 --> 00:01:07.442
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.442 --> 00:01:10.382
+mind map and guided tour,
+then Study this book.
+
+00:01:11.143 --> 00:01:14.123
+The full chapter, with its
+tables and its sources,
+
+00:01:14.123 --> 00:01:16.923
+is in the Secure Software
+Delivery Handbook.
