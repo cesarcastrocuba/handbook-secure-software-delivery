@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.920
+Secure code review.
+
+00:00:03.420 --> 00:00:06.720
+A review without a goal
+becomes a skim and an approval;
+
+00:00:07.280 --> 00:00:10.260
+reviewers need the questions
+that matter for each change.
+
+00:00:11.010 --> 00:00:12.990
+Here is the chapter at a glance.
+
+00:00:13.210 --> 00:00:17.890
+At its center, how security questions
+reach reviewers: reviewer experience,
+
+00:00:17.890 --> 00:00:21.810
+one generic checklist, or questions
+per change type answered by authors.
+
+00:00:22.150 --> 00:00:27.290
+In short, treat review as a targeted
+control, with depth that follows risk.
+
+00:00:27.850 --> 00:00:31.450
+The key ideas: generated code looks
+fluent, so it needs labels and
+
+00:00:31.450 --> 00:00:35.110
+extra checks, and every check a
+tool can do belongs to the tool.
+
+00:00:35.510 --> 00:00:37.250
+Six sections cover it.
+
+00:00:37.723 --> 00:00:41.423
+A question from the chapter review:
+who should approve high risk changes?
+
+00:00:41.503 --> 00:00:42.063
+Think about it.
+
+00:00:42.063 --> 00:00:45.123
+Any team member for low risk
+services with strong tests.
+
+00:00:45.143 --> 00:00:48.203
+A trained champion for sensitive
+paths of important services.
+
+00:00:48.563 --> 00:00:52.443
+Central product security for shared
+security libraries and new cryptography.
+
+00:00:52.443 --> 00:00:56.743
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.393 --> 00:01:01.393
+To see it applied, the worked example
+splits a partial refund change
+
+00:01:01.393 --> 00:01:05.433
+and reviews it in stages, starting
+with a short design review.
+
+00:01:05.713 --> 00:01:08.453
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.453 --> 00:01:11.413
+mind map and guided tour,
+then Study this book.
+
+00:01:12.143 --> 00:01:15.123
+The full chapter, with its
+tables and its sources,
+
+00:01:15.123 --> 00:01:17.923
+is in the Secure Software
+Delivery Handbook.

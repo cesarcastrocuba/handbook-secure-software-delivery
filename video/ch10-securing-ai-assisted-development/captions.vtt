@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.380
+Securing development assisted
+by artificial intelligence.
+
+00:00:04.740 --> 00:00:06.920
+Coding tools range from
+autocomplete to autonomous
+
+00:00:06.920 --> 00:00:10.200
+agents, and each step
+adds capability and risk.
+
+00:00:10.800 --> 00:00:12.780
+Here is the chapter at a glance.
+
+00:00:12.840 --> 00:00:15.800
+At its center, the worked
+example: letting a coding agent
+
+00:00:15.800 --> 00:00:19.020
+open pull requests safely
+across forty repositories.
+
+00:00:19.540 --> 00:00:23.240
+In short, treat assistants as
+powerful but untrusted contributors.
+
+00:00:23.560 --> 00:00:27.900
+The key ideas: guardrails sit
+around the tool, its environment and
+
+00:00:27.900 --> 00:00:31.900
+its output, and what an assistant
+sees decides what it can leak.
+
+00:00:31.920 --> 00:00:33.460
+Six sections cover it.
+
+00:00:33.952 --> 00:00:36.392
+A question from the
+chapter review: how should
+
+00:00:36.392 --> 00:00:38.832
+the provenance of
+generated code be recorded?
+
+00:00:39.152 --> 00:00:39.932
+Think about it.
+
+00:00:39.932 --> 00:00:42.172
+No record makes investigation impossible.
+
+00:00:42.652 --> 00:00:46.852
+Trailers and labels on agent changes
+cover the useful cases at low cost.
+
+00:00:47.272 --> 00:00:50.872
+Full session logs suit regulated
+products with heavy agent use.
+
+00:00:50.932 --> 00:00:54.372
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.852 --> 00:00:59.972
+To see it applied, the worked example runs
+each agent task in a disposable sandbox,
+
+00:00:59.972 --> 00:01:04.472
+with network access only to source
+control, packages and the approved model.
+
+00:01:04.672 --> 00:01:07.432
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.432 --> 00:01:10.372
+mind map and guided tour,
+then Study this book.
+
+00:01:11.123 --> 00:01:14.103
+The full chapter, with its
+tables and its sources,
+
+00:01:14.103 --> 00:01:16.903
+is in the Secure Software
+Delivery Handbook.

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.400
+Policy as code and guardrails.
+
+00:00:03.400 --> 00:00:06.600
+A policy engine evaluates
+plans, manifests or requests
+
+00:00:06.600 --> 00:00:09.820
+against rules, and engines
+should be chosen deliberately.
+
+00:00:10.720 --> 00:00:12.800
+Here is the chapter at a glance.
+
+00:00:13.040 --> 00:00:16.800
+At its center, the key takeaway
+in four parts: engines and
+
+00:00:16.800 --> 00:00:20.860
+languages, where guardrails go,
+admission control, and exceptions.
+
+00:00:21.320 --> 00:00:23.560
+In short, turn standards into tested,
+
+00:00:23.560 --> 00:00:26.560
+versioned policies,
+checked by a few engines.
+
+00:00:26.640 --> 00:00:29.600
+The key ideas: guardrails are
+most useful where they give early
+
+00:00:29.600 --> 00:00:33.400
+feedback and where they cannot be
+bypassed, often different places.
+
+00:00:33.620 --> 00:00:35.360
+Six sections cover it.
+
+00:00:35.843 --> 00:00:39.443
+A question from the chapter review:
+who should approve policy exceptions?
+
+00:00:40.023 --> 00:00:40.783
+Think about it.
+
+00:00:40.783 --> 00:00:42.963
+Central security for all
+is consistent but slow.
+
+00:00:42.963 --> 00:00:46.083
+Tiered by risk, from
+champion to risk owner,
+
+00:00:46.083 --> 00:00:49.403
+is fast for low risk and
+visible for high risk.
+
+00:00:49.883 --> 00:00:51.783
+Domain owners suit special expertise.
+
+00:00:51.823 --> 00:00:55.003
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.487 --> 00:00:59.635
+To see it applied, the worked example
+turns eighteen standards into thirty
+
+00:00:59.635 --> 00:01:04.267
+four tested policies, moving them from
+warning to enforcing in four waves.
+
+00:01:04.267 --> 00:01:07.007
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.007 --> 00:01:09.987
+mind map and guided tour,
+then Study this book.
+
+00:01:10.717 --> 00:01:13.697
+The full chapter, with its
+tables and its sources,
+
+00:01:13.697 --> 00:01:16.497
+is in the Secure Software
+Delivery Handbook.

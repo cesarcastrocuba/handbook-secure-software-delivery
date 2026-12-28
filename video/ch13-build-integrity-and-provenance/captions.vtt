@@ -1,0 +1,90 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.600
+Build integrity and provenance.
+
+00:00:03.680 --> 00:00:06.240
+A build is trustworthy
+if its inputs are known
+
+00:00:06.240 --> 00:00:09.260
+and its process cannot be
+influenced from outside.
+
+00:00:09.910 --> 00:00:11.770
+Here is the chapter at a glance.
+
+00:00:11.770 --> 00:00:15.110
+At its center, the verification
+points, who verifies at each,
+
+00:00:15.110 --> 00:00:18.710
+and which path for an unverified
+artifact each one stops.
+
+00:00:18.870 --> 00:00:22.390
+In short, make every artifact
+carry evidence of its origin.
+
+00:00:22.710 --> 00:00:27.850
+The key ideas: build levels add
+assurance step by step, provenance is
+
+00:00:27.850 --> 00:00:31.970
+one kind of attestation, and signatures
+bind artifacts to identities.
+
+00:00:31.970 --> 00:00:34.370
+Six sections cover it.
+
+00:00:34.853 --> 00:00:36.513
+A question from the chapter review: which
+
+00:00:36.513 --> 00:00:39.133
+attestations should
+production artifacts carry?
+
+00:00:39.413 --> 00:00:40.353
+Think about it.
+
+00:00:40.353 --> 00:00:42.993
+Provenance alone verifies
+origin but not checks.
+
+00:00:42.993 --> 00:00:45.273
+Adding a bill of materials shows contents.
+
+00:00:45.833 --> 00:00:47.853
+Critical services should carry provenance,
+
+00:00:47.853 --> 00:00:51.033
+bill of materials, scan
+and test attestations.
+
+00:00:51.113 --> 00:00:54.513
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.042 --> 00:00:58.742
+To see it applied, the worked example
+builds the order service with a
+
+00:00:58.742 --> 00:01:03.182
+trusted template that application
+repositories reference but cannot change.
+
+00:01:03.442 --> 00:01:06.162
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:06.162 --> 00:01:09.102
+mind map and guided tour,
+then Study this book.
+
+00:01:09.853 --> 00:01:12.833
+The full chapter, with its
+tables and its sources,
+
+00:01:12.833 --> 00:01:15.633
+is in the Secure Software
+Delivery Handbook.

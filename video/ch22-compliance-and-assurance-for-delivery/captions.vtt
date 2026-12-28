@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.780
+Compliance and assurance for delivery.
+
+00:00:04.020 --> 00:00:06.060
+Mapping delivery controls once to several
+
+00:00:06.060 --> 00:00:08.960
+standards avoids parallel
+compliance programs.
+
+00:00:09.850 --> 00:00:12.050
+Here is the chapter at a glance.
+
+00:00:12.150 --> 00:00:14.510
+At its center, the parts
+of the chapter: mapping
+
+00:00:14.510 --> 00:00:17.990
+controls to standards, product
+conformity, evidence from
+
+00:00:17.990 --> 00:00:22.010
+pipelines, attestations, and
+auditing continuous delivery.
+
+00:00:22.310 --> 00:00:26.770
+In short, map each delivery control
+once to all the standards it satisfies.
+
+00:00:27.090 --> 00:00:29.950
+The key ideas: the delivery
+system already records almost
+
+00:00:29.950 --> 00:00:33.070
+everything an auditor needs;
+the work is collecting it.
+
+00:00:33.543 --> 00:00:35.903
+A question from the
+chapter review: how should
+
+00:00:35.903 --> 00:00:38.503
+auditors access evidence from pipelines?
+
+00:00:38.683 --> 00:00:39.703
+Think about it.
+
+00:00:39.923 --> 00:00:42.543
+Prepared packs are familiar
+but costly per audit.
+
+00:00:42.723 --> 00:00:46.803
+Exports from the evidence store let
+auditors test whole populations.
+
+00:00:46.963 --> 00:00:50.843
+Read only query access takes the
+least effort, once trust exists.
+
+00:00:50.963 --> 00:00:54.383
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.862 --> 00:00:58.842
+To see it applied, the worked example
+maps each payment card requirement
+
+00:00:58.842 --> 00:01:02.922
+to controls and queries, so release
+records become the evidence.
+
+00:01:03.242 --> 00:01:05.982
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:05.982 --> 00:01:08.922
+mind map and guided tour,
+then Study this book.
+
+00:01:09.663 --> 00:01:12.643
+The full chapter, with its
+tables and its sources,
+
+00:01:12.643 --> 00:01:15.443
+is in the Secure Software
+Delivery Handbook.

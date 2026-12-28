@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.880
+Dynamic, interactive
+and interface testing.
+
+00:00:05.160 --> 00:00:08.020
+Moving dynamic testing
+from a release event into
+
+00:00:08.020 --> 00:00:11.560
+pipelines changes how it is
+configured and where it runs.
+
+00:00:12.370 --> 00:00:14.430
+Here is the chapter at a glance.
+
+00:00:14.630 --> 00:00:18.870
+At its center, the parts of the
+chapter: dynamic testing in pipelines,
+
+00:00:18.870 --> 00:00:23.950
+interactive testing, interface testing,
+fuzzing, and testing who may do what.
+
+00:00:24.270 --> 00:00:28.030
+In short, test running software
+continuously and specifically.
+
+00:00:28.390 --> 00:00:32.290
+The key ideas: interfaces are the
+main attack surface, so testing
+
+00:00:32.290 --> 00:00:35.650
+needs an inventory from
+specifications, gateway and traffic.
+
+00:00:36.272 --> 00:00:38.832
+A question from the chapter
+review: when should a
+
+00:00:38.832 --> 00:00:42.212
+component be fuzzed from
+outside, in process, or both?
+
+00:00:42.372 --> 00:00:43.072
+Think about it.
+
+00:00:43.072 --> 00:00:46.372
+From outside for memory safe
+services, with low effort.
+
+00:00:46.512 --> 00:00:51.572
+In process, guided by coverage,
+for parsers and memory unsafe code.
+
+00:00:51.692 --> 00:00:54.752
+The most critical services with
+complex input justify both.
+
+00:00:54.752 --> 00:00:59.212
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:59.702 --> 00:01:03.502
+To see it applied, the worked example
+models five roles and ownership,
+
+00:01:03.502 --> 00:01:08.202
+and generates over a thousand
+authorization tests after a bounty report.
+
+00:01:08.282 --> 00:01:11.022
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:11.022 --> 00:01:13.962
+mind map and guided tour,
+then Study this book.
+
+00:01:14.713 --> 00:01:17.693
+The full chapter, with its
+tables and its sources,
+
+00:01:17.693 --> 00:01:20.493
+is in the Secure Software
+Delivery Handbook.

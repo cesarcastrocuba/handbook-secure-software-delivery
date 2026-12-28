@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:05.300
+Penetration testing, bug
+bounty and disclosure programs.
+
+00:00:05.520 --> 00:00:10.040
+The value of a penetration test is
+decided before it starts, by its scope.
+
+00:00:10.850 --> 00:00:12.910
+Here is the chapter at a glance.
+
+00:00:13.130 --> 00:00:17.630
+At its center, a review checklist: each
+test has a fixed core and a variable
+
+00:00:17.630 --> 00:00:22.170
+part, and testers receive specifications,
+accounts and threat models.
+
+00:00:22.570 --> 00:00:26.310
+In short, run human testing
+as a continuous program.
+
+00:00:26.390 --> 00:00:30.310
+The key ideas: a disclosure policy
+tells researchers how to report
+
+00:00:30.310 --> 00:00:34.810
+safely, a bounty pays them, and
+an unfixed finding has no value.
+
+00:00:34.810 --> 00:00:36.310
+Six sections cover it.
+
+00:00:36.783 --> 00:00:39.163
+A question from the
+chapter review: who should
+
+00:00:39.163 --> 00:00:41.783
+rate the severity of
+findings from human testers?
+
+00:00:42.123 --> 00:00:43.023
+Think about it.
+
+00:00:43.023 --> 00:00:44.543
+The tester's rating lacks business
+
+00:00:44.543 --> 00:00:47.043
+context, and the owning
+team may downgrade.
+
+00:00:47.383 --> 00:00:49.963
+For critical services, the tester, the
+
+00:00:49.963 --> 00:00:52.203
+team and product security
+agree the rating.
+
+00:00:52.423 --> 00:00:55.843
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:56.412 --> 00:01:00.232
+To see it applied, the worked
+example moves the annual core test to
+
+00:01:00.232 --> 00:01:04.992
+April, leaving months to fix findings,
+and adds tests driven by change.
+
+00:01:05.312 --> 00:01:08.032
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.032 --> 00:01:10.972
+mind map and guided tour,
+then Study this book.
+
+00:01:11.733 --> 00:01:14.713
+The full chapter, with its
+tables and its sources,
+
+00:01:14.713 --> 00:01:17.513
+is in the Secure Software
+Delivery Handbook.

@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.140
+Secure coding practices.
+
+00:00:03.500 --> 00:00:07.180
+Working on vulnerability classes,
+families of weaknesses with a
+
+00:00:07.180 --> 00:00:11.940
+common cause, lets teams remove whole
+classes instead of chasing bugs.
+
+00:00:12.750 --> 00:00:14.730
+Here is the chapter at a glance.
+
+00:00:14.850 --> 00:00:18.070
+At its center, the worked example:
+removing a class of injection
+
+00:00:18.070 --> 00:00:21.730
+bugs from an old reporting and
+search module of the order service.
+
+00:00:22.050 --> 00:00:26.530
+In short, eliminate vulnerability
+classes instead of fixing instances.
+
+00:00:26.870 --> 00:00:30.810
+The key ideas: memory safe
+languages remove many serious bugs,
+
+00:00:30.890 --> 00:00:34.570
+and modern frameworks prevent whole
+classes when used as intended.
+
+00:00:34.850 --> 00:00:36.590
+Six sections cover it.
+
+00:00:37.073 --> 00:00:39.793
+A question from the chapter
+review: where should security
+
+00:00:39.793 --> 00:00:42.873
+settings live so that
+defaults hold across services?
+
+00:00:43.173 --> 00:00:44.153
+Think about it.
+
+00:00:44.153 --> 00:00:48.073
+Per service is flexible but inconsistent,
+and a template alone drifts.
+
+00:00:48.393 --> 00:00:51.213
+For many teams, use a
+shared library plus the
+
+00:00:51.213 --> 00:00:53.953
+template plus checks,
+owned by the platform.
+
+00:00:54.033 --> 00:00:57.493
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.163 --> 00:01:02.023
+To see it applied, the worked example
+finds thirty seven places that
+
+00:01:02.023 --> 00:01:06.343
+built queries from strings and replaces
+them with a typed query builder.
+
+00:01:06.603 --> 00:01:09.343
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.343 --> 00:01:12.283
+mind map and guided tour,
+then Study this book.
+
+00:01:13.023 --> 00:01:16.003
+The full chapter, with its
+tables and its sources,
+
+00:01:16.003 --> 00:01:18.803
+is in the Secure Software
+Delivery Handbook.
