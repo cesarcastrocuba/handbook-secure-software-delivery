@@ -959,3 +959,4 @@ added the case to agent instructions and to reviewer training.
 - Section 10.3 in the AI trilogy: *AI Software Engineering Handbook*, [Section 13.1, Repository Instructions]({AIE:13.1}) and [Section 19.2, Credentials and Permissions for Coding Agents]({AIE:19.2}).
 - Section 10.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 4.3, Accountability for Generated Work]({AIE:4.3}) and [Section 15.5, Ownership and Comprehension]({AIE:15.5}).
 - Section 10.5 in the AI trilogy: *AI Software Engineering Handbook*, [Section 19.4, Supply Chain Controls for Agents]({AIE:19.4}); *Enterprise AI Governance Handbook*, [Section 18.2, Vendor and Model Due Diligence]({AIG:18.2}).
+- Section 10.5 in the data trilogy: *Data Governance Handbook*, [Section 19.4, Provenance and Data Documentation for Models]({DG:19.4}).
