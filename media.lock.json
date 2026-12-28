@@ -722,6 +722,7 @@
     }
   ],
   "links": {
-    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-secure-software-delivery/HEAD/podcast/en.xml"
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-secure-software-delivery/HEAD/podcast/en.xml",
+    "spotify": "https://open.spotify.com/show/4YFoQtTtN6K6leFaLrKVXQ"
   }
 }
