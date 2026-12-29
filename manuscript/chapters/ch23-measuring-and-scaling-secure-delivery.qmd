@@ -708,7 +708,8 @@ to under four hours.
 
 **Costs and measures.** Over the two years, the programme cost about 1.4 million euros for checkout: the 0.6 million of the
 first 12-month plan (Section 1.6), about 0.4 million for a second year of platform and product security time, and about
-0.4 million for external testing and the bug bounty, which that plan did not contain. Measured savings included the response to a critical
+0.4 million for external testing and the bug bounty, which that plan did not contain. The second year stayed below the
+0.8 million that the supply chain plan of Chapter 11 had estimated for it. Measured savings included the response to a critical
 library flaw in 12 person-days instead of an estimated 60, [PCI DSS]{source=pci-dss-4-0-1} preparation in 8 person-days instead of 30, and audit
 evidence produced continuously. Vulnerability escapes to production fell from 23 to 13 a year, 37 malicious package
 versions were blocked in the first year of the internal registry, and the share of engineers who agreed that security
