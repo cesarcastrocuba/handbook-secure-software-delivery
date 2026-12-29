@@ -14,7 +14,7 @@ sibling security books.
 
 <!-- library:references part-i-foundations-and-programme -->
 - Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building
-  Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
+  Secure and Reliable Systems*. O'Reilly, 2020.
 - Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly, 2017.
 - Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
 - Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
@@ -30,7 +30,6 @@ sibling security books.
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
 - Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
-  Recommended acquisition.
 - Madden, N. *API Security in Action*. Manning, 2020.
 - McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.
@@ -92,7 +91,7 @@ sibling security books.
 - ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
 - ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling
   processes*.
-- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
+- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
 - Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0
   Security*. IETF RFC 9700, 2025.
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
@@ -155,7 +154,7 @@ sibling security books.
 - ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
 - ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
 - Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
-  Software-Driven Society*. Wiley, 2023. Recommended acquisition.
+  Software-Driven Society*. Wiley, 2023.
 - ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise
   Consumers: Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA,
   2024.
@@ -230,20 +229,20 @@ sibling security books.
 - FIRST. *Common Vulnerability Scoring System Version 4.0 Specification*. FIRST, 2023.
 - FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
 - Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace
-  Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.
+  Your Competition in the AI Era*. Shift Key Press, 2025.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
   Developer Productivity". *ACM Queue*, 19(1), 2021.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
   Leaders*. O'Reilly Media, 2024.
 - Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable
-  Digital Ecosystem*. Wiley, 2024. Recommended acquisition.
+  Digital Ecosystem*. Wiley, 2024.
 - ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
   Security Management Systems — Requirements*.
 - ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
 - Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition,
-  IT Revolution, 2021. Recommended acquisition.
+  IT Revolution, 2021.
 - Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk*.
-  No Starch Press, 2020. Recommended acquisition.
+  No Starch Press, 2020.
 - Microsoft. "Lessons from 59 Linux Kernel Bug Reports". Microsoft Security Blog, 11 November 2026.
 - PHP Foundation. "Today's PHP Security Release and How We're Strengthening PHP Security". 21
   October 2026.
