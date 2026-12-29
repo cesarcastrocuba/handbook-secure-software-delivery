@@ -874,6 +874,6 @@ of active suppressions to the champions' meeting.
 - CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
 - CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*.
   2025.
-- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
+- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
 
 <!-- /library -->

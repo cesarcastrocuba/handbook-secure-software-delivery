@@ -839,6 +839,6 @@ evidence export is missing for more than a day.
 - National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
   Version 1.1*, SP 800-218. 2022.
 - Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition,
-  IT Revolution, 2021. Recommended acquisition.
+  IT Revolution, 2021.
 
 <!-- /library -->

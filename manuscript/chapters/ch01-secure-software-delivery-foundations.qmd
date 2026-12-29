@@ -824,9 +824,8 @@ following quarter.
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
 - Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building
-  Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
+  Secure and Reliable Systems*. O'Reilly, 2020.
 - Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
-  Recommended acquisition.
 - Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
   Security Bad Practices*. Version 2, CISA, 2025.
 

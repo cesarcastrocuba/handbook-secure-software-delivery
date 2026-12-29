@@ -774,6 +774,6 @@ onto the paved road the first priority for the third year.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
   Leaders*. O'Reilly Media, 2024.
 - Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace
-  Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.
+  Your Competition in the AI Era*. Shift Key Press, 2025.
 
 <!-- /library -->

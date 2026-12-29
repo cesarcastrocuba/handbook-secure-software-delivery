@@ -804,6 +804,6 @@ measure, the share of production workloads with an SBOM in the inventory, to the
   Establishing a Common Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
 - OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP, 2020.
 - Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
-  Software-Driven Society*. Wiley, 2023. Recommended acquisition.
+  Software-Driven Society*. Wiley, 2023.
 
 <!-- /library -->

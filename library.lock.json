@@ -1,5 +1,5 @@
 {
-  "commit": "39812144b99086e3b345fb664cf4b456c5907fda",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -466,7 +466,7 @@
   "schema_version": "1.0",
   "sources": {
     "adkins-2020-building-secure-reliable": {
-      "citation": "Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.",
+      "citation": "Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and Reliable Systems*. O'Reilly, 2020.",
       "kind": "book",
       "title": "Building Secure and Reliable Systems",
       "year": 2020
@@ -790,7 +790,7 @@
       "year": 2021
     },
     "forsgren-2025-frictionless-7-steps": {
-      "citation": "Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.",
+      "citation": "Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era*. Shift Key Press, 2025.",
       "kind": "book",
       "title": "Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era",
       "year": 2025
@@ -819,13 +819,13 @@
       "year": 2026
     },
     "hughes-2023-software-transparency-supply": {
-      "citation": "Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*. Wiley, 2023. Recommended acquisition.",
+      "citation": "Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*. Wiley, 2023.",
       "kind": "book",
       "title": "Software Transparency: Supply Chain Security in an Era of a Software-Driven Society",
       "year": 2023
     },
     "hughes-2024-effective-vulnerability-management": {
-      "citation": "Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem*. Wiley, 2024. Recommended acquisition.",
+      "citation": "Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem*. Wiley, 2024.",
       "kind": "book",
       "title": "Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem",
       "year": 2024
@@ -898,7 +898,7 @@
       "year": 2020
     },
     "janca-2025-alice-bob-learn": {
-      "citation": "Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.",
+      "citation": "Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.",
       "kind": "book",
       "title": "Alice and Bob Learn Secure Coding",
       "year": 2025
@@ -910,13 +910,13 @@
       "year": 2019
     },
     "kim-2021-devops-handbook": {
-      "citation": "Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution, 2021. Recommended acquisition.",
+      "citation": "Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution, 2021.",
       "kind": "book",
       "title": "The DevOps Handbook",
       "year": 2021
     },
     "kohnfelder-2021-designing-secure-software": {
-      "citation": "Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021. Recommended acquisition.",
+      "citation": "Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.",
       "kind": "book",
       "title": "Designing Secure Software: A Guide for Developers",
       "year": 2021
@@ -945,7 +945,7 @@
       "year": 2020
     },
     "magnusson-2020-practical-vulnerability-management": {
-      "citation": "Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk*. No Starch Press, 2020. Recommended acquisition.",
+      "citation": "Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk*. No Starch Press, 2020.",
       "kind": "book",
       "title": "Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk",
       "year": 2020
@@ -1478,7 +1478,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests."
+        "SSD": "A description of how a feature can be misused for gain or harm, used to derive limits, controls and negative tests.",
+        "SW": "A description of how an actor could misuse a feature to cause harm, used to derive security acceptance criteria."
       },
       "broader": [
         "threat-model"
@@ -1548,7 +1549,9 @@
         "ai"
       ],
       "book_definitions": {
-        "SSD": "OWASP Application Security Verification Standard: verification requirements for web applications and APIs."
+        "SA": "OWASP Application Security Verification Standard: a catalog of verifiable security requirements for web applications and APIs.",
+        "SSD": "OWASP Application Security Verification Standard: verification requirements for web applications and APIs.",
+        "SW": "Application Security Verification Standard: OWASP's catalogue of verifiable application security requirements, organized by level."
       },
       "definition": "Application Security Verification Standard",
       "full_name": "Application Security Verification Standard",
@@ -1684,7 +1687,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
-        "SSD": "A release that exposes a new version to a small share of traffic first, with automated analysis before widening."
+        "SSD": "A release that exposes a new version to a small share of traffic first, with automated analysis before widening.",
+        "SW": "Releasing a change to a small share of traffic and widening it as health signals confirm it."
       },
       "broader": [
         "progressive-delivery"
@@ -1799,6 +1803,7 @@
         "governance-compliance"
       ],
       "book_definitions": {
+        "DG": "Continuous control monitoring is the automated, frequent testing of controls through data from systems, rather than periodic manual samples.",
         "SSD": "Automated testing of controls over complete populations on an ongoing basis."
       },
       "definition": "Automated, frequent testing of controls against their full population, replacing periodic sampling where possible.",
@@ -1880,6 +1885,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Common Vulnerability Scoring System: a 0.0–10.0 rating of the technical severity of a vulnerability.",
+        "SW": "Common Vulnerability Scoring System: an open standard for rating the severity of a software vulnerability on a scale from 0 to 10."
+      },
       "definition": "Common Vulnerability Scoring System: the FIRST standard for rating the technical severity of vulnerabilities.",
       "not_confused_with": [
         "epss",
@@ -1942,6 +1951,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Dynamic application security testing: testing a running application from the outside.",
+        "SW": "Testing a running application by sending it crafted requests, ideally authenticated, to find exploitable weaknesses."
+      },
       "definition": "Testing a running application from outside by sending requests and analysing responses.",
       "example": {
         "source": "book:SSD:8.1.1",
@@ -2032,6 +2045,9 @@
         "security",
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "The ease with which engineers can understand, change, release and operate a system."
+      },
       "definition": "How engineers perceive and are affected by their tools and processes, including security controls.",
       "example": {
         "source": "book:SSD:23.2.2",
@@ -2075,6 +2091,7 @@
       ],
       "book_definitions": {
         "AIS": "The gradual or sudden change of conditions through which a system becomes worse without having been changed.",
+        "SA": "A change in the distribution of inputs, sources, index freshness or model behavior that degrades outcomes without any code change.",
         "SSD": "A difference between infrastructure as defined in code and as it actually exists."
       },
       "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
@@ -2090,7 +2107,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
-        "SSD": "A short-lived, automated environment created for a change or test run and destroyed afterwards."
+        "SSD": "A short-lived, automated environment created for a change or test run and destroyed afterwards.",
+        "SW": "A short-lived, complete environment created on demand, for example per pull request, and destroyed after use."
       },
       "definition": "A short-lived environment created from code for one test or change and destroyed afterwards.",
       "source": "book:INE:8.4.2",
@@ -2117,6 +2135,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Exploit Prediction Scoring System: the estimated probability that a vulnerability is exploited in the next 30 days."
+      },
       "definition": "Exploit Prediction Scoring System: FIRST's estimate of the probability that a vulnerability will be exploited.",
       "not_confused_with": [
         "cvss",
@@ -2235,6 +2256,10 @@
         "security",
         "architecture"
       ],
+      "book_definitions": {
+        "SA": "A runtime switch that decouples deployment from exposure, letting a change reach a chosen set of users, accounts or requests before it reaches everyone.",
+        "SW": "A runtime switch that enables or disables a code path without a deployment."
+      },
       "definition": "A run-time switch that enables or disables functionality for all or selected users.",
       "note": "Also a security control, since a flag can switch off a vulnerable feature in minutes.",
       "source": "book:SSD:19.2.4",
@@ -2291,6 +2316,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "SA": "Managing a runtime from declarative desired state in version control, pulled and continuously reconciled by software agents.",
         "SSD": "A deployment model in which an in-cluster agent applies the desired state from a version-controlled repository."
       },
       "definition": "An operating model in which systems are declared in Git and software agents continuously reconcile them to match.",
@@ -2302,6 +2328,7 @@
         "architecture"
       ],
       "book_definitions": {
+        "SA": "A supported, opinionated route for a common task that produces a result conforming to the organization’s standards by default.",
         "SSD": "See paved road."
       },
       "definition": "A supported, complete route from idea to operation in which the standards are already fulfilled.",
@@ -2316,6 +2343,8 @@
       ],
       "book_definitions": {
         "AIS": "A check on inputs, outputs or actions that limits the consequences of errors of a model.",
+        "EA": "A mandatory rule expressed as an automated check or constraint that keeps teams within agreed limits without a manual review.",
+        "SA": "The repeatable, usually automated, control that makes the standard observable in everyday delivery.",
         "SEC": "A preventive or detective control built into a platform, such as an organization policy in a landing zone.",
         "SSD": "A control that keeps teams within safe limits while letting them move fast, often automated."
       },
@@ -2374,6 +2403,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Interactive application security testing: instrumentation inside a running application during testing."
+      },
       "definition": "Testing with instrumentation inside the running application that observes data flows during tests.",
       "example": {
         "source": "book:SSD:8.2.1",
@@ -2438,6 +2470,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Known Exploited Vulnerabilities: the CISA catalog of vulnerabilities exploited in the wild."
+      },
       "definition": "Known Exploited Vulnerabilities catalogue: CISA's list of vulnerabilities with evidence of exploitation.",
       "not_confused_with": [
         "epss"
@@ -2610,6 +2645,7 @@
         "architecture"
       ],
       "book_definitions": {
+        "EA": "A supported, pre-approved way to build a common type of solution, with standards and controls built in.",
         "SSD": "A supported, opinionated path for a common engineering task that includes security controls by default."
       },
       "definition": "A supported, secure-by-default way to build or run something, offered as a platform or template.",
@@ -2629,6 +2665,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "A scoped, time-boxed exploitation attempt by skilled testers that looks for logic flaws and chained attacks."
+      },
       "definition": "A time-boxed attempt by skilled testers to find and exploit weaknesses within agreed rules.",
       "example": {
         "source": "book:SSD:9.1.1",
@@ -2705,6 +2744,8 @@
         "security"
       ],
       "book_definitions": {
+        "EA": "The expression of policies and standards as machine-readable rules that are evaluated automatically in pipelines and platforms.",
+        "SA": "Organizational rules expressed as versioned, tested code that the platform evaluates automatically.",
         "SEC": "Policies expressed in a machine-readable language, versioned, tested and enforced automatically.",
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
@@ -2775,7 +2816,9 @@
         "architecture"
       ],
       "book_definitions": {
-        "SSD": "Releasing a change gradually to increasing shares of users or traffic."
+        "SA": "The practice of exposing a release to a controlled and growing share of traffic while comparing its behavior with the version it replaces.",
+        "SSD": "Releasing a change gradually to increasing shares of users or traffic.",
+        "SW": "Releasing a change gradually to growing audiences, with automated checks and rollback."
       },
       "definition": "Releasing a change to a small share of users or capacity first and widening it as checks pass.",
       "source": "book:INE:9.3.4",
@@ -2788,7 +2831,8 @@
       ],
       "book_definitions": {
         "SEC": "Instructions placed in input or retrieved content that cause an AI model to act against its intended use.",
-        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent."
+        "SSD": "Instructions hidden in content an AI system processes that cause it to act against its user's intent.",
+        "SW": "An attack in which text that reaches a model contains instructions that override the component's intended behaviour."
       },
       "definition": "The attempt to steer a model by text that it processes, written by the user (direct) or hidden in other content (indirect).",
       "example": {
@@ -2991,6 +3035,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Static application security testing: analyzing source code or binaries without running the application."
+      },
       "definition": "Analysing source or compiled code without running it to find weaknesses.",
       "example": {
         "source": "book:SSD:7.1.1",
@@ -3010,7 +3057,9 @@
       ],
       "book_definitions": {
         "DIR": "A list of the components in a piece of software, used during incidents to find what is affected.",
-        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software."
+        "SA": "Software bill of materials: the inventory of components and dependencies in a build.",
+        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software.",
+        "SW": "Software bill of materials: an inventory of the components and dependencies in a software artifact."
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
@@ -3064,7 +3113,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "An engineer in a delivery team who spends part of their time on security."
+        "SSD": "An engineer in a delivery team who spends part of their time on security.",
+        "SW": "A developer in a team who receives deeper security training and acts as first reviewer for security-relevant changes."
       },
       "definition": "A member of a delivery team who spends part of their time on security and is the first point of contact for the practice.",
       "example": {
@@ -3330,6 +3380,10 @@
         "security",
         "data"
       ],
+      "book_definitions": {
+        "DE": "Generated data with the form and statistics of real data.",
+        "DG": "Synthetic data is artificially generated data that reproduces statistical properties of real data without containing real records."
+      },
       "definition": "Generated test data that respects schemas and rules without containing real personal data.",
       "example": {
         "source": "book:SSD:19.5.3",
@@ -3344,7 +3398,8 @@
         "security"
       ],
       "book_definitions": {
-        "SSD": "A structured analysis of what can go wrong with a system or change and what to do about it."
+        "SSD": "A structured analysis of what can go wrong with a system or change and what to do about it.",
+        "SW": "A structured analysis of what can go wrong with a design from a security perspective and what is done about it."
       },
       "definition": "A structured analysis of what can go wrong with a system and what the design does about it.",
       "example": {
@@ -3422,6 +3477,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Vulnerability Exploitability eXchange: a machine-readable statement about whether a product is affected by a vulnerability."
+      },
       "definition": "Vulnerability Exploitability eXchange: statements saying whether a product is affected by a vulnerability.",
       "example": {
         "source": "book:SSD:14.3.1",
@@ -3482,6 +3540,8 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DE": "An identity given to a running job instead of a stored secret.",
+        "SA": "The identity of a service, job or agent, authenticated without a human.",
         "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
