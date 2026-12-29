@@ -1,5 +1,5 @@
 {
-  "commit": "f5ce2ac2c3f8335f621125a6d0cb9dfe5aedfd7a",
+  "commit": "126ff47172f4d54038a1202ff660b03cb46562dc",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -1516,6 +1516,12 @@
         "security"
       ],
       "definition": "The list of all API operations a service exposes, compared with specifications and observed traffic.",
+      "example": {
+        "source": "book:SSD:8.3.1",
+        "text": "412 operations, of which 37 appeared only in traffic, including two debugging endpoints."
+      },
+      "note": "Compares specifications with observed traffic; the operations only in traffic are the risk.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:8.3.1",
       "term": "API inventory"
     },
@@ -1524,6 +1530,16 @@
         "security"
       ],
       "definition": "A signed statement about a software artefact, such as its provenance, SBOM or test results.",
+      "example": {
+        "source": "book:SSD:13.3.1",
+        "text": "Separate steps attested SBOMs and vulnerability scan results with their own identities."
+      },
+      "not_confused_with": [
+        "practice-attestation",
+        "attestation"
+      ],
+      "note": "A signed statement about one artefact, checked by machines at deployment.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:13.3.1",
       "term": "Attestation (artefact)"
     },
@@ -1542,7 +1558,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-model"
+      ],
       "definition": "A model that decomposes an attacker's goal into alternative and combined steps.",
+      "not_confused_with": [
+        "stride",
+        "abuse-case"
+      ],
+      "note": "Decomposes one attacker goal; STRIDE and abuse cases look across the whole flow.",
       "source": "book:SSD:4.2.2",
       "term": "Attack tree"
     },
@@ -1551,6 +1575,12 @@
         "security"
       ],
       "definition": "A model of roles, operations and ownership from which tests call each operation as each role.",
+      "example": {
+        "source": "book:SSD:8.5.1",
+        "text": "64 operations across six roles generated about 900 tests."
+      },
+      "note": "Tests every operation as every role, including other users' data, which scanners do not.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:8.5.1",
       "term": "Authorization test model"
     },
@@ -1583,6 +1613,12 @@
         "security"
       ],
       "definition": "Rules on a source control branch, such as required reviews and checks, that prevent unreviewed changes.",
+      "example": {
+        "source": "book:SSD:15.4.1",
+        "text": "Pull requests, one independent approval, the baseline workflow checks and no force pushes on default and release branches."
+      },
+      "note": "Applied by organization rulesets, so a new repository cannot start without it.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:15.4.1",
       "term": "Branch protection"
     },
@@ -1591,6 +1627,10 @@
         "security"
       ],
       "definition": "An audited emergency path that bypasses a normal control for a limited time.",
+      "not_confused_with": [
+        "break-glass-access"
+      ],
+      "note": "Bypasses a delivery control, such as a gate, and is reviewed afterwards.",
       "source": "book:SSD:7.5.3",
       "term": "Break-glass"
     },
@@ -1599,6 +1639,15 @@
         "security"
       ],
       "definition": "Building Security In Maturity Model: a descriptive model of software security activities observed across organizations.",
+      "example": {
+        "source": "book:SSD:2.3.1",
+        "text": "Most participants had a software security group with a formal charter and a champions programme; the retailer had neither."
+      },
+      "not_confused_with": [
+        "samm"
+      ],
+      "note": "Describes what organizations do; SAMM prescribes what to do next.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:2.3.1",
       "term": "BSIMM"
     },
@@ -1606,7 +1655,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "vulnerability-disclosure-policy"
+      ],
       "definition": "A programme that rewards external researchers for reporting valid vulnerabilities within a defined scope.",
+      "example": {
+        "source": "book:SSD:9.3.2",
+        "text": "1,140 reports in the first public year, of which 92 were valid and unique."
+      },
+      "note": "Needs a disclosure policy and triage capacity first; most reports are not valid.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:9.3.2",
       "term": "Bug bounty"
     },
@@ -1616,6 +1674,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Stored intermediate results reused between builds; a target for poisoning if shared across trust zones.",
+      "note": "Shared across trust zones, a poisoned cache entry reaches trusted builds.",
       "source": "book:SSD:13.1.4",
       "term": "Build cache"
     },
@@ -1650,6 +1709,12 @@
         "governance-compliance"
       ],
       "definition": "A group that reviews and approves planned production changes, usually in a regular meeting.",
+      "example": {
+        "source": "book:SSD:19.1.1",
+        "text": "A weekly change board was replaced with pipeline-computed classes: 82 percent standard, 15 normal, 3 high risk."
+      },
+      "note": "Replaced by risk classes computed in the pipeline, with approval only for high-risk changes.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.1.1",
       "term": "Change advisory board (CAB)"
     },
@@ -1658,6 +1723,11 @@
         "security"
       ],
       "definition": "Assigning a change to a class from what it touches, so that review matches risk.",
+      "example": {
+        "source": "book:SSD:19.1.2",
+        "text": "About 82 percent of changes were standard, 15 percent normal and 3 percent high risk."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.1.2",
       "term": "Risk classification (change)"
     },
@@ -1666,6 +1736,11 @@
         "security"
       ],
       "definition": "A category of change, such as authentication or payments, that determines review questions and depth.",
+      "example": {
+        "source": "book:SSD:6.1.2",
+        "text": "Ten change types, each with four or five review questions, selected by labels on the changed paths."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:6.1.2",
       "term": "Change type"
     },
@@ -1674,6 +1749,12 @@
         "security"
       ],
       "definition": "A file that names the people or teams whose review is required for changes to given paths.",
+      "example": {
+        "source": "book:SSD:6.2.2",
+        "text": "Changes to authorization, payment or refund paths required approval by a trained champion."
+      },
+      "note": "Enforced by the platform, so the right reviewer is required rather than suggested.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:6.2.2",
       "term": "Code owners"
     },
@@ -1703,6 +1784,12 @@
         "governance-compliance"
       ],
       "definition": "One list of the organization's delivery controls, each mapped to all external requirements it satisfies.",
+      "example": {
+        "source": "book:SSD:22.1.2",
+        "text": "42 delivery controls, each mapped to SSDF practices, ISO/IEC 27001 Annex A, PCI DSS requirement 6 and the CRA."
+      },
+      "note": "One control, many obligations; evidence is collected once.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:22.1.2",
       "term": "Common control set"
     },
@@ -1729,6 +1816,11 @@
         "security"
       ],
       "definition": "A process in which reporter and vendor agree that details are published once a fix is available.",
+      "example": {
+        "source": "book:SSD:21.2.1",
+        "text": "Acknowledgement within two working days, triage within ten, and a default disclosure deadline of 90 days."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:21.2.1",
       "term": "Coordinated vulnerability disclosure (CVD)"
     },
@@ -1738,6 +1830,12 @@
         "governance-compliance"
       ],
       "definition": "Documents showing how a product meets the CRA essential requirements, kept for authorities.",
+      "example": {
+        "source": "book:SSD:22.2.3",
+        "text": "A documentation build assembled, per firmware release, the risk assessment, the SBOM and provenance."
+      },
+      "note": "Generated per release from delivery records rather than written once.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:22.2.3",
       "term": "Technical documentation (CRA)"
     },
@@ -1746,6 +1844,7 @@
         "security"
       ],
       "definition": "Common Security Advisory Framework: an OASIS standard for machine-readable advisories and VEX.",
+      "note": "Lets customers' tools match advisories to their inventory automatically.",
       "source": "book:SSD:21.3.3",
       "term": "CSAF"
     },
@@ -1754,6 +1853,10 @@
         "security"
       ],
       "definition": "Common Vulnerabilities and Exposures: the list of identifiers for publicly disclosed vulnerabilities.",
+      "not_confused_with": [
+        "cwe"
+      ],
+      "note": "An identifier, not a severity; severity comes from CVSS and priority from context.",
       "source": "book:SSD:21.3.2",
       "term": "CVE"
     },
@@ -1761,7 +1864,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "cve"
+      ],
       "definition": "CVE numbering authority: an organization authorized to assign CVE identifiers within its scope.",
+      "example": {
+        "source": "book:SSD:21.3.2",
+        "text": "As a CNA for its own products, the retailer assigned identifiers for two firmware vulnerabilities."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:21.3.2",
       "term": "CNA"
     },
@@ -1770,6 +1881,11 @@
         "security"
       ],
       "definition": "Common Vulnerability Scoring System: the FIRST standard for rating the technical severity of vulnerabilities.",
+      "not_confused_with": [
+        "epss",
+        "ssvc"
+      ],
+      "note": "Rates technical severity, not risk in the organization's context.",
       "source": "book:SSD:20.2.1",
       "term": "CVSS"
     },
@@ -1778,6 +1894,15 @@
         "security"
       ],
       "definition": "Common Weakness Enumeration: the MITRE taxonomy of software and hardware weakness types.",
+      "example": {
+        "source": "book:SSD:5.1.1",
+        "text": "Of about 410 findings, 31% were broken access control and 18% injection."
+      },
+      "not_confused_with": [
+        "cve"
+      ],
+      "note": "A type of weakness; a CVE is one vulnerability in one product.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:5.1.1",
       "term": "CWE"
     },
@@ -1787,6 +1912,12 @@
         "governance-compliance"
       ],
       "definition": "Cyber Resilience Act: the EU regulation setting cybersecurity requirements for products with digital elements.",
+      "example": {
+        "source": "book:SSD:3.5.1",
+        "text": "The 13 security properties and 8 vulnerability handling requirements of Annex I were mapped for the kitchen scales and the loyalty app."
+      },
+      "note": "Regulation (EU) 2024/2847; applies to products, not to internal systems.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:3.5.1",
       "term": "CRA"
     },
@@ -1795,6 +1926,12 @@
         "security"
       ],
       "definition": "An SBOM and transparency specification, standardized as ECMA-424, also covering VEX and ML-BOM.",
+      "example": {
+        "source": "book:SSD:14.1.3",
+        "text": "Two tools listed 412 and 280 components for the same image; the platform team standardized on one generator."
+      },
+      "note": "Standardized as ECMA-424; one of the two common SBOM formats beside SPDX.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:14.1.3",
       "term": "CycloneDX"
     },
@@ -1803,6 +1940,15 @@
         "security"
       ],
       "definition": "Testing a running application from outside by sending requests and analysing responses.",
+      "example": {
+        "source": "book:SSD:8.1.1",
+        "text": "Passive scans found that a framework upgrade had removed the content security policy header."
+      },
+      "not_confused_with": [
+        "sast",
+        "iast"
+      ],
+      "reviewed": "2026-12-29",
       "source": "book:SSD:8.1.1",
       "term": "Dynamic testing (DAST)"
     },
@@ -1812,6 +1958,10 @@
         "architecture"
       ],
       "definition": "A short document recording a decision, its context, the options considered and its consequences.",
+      "not_confused_with": [
+        "architecture-decision-record"
+      ],
+      "note": "In this book, decisions of delivery security, catalogued in Appendix F.",
       "source": "book:SSD:Appendix F",
       "term": "Decision record"
     },
@@ -1837,6 +1987,15 @@
         "security"
       ],
       "definition": "A check that blocks a change from progressing until a condition is met.",
+      "example": {
+        "source": "book:SSD:7.5.1",
+        "text": "Each new blocking condition ran two weeks report-only, then two weeks with warnings, then blocked."
+      },
+      "not_confused_with": [
+        "quality-gate"
+      ],
+      "note": "Introduced in stages and limited to high-confidence conditions, so that teams trust it.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.5.1",
       "term": "Gate"
     },
@@ -1844,7 +2003,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "supply-chain-attack"
+      ],
       "definition": "An attack in which a public package with an internal package's name is installed instead of the internal one.",
+      "example": {
+        "source": "book:SSD:12.4.1",
+        "text": "All internal packages were published under an organization scope reserved on the public registry."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:12.4.1",
       "term": "Dependency confusion"
     },
@@ -1853,6 +2020,7 @@
         "security"
       ],
       "definition": "Information about a running workload — owner, version, provenance, change — that responders need.",
+      "note": "Lets responders go from a running workload to its owner, change and provenance in minutes.",
       "source": "book:SSD:18.5.3",
       "term": "Deployment context"
     },
@@ -1862,6 +2030,12 @@
         "architecture"
       ],
       "definition": "How engineers perceive and are affected by their tools and processes, including security controls.",
+      "example": {
+        "source": "book:SSD:23.2.2",
+        "text": "Agreement that security checks find real problems rose from 38 to 71 percent."
+      },
+      "note": "Measured with surveys beside pipeline duration and false positive rates.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:23.2.2",
       "term": "Developer experience"
     },
@@ -1869,7 +2043,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "coordinated-vulnerability-disclosure"
+      ],
       "definition": "The agreed period during which vulnerability details are kept confidential until disclosure.",
+      "note": "Ends at disclosure, or earlier if the vulnerability is exploited.",
       "source": "book:SSD:21.2.5",
       "term": "Embargo"
     },
@@ -1879,6 +2057,11 @@
         "cloud-infrastructure"
       ],
       "definition": "A minimal image without package manager, shell or general-purpose utilities.",
+      "example": {
+        "source": "book:SSD:18.1.2",
+        "text": "Operating system packages in a checkout image fell from 212 to 31 after four minimal bases replaced nine."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:18.1.2",
       "term": "Distroless image"
     },
@@ -1915,7 +2098,15 @@
         "security",
         "cloud-infrastructure"
       ],
+      "broader": [
+        "pipeline-runner"
+      ],
       "definition": "A build runner created for a single job and destroyed afterwards, so no state survives between jobs.",
+      "example": {
+        "source": "book:SSD:15.2.2",
+        "text": "Three shared self-hosted runners were replaced with ephemeral runners created per job from hardened images."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:15.2.2",
       "term": "Ephemeral runner"
     },
@@ -1924,6 +2115,11 @@
         "security"
       ],
       "definition": "Exploit Prediction Scoring System: FIRST's estimate of the probability that a vulnerability will be exploited.",
+      "not_confused_with": [
+        "cvss",
+        "kev"
+      ],
+      "note": "A probability of exploitation in the next 30 days, not a severity.",
       "source": "book:SSD:20.2.2",
       "term": "EPSS"
     },
@@ -1932,6 +2128,7 @@
         "security"
       ],
       "definition": "European Vulnerability Database: ENISA's database of vulnerabilities, set up under NIS2.",
+      "note": "ENISA's database set up under NIS2; consulted beside the NVD and the CVE list.",
       "source": "book:SSD:7.2.2",
       "term": "EUVD"
     },
@@ -1941,6 +2138,7 @@
         "ai"
       ],
       "definition": "A set of scored test prompts, including attacks, run against an AI feature whenever its model, prompt, sources or tools change.",
+      "note": "Rerun on every change of model, prompt, sources or tools, like a regression test.",
       "source": "book:SSD:8.3.4",
       "term": "Evaluation suite"
     },
@@ -1950,6 +2148,12 @@
         "governance-compliance"
       ],
       "definition": "The system that collects delivery records into tamper-evident, retained, queryable storage for assurance.",
+      "example": {
+        "source": "book:SSD:22.3.2",
+        "text": "Write-once storage with 13 months' retention for operational evidence and ten years for product technical documentation."
+      },
+      "note": "Platform logs are often kept for 90 days; evidence is exported to storage the organization controls.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:22.3.2",
       "term": "Evidence store"
     },
@@ -1957,7 +2161,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "exception"
+      ],
       "definition": "A policy or risk exception stored as structured data in a repository, with owner, scope and expiry.",
+      "example": {
+        "source": "book:SSD:17.4.2",
+        "text": "YAML records in the policy repository, each with owner, approver and an expiry of at most 90 days."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:17.4.2",
       "term": "Exception as code"
     },
@@ -1967,6 +2179,12 @@
         "ai"
       ],
       "definition": "Giving an AI agent more permissions, tools or autonomy than its task needs.",
+      "example": {
+        "source": "book:SSD:10.1.4",
+        "text": "Engineers ran terminal agents on laptops with full cloud credentials in reach."
+      },
+      "note": "Limited by permissions and sandboxes, not by instructions to the model.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:10.1.4",
       "term": "Excessive agency"
     },
@@ -1975,7 +2193,11 @@
         "security",
         "cloud-infrastructure"
       ],
+      "broader": [
+        "runtime-sensor"
+      ],
       "definition": "A description of what a workload normally does at run time, used by runtime sensors.",
+      "note": "Generated in draft from manifests and observed behaviour, then reviewed.",
       "source": "book:SSD:18.5.2",
       "term": "Expected behaviour profile"
     },
@@ -1984,6 +2206,12 @@
         "security"
       ],
       "definition": "A design in which an error or missing decision results in denial rather than access.",
+      "example": {
+        "source": "book:SSD:5.4.1",
+        "text": "A fallback that allowed orders to be viewed by order number when the policy service timed out was replaced."
+      },
+      "note": "An attacker who can cause the error otherwise gets the access.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:5.4.1",
       "term": "Fail closed"
     },
@@ -1992,6 +2220,7 @@
         "security"
       ],
       "definition": "A reported finding that is not a real vulnerability in the context where it was found.",
+      "note": "A defect of the rule, tracked per rule; too many teach engineers to ignore results.",
       "source": "book:SSD:7.4.3",
       "term": "False positive"
     },
@@ -2001,6 +2230,7 @@
         "architecture"
       ],
       "definition": "A run-time switch that enables or disables functionality for all or selected users.",
+      "note": "Also a security control, since a flag can switch off a vulnerable feature in minutes.",
       "source": "book:SSD:19.2.4",
       "term": "Feature flag"
     },
@@ -2009,6 +2239,12 @@
         "security"
       ],
       "definition": "The set of existing findings recorded when a check is introduced, so that only new findings block changes.",
+      "example": {
+        "source": "book:SSD:7.4.2",
+        "text": "Baselines in all 40 checkout repositories; pull requests showed only new findings."
+      },
+      "note": "Lets a check block new findings at once while the old ones are worked down on a schedule.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.4.2",
       "term": "Baseline (findings)"
     },
@@ -2017,6 +2253,11 @@
         "security"
       ],
       "definition": "The single system holding all vulnerability findings with a common schema, owners and history.",
+      "example": {
+        "source": "book:SSD:20.1.2",
+        "text": "Findings from six tools and two issue trackers moved into one store with owners from the service catalogue."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:20.1.2",
       "term": "Findings store"
     },
@@ -2092,6 +2333,14 @@
         "cloud-infrastructure"
       ],
       "definition": "A build whose inputs are all declared and fetched before the build, which then runs without network access.",
+      "example": {
+        "source": "book:SSD:13.1.2",
+        "text": "Builds were split into a fetch phase through the internal registry and a build phase without network."
+      },
+      "not_confused_with": [
+        "reproducible-build"
+      ],
+      "reviewed": "2026-12-29",
       "source": "book:SSD:13.1.2",
       "term": "Hermetic build"
     },
@@ -2120,6 +2369,16 @@
         "security"
       ],
       "definition": "Testing with instrumentation inside the running application that observes data flows during tests.",
+      "example": {
+        "source": "book:SSD:8.2.1",
+        "text": "Adopted only for tier 1 services with test coverage above 60%."
+      },
+      "not_confused_with": [
+        "dast",
+        "sast"
+      ],
+      "note": "Only as good as the tests that drive it.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:8.2.1",
       "term": "Interactive testing (IAST)"
     },
@@ -2128,6 +2387,7 @@
         "security"
       ],
       "definition": "A framework and format for signed attestations about the steps and artefacts of a software supply chain.",
+      "note": "The common envelope for provenance, SBOM and test attestations.",
       "source": "book:SSD:13.3.2",
       "term": "in-toto"
     },
@@ -2147,6 +2407,11 @@
         "security"
       ],
       "definition": "Code that a package manager runs when installing a package; a common vector for malicious packages.",
+      "example": {
+        "source": "book:SSD:12.4.3",
+        "text": "Install scripts were disabled by default, with an allow-list of 14 packages that needed them."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:12.4.3",
       "term": "Install script"
     },
@@ -2155,6 +2420,11 @@
         "security"
       ],
       "definition": "An organization-controlled package or image registry that proxies, caches and filters external sources.",
+      "example": {
+        "source": "book:SSD:12.2.3",
+        "text": "Pipelines installed only from it in strict lock file mode; network rules blocked public registries from runners."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:12.2.3",
       "term": "Internal registry"
     },
@@ -2163,6 +2433,10 @@
         "security"
       ],
       "definition": "Known Exploited Vulnerabilities catalogue: CISA's list of vulnerabilities with evidence of exploitation.",
+      "not_confused_with": [
+        "epss"
+      ],
+      "note": "Evidence that exploitation has happened, which outweighs any score.",
       "source": "book:SSD:20.2.2",
       "term": "KEV"
     },
@@ -2171,6 +2445,12 @@
         "security"
       ],
       "definition": "Signing with short-lived certificates bound to a workload identity, recorded in a transparency log.",
+      "example": {
+        "source": "book:SSD:13.4.3",
+        "text": "Image signing moved to keyless signing; the kitchen scales firmware kept key-based signing because devices verify offline."
+      },
+      "note": "Removes long-lived signing keys; offline verifiers still need keys.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:13.4.3",
       "term": "Keyless signing"
     },
@@ -2191,7 +2471,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-model"
+      ],
       "definition": "A threat model kept with the code and updated with each triggered change.",
+      "example": {
+        "source": "book:SSD:4.1.4",
+        "text": "Changes that met a trigger in a tier 2 service needed a 15- to 30-minute team session led by the champion."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:4.1.4",
       "term": "Living threat model"
     },
@@ -2200,6 +2488,7 @@
         "security"
       ],
       "definition": "A file recording the exact resolved versions and hashes of all dependencies.",
+      "note": "Fixes versions and hashes; without it a build can resolve a new, malicious release.",
       "source": "book:SSD:12.2.2",
       "term": "Lock file"
     },
@@ -2208,6 +2497,11 @@
         "security"
       ],
       "definition": "Protection against classes of bugs such as buffer overflows and use-after-free.",
+      "example": {
+        "source": "book:SSD:5.2.1",
+        "text": "The kitchen scales firmware, about 180,000 lines of C, received a memory safety roadmap; new components in Rust."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:5.2.1",
       "term": "Memory safety"
     },
@@ -2216,6 +2510,12 @@
         "security"
       ],
       "definition": "A delay before newly published package versions may be installed, giving time to detect malicious releases.",
+      "example": {
+        "source": "book:SSD:12.3.3",
+        "text": "Updates resolved through the internal registry with a three-day minimum release age."
+      },
+      "note": "Most malicious releases are found and removed within days.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:12.3.3",
       "term": "Minimum release age"
     },
@@ -2224,7 +2524,15 @@
         "security",
         "ai"
       ],
+      "broader": [
+        "sbom"
+      ],
       "definition": "Machine learning bill of materials: an inventory of models, datasets and their provenance.",
+      "example": {
+        "source": "book:SSD:10.5.4",
+        "text": "The internal model registry accepted only safetensors files with checksums recorded in a machine learning bill of materials."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:10.5.4",
       "term": "ML-BOM"
     },
@@ -2234,6 +2542,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A container build that compiles in one stage and copies only results into a minimal final stage.",
+      "note": "Keeps compilers and build tools out of the image that runs.",
       "source": "book:SSD:18.1.3",
       "term": "Multi-stage build"
     },
@@ -2273,6 +2582,9 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "vex"
+      ],
       "definition": "A lightweight format for VEX statements.",
       "source": "book:SSD:14.3.2",
       "term": "OpenVEX"
@@ -2282,6 +2594,7 @@
         "security"
       ],
       "definition": "The time between the publication of a fix and its installation, during which the fix shows attackers where the flaw is.",
+      "note": "Publishing a fix tells attackers where to look; AI shortens the time to an exploit.",
       "source": "book:SSD:20.3.6",
       "term": "Patch gap"
     },
@@ -2311,6 +2624,12 @@
         "security"
       ],
       "definition": "A time-boxed attempt by skilled testers to find and exploit weaknesses within agreed rules.",
+      "example": {
+        "source": "book:SSD:9.1.1",
+        "text": "A fixed yearly core plus a variable part chosen each quarter from threat models with open questions."
+      },
+      "note": "Scoped from risk and change, not repeated identically each year.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:9.1.1",
       "term": "Penetration test"
     },
@@ -2319,6 +2638,12 @@
         "security"
       ],
       "definition": "An automated sequence of jobs that builds, tests and deploys software.",
+      "example": {
+        "source": "book:SSD:1.2.1",
+        "text": "Production could be changed through four routes nobody had listed, including a manual deployment script."
+      },
+      "note": "Part of the attack surface; every route to production counts.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:1.2.1",
       "term": "Pipeline"
     },
@@ -2328,6 +2653,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The machine or container that executes pipeline jobs.",
+      "note": "Runs with the pipeline's credentials, so a shared runner carries one job's compromise to the next.",
       "source": "book:SSD:15.2.1",
       "term": "Runner"
     },
@@ -2337,6 +2663,11 @@
         "cloud-infrastructure"
       ],
       "definition": "A policy check run against the planned changes of an infrastructure tool before they are applied.",
+      "example": {
+        "source": "book:SSD:16.2.2",
+        "text": "Five conditions blocked merges, including public storage outside the website account and administrative ports open to the internet."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:16.2.2",
       "term": "Plan-based check"
     },
@@ -2344,6 +2675,9 @@
       "areas": [
         "security",
         "cloud-infrastructure"
+      ],
+      "broader": [
+        "pod-security-standards"
       ],
       "definition": "The Kubernetes mechanism that enforces the Pod Security Standards per namespace.",
       "source": "book:SSD:18.3.1",
@@ -2355,6 +2689,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Kubernetes profiles — privileged, baseline and restricted — for workload security settings.",
+      "note": "Three profiles; Pod Security Admission enforces them per namespace.",
       "source": "book:SSD:18.3.1",
       "term": "Pod Security Standards"
     },
@@ -2376,6 +2711,12 @@
         "security"
       ],
       "definition": "A component that evaluates policies against inputs and returns decisions.",
+      "example": {
+        "source": "book:SSD:17.1.1",
+        "text": "46 rules in seven configuration formats, 12 implemented twice inconsistently."
+      },
+      "note": "One engine and one repository of policies for pipelines, plans and admission.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:17.1.1",
       "term": "Policy engine"
     },
@@ -2385,6 +2726,15 @@
         "governance-compliance"
       ],
       "definition": "A formal statement by a producer that its development practices meet defined requirements.",
+      "example": {
+        "source": "book:SSD:22.4.1",
+        "text": "A public sector partner asked for an attestation based on the CISA form for the loyalty SDK."
+      },
+      "not_confused_with": [
+        "artefact-attestation"
+      ],
+      "note": "A producer's statement about its practices, signed by a person, not about one artefact.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:22.4.1",
       "term": "Attestation (practice)"
     },
@@ -2394,6 +2744,12 @@
         "governance-compliance"
       ],
       "definition": "No-fault liability of a manufacturer for damage caused by a defective product, which under Directive (EU) 2024/2853 includes software.",
+      "example": {
+        "source": "book:SSD:22.2.6",
+        "text": "Retention of release evidence for two products was extended from three years to eleven."
+      },
+      "note": "No-fault liability, so evidence of how a release was made matters years later.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:22.2.6",
       "term": "Product liability"
     },
@@ -2403,6 +2759,7 @@
         "governance-compliance"
       ],
       "definition": "Under the CRA, a software or hardware product and its remote data processing solutions.",
+      "note": "Includes remote data processing that the product needs; an internal system is not one.",
       "source": "book:SSD:3.5.1",
       "term": "Product with digital elements"
     },
@@ -2444,7 +2801,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "artefact-attestation"
+      ],
       "definition": "A record of how an artefact was built: source, builder, inputs and process.",
+      "example": {
+        "source": "book:SSD:13.3.1",
+        "text": "The trusted build template generated SLSA provenance signed by the template's own identity."
+      },
+      "note": "Trustworthy only when the build platform, not the build script, produces it.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:13.3.1",
       "term": "Provenance"
     },
@@ -2453,6 +2819,12 @@
         "security"
       ],
       "definition": "Product security incident response team: the function that handles vulnerabilities in shipped products.",
+      "example": {
+        "source": "book:SSD:21.1.1",
+        "text": "A virtual PSIRT: one lead, the product security specialists and a primary and backup contact per product team."
+      },
+      "note": "Handles vulnerabilities in shipped products; incident response handles attacks on the organization.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:21.1.1",
       "term": "PSIRT"
     },
@@ -2461,6 +2833,11 @@
         "security"
       ],
       "definition": "Determining whether application code can call a vulnerable function in a dependency.",
+      "example": {
+        "source": "book:SSD:7.2.3",
+        "text": "Function-level reachability reduced about 2,300 alerts to 96 urgent findings in tier 1 services."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.2.3",
       "term": "Reachability analysis"
     },
@@ -2469,6 +2846,11 @@
         "security"
       ],
       "definition": "Pipeline logic that rebuilds, tests and redeploys dependent images when a base changes.",
+      "example": {
+        "source": "book:SSD:18.2.4",
+        "text": "Rebuild pull requests opened for every service image within an hour of a new base."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:18.2.4",
       "term": "Rebuild chain"
     },
@@ -2477,6 +2859,12 @@
         "security"
       ],
       "definition": "A generated record listing a release's change, class, evidence and approvals.",
+      "example": {
+        "source": "book:SSD:19.1.3",
+        "text": "High-risk changes needed an approval on the release record from a service owner."
+      },
+      "note": "Generated by the pipeline, not written by hand; it is the evidence an auditor samples.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.1.3",
       "term": "Release record"
     },
@@ -2485,6 +2873,12 @@
         "security"
       ],
       "definition": "The maximum time allowed to fix or mitigate a finding of a given class.",
+      "example": {
+        "source": "book:SSD:20.3.1",
+        "text": "48 hours to mitigate and 7 days to fix for Act, 30 days for Attend."
+      },
+      "note": "Set from what delivery can achieve, then tightened.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:20.3.1",
       "term": "Remediation target"
     },
@@ -2493,6 +2887,10 @@
         "security"
       ],
       "definition": "A build that produces bit-for-bit identical output from the same inputs, allowing independent verification.",
+      "not_confused_with": [
+        "hermetic-build"
+      ],
+      "note": "Lets anyone rebuild and compare; hermetic builds make it easier but do not guarantee it.",
       "source": "book:SSD:13.1.3",
       "term": "Reproducible build"
     },
@@ -2502,6 +2900,12 @@
         "governance-compliance"
       ],
       "definition": "A documented decision by an accountable person to leave a known risk untreated for a defined period.",
+      "example": {
+        "source": "book:SSD:20.3.3",
+        "text": "Acceptances needed the product security lead plus the head of engineering for Act, with a maximum expiry of 90 days."
+      },
+      "note": "Made by an accountable person with an expiry; easier acceptance raised accepted findings from 6% to 31%.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:20.3.3",
       "term": "Risk acceptance"
     },
@@ -2509,7 +2913,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "branch-protection"
+      ],
       "definition": "A source control configuration applying protections to many repositories and branches by pattern.",
+      "example": {
+        "source": "book:SSD:15.4.1",
+        "text": "Organization-level rulesets applied to all checkout repositories."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:15.4.1",
       "term": "Ruleset"
     },
@@ -2519,6 +2931,11 @@
         "cloud-infrastructure"
       ],
       "definition": "A component observing process, file and network behaviour of workloads to detect attacks.",
+      "example": {
+        "source": "book:SSD:18.5.1",
+        "text": "Rules for shells, package managers and writes to binaries produced fewer than five alerts a month on minimal images."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:18.5.1",
       "term": "Runtime sensor"
     },
@@ -2527,6 +2944,15 @@
         "security"
       ],
       "definition": "Secure Supply Chain Consumption Framework: an OpenSSF maturity framework for consuming open source.",
+      "example": {
+        "source": "book:SSD:11.3.4",
+        "text": "Consumption was at S2C2F level 1, with packages installed directly from public registries."
+      },
+      "not_confused_with": [
+        "slsa-acronym"
+      ],
+      "note": "How open source is consumed; SLSA covers how artefacts are built.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:11.3.4",
       "term": "S2C2F"
     },
@@ -2535,6 +2961,14 @@
         "security"
       ],
       "definition": "OWASP Software Assurance Maturity Model: a prescriptive maturity model for software security.",
+      "example": {
+        "source": "book:SSD:2.2.1",
+        "text": "Level 2 in secure deployment and security testing, below level 1 in threat assessment and security requirements."
+      },
+      "not_confused_with": [
+        "bsimm"
+      ],
+      "reviewed": "2026-12-29",
       "source": "book:SSD:2.2.1",
       "term": "SAMM"
     },
@@ -2543,6 +2977,7 @@
         "security"
       ],
       "definition": "Static Analysis Results Interchange Format: an OASIS format for analysis results.",
+      "note": "One format for results lets many tools feed one findings store.",
       "source": "book:SSD:7.1.4",
       "term": "SARIF"
     },
@@ -2551,6 +2986,15 @@
         "security"
       ],
       "definition": "Analysing source or compiled code without running it to find weaknesses.",
+      "example": {
+        "source": "book:SSD:7.1.1",
+        "text": "Developers dismissed about 70% of findings until the rule set was reduced to the top vulnerability classes."
+      },
+      "not_confused_with": [
+        "dast",
+        "software-composition-analysis"
+      ],
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.1.1",
       "term": "Static analysis (SAST)"
     },
@@ -2571,6 +3015,12 @@
         "security"
       ],
       "definition": "Detecting credentials and keys in code, history, logs and artefacts.",
+      "example": {
+        "source": "book:SSD:7.3.3",
+        "text": "212 candidate secrets, of which 19 still worked; all 19 were rotated within 48 hours."
+      },
+      "note": "Validity checks separate live credentials from noise.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.3.3",
       "term": "Secrets scanning"
     },
@@ -2579,6 +3029,12 @@
         "security"
       ],
       "definition": "A testable condition in the Definition of Done that shows a security requirement is met.",
+      "example": {
+        "source": "book:SSD:3.4.1",
+        "text": "\"Customer A cannot read or change customer B's order\", implemented as an API test with two test customers."
+      },
+      "note": "Written as a negative case where possible, so it becomes a test.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:3.4.1",
       "term": "Acceptance criterion (security)"
     },
@@ -2587,6 +3043,12 @@
         "security"
       ],
       "definition": "A public notice describing a vulnerability, affected and fixed versions, impact and actions for users.",
+      "example": {
+        "source": "book:SSD:21.3.1",
+        "text": "Advisories on a product security page, each with a CSAF 2.0 twin."
+      },
+      "note": "Published for users of the product; a machine-readable twin lets their tools act on it.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:21.3.1",
       "term": "Advisory (security)"
     },
@@ -2612,6 +3074,11 @@
         "security"
       ],
       "definition": "Controlled experiments that introduce security failures to verify controls and responses.",
+      "example": {
+        "source": "book:SSD:19.4.1",
+        "text": "Of the first 24 experiments, 19 confirmed expected behaviour and five found gaps."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.4.1",
       "term": "Security chaos engineering"
     },
@@ -2621,6 +3088,11 @@
         "cloud-infrastructure"
       ],
       "definition": "Pod and container settings controlling user, privileges, capabilities and file system.",
+      "example": {
+        "source": "book:SSD:18.3.1",
+        "text": "41 non-compliant workloads: 17 running as root and 9 with writable root file systems."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:18.3.1",
       "term": "Security context"
     },
@@ -2629,6 +3101,12 @@
         "security"
       ],
       "definition": "A vulnerability found late, in production or by external parties, that an earlier control should have caught.",
+      "example": {
+        "source": "book:SSD:6.5.2",
+        "text": "23 high or critical vulnerabilities found after merge in a year; eight could have been found by a tool."
+      },
+      "note": "Reviewed to fix the control that missed it, not only the vulnerability.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:6.5.2",
       "term": "Escape"
     },
@@ -2636,7 +3114,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "canary-release"
+      ],
       "definition": "A runtime measure indicating whether a change has weakened security, used in canary analysis.",
+      "example": {
+        "source": "book:SSD:19.2.2",
+        "text": "Authorization failure rates for the order API, chosen from the threat model, were part of canary analysis."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.2.2",
       "term": "Security signal"
     },
@@ -2646,6 +3132,10 @@
         "governance-compliance"
       ],
       "definition": "Ensuring no single person can make and release a change without independent review.",
+      "not_confused_with": [
+        "separation-of-duties"
+      ],
+      "note": "In delivery, enforced by required independent review and separate deployment identities.",
       "source": "book:SSD:22.5.2",
       "term": "Segregation of duties"
     },
@@ -2653,7 +3143,11 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "supply-chain-attack"
+      ],
       "definition": "A malicious package that steals publishing rights and uses them to publish infected versions of other packages.",
+      "note": "Steals publishing rights from each victim, so it spreads without the attacker publishing again.",
       "source": "book:SSD:12.4.6",
       "term": "Self-spreading package"
     },
@@ -2663,6 +3157,11 @@
         "architecture"
       ],
       "definition": "A classification of services by business criticality that sets the depth of controls.",
+      "example": {
+        "source": "book:SSD:3.2.4",
+        "text": "Payment and refund services were tier 1; the storefront and order service tier 2; internal reporting tools tier 3."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:3.2.4",
       "term": "Tier (service)"
     },
@@ -2671,6 +3170,12 @@
         "security"
       ],
       "definition": "Moving security activities earlier in delivery, where feedback is cheaper.",
+      "example": {
+        "source": "book:SSD:1.3.1",
+        "text": "Six tools on every pull request added 18 minutes and about 40 findings a week, of which fewer than five were fixed."
+      },
+      "note": "Moves only fast, precise checks left; slow ones run later.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:1.3.1",
       "term": "Shift left"
     },
@@ -2679,6 +3184,12 @@
         "security"
       ],
       "definition": "Checking that an artefact was signed by a trusted identity before using it.",
+      "example": {
+        "source": "book:SSD:13.5.1",
+        "text": "Admission in audit mode for six weeks reported 41 workloads without valid provenance."
+      },
+      "note": "Signing is half of the control; without verification it protects nothing.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:13.5.1",
       "term": "Signature verification"
     },
@@ -2720,6 +3231,12 @@
         "security"
       ],
       "definition": "Software composition analysis (SCA): identifying components in software and matching them with vulnerabilities and licences.",
+      "example": {
+        "source": "book:SSD:7.2.1",
+        "text": "About 2,300 open dependency alerts; 96 were reachable or known exploited in tier 1 services."
+      },
+      "note": "Useful only with prioritization by reachability, exploitation and service tier.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:7.2.1",
       "term": "Composition analysis"
     },
@@ -2731,8 +3248,8 @@
       "book_definitions": {
         "SSD": "Software Package Data Exchange: an SBOM specification, standardized as ISO/IEC 5962."
       },
-      "definition": "System Package Data Exchange, a standard format for lists of software parts",
-      "full_name": "System Package Data Exchange, a standard format for lists of software parts",
+      "definition": "Software Package Data Exchange, a standard format for lists of software parts",
+      "full_name": "Software Package Data Exchange",
       "term": "SPDX"
     },
     "ssdf-acronym": {
@@ -2751,6 +3268,12 @@
         "security"
       ],
       "definition": "Stakeholder-Specific Vulnerability Categorization: a decision-tree model mapping vulnerability context to actions.",
+      "example": {
+        "source": "book:SSD:20.2.4",
+        "text": "Exploitation from KEV, automatable from advisory and exposure, technical impact from CVSS, mission impact from service tier."
+      },
+      "note": "Combines several signals into a decision (Track, Attend, Act), not a score.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:20.2.4",
       "term": "SSVC"
     },
@@ -2758,7 +3281,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-model"
+      ],
       "definition": "Threat categories: spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege.",
+      "example": {
+        "source": "book:SSD:4.2.1",
+        "text": "A STRIDE pass on new refund flows found the need to verify webhook signatures and to log refund decisions."
+      },
+      "note": "Six categories that prompt the questions; not a risk rating.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:4.2.1",
       "term": "STRIDE"
     },
@@ -2767,6 +3299,12 @@
         "security"
       ],
       "definition": "An attack that compromises software through its sources, dependencies, build or distribution.",
+      "example": {
+        "source": "book:SSD:11.1.1",
+        "text": "14 of 17 supply chain entries in the risk register were about dependency vulnerabilities; none covered build compromise."
+      },
+      "note": "Includes source, build and distribution, not only vulnerable dependencies.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:11.1.1",
       "term": "Supply chain attack"
     },
@@ -2776,6 +3314,7 @@
         "governance-compliance"
       ],
       "definition": "The time during which a manufacturer must handle vulnerabilities and provide security updates.",
+      "note": "Set per product and stated to buyers; vulnerability handling continues throughout.",
       "source": "book:SSD:3.5.5",
       "term": "Support period"
     },
@@ -2785,6 +3324,11 @@
         "data"
       ],
       "definition": "Generated test data that respects schemas and rules without containing real personal data.",
+      "example": {
+        "source": "book:SSD:19.5.3",
+        "text": "Four staging databases refreshed from production, one with two million customers' data, were replaced with synthetic data."
+      },
+      "reviewed": "2026-12-29",
       "source": "book:SSD:19.5.3",
       "term": "Synthetic data"
     },
@@ -2810,6 +3354,7 @@
         "security"
       ],
       "definition": "An append-only public or private log of signatures or certificates that can be audited.",
+      "note": "Makes every signature visible, so a misused identity can be detected.",
       "source": "book:SSD:13.4.4",
       "term": "Transparency log"
     },
@@ -2829,6 +3374,7 @@
         "security"
       ],
       "definition": "A question whose yes answer means a change needs a threat model.",
+      "note": "Decides which changes need a threat model, so modelling follows change rather than calendar.",
       "source": "book:SSD:4.1.3",
       "term": "Trigger question"
     },
@@ -2838,6 +3384,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The conditions under which a cloud role accepts a federated token, such as repository and branch.",
+      "note": "Restricts which repository, branch and environment may assume a role; the weak point of federation.",
       "source": "book:SSD:15.3.2",
       "term": "Trust policy"
     },
@@ -2846,6 +3393,7 @@
         "security"
       ],
       "definition": "A reusable, platform-owned pipeline definition that builds, signs and attests artefacts.",
+      "note": "Owned by the platform team; teams call it rather than copy it.",
       "source": "book:SSD:13.6",
       "term": "Trusted build template"
     },
@@ -2853,7 +3401,13 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "supply-chain-attack"
+      ],
       "definition": "Publishing packages with names similar to popular ones to trick users into installing them.",
+      "not_confused_with": [
+        "package-hallucination"
+      ],
       "source": "book:SSD:12.4.2",
       "term": "Typosquatting"
     },
@@ -2862,6 +3416,12 @@
         "security"
       ],
       "definition": "Vulnerability Exploitability eXchange: statements saying whether a product is affected by a vulnerability.",
+      "example": {
+        "source": "book:SSD:14.3.1",
+        "text": "142 \"not affected\" statements in one quarter, each with a justification and approval."
+      },
+      "note": "Says whether a product is affected, which an SBOM alone cannot.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:14.3.1",
       "term": "VEX"
     },
@@ -2870,6 +3430,7 @@
         "security"
       ],
       "definition": "A runtime rule that blocks exploitation of a vulnerability until the code is fixed.",
+      "note": "Blocks exploitation at run time until the code fix is deployed.",
       "source": "book:SSD:19.3.1",
       "term": "Virtual patch"
     },
@@ -2878,6 +3439,12 @@
         "security"
       ],
       "definition": "A public statement of how an organization receives and handles vulnerability reports.",
+      "example": {
+        "source": "book:SSD:9.3.1",
+        "text": "A VDP with safe harbour language and a security.txt file, before any bounty."
+      },
+      "note": "Comes before a bounty; it says how reports are received, not that they are paid.",
+      "reviewed": "2026-12-29",
       "source": "book:SSD:9.3.1",
       "term": "Vulnerability disclosure policy"
     },
@@ -2886,6 +3453,10 @@
         "security"
       ],
       "definition": "A measure that reduces the likelihood or impact of exploitation without removing the vulnerability.",
+      "not_confused_with": [
+        "virtual-patch"
+      ],
+      "note": "Buys time; the fix still has to follow.",
       "source": "book:SSD:20.3.2",
       "term": "Mitigation (vulnerability)"
     },
@@ -2894,6 +3465,7 @@
         "security"
       ],
       "definition": "Untrusted input interpolated into pipeline scripts, letting an attacker run commands in the pipeline.",
+      "note": "Untrusted titles or branch names reach a shell; a workflow linter finds the pattern.",
       "source": "book:SSD:15.4.4",
       "term": "Workflow injection"
     },
@@ -2916,6 +3488,14 @@
         "cloud-infrastructure"
       ],
       "definition": "Exchanging a short-lived token issued to a job or workload for cloud credentials, replacing stored keys.",
+      "example": {
+        "source": "book:SSD:15.3.1",
+        "text": "14 long-lived cloud credentials in checkout pipelines were replaced with federated roles over two quarters."
+      },
+      "not_confused_with": [
+        "workload-identity"
+      ],
+      "reviewed": "2026-12-29",
       "source": "book:SSD:15.3.1",
       "term": "Federation (workload identity)"
     }
