@@ -14,7 +14,7 @@ correctly signed artefact containing code nobody reviewed. Build integrity repla
 evidence. Builds become isolated, hermetic and, where possible, reproducible; they produce signed
 provenance describing exactly how each artefact was made; artefacts are signed with keys or identities that
 build steps cannot steal; and deployment platforms verify all of this before running anything. This chapter
-covers each of these and how SLSA build levels organize them. It extends the packaging practices of
+covers each of these and how [SLSA]{source=slsa-spec} build levels organize them. It extends the packaging practices of
 {SW:21.3}, and its signing practices rely on the key management and PKI described in the *Security
 Architecture Handbook*.
 
@@ -150,7 +150,7 @@ build templates for common artefact types; and detection of changes to build def
 touching application code.
 
 Reusable build templates, maintained by the platform team and referenced by commit, give consistency and
-make it possible to reach higher SLSA levels across many repositories at once. When the provenance
+make it possible to reach higher [SLSA]{source=slsa-spec} levels across many repositories at once. When the provenance
 generation and signing happen in a template that application teams reference but cannot modify, the build
 platform can vouch for them in a way that a repository-specific script cannot. This is the basis of the
 approach in the worked example of section 13.6.
@@ -180,7 +180,7 @@ Choose how far to take build determinism.
 
 ## 13.2 SLSA Build Levels {#sec-slsa-build-levels}
 
-The SLSA framework, introduced in [Chapter 11](ch11-software-supply-chain-threats.qmd), organizes build
+The [SLSA]{source=slsa-spec} framework, introduced in [Chapter 11](ch11-software-supply-chain-threats.qmd), organizes build
 integrity into levels of increasing assurance. Each level addresses specific threats and has requirements
 for the build platform and for provenance. This section explains the levels of the build track in SLSA
 version 1.2 and how to use them as targets.
@@ -189,7 +189,7 @@ version 1.2 and how to use them as targets.
 
 ### 13.2.1 Build Level 1: Provenance Exists
 
-**Definition.** At SLSA build level 1, the build process produces provenance: a document describing how the
+**Definition.** At [SLSA]{source=slsa-spec} build level 1, the build process produces provenance: a document describing how the
 artefact was built, including the source, the build platform and the top-level inputs.
 
 **Purpose.** Level 1 gives consumers basic information about where an artefact came from, helping with
@@ -208,7 +208,7 @@ dependencies produced it. Most CI platforms can generate level 1 provenance with
 
 ### 13.2.2 Build Level 2: Hosted Build Platform
 
-**Definition.** At SLSA build level 2, builds run on a hosted build platform that generates and signs the
+**Definition.** At [SLSA]{source=slsa-spec} build level 2, builds run on a hosted build platform that generates and signs the
 provenance itself.
 
 **Purpose.** Level 2 makes provenance harder to forge, because it is signed by the platform rather than
@@ -229,7 +229,7 @@ steps, which level 3 addresses.
 
 ### 13.2.3 Build Level 3: Hardened Builds
 
-**Definition.** At SLSA build level 3, the build platform isolates builds from one another and prevents
+**Definition.** At [SLSA]{source=slsa-spec} build level 3, the build platform isolates builds from one another and prevents
 build steps from accessing the secret material used to sign provenance.
 
 **Purpose.** Level 3 protects against tampering during the build, including by a compromised or malicious
@@ -251,7 +251,7 @@ reproducible, which SLSA treats as separate properties.
 
 ### 13.2.4 Setting Level Targets
 
-**Definition.** A SLSA level target is the build level an organization requires for a class of artefacts,
+**Definition.** A [SLSA]{source=slsa-spec} level target is the build level an organization requires for a class of artefacts,
 based on their risk.
 
 **Purpose.** Targets focus effort on the artefacts where build tampering would cause the most harm.
@@ -270,7 +270,7 @@ the software the organization publishes for customers, since they may ask for ev
 
 ### 13.2.5 Beyond the Build Track
 
-**Definition.** SLSA's tracks address different parts of the chain; version 1.2 adds a source track to the
+**Definition.** [SLSA]{source=slsa-spec}'s tracks address different parts of the chain; version 1.2 adds a source track to the
 build track, and other properties, such as hermeticity and dependency assurance, are addressed by related
 practices.
 
@@ -337,21 +337,21 @@ recorded; and metadata such as start and finish times and an invocation identifi
 **Why it is needed.** Policies such as "only deploy images built from the main branch of this repository by
 the trusted workflow" need exactly this information to be enforceable.
 
-The SLSA provenance format defines these fields precisely. The most important for verification are the
+The [SLSA]{source=slsa-spec} provenance format defines these fields precisely. The most important for verification are the
 artefact digest, the builder identity and the external parameters, because they answer the questions
 consumers ask: is this the artefact I have, did the trusted platform build it, and from which source? Fields
 such as resolved dependencies are useful for investigation and inventory but are not always complete.
 
 ### 13.3.2 The in-toto Attestation Framework
 
-**Definition.** The in-toto attestation framework defines a standard envelope for signed statements about
+**Definition.** The [in-toto attestation]{source=in-toto-attestation-framework} framework defines a standard envelope for signed statements about
 software artefacts, consisting of a subject (the artefact, identified by digest), a predicate type and a
 predicate containing the details.
 
 **Purpose.** A common framework allows many kinds of evidence to be produced, stored and verified with the
 same tools.
 
-**What it includes.** The statement layer identifying subjects by digest; predicate types for SLSA
+**What it includes.** The statement layer identifying subjects by digest; predicate types for [SLSA]{source=slsa-spec}
 provenance, SBOMs, vulnerability scan results, test results, code review and others; a signature envelope;
 and bundles that group attestations with verification material.
 
@@ -402,7 +402,7 @@ across systems cannot be checked at deployment.
 
 Storing attestations in the same registry as the artefacts they describe is now common and simplifies
 verification: the deployment platform fetches the image and its attestations from one place. Retention
-matters for regulated products: the Cyber Resilience Act's documentation obligations, for example, extend
+matters for regulated products: the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s documentation obligations, for example, extend
 over the support period of a product, and evidence of how each version was built should remain available
 for as long.
 
@@ -427,7 +427,7 @@ replace screenshots and manual statements as evidence that builds followed the d
 in Chapter 22. For customers of products such as the loyalty app SDK, published provenance lets them verify
 what they receive.
 
-**Example.** The reference retailer's trusted build template generated SLSA provenance signed by the
+**Example.** The reference retailer's trusted build template generated [SLSA]{source=slsa-spec} provenance signed by the
 template's own identity, and separate steps attested SBOMs and vulnerability scan results with their own
 identities. All attestations were stored in the container registry next to the images and recorded in a
 private transparency log. During a later incident investigation, responders traced a running image to its
@@ -742,7 +742,7 @@ Choose how admission control behaves when the policy engine is unavailable.
 ([Chapter 15](ch15-securing-the-ci-cd-system.qmd)), the reference retailer's order service was tier 1, deployed about 25 times a
 week, and built by a repository-specific pipeline on a shared self-hosted runner with a long-lived signing
 key stored as a pipeline secret. The supply chain assessment of
-[Chapter 11](ch11-software-supply-chain-threats.qmd) set a target of SLSA build level 3 within a year. The
+[Chapter 11](ch11-software-supply-chain-threats.qmd) set a target of [SLSA]{source=slsa-spec} build level 3 within a year. The
 order team could not afford slower builds during the sale preparation, and the platform team wanted a
 solution that other services could reuse.
 
@@ -800,7 +800,7 @@ namespaces' policies against the generator.
 
 - A build is trustworthy if its inputs are known and its process cannot be influenced from outside;
   hermetic builds control inputs and reproducible builds let anyone check outputs.
-- SLSA build levels organize build integrity into levels of increasing assurance, each addressing
+- [SLSA]{source=slsa-spec} build levels organize build integrity into levels of increasing assurance, each addressing
   specific threats.
 - Provenance is one kind of attestation; others describe tests, scans, SBOMs or reviews.
 - Signatures bind artefacts to identities, and keyless signing avoids long-lived keys that are hard
@@ -811,7 +811,7 @@ namespaces' policies against the generator.
 ### 13.7.2 Review Questions
 
 1. How far should build determinism go, and what does each step cost (Section 13.1)?
-2. Which SLSA build level suits which class of artefacts (Section 13.2)?
+2. Which [SLSA]{source=slsa-spec} build level suits which class of artefacts (Section 13.2)?
 3. Which attestations should production artefacts carry (Section 13.3)?
 4. What are the trade-offs between a long-lived key and keyless signing with public or private
    infrastructure (Section 13.4)?
@@ -820,11 +820,14 @@ namespaces' policies against the generator.
 
 ## 13.8 Further Reading
 
-- Open Source Security Foundation. *SLSA Specification*, version 1.2, build and source tracks. 2025.
+<!-- library:further-reading ch13 -->
+- OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.
 - in-toto project. *in-toto Attestation Framework*. Current specification.
-- Sigstore project. *Sigstore documentation*. Current version.
+- Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.
 - Reproducible Builds project. *Reproducible Builds documentation*. Current version.
-- Torres-Arias, S. and others. "in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes". *USENIX
-  Security Symposium*, 2019.
-- Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody". *ACM Conference
-  on Computer and Communications Security*, 2022.
+- Torres-Arias, S. and others. "in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes".
+  *USENIX Security Symposium*, 2019.
+- Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody". *ACM
+  Conference on Computer and Communications Security*, 2022.
+
+<!-- /library -->

@@ -9,7 +9,7 @@ An organization that ships software to customers, whether as a mobile app, devic
 development kit, has obligations that an organization running only its own services does not. Customers and
 partners run the vulnerable code on their own devices and in their own products; they need to learn about
 vulnerabilities, receive fixes and know what to do. Researchers who find flaws need a trusted place to report them.
-Regulators, under the Cyber Resilience Act, now require manufacturers of products with digital elements to report
+Regulators, under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, now require manufacturers of products with digital elements to report
 actively exploited vulnerabilities within hours. A product security incident response team (PSIRT) is the function
 that handles all of this. This chapter covers PSIRT services, coordinated vulnerability disclosure, advisories and
 CVE records, reporting under the CRA, and the hand-off to incident response. It extends the vulnerability
@@ -26,7 +26,7 @@ response it hands off to is covered in the [*Detection and Incident Response Han
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Establish a PSIRT with defined services, even as a small virtual team; publish a disclosure policy and handle reports
-on predictable timelines; issue clear advisories with CVE identifiers and machine-readable CSAF documents; rehearse
+on predictable timelines; issue clear advisories with CVE identifiers and machine-readable [CSAF]{source=csaf-2-0} documents; rehearse
 the CRA reporting timelines before they are needed; and agree in advance when a product vulnerability becomes an
 incident and how the PSIRT and the incident response team work together.
 :::
@@ -54,7 +54,7 @@ regulatory reporting; and learning from cases.
 **Why it is needed.** Without a PSIRT, product vulnerability reports land with whoever happens to receive them, and
 response depends on individual goodwill.
 
-The FIRST PSIRT Services Framework describes the services a mature PSIRT offers, grouped into stakeholder ecosystem
+The FIRST [PSIRT Services Framework]{source=first-psirt-services-framework} describes the services a mature PSIRT offers, grouped into stakeholder ecosystem
 management, vulnerability discovery, triage, remediation, disclosure, and training and education. Few organizations
 need all of them on day one. The framework is useful as a checklist of what to decide, even if many services are
 initially performed by people with other roles.
@@ -89,8 +89,8 @@ or steered by text in a product review, reaches the PSIRT through the same chann
 timelines. Two points need deciding in advance: whether model behaviour without security impact, such as an off-topic
 or embarrassing answer, is in scope of the disclosure policy or goes to the product team, and how a fix that changes a
 prompt, a filter or a tool permission rather than shipping a release is recorded and announced. Where an AI system is
-high-risk under the AI Act, serious incidents have their own reporting route under Article 73, which the PSIRT should
-map next to the Cyber Resilience Act's.
+high-risk under the [AI Act]{source=eu-regulation-2024-1689}, serious incidents have their own reporting route under Article 73, which the PSIRT should
+map next to the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s.
 
 ### 21.1.3 Organization and Staffing
 
@@ -116,7 +116,7 @@ contacts, and the product security specialists provide triage expertise.
 
 **Purpose.** Clear, well-known channels ensure that reports arrive at the right place quickly.
 
-**What it includes.** A disclosure policy page; a security.txt file on websites; a dedicated email address with
+**What it includes.** A disclosure policy page; a [security.txt]{source=rfc-9116} file on websites; a dedicated email address with
 encryption support; the bug bounty platform; routes from customer support and partner managers; supplier and open
 source notifications; and internal discoveries by testing and fuzzing.
 
@@ -143,14 +143,14 @@ closure criteria including the advisory and lessons learned.
 **Why it is needed.** Product cases often span weeks or months and involve several parties; without a record,
 deadlines slip and communications contradict each other.
 
-ISO/IEC 30111 describes vulnerability handling processes inside a vendor, and ISO/IEC 29147 describes disclosure to
+[ISO/IEC 30111]{source=iso-iec-30111} describes vulnerability handling processes inside a vendor, and [ISO/IEC 29147]{source=iso-iec-29147} describes disclosure to
 the outside. The case record is where the two meet: each case shows the internal handling steps and the external
 communications side by side, which is exactly what an auditor or a regulator will ask to see.
 
 **Example.** The reference retailer formed a virtual PSIRT for its products: the loyalty mobile app, the loyalty app SDK
 used by partners, the kitchen scales firmware and the public partner APIs. The core was one PSIRT lead and the product
 security specialists; each product team named a primary and a backup contact. Reports came from the bounty platform,
-a security contact in security.txt, customer support and partner managers. In its first year, the PSIRT handled 37
+a security contact in [security.txt]{source=rfc-9116}, customer support and partner managers. In its first year, the PSIRT handled 37
 product reports, of which 9 were valid vulnerabilities, leading to 3 public advisories.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -345,7 +345,7 @@ dependency on another CNA's queue at critical moments.
 
 ### 21.3.3 Machine-Readable Advisories With CSAF
 
-**Definition.** The Common Security Advisory Framework (CSAF) is an OASIS standard for machine-readable security
+**Definition.** The Common Security Advisory Framework ([CSAF]{source=csaf-2-0}) is an OASIS standard for machine-readable security
 advisories, including profiles for security advisories and VEX.
 
 **Purpose.** CSAF lets customers' tools ingest advisories automatically and match them to their inventories.
@@ -410,7 +410,7 @@ methods; updates when new information emerges; and correction of errors with vis
 effort, and undermine trust in future advisories.
 
 A short review checklist catches most errors: are the affected and fixed versions verified against the build records,
-does the CSAF document match the text, is the CVE record consistent, has the reporter seen the draft, and are partners
+does the [CSAF]{source=csaf-2-0} document match the text, is the CVE record consistent, has the reporter seen the draft, and are partners
 notified. Using SBOM and build data to generate the affected version list removes a common source of mistakes.
 
 **Example.** The reference retailer published advisories on a product security page, each with a CSAF 2.0 twin listed in
@@ -437,7 +437,7 @@ Choose how to obtain CVE identifiers.
 
 ## 21.4 Reporting Exploited Vulnerabilities Under the CRA {#sec-cra-reporting}
 
-The Cyber Resilience Act introduces, from 11 September 2026, obligations for manufacturers of products with digital
+The [Cyber Resilience Act]{source=eu-regulation-2024-2847} introduces, from 11 September 2026, obligations for manufacturers of products with digital
 elements to report actively exploited vulnerabilities and severe incidents affecting the security of their products.
 The deadlines are short, which means the process must exist and be rehearsed before the first case.
 
@@ -475,7 +475,7 @@ corrective measures taken or available; and a final report no later than 14 days
 measure is available. Severe incidents follow a similar early warning and 72-hour notification, with a final report
 within one month.
 
-The Cyber Resilience Act sets three reporting stages, as the table summarizes.
+The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets three reporting stages, as the table summarizes.
 
 | Stage | Actively exploited vulnerability | Severe incident |
 | :--- | :--- | :--- |
@@ -528,7 +528,7 @@ measures; structured, machine-readable formats where appropriate; and coordinati
 **Why it is needed.** Users cannot protect themselves from risks they do not know about.
 
 The notification tools of section 21.3.4, such as in-app messages and device notifications, serve this obligation.
-CSAF advisories provide the machine-readable form. Agreeing the message with the coordinating CSIRT, especially when the
+[CSAF]{source=csaf-2-0} advisories provide the machine-readable form. Agreeing the message with the coordinating CSIRT, especially when the
 fix is not yet available, avoids contradictory public communication.
 
 ### 21.4.5 Support Periods and Ongoing Obligations
@@ -712,7 +712,7 @@ showed no evidence of exploitation, so CRA reporting was not triggered, and the 
 deep link targets against an allow list and bound session tokens to the app instance. A fixed app and SDK were released
 within nine days; a server-side change rejected token use from unbound clients for app versions with the fix, and the
 minimum supported version was raised two weeks later. Partners were notified under embargo with the fixed SDK, and the
-advisory with a CVE identifier and CSAF document was published 30 days after the report.
+advisory with a CVE identifier and [CSAF]{source=csaf-2-0} document was published 30 days after the report.
 
 ![Figure 21.6 — Coordinated disclosure of the app and SDK flaw](../../assets/diagrams/rendered/ch21-app-disclosure.png){#fig-21-6 width="100%"}
 
@@ -748,9 +748,9 @@ identified directly.
 - A PSIRT focuses on the organization's products and their users, not on its own infrastructure.
 - Coordinated vulnerability disclosure lets reporter and vendor work together so that a fix exists
   before details are published.
-- Advisories tell users what to do, CVE identifiers give vulnerabilities a common name and CSAF
+- Advisories tell users what to do, CVE identifiers give vulnerabilities a common name and [CSAF]{source=csaf-2-0}
   makes advisories machine-readable.
-- The Cyber Resilience Act adds obligations to report actively exploited vulnerabilities in products
+- The [Cyber Resilience Act]{source=eu-regulation-2024-2847} adds obligations to report actively exploited vulnerabilities in products
   with digital elements.
 - A product vulnerability can become an incident, so PSIRT and incident response need clear
   hand-off.
@@ -767,10 +767,14 @@ identified directly.
 
 ## 21.8 Further Reading
 
+<!-- library:further-reading ch21 -->
 - FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.
 - ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
-- ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling processes*.
+- ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling
+  processes*.
 - CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.
 - OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
-- European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*, Article 14. Official Journal of
-  the European Union, 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act). Article 14. Official Journal of the European Union, 2024.
+
+<!-- /library -->

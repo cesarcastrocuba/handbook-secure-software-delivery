@@ -8,7 +8,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose the backbone of the secure delivery approach. | Phase-based SDL with gates; Continuous checks with risk-based review; Outcome framework (SSDF) with team-chosen practices | 1.1 |
+| Choose the backbone of the secure delivery approach. | Phase-based SDL with gates; Continuous checks with risk-based review; Outcome framework ([SSDF]{source=nist-2022-secure-software-development}) with team-chosen practices | 1.1 |
 | Choose how to manage the delivery system's security. | Each team secures its own pipeline; Shared delivery platform with built-in controls; Production-grade governance of delivery tools | 1.2 |
 | Choose where a slow or noisy security check runs. | On every pull request, blocking; On merge or nightly, reported; In test or production, monitored | 1.3 |
 | Choose how to address a recurring vulnerability class. | Detect and fix instances; Secure framework or template default; Language or platform change | 1.4 |
@@ -20,9 +20,9 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose the depth of an SSDF assessment. | Practice-level self-assessment; Task-level assessment with evidence; Continuous evidence from pipelines | 2.1 |
-| Choose the scope of a SAMM assessment. | Whole organization; Per business unit or product line; Per critical product | 2.2 |
-| Choose how to compare the programme with peers. | No comparison; Self-assessment against BSIMM activities; Formal external assessment | 2.3 |
+| Choose the depth of an [SSDF]{source=nist-2022-secure-software-development} assessment. | Practice-level self-assessment; Task-level assessment with evidence; Continuous evidence from pipelines | 2.1 |
+| Choose the scope of a [SAMM]{source=owasp-samm-2} assessment. | Whole organization; Per business unit or product line; Per critical product | 2.2 |
+| Choose how to compare the programme with peers. | No comparison; Self-assessment against [BSIMM]{source=bsimm16} activities; Formal external assessment | 2.3 |
 | Choose how to fund the programme. | Central security budget; Engineering and platform budgets; Mixed: central for tools and specialists, teams for their time | 2.4 |
 | Choose how much time champions receive. | Best effort, no protected time; 10% to 20% protected time; Dedicated embedded security engineer | 2.5 |
 
@@ -130,7 +130,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 | :--- | :--- | :--- |
 | Choose the scope of supply chain security. | Dependencies only; Dependencies, build and delivery system; Whole chain including suppliers and distribution | 11.1 |
 | Choose how to use public incidents. | Respond to each incident as it happens; Tabletop exercises per incident class; Exercises plus red team on delivery system | 11.2 |
-| Choose the primary supply chain framework. | SLSA as main reference; S2C2F as main reference; Own control set mapped to several | 11.3 |
+| Choose the primary supply chain framework. | [SLSA]{source=slsa-spec} as main reference; [S2C2F]{source=openssf-s2c2f} as main reference; Own control set mapped to several | 11.3 |
 | Choose how to handle a high-reach third-party component with weak health signals. | Pin and review updates; Fork or vendor internally; Replace | 11.4 |
 | Choose what to require from critical software suppliers. | Certifications and questionnaire; Attestation plus SBOM and notification terms; Attestation, artefacts, provenance and audit rights | 11.5 |
 
@@ -153,7 +153,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose how far to take build determinism. | Ephemeral builds with locked inputs; Hermetic builds without network; Reproducible builds with independent rebuild | 13.1 |
-| Choose the SLSA build level for a class of artefacts. | Level 1; Level 2; Level 3 | 13.2 |
+| Choose the [SLSA]{source=slsa-spec} build level for a class of artefacts. | Level 1; Level 2; Level 3 | 13.2 |
 | Choose which attestations to require for production artefacts. | Provenance only; Provenance and SBOM; Provenance, SBOM, scan and test attestations | 13.3 |
 | Choose how artefacts are signed. | Long-lived key in a key service; Keyless with public infrastructure; Keyless with private infrastructure | 13.4 |
 | Choose how admission control behaves when the policy engine is unavailable. | Fail open with alerts; Fail closed with break-glass; Fail closed with cached decisions | 13.5 |
@@ -164,7 +164,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose which SBOM formats to produce. | SPDX only; CycloneDX only; One internal, export the other on request | 14.1 |
+| Choose which SBOM formats to produce. | [SPDX]{source=spdx-2024-spdx-specification-3} only; [CycloneDX]{source=ecma-424} only; One internal, export the other on request | 14.1 |
 | Choose when SBOMs are generated. | From source manifests; At build time per artefact; Build time plus runtime observation | 14.2 |
 | Choose how VEX statements are published. | Internal use only; With products on request; Published with every release in a standard format | 14.3 |
 | Choose what to require from suppliers who resist sharing full SBOMs. | Full SBOM under NDA; VEX and advisories only; Analyse delivered artefacts ourselves | 14.4 |
@@ -237,7 +237,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose where findings are managed. | In each tool; Central store, synchronized to team trackers; Central store only | 20.1 |
-| Choose a prioritization model. | CVSS base score thresholds; Score plus exploitation and tier; Decision tree such as SSVC | 20.2 |
+| Choose a prioritization model. | [CVSS]{source=cvss-4-0} base score thresholds; Score plus exploitation and tier; Decision tree such as [SSVC]{source=cisa-ssvc} | 20.2 |
 | Choose who may accept vulnerability risk. | Security team only; Service owner only; Tiered by decision class | 20.3 |
 | Choose how transitive vulnerabilities are fixed. | Wait for intermediate libraries; Per-service overrides; Central platform overrides | 20.4 |
 | Choose the headline vulnerability metric. | Open findings count; Time to remediate by class; Target adherence with coverage | 20.5 |
@@ -260,7 +260,7 @@ This catalogue lists the recurring secure delivery decisions from the Decision &
 
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
-| Choose a base framework for the common control set. | Organization's own controls only; NIST SSDF as backbone; ISO/IEC 27001 Annex A as backbone | 22.1 |
+| Choose a base framework for the common control set. | Organization's own controls only; NIST [SSDF]{source=nist-2022-secure-software-development} as backbone; [ISO/IEC 27001]{source=iso-iec-27001} Annex A as backbone | 22.1 |
 | Choose how CRA technical documentation is produced. | Written manually per product; Generated per release from delivery evidence; Hybrid: generated evidence, written narrative | 22.2 |
 | Choose how auditors access evidence. | Prepared evidence packs; Exports from the evidence store; Read-only query access | 22.3 |
 | Choose what to offer customers as assurance. | Practice-level attestation form; Artefact-level attestations; Both, from the same evidence | 22.4 |

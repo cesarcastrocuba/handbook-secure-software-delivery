@@ -139,7 +139,7 @@ guarantees, rather than allowing an exception that becomes permanent.
 found 9 base images in use across checkout, including two general-purpose distributions last updated more than a
 year earlier. The platform team replaced them with four approved bases: a minimal JVM runtime, a minimal Node.js
 runtime, a static base for compiled tools, and a build image used only in build stages. All four were built on the
-trusted reusable template at SLSA Build Level 3, signed and published with SBOMs. The median number of operating
+trusted reusable template at [SLSA]{source=slsa-spec} Build Level 3, signed and published with SBOMs. The median number of operating
 system packages in a checkout production image fell from 212 to 31, and scanner findings per image fell by about
 85 percent.
 
@@ -328,7 +328,7 @@ Each security context setting removes one capability an attacker could use after
 **Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
 easier, and many public incidents have followed that path.
 
-The Kubernetes Pod Security Standards group these settings into three levels: privileged, baseline and restricted.
+The Kubernetes [Pod Security Standards]{source=kubernetes-pod-security-standards} group these settings into three levels: privileged, baseline and restricted.
 The restricted level is achievable for almost all application workloads built from minimal, hardened images. The
 workloads that genuinely need more, such as node agents and storage drivers, are usually owned by the platform team
 and can run in separate namespaces with documented exceptions.
@@ -497,7 +497,7 @@ image, bypassing all the build controls of Part III.
 
 The verification policy is where the work of Chapters 13 and 14 pays off in production. A policy that requires a
 signature from the trusted reusable build template, for the repository and protected branch that the service
-belongs to, with SLSA Build Level 3 provenance for tier 1 services, closes the gap between "built securely" and
+belongs to, with [SLSA]{source=slsa-spec} Build Level 3 provenance for tier 1 services, closes the gap between "built securely" and
 "running". Chapter 17 described how such policies are written, tested and rolled out.
 
 ### 18.4.4 Cluster Configuration as Code
@@ -767,10 +767,14 @@ and moved the vendored library to the internal registry.
 
 ## 18.8 Further Reading
 
-- Souppaya, M., Morello, J. and Scarfone, K. *Application Container Security Guide*. NIST SP 800-190, 2017.
-- Center for Internet Security. *CIS Kubernetes Benchmark*. Current version.
+<!-- library:further-reading ch18 -->
+- NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
+  Technology, 2017.
+- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026. CIS Kubernetes Benchmark.
 - Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
-- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized Applications*. O'Reilly,
-  2020.
-- National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*.
-  Version 1.2, 2022.
+- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
+  Applications*. O'Reilly, 2020.
+- National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
+  Hardening Guide*, version 1.2. 2022.
+
+<!-- /library -->

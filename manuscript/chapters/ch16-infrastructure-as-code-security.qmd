@@ -84,7 +84,7 @@ Each common misconfiguration has a check that catches it before apply, as the ta
 **Why it is needed.** Most of these can be detected automatically, and most can be prevented by secure defaults in
 modules.
 
-The CIS Benchmarks for cloud providers and Kubernetes describe recommended configurations in detail and are the
+The [CIS Benchmarks]{source=cis-benchmarks} for cloud providers and Kubernetes describe recommended configurations in detail and are the
 basis for many scanning rule sets. The organization's own standards, derived from its security architecture, add
 specific requirements, such as which regions may be used, which encryption keys are required and which logging
 destinations must receive events.
@@ -156,7 +156,7 @@ organization policies and two-person controls, precisely so that a compromised p
 delete them. IaC pipelines should not have the rights to remove those protections. This is defence in depth: even if
 the pipeline is fully compromised, the most critical resources survive.
 
-**Example.** The reference retailer scanned its checkout cloud accounts against the CIS Benchmarks and its own
+**Example.** The reference retailer scanned its checkout cloud accounts against the [CIS Benchmarks]{source=cis-benchmarks} and its own
 standards. It found 212 misconfigurations, of which 31 were rated high, including three storage buckets with public
 read access used for marketing assets, an administrative port open to the internet on a forgotten test instance and
 19 workloads with broad administrator roles. Of the high findings, 24 traced to two shared templates copied across
@@ -195,7 +195,7 @@ applying them, using rule sets based on benchmarks and organizational standards.
 **Purpose.** Static scanning finds misconfigurations in pull requests, before they reach any environment.
 
 **What it includes.** Scanners for the IaC languages in use, such as declarative cloud templates, configuration
-languages and Kubernetes manifests; rule sets aligned with the CIS Benchmarks and internal standards; custom rules
+languages and Kubernetes manifests; rule sets aligned with the [CIS Benchmarks]{source=cis-benchmarks} and internal standards; custom rules
 for organization-specific requirements; results in the pull request on changed lines; and baselines for existing
 findings.
 
@@ -263,7 +263,7 @@ resource limits.
 
 **What it includes.** Checks for privileged containers, host access, missing resource limits, missing network
 policies, writable root file systems and use of default service accounts; validation of manifests against
-Kubernetes security standards such as the Pod Security Standards; and admission policies that enforce the same
+Kubernetes security standards such as the [Pod Security Standards]{source=kubernetes-pod-security-standards}; and admission policies that enforce the same
 rules at deployment.
 
 **Why it is needed.** Insecure workload settings allow container escapes, lateral movement and resource exhaustion.
@@ -786,10 +786,14 @@ version, and used the registry's consumer list to update the four teams using th
 
 ## 16.8 Further Reading
 
-- Center for Internet Security. *CIS Benchmarks* for cloud providers and Kubernetes. Current versions.
-- Morris, K. *Infrastructure as Code*. 3rd edition, O'Reilly, 2025.
-- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in DevSecOps
-  CI/CD Pipelines*. NIST SP 800-204D, 2024.
-- Kubernetes project. *Pod Security Standards*. Current version.
-- HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples. Current
-  versions.
+<!-- library:further-reading ch16 -->
+- Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.
+- Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*,
+  3rd edition. O'Reilly Media, 2025.
+- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in
+  DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
+- Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
+- HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples.
+  Current versions.
+
+<!-- /library -->

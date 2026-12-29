@@ -50,7 +50,7 @@ verified (Chapter 3).
 ## B.3 Vulnerability Disclosure Policy
 
 A disclosure policy tells researchers how to report vulnerabilities and what to expect (Sections 9.3 and 21.2). It is
-published on the website and referenced from security.txt.
+published on the website and referenced from [security.txt]{source=rfc-9116}.
 
 | Section of the policy | Content | Section |
 | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ published on the website and referenced from security.txt.
 ## B.4 Security Advisory
 
 A security advisory tells users and partners about a vulnerability and what to do (Section 21.3). Publish it as a web page
-and as a CSAF document generated from the same record.
+and as a [CSAF]{source=csaf-2-0} document generated from the same record.
 
 | Field | Content | Required | Section |
 | :--- | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ and as a CSAF document generated from the same record.
 | Affected products and versions | Verified against build records and SBOMs | Yes | 21.3 |
 | Fixed versions | Versions containing the fix and how to obtain them | Yes | 21.3 |
 | Description and impact | Weakness class, such as a CWE, and impact without exploit detail | Yes | 21.3 |
-| Severity | Score with method, such as CVSS 4.0, and exploitation status | Yes | 20.2 |
+| Severity | Score with method, such as [CVSS 4.0]{source=cvss-4-0}, and exploitation status | Yes | 20.2 |
 | Workarounds | Mitigations for users who cannot update yet | If any | 21.3 |
 | Credits | Reporter, with consent | If agreed | 21.2 |
 | References | CVE identifier, CSAF document, related advisories | Yes | 21.3 |

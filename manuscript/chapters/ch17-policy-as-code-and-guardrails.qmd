@@ -68,7 +68,7 @@ declarative languages to domain-specific formats and common expression languages
 
 **What it includes.** Declarative logic languages, expressive but with a learning curve; YAML-based policy formats
 designed for Kubernetes, easy for platform engineers to read; expression languages embedded in platforms, such as the
-Common Expression Language used by Kubernetes validating admission policies; and authorization-focused languages for
+[Common Expression Language]{source=cel-spec} used by Kubernetes validating admission policies; and authorization-focused languages for
 application permissions.
 
 **Why it is needed.** A language that only a few specialists understand makes policies hard to review and maintain;
@@ -125,12 +125,12 @@ operational footprint and community; a default engine per enforcement domain; an
 
 | Engine | Language | Typical domain |
 | :--- | :--- | :--- |
-| Open Policy Agent, with Conftest and Gatekeeper | Rego | General purpose: configuration files, Kubernetes, APIs |
-| Kyverno | YAML policies with CEL | Kubernetes admission and mutation |
+| [Open Policy Agent]{product=open-policy-agent}, with [Conftest]{product=conftest} and [Gatekeeper]{product=opa-gatekeeper} | Rego | General purpose: configuration files, Kubernetes, APIs |
+| [Kyverno]{product=kyverno} | YAML policies with [CEL]{source=cel-spec} | Kubernetes admission and mutation |
 | Kubernetes validating admission policies | CEL | Built-in admission rules without an extra engine |
-| Checkov, KICS | Built-in rules, Python or YAML | Infrastructure as code scanning (Chapter 16) |
-| Cedar | Cedar | Application authorization |
-| HashiCorp Sentinel | Sentinel | Policies in HashiCorp products |
+| [Checkov]{product=checkov}, [KICS]{product=kics} | Built-in rules, Python or YAML | Infrastructure as code scanning (Chapter 16) |
+| [Cedar]{product=cedar} | Cedar | Application authorization |
+| [HashiCorp Sentinel]{product=hashicorp-sentinel} | Sentinel | Policies in HashiCorp products |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -352,7 +352,7 @@ admission mechanisms can inspect, modify or reject requests after authentication
 
 **What it includes.** Validating admission, which accepts or rejects; mutating admission, which modifies requests, for
 example to add defaults; built-in validating admission policies using an expression language; external admission
-webhooks that call policy engines; and Pod Security Admission for the Pod Security Standards.
+webhooks that call policy engines; and Pod Security Admission for the [Pod Security Standards]{source=kubernetes-pod-security-standards}.
 
 **Why it is needed.** Role-based access control decides who may create a resource; admission control decides whether the
 resource itself is acceptable.
@@ -806,8 +806,13 @@ real-input test set, fixed the policy for the analytics service, and re-enforced
 
 ## 17.8 Further Reading
 
-- Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.
-- Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current version.
-- Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current version.
+<!-- library:further-reading ch17 -->
+- Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
+  version.
+- Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current
+  version.
+- Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
 - Common Expression Language project. *CEL specification*. Current version.
+
+<!-- /library -->

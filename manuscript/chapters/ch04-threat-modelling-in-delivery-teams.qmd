@@ -203,7 +203,7 @@ threats.
 
 STRIDE's weakness is that it produces generic threats unless the participants know the system well,
 and it does not prompt for business logic abuse or privacy harms. It works best combined with abuse
-cases (Chapter 3) and, where personal data is involved, with a privacy technique such as LINDDUN.
+cases (Chapter 3) and, where personal data is involved, with a privacy technique such as [LINDDUN]{source=linddun}.
 
 ### 4.2.2 Attack Trees and Kill Chains
 
@@ -260,7 +260,7 @@ business and technical threats.
 
 ### 4.2.4 Privacy Threat Modelling with LINDDUN
 
-**Definition.** LINDDUN is a privacy threat modelling framework whose categories are Linking,
+**Definition.** [LINDDUN]{source=linddun} is a privacy threat modelling framework whose categories are Linking,
 Identifying, Non-repudiation, Detecting, Data disclosure, Unawareness and unintervenability, and
 Non-compliance.
 
@@ -293,7 +293,7 @@ time and miss others.
 | :--- | :--- | :--- |
 | New service or integration | STRIDE on a data flow diagram | Attack tree for high-value goals |
 | Business feature (pricing, refunds, promotions) | Abuse cases with personas | Attack tree for fraud goals |
-| Change involving personal data | LINDDUN with STRIDE | Data minimization review |
+| Change involving personal data | [LINDDUN]{source=linddun} with STRIDE | Data minimization review |
 | Authentication or session change | Reusable account takeover attack tree | STRIDE on new flows |
 | AI feature or agent | AI-specific threat catalogue (Section 4.4) | Abuse cases for tool use |
 
@@ -467,7 +467,7 @@ including abuse by clients that use it exactly as designed but not as intended.
 
 **Purpose.** It addresses the most common attack surface of modern applications.
 
-**What it includes.** Prompts based on the OWASP API Security Top 10 (2023): broken object-level
+**What it includes.** Prompts based on the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} (2023): broken object-level
 authorization; broken authentication; broken object property-level authorization; unrestricted
 resource consumption; broken function-level authorization; unrestricted access to sensitive business
 flows; server-side request forgery; security misconfiguration; improper inventory management; and
@@ -510,12 +510,12 @@ machine learning model, especially a large language model, to produce output or 
 **Purpose.** It covers threats that traditional techniques do not name, because the component's
 behaviour depends on its inputs in ways no specification fully describes.
 
-**What it includes.** Prompts based on the OWASP Top 10 for LLM Applications 2026: prompt injection,
+**What it includes.** Prompts based on the [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026: prompt injection,
 direct and indirect; sensitive information disclosure; excessive agency; supply chain risks of models and
 data; data and model poisoning; unbounded consumption; misinformation; hidden context exposure, which
 covers system prompts and everything else placed in the model's context; vector and embedding weaknesses;
-and improper output handling. For features that plan and call tools, prompts from the OWASP Top 10 for
-Agentic Applications 2026, such as goal hijack, tool misuse and memory poisoning. MITRE ATLAS provides a
+and improper output handling. For features that plan and call tools, prompts from the [OWASP Top 10 for
+Agentic Applications]{source=ogsp-2025-owasp-top-10} 2026, such as goal hijack, tool misuse and memory poisoning. [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} provides a
 complementary catalogue of adversary techniques against AI systems.
 
 **Why it is needed.** An AI feature that reads untrusted content and can call tools turns any text it
@@ -800,13 +800,17 @@ in clients" to the threat library's authentication checklist.
 
 ## 4.8 Further Reading
 
+<!-- library:further-reading ch04 -->
 - Shostack, A. *Threat Modeling: Designing for Security*. Wiley, 2014.
 - Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.
-- Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: A Privacy Threat Modeling Framework*. KU Leuven, current
-  edition.
-- OWASP Foundation. *OWASP API Security Top 10*. OWASP, 2023.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
-- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
-- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
+- Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU
+  Leuven, current version.
+- OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.
 - Madden, N. *API Security in Action*. Manning, 2020.
-- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*. O'Reilly, 2020.
+- Tarandach, I. and Coles, M. J. *Threat Modeling: A Practical Guide for Development Teams*.
+  O'Reilly, 2020.
+
+<!-- /library -->

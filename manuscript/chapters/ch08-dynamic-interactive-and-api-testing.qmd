@@ -337,11 +337,11 @@ observing traffic. Tests that cover only documented endpoints miss what attacker
 An API inventory built from specifications, gateway configuration and observed traffic gives the most
 complete picture. Comparing the three often reveals endpoints that exist in traffic but not in any
 specification, such as an old version kept for one mobile client or a debugging route left enabled. The
-OWASP API Security Top 10 calls this improper inventory management and ranks it among the main API risks.
+[OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} calls this improper inventory management and ranks it among the main API risks.
 
 ### 8.3.2 The Main API Risks
 
-**Definition.** The OWASP API Security Top 10, last updated in 2023, describes the most common and
+**Definition.** The [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023}, last updated in 2023, describes the most common and
 serious API weaknesses.
 
 **Purpose.** The list focuses API testing on the classes that matter most.
@@ -604,8 +604,8 @@ Choose how to fuzz a component.
 
 ## 8.5 Testing Authentication and Authorization {#sec-testing-authn-authz}
 
-Broken access control is the leading category in the OWASP Top 10 and broken object-level authorization
-leads the API Security Top 10. These weaknesses are found poorly by every scanner because detecting them
+Broken access control is the leading category in the [OWASP Top 10]{source=owasp-top-10-2025} and broken object-level authorization
+leads the [API Security Top 10]{source=owasp-api-security-top-10-2023}. These weaknesses are found poorly by every scanner because detecting them
 requires knowing who should be allowed to do what. This section describes how delivery teams can test
 authentication and authorization systematically.
 
@@ -684,8 +684,8 @@ attackers do.
 **What it includes.** Tests for credential stuffing protections and rate limits; multi-factor bypass
 attempts; account recovery abuse; session fixation, expiry and revocation; token validation, including
 algorithm confusion, missing signature checks, expired and not-yet-valid tokens, wrong audience and
-issuer; and checks against current guidance such as the OAuth 2.0 Security Best Current Practice (RFC 9700)
-and JSON Web Token best practices (RFC 8725).
+issuer; and checks against current guidance such as the OAuth 2.0 Security Best Current Practice ([RFC 9700]{source=rfc-9700})
+and JSON Web Token best practices ([RFC 8725]{source=rfc-8725}).
 
 **Why it is needed.** Authentication code is often built on libraries but configured by teams, and
 configuration errors such as accepting unsigned tokens have caused serious breaches.
@@ -824,13 +824,18 @@ attributes" to the review questions for new operations.
 
 ## 8.8 Further Reading
 
+<!-- library:further-reading ch08 -->
 - OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.
 - OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
-- Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*. Addison-Wesley,
-  2007.
+- Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*.
+  Addison-Wesley, 2007.
 - Google. *OSS-Fuzz documentation*. Current version.
-- Lodderstedt, T. and others. *Best Current Practice for OAuth 2.0 Security*. RFC 9700, IETF, 2025.
-- Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725, IETF, 2020.
-- Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification of Software*.
-  NIST Interagency Report 8397, 2021.
+- Lodderstedt, T., Bradley, J., Labunets, A. and Fett, D. *Best Current Practice for OAuth 2.0
+  Security*. IETF RFC 9700, 2025.
+- Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725, IETF,
+  2020.
+- Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification
+  of Software*. NIST Interagency Report 8397, 2021.
 - Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.
+
+<!-- /library -->

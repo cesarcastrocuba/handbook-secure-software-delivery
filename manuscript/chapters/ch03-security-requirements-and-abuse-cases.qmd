@@ -12,7 +12,7 @@ what the software must resist. Security requirements connect the risks identifie
 regulators to the backlog that delivery teams work from. This chapter covers where security
 requirements come from, how they enter the backlog and the definition of done, how abuse and misuse
 cases describe what an attacker will try, how acceptance criteria make requirements testable, and how
-the essential requirements of the Cyber Resilience Act become everyday delivery work.
+the essential requirements of the [Cyber Resilience Act]{source=eu-regulation-2024-2847} become everyday delivery work.
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Security requirements exist in a policy document but not in the backlog.
@@ -24,7 +24,7 @@ the essential requirements of the Cyber Resilience Act become everyday delivery 
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Derive security requirements from a small set of sources, select them by risk tier from a standard
-such as OWASP ASVS, put them into the backlog as stories, acceptance criteria and a shared definition
+such as OWASP [ASVS]{source=owasp-2025-application-security-verification}, put them into the backlog as stories, acceptance criteria and a shared definition
 of done, describe what attackers will try as abuse cases, and make every requirement testable so the
 pipeline can prove it.
 :::
@@ -71,9 +71,9 @@ standards and customer or supplier contracts that apply to the product.
 
 **Purpose.** They make sure the product can be sold, operated and audited legally.
 
-**What it includes.** For a retailer: PCI DSS requirements for any software that stores, processes or
+**What it includes.** For a retailer: [PCI DSS]{source=pci-dss-4-0-1} requirements for any software that stores, processes or
 transmits cardholder data or can affect its security; the General Data Protection Regulation's data
-protection by design and by default; the Cyber Resilience Act for products with digital elements;
+protection by design and by default; the [Cyber Resilience Act]{source=eu-regulation-2024-2847} for products with digital elements;
 NIS2 obligations where the organization is an essential or important entity; and security clauses in
 contracts with partners, marketplaces and payment providers.
 
@@ -120,7 +120,7 @@ products. A threat model whose mitigations stay in a diagram does not change the
 
 ### 3.1.4 Verification Standards: OWASP ASVS
 
-**Definition.** The OWASP Application Security Verification Standard (ASVS) is a catalogue of
+**Definition.** The OWASP [Application Security Verification Standard]{source=owasp-2025-application-security-verification} (ASVS) is a catalogue of
 security requirements for web applications and services, organized by topic and by three verification
 levels. Version 5.0 was published in 2025.
 
@@ -151,11 +151,11 @@ requirements for a product, with the source of each requirement recorded.
 
 **Purpose.** It gives a team a single place to look and an auditor a single place to check.
 
-**What it includes.** A baseline set by risk tier (architecture and ASVS requirements), the regulatory
+**What it includes.** A baseline set by risk tier (architecture and [ASVS]{source=owasp-2025-application-security-verification} requirements), the regulatory
 and contractual additions that apply to the product, and the product-specific requirements from threat
 models; for each requirement an identifier, its source, its verification method and its status.
 
-**Why it is needed.** When the same requirement arrives from PCI DSS, ISO/IEC 27001 and the ASVS in
+**Why it is needed.** When the same requirement arrives from [PCI DSS]{source=pci-dss-4-0-1}, [ISO/IEC 27001]{source=iso-iec-27001} and the ASVS in
 three different wordings, teams implement it three times or not at all.
 
 Consolidation works best as data rather than as a document: a requirements catalogue in a repository,
@@ -274,7 +274,7 @@ lightest everywhere leaves critical services exposed.
 
 | Tier | Typical criteria | Requirement set | Verification |
 | :--- | :--- | :--- | :--- |
-| 1 — Critical | Payment, refund, authentication, privileged administration | ASVS level 3 for critical functions; threat model per significant change | Expert review, pentest yearly, authorization tests |
+| 1 — Critical | Payment, refund, authentication, privileged administration | [ASVS]{source=owasp-2025-application-security-verification} level 3 for critical functions; threat model per significant change | Expert review, pentest yearly, authorization tests |
 | 2 — Standard | Customer-facing or personal data | ASVS level 2 | Automated checks, threat model per feature |
 | 3 — Low | Internal, no sensitive data, not exposed | ASVS level 1 subset | Automated checks only |
 
@@ -413,7 +413,7 @@ own APIs rather than exploiting code flaws.
 
 **What it includes.** Enumeration of identifiers, skipping steps of a business flow, replaying requests,
 mass assignment of fields, excessive data exposure, resource exhaustion, and automated abuse of
-sensitive flows such as account creation, checkout or reservations, which the OWASP API Security Top 10
+sensitive flows such as account creation, checkout or reservations, which the [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023}
 calls unrestricted access to sensitive business flows.
 
 **Why it is needed.** Bots operate at a scale no human can, and many APIs are designed only for the
@@ -428,8 +428,8 @@ Features built on language models need abuse cases of their own, because their i
 their outputs can act. For a product description generator, an assistant or a search feature, the useful
 questions are what a user could make the model say under the retailer's brand, what hidden text in a
 review, an email or a supplier file could make it do, what data in its context it could be talked into
-revealing, and how much it could be made to cost. The OWASP Top 10 for LLM Applications 2026 and, for
-features that call tools, the OWASP Top 10 for Agentic Applications supply the attacker moves. Each abuse
+revealing, and how much it could be made to cost. The [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026 and, for
+features that call tools, the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} supply the attacker moves. Each abuse
 case then becomes a requirement enforced outside the model, such as a limit, a filter on retrieved
 content or a narrow tool, and a case in the feature's evaluation suite (Chapter 8).
 
@@ -518,7 +518,7 @@ not work but do.
 A simple habit helps: for every story that introduces or changes access to data, the team writes at
 least one criterion of the form "user A cannot do X to user B's Y". Over time these criteria form a
 regression suite for authorization, which is the most frequent class of serious flaws in web
-applications according to the OWASP Top 10:2025, where broken access control remains first.
+applications according to the [OWASP Top 10:2025]{source=owasp-top-10-2025}, where broken access control remains first.
 
 ### 3.4.3 Criteria the Pipeline Can Check
 
@@ -587,7 +587,7 @@ change customer B's order", implemented as an API test with two test customers. 
 order service had 46 such tests, and the next penetration test found no object-level authorization flaw.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Criteria that restate the requirement. "The feature is secure" or "OWASP Top 10 is addressed" appears
+Criteria that restate the requirement. "The feature is secure" or "[OWASP Top 10]{source=owasp-top-10-2025} is addressed" appears
 as an acceptance criterion. Nobody can test it, and it is ticked by default. Write observable behaviour,
 including what must not be possible, and choose a verification method for each criterion.
 :::
@@ -604,13 +604,13 @@ Choose how a security acceptance criterion is verified.
 
 ## 3.5 Essential Requirements for Products with Digital Elements {#sec-cra-essential-requirements}
 
-The Cyber Resilience Act turns secure development expectations into law for products with digital
+The [Cyber Resilience Act]{source=eu-regulation-2024-2847} turns secure development expectations into law for products with digital
 elements placed on the EU market. Its essential requirements are not a separate compliance project: they
 are security requirements that belong in the same catalogue and backlog as all others.
 
 ### 3.5.1 Scope of the Cyber Resilience Act
 
-**Definition.** The Cyber Resilience Act (Regulation (EU) 2024/2847) applies to products with digital
+**Definition.** The Cyber Resilience Act ([Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}) applies to products with digital
 elements, meaning software or hardware products and their remote data processing solutions, whose
 intended or foreseeable use includes a data connection to a device or network.
 
@@ -653,7 +653,7 @@ activity; and allow users to securely remove their data and settings.
 **Why it is needed.** These properties become legal obligations; each must be met and documented.
 
 Most of these properties map onto requirements a mature organization already has, for example in the
-ASVS. The work lies in showing the mapping per product, closing gaps and documenting the risk assessment
+[ASVS]{source=owasp-2025-application-security-verification}. The work lies in showing the mapping per product, closing gaps and documenting the risk assessment
 on which the appropriate level is based.
 
 ### 3.5.3 Vulnerability Handling Requirements of Annex I, Part II
@@ -718,13 +718,13 @@ with long support periods.
 
 **Example.** The reference retailer mapped the 13 security properties and 8 vulnerability handling
 requirements of Annex I to its requirements catalogue for the kitchen scales and the loyalty app. Most
-mapped to existing ASVS and platform requirements; the gaps were a secure reset to factory state on the
+mapped to existing [ASVS]{source=owasp-2025-application-security-verification} and platform requirements; the gaps were a secure reset to factory state on the
 scales, an SBOM for the firmware, a public vulnerability disclosure policy and a declared support period.
 The team added 11 backlog items and set the support period for the scales at six years, in line with the
 appliances' expected use.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Compliance at the end. Conformity documentation for the Cyber Resilience Act is written by a compliance
+Compliance at the end. Conformity documentation for the [Cyber Resilience Act]{source=eu-regulation-2024-2847} is written by a compliance
 team just before release, describing the product as it should be. Gaps appear in testing or after sale.
 Put the essential requirements into the requirements catalogue and backlog from the start, with tests and
 evidence collected by the pipeline.
@@ -753,7 +753,7 @@ competitor had exposed customers' addresses through guessable links.
 
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
-| Generic checklist | Apply the tier 1 ASVS subset and nothing else | Misses logic and sharing risks specific to the feature |
+| Generic checklist | Apply the tier 1 [ASVS]{source=owasp-2025-application-security-verification} subset and nothing else | Misses logic and sharing risks specific to the feature |
 | Full threat modelling workshop | Two-day workshop with security architects | Too slow for the timeline; disproportionate for one feature |
 | Catalogue baseline plus abuse case session | Generated baseline, one-hour abuse case session, criteria and tests | Depends on the right people attending the session |
 
@@ -804,7 +804,7 @@ integration carrying a capability token is reviewed by the token's owning team.
   stories for legitimate users.
 - Security acceptance criteria make requirements precise enough for a test, a pipeline check or a
   reviewer to decide whether they are met.
-- The Cyber Resilience Act's essential requirements can live in the shared requirements catalogue,
+- The [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s essential requirements can live in the shared requirements catalogue,
   with reuse and traceability, rather than in a separate compliance project per product.
 
 ### 3.7.2 Review Questions
@@ -821,10 +821,14 @@ integration carrying a capability token is reviewed by the token's owning team.
 
 ## 3.8 Further Reading
 
-- OWASP Foundation. *Application Security Verification Standard 5.0*. OWASP, 2025.
+<!-- library:further-reading ch03 -->
+- OWASP. *Application Security Verification Standard*, version 5.0. 2025.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
-- OWASP Foundation. *OWASP API Security Top 10*. OWASP, 2023.
-- Regulation (EU) 2024/2847 of the European Parliament and of the Council on horizontal cybersecurity
-  requirements for products with digital elements (Cyber Resilience Act), Annex I. 2024.
+- OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act). Annex I. 2024.
 - Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly, 2017.
-- PCI Security Standards Council. *PCI DSS v4.0.1*. 2024.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+
+<!-- /library -->

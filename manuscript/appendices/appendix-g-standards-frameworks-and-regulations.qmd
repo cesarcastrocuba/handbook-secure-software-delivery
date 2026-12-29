@@ -17,9 +17,9 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| Secure Software Development Framework (SSDF) | NIST, SP 800-218 version 1.1 (2022); version 1.2 in draft | Outcome-based secure development practices; basis of attestations | 1, 2, 22 |
-| OWASP SAMM | OWASP, version 2 | Maturity assessment and roadmap for software assurance | 2, 23 |
-| BSIMM | Black Duck, BSIMM16 (2025) | Observed software security activities across organizations | 2, 23 |
+| [Secure Software Development Framework]{source=nist-2022-secure-software-development} (SSDF) | NIST, SP 800-218 version 1.1 (2022); version 1.2 in draft | Outcome-based secure development practices; basis of attestations | 1, 2, 22 |
+| [OWASP SAMM]{source=owasp-samm-2} | OWASP, version 2 | Maturity assessment and roadmap for software assurance | 2, 23 |
+| BSIMM | Black Duck, [BSIMM16]{source=bsimm16} (2025) | Observed software security activities across organizations | 2, 23 |
 | Secure by Design | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
 | Memory safe roadmaps | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
 | DORA metrics and SPACE | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |
@@ -31,16 +31,16 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| Application Security Verification Standard (ASVS) | OWASP, 5.0 (2025) | Verification requirements for web applications and APIs | 3, 6, 8 |
-| OWASP Top 10 | OWASP, 2025 edition | Awareness of the main web application risk categories | 3, 5, Appendix E |
-| OWASP API Security Top 10 | OWASP, 2023 edition | Main API risk categories | 3, 8, Appendix E |
-| OWASP Top 10 for LLM Applications | OWASP, 2026 edition | Risks of applications built on language models | 3, 4, 5, 10 |
-| OWASP Top 10 for Agentic Applications | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 3, 4, 10 |
-| CWE and CWE Top 25 | MITRE, 2025 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
-| OWASP Web Security Testing Guide | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
-| Penetration Testing Execution Standard | PTES working group, current | Phases of a penetration test | 9 |
-| NIST SP 800-115 | NIST (2008) | Planning and conducting security tests | 9 |
-| Guidelines on Minimum Standards for Developer Verification of Software | NIST, NISTIR 8397 (2021) | Minimum verification techniques for developers, from threat modelling to fuzzing | 8 |
+| [Application Security Verification Standard]{source=owasp-2025-application-security-verification} (ASVS) | OWASP, 5.0 (2025) | Verification requirements for web applications and APIs | 3, 6, 8 |
+| [OWASP Top 10]{source=owasp-top-10-2025} | OWASP, 2025 edition | Awareness of the main web application risk categories | 3, 5, Appendix E |
+| [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} | OWASP, 2023 edition | Main API risk categories | 3, 8, Appendix E |
+| [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} | OWASP, 2026 edition | Risks of applications built on language models | 3, 4, 5, 10 |
+| [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 3, 4, 10 |
+| CWE and [CWE Top 25]{source=cwe-top-25-2025} | MITRE, 2025 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
+| [OWASP Web Security Testing Guide]{source=owasp-wstg-4-2} | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
+| Penetration Testing Execution Standard | [PTES]{source=ptes} working group, current | Phases of a penetration test | 9 |
+| [NIST SP 800-115]{source=nist-sp-800-115} | NIST (2008) | Planning and conducting security tests | 9 |
+| Guidelines on Minimum Standards for Developer Verification of Software | NIST, [NISTIR 8397]{source=nistir-8397} (2021) | Minimum verification techniques for developers, from threat modelling to fuzzing | 8 |
 
 : Requirements, verification and vulnerability class references
 
@@ -50,8 +50,8 @@ edition before relying on a specific clause.
 | :--- | :--- | :--- | :--- |
 | Threat Modeling Manifesto | Threat Modeling Manifesto working group (2020) | Values and principles for threat modelling | 4 |
 | STRIDE | Described by Shostack (2014) | Threat categories per element and flow | 4 |
-| LINDDUN | KU Leuven, current | Privacy threat categories | 4 |
-| MITRE ATLAS | MITRE, current | Adversarial techniques against AI systems | 4, 10 |
+| [LINDDUN]{source=linddun} | KU Leuven, current | Privacy threat categories | 4 |
+| [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} | MITRE, current | Adversarial techniques against AI systems | 4, 10 |
 
 : Threat modelling references
 
@@ -59,26 +59,26 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| SLSA | OpenSSF, version 1.2 (2025) | Build and source track levels for artefact integrity | 11, 13, 15 |
-| S2C2F | OpenSSF, current | Maturity framework for consuming open source | 11, 12 |
+| [SLSA]{source=slsa-spec} | OpenSSF, version 1.2 (2025) | Build and source track levels for artefact integrity | 11, 13, 15 |
+| [S2C2F]{source=openssf-s2c2f} | OpenSSF, current | Maturity framework for consuming open source | 11, 12 |
 | NIST SP 800-161 | NIST, Revision 1 (2022) | Cybersecurity supply chain risk management | 11 |
 | NIST SP 800-204D | NIST (2024) | Supply chain security in DevSecOps pipelines | 11, 16 |
-| in-toto | in-toto project, attestation framework | Format for signed statements about software artefacts | 13 |
+| [in-toto]{source=in-toto-attestation-framework} | in-toto project, attestation framework | Format for signed statements about software artefacts | 13 |
 | Sigstore | Sigstore project, current | Keyless signing and transparency log | 13 |
-| SPDX | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
-| CycloneDX | Ecma International, ECMA-424 (2024) | SBOM, VEX and ML-BOM format | 10, 14 |
+| [SPDX]{source=spdx-2024-spdx-specification-3} | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
+| [CycloneDX]{source=ecma-424} | Ecma International, ECMA-424 (2024) | SBOM, VEX and ML-BOM format | 10, 14 |
 | Minimum elements for an SBOM | NTIA (2021) | Baseline SBOM content | 14 |
 | VEX minimum requirements | CISA (2023) | Exploitability statements | 14 |
-| CSAF | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |
+| [CSAF]{source=csaf-2-0} | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |
 | OpenSSF Scorecard | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |
-| OWASP Top 10 CI/CD Security Risks | OWASP (2022) | Main risks of CI/CD systems | 15 |
+| [OWASP Top 10 CI/CD Security Risks]{source=owasp-top-10-ci-cd-2022} | OWASP (2022) | Main risks of CI/CD systems | 15 |
 | Defending CI/CD Environments | NSA and CISA (2023) | Hardening guidance for pipelines | 15 |
 | Secure by Demand Guide | CISA and FBI (2024) | Questions customers ask software manufacturers before buying | 11 |
 | Software Acquisition Guide for Government Enterprise Consumers | CISA ICT Supply Chain Risk Management Task Force (2024) | Supplier questions across the acquisition lifecycle | 11 |
 | Good Practices for Supply Chain Cybersecurity | ENISA (2023) | Supply chain security practices for organizations in the EU | 11 |
 | Principles for Package Repository Security | OpenSSF and CISA (2024) | Security capabilities expected of package registries | 12 |
 | Framing Software Component Transparency | CISA, 3rd edition (2024) | Common SBOM terms and minimum and recommended practices | 14 |
-| Software Component Verification Standard (SCVS) | OWASP, version 1.0 (2020) | Verification requirements for component analysis and SBOMs | 14 |
+| Software Component Verification Standard ([SCVS]{source=owasp-scvs}) | OWASP, version 1.0 (2020) | Verification requirements for component analysis and SBOMs | 14 |
 
 : Supply chain, build integrity and transparency references
 
@@ -86,12 +86,12 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| CIS Benchmarks | Center for Internet Security, current | Configuration baselines for clouds and Kubernetes | 16, 18 |
-| NIST SP 800-190 | NIST (2017) | Application container security | 18 |
-| Kubernetes Pod Security Standards | Kubernetes project, current | Privileged, baseline and restricted workload profiles | 16, 17, 18 |
-| Kubernetes Hardening Guide | NSA and CISA, version 1.2 (2022) | Cluster hardening guidance | 18 |
-| Common Expression Language | CEL project, current | Expression language for built-in admission policies | 17 |
-| SARIF | OASIS, version 2.1.0 (2020) | Exchange format for static analysis results | 7 |
+| [CIS Benchmarks]{source=cis-benchmarks} | Center for Internet Security, current | Configuration baselines for clouds and Kubernetes | 16, 18 |
+| [NIST SP 800-190]{source=nist-sp-800-190} | NIST (2017) | Application container security | 18 |
+| Kubernetes [Pod Security Standards]{source=kubernetes-pod-security-standards} | Kubernetes project, current | Privileged, baseline and restricted workload profiles | 16, 17, 18 |
+| [Kubernetes Hardening Guide]{source=nsa-cisa-kubernetes-hardening-guide} | NSA and CISA, version 1.2 (2022) | Cluster hardening guidance | 18 |
+| [Common Expression Language]{source=cel-spec} | CEL project, current | Expression language for built-in admission policies | 17 |
+| [SARIF]{source=sarif-2-1-0} | OASIS, version 2.1.0 (2020) | Exchange format for static analysis results | 7 |
 
 : Infrastructure, container and policy references
 
@@ -100,15 +100,15 @@ edition before relying on a specific clause.
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
 | European Vulnerability Database (EUVD) | ENISA, under NIS2, since May 2025 | European vulnerability identifiers and exploited vulnerabilities | 7.2.2 |
-| CVSS | FIRST, version 4.0 (2023) | Severity scoring | 20 |
-| EPSS | FIRST, current | Probability of exploitation | 7, 20 |
-| SSVC | CISA guide (2022) | Decision tree for vulnerability prioritization | 20 |
+| [CVSS]{source=cvss-4-0} | FIRST, version 4.0 (2023) | Severity scoring | 20 |
+| [EPSS]{source=first-epss} | FIRST, current | Probability of exploitation | 7, 20 |
+| [SSVC]{source=cisa-ssvc} | CISA guide (2022) | Decision tree for vulnerability prioritization | 20 |
 | Known Exploited Vulnerabilities Catalog | CISA, continuously updated | Evidence of exploitation | 7, 20 |
-| ISO/IEC 29147 | ISO/IEC, 2018 edition | Vulnerability disclosure | 9, 21 |
-| ISO/IEC 30111 | ISO/IEC, 2019 edition | Vulnerability handling processes | 9, 20, 21 |
-| PSIRT Services Framework | FIRST, version 1.1 (2020) | Services of a product security incident response team | 21 |
+| [ISO/IEC 29147]{source=iso-iec-29147} | ISO/IEC, 2018 edition | Vulnerability disclosure | 9, 21 |
+| [ISO/IEC 30111]{source=iso-iec-30111} | ISO/IEC, 2019 edition | Vulnerability handling processes | 9, 20, 21 |
+| [PSIRT Services Framework]{source=first-psirt-services-framework} | FIRST, version 1.1 (2020) | Services of a product security incident response team | 21 |
 | CVE Program CNA rules | CVE Program, current | Assigning and publishing CVE records | 21 |
-| security.txt | IETF, RFC 9116 (2022) | Publishing security contact information | 9, 21 |
+| [security.txt]{source=rfc-9116} | IETF, RFC 9116 (2022) | Publishing security contact information | 9, 21 |
 
 : Vulnerability management and disclosure references
 
@@ -116,15 +116,15 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| Product Liability Directive | EU, Directive (EU) 2024/2853; transposition by 9 December 2026 | No-fault liability for defective products, software included; missing security updates as a defect | 22.2.6 |
-| Cyber Resilience Act | EU, Regulation (EU) 2024/2847; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
-| PCI DSS | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
-| ISO/IEC 27001 | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |
+| Product Liability Directive | EU, [Directive (EU) 2024/2853]{source=eu-directive-2024-2853}; transposition by 9 December 2026 | No-fault liability for defective products, software included; missing security updates as a defect | 22.2.6 |
+| Cyber Resilience Act | EU, [Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
+| [PCI DSS]{source=pci-dss-4-0-1} | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
+| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |
 | Secure Software Development Attestation Form | CISA (2024) | Attestation of secure development practices | 2, 22 |
-| AI RMF Generative AI Profile | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
-| SSDF Community Profile for Generative AI | NIST, SP 800-218A (2024) | AI-specific secure development practices for model and AI system producers and acquirers | 10, 22 |
-| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system | 22 |
-| EU AI Act | EU, Regulation (EU) 2024/1689; Annex III high-risk obligations from 2 December 2027 | Obligations of providers and deployers of AI systems; serious incident reporting | 10, 21, 22 |
+| AI RMF [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
+| [SSDF]{source=nist-2022-secure-software-development} Community Profile for Generative AI | NIST, [SP 800-218A]{source=nist-2024-secure-software-development} (2024) | AI-specific secure development practices for model and AI system producers and acquirers | 10, 22 |
+| [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 edition | AI management system | 22 |
+| EU AI Act | EU, [Regulation (EU) 2024/1689]{source=eu-regulation-2024-1689}; Annex III high-risk obligations from 2 December 2027 | Obligations of providers and deployers of AI systems; serious incident reporting | 10, 21, 22 |
 
 : Regulation, compliance and assurance references
 
@@ -132,7 +132,7 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| OAuth 2.0 Security Best Current Practice | IETF, RFC 9700 (2025) | Secure implementation of OAuth clients and servers | 8 |
-| JSON Web Token Best Current Practices | IETF, RFC 8725 (2020) | Validating and issuing tokens safely | 8 |
+| OAuth 2.0 Security Best Current Practice | IETF, [RFC 9700]{source=rfc-9700} (2025) | Secure implementation of OAuth clients and servers | 8 |
+| JSON Web Token Best Current Practices | IETF, [RFC 8725]{source=rfc-8725} (2020) | Validating and issuing tokens safely | 8 |
 
 : Protocol and token references

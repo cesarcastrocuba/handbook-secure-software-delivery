@@ -9,7 +9,7 @@ reasoning, the decision table and the worked example. Try each question before r
 1. A phase-based SDL with gates gives clear accountability and suits few releases a year or a
    regulated product with a formal release, but it does not scale to frequent delivery. Continuous
    checks with risk-based review scale with delivery when a platform team can host the controls, but
-   they need tuning and ownership of the tools. An outcome framework such as the SSDF with
+   they need tuning and ownership of the tools. An outcome framework such as the [SSDF]{source=nist-2022-secure-software-development} with
    team-chosen practices is flexible and auditable for many diverse teams or when attestation is
    required, but depth is uneven without a platform (Section 1.1).
 2. The systems that build production are often less protected than production itself, although they
@@ -48,10 +48,10 @@ reasoning, the decision table and the worked example. Try each question before r
    stack: profiles are comparable, at more effort. Assess per critical product when a few products
    carry most of the risk: the result is deep and focused, but gives little view of the rest
    (Section 2.2).
-3. BSIMM is a descriptive model: it reports what participants do, not what works or what an
+3. [BSIMM]{source=bsimm16} is a descriptive model: it reports what participants do, not what works or what an
    organization needs, its participants are mostly large organizations, and copying the average
    participant may produce a programme that fits nobody's risks. Use it to ask questions ("why do we
-   not do this common activity?") and SAMM or the SSDF to decide the answers. Comparison can be
+   not do this common activity?") and [SAMM]{source=owasp-samm-2} or the [SSDF]{source=nist-2022-secure-software-development} to decide the answers. Comparison can be
    skipped, done as a cheap self-assessment against BSIMM activities for planning and budgeting
    (with self-assessment bias), or done as a formal external assessment when a board or regulator
    asks for an independent view (Section 2.3).
@@ -301,8 +301,8 @@ reasoning, the decision table and the worked example. Try each question before r
    exercises per incident class to test controls broadly once a programme exists, at the cost of
    facilitation. With mature controls and high exposure, add a red team on the delivery system for
    realistic assurance, which is costly (Section 11.2).
-3. SLSA as the main reference suits an organization that builds and ships its own software, with
-   clear build and source levels but less coverage of consumption. S2C2F suits an organization that
+3. [SLSA]{source=slsa-spec} as the main reference suits an organization that builds and ships its own software, with
+   clear build and source levels but less coverage of consumption. [S2C2F]{source=openssf-s2c2f} suits an organization that
    is mainly a consumer of open source, strong on ingestion but less on production. An own control
    set mapped to several frameworks suits regulated organizations with many audiences for evidence,
    at the cost of mapping effort (Section 11.3).
@@ -374,8 +374,8 @@ reasoning, the decision table and the worked example. Try each question before r
 
 ## I.14 Chapter 14. SBOM, VEX and Transparency
 
-1. SPDX only suits a primary licence compliance use or an ISO standard requirement, with strong
-   licence data and VEX handled separately. CycloneDX only suits security uses needing VEX and
+1. [SPDX]{source=spdx-2024-spdx-specification-3} only suits a primary licence compliance use or an ISO standard requirement, with strong
+   licence data and VEX handled separately. [CycloneDX]{source=ecma-424} only suits security uses needing VEX and
    services, with adequate licence data. With diverse customers and regulators, produce one
    internally and export the other on request, which is flexible but the conversion must be tested
    (Section 14.1).
@@ -541,9 +541,9 @@ reasoning, the decision table and the worked example. Try each question before r
    a central store only is simple for a central security team but teams may ignore a separate tool.
    A central store synchronized to team trackers gives a single view and an audit trail across many
    tools and teams, at integration effort (Section 20.1).
-2. CVSS base score thresholds are familiar for a simple compliance requirement and low volume, but
+2. [CVSS]{source=cvss-4-0} base score thresholds are familiar for a simple compliance requirement and low volume, but
    focus poorly and produce long lists. Score plus exploitation and tier focuses better at moderate
-   maturity, but remains a numeric debate. A decision tree such as SSVC gives clear actions tied to
+   maturity, but remains a numeric debate. A decision tree such as [SSVC]{source=cisa-ssvc} gives clear actions tied to
    targets for many findings, but needs context data (Section 20.2).
 3. The security team only is consistent but makes security the owner of business risk; the service
    owner only is fast in mature teams but risks easy acceptance. Tiered by decision class is
@@ -590,7 +590,7 @@ reasoning, the decision table and the worked example. Try each question before r
 ## I.22 Chapter 22. Compliance and Assurance for Delivery
 
 1. The organization's own controls fit practice where governance is mature and external standards
-   few, but mappings must be built from scratch. The NIST SSDF suits a software-focused organization
+   few, but mappings must be built from scratch. The NIST [SSDF]{source=nist-2022-secure-software-development} suits a software-focused organization
    with US customers and is widely recognized, but needs mapping to ISO and sector rules. ISO/IEC
    27001 Annex A fits existing audits when a certified ISMS is in place, but gives less detail for
    software delivery (Section 22.1).

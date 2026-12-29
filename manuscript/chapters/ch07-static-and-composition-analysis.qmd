@@ -10,7 +10,7 @@ software delivery. Static application security testing looks for weaknesses in t
 software composition analysis looks for known vulnerabilities and licence problems in the code a team
 reuses; secrets detection looks for credentials that should never have been committed. All three run
 early, cheaply and on every change, which is why they appear in almost every secure development
-framework, including practices PW.7 and PW.8 of the NIST Secure Software Development Framework. All
+framework, including practices PW.7 and PW.8 of the NIST [Secure Software Development Framework]{source=nist-2022-secure-software-development}. All
 three also produce more findings than teams can handle, many of them irrelevant, which is why so many
 organizations own expensive tools whose results nobody reads. This chapter is about getting value from
 these tools: understanding what they can and cannot find, prioritizing composition findings by whether
@@ -119,17 +119,17 @@ pull requests and main-branch builds.
 
 **What it includes.** Editor plugins that run fast rules as developers type; pre-commit hooks for a small
 set of high-confidence rules; pull request analysis that reports on changed code; full scans of the main
-branch for deeper analysis and for the baseline; and a standard results format, such as SARIF, that lets
+branch for deeper analysis and for the baseline; and a standard results format, such as [SARIF]{source=sarif-2-1-0}, that lets
 different tools report into the same interfaces.
 
 **Market examples (as of December 2026).** Tools by kind of analysis:
 
 | Kind | Open source | Commercial or hosted |
 | :--- | :--- | :--- |
-| Static analysis (SAST) | CodeQL (free for public code), Semgrep Community Edition, SonarQube Community Build | Checkmarx One, GitHub Advanced Security, Snyk Code, Veracode |
-| Composition analysis (SCA) and updates | Dependabot, OSV-Scanner, OWASP Dependency-Check, Renovate | Black Duck, Mend, Snyk Open Source, Sonatype Lifecycle |
-| Secrets detection | Gitleaks, TruffleHog | GitGuardian, GitHub secret scanning |
-| Images and SBOM generation | cdxgen, Grype, Syft, Trivy | Scanners of the container registries and cloud platforms |
+| Static analysis (SAST) | [CodeQL]{product=codeql} (free for public code), [Semgrep Community Edition]{product=semgrep-ce}, [SonarQube Community Build]{product=sonarqube-community-build} | [Checkmarx One]{product=checkmarx-one}, [GitHub Advanced Security]{product=github-advanced-security}, [Snyk Code]{product=snyk-code}, [Veracode]{product=veracode} |
+| Composition analysis (SCA) and updates | [Dependabot]{product=dependabot}, [OSV-Scanner]{product=osv-scanner}, [OWASP Dependency-Check]{product=owasp-dependency-check}, [Renovate]{product=renovate} | [Black Duck]{product=black-duck}, [Mend]{product=mend}, [Snyk Open Source]{product=snyk-open-source}, [Sonatype Lifecycle]{product=sonatype-lifecycle} |
+| Secrets detection | [Gitleaks]{product=gitleaks}, [TruffleHog]{product=trufflehog} | [GitGuardian]{product=gitguardian}, [GitHub secret scanning]{product=github-secret-scanning} |
+| Images and SBOM generation | [cdxgen]{product=cdxgen}, [Grype]{product=grype}, [Syft]{product=syft}, [Trivy]{product=trivy} | Scanners of the container registries and cloud platforms |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -246,7 +246,7 @@ The sources differ in who maintains them and what they add:
 | National Vulnerability Database (NVD) | NIST, United States | Scores and product names (CPE); enrichment has lagged since 2024 |
 | European Vulnerability Database (EUVD) | ENISA, under NIS2, since May 2025 | European identifiers, links to national advisories, exploited vulnerabilities |
 | OSV and ecosystem advisories | Open source, GitHub Advisory Database and package registries | Exact affected package versions per ecosystem |
-| Known Exploited Vulnerabilities and EPSS | CISA; FIRST | Evidence and probability of exploitation (Chapter 20) |
+| Known Exploited Vulnerabilities and [EPSS]{source=first-epss} | CISA; FIRST | Evidence and probability of exploitation (Chapter 20) |
 
 No single source is complete or always current. NVD enrichment fell months behind from 2024, and in
 April 2025 the contract that funds the CVE Program came within a day of lapsing before it was
@@ -299,7 +299,7 @@ exploited, and context data describes the exposure of the affected application.
 of theoretical severity.
 
 **What it includes.** Catalogues of known exploited vulnerabilities, such as the one published by CISA;
-probability scores such as the Exploit Prediction Scoring System (EPSS); the application's tier and
+probability scores such as the Exploit Prediction Scoring System ([EPSS]{source=first-epss}); the application's tier and
 exposure, such as internet-facing or internal; the data it handles; and compensating controls such as a
 web application firewall rule.
 
@@ -307,7 +307,7 @@ Each signal answers a different question about a vulnerability, as the table sum
 
 | Signal | Question it answers | Example source |
 | :--- | :--- | :--- |
-| Severity score | How bad could exploitation be? | CVSS base score |
+| Severity score | How bad could exploitation be? | [CVSS]{source=cvss-4-0} base score |
 | Known exploitation | Is it being exploited now? | CISA Known Exploited Vulnerabilities catalogue |
 | Exploitation probability | How likely is exploitation soon? | EPSS score |
 | Reachability | Does our code call the vulnerable function? | Call-graph analysis |
@@ -362,7 +362,7 @@ grouped into routine update work. The median time to fix critical reachable find
 the baseline measured in Chapter 1, to 9 days over two quarters.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Severity-only prioritization. Every dependency alert rated critical by its CVSS score becomes an urgent
+Severity-only prioritization. Every dependency alert rated critical by its [CVSS]{source=cvss-4-0} score becomes an urgent
 ticket, regardless of whether the code is reachable or the service exposed. Teams drown and the alerts
 that matter wait in the queue. Prioritize by reachability, exploitation and exposure, and handle the rest
 through routine updates.
@@ -599,7 +599,7 @@ deduplicates them and tracks their status across repositories and services.
 **Purpose.** A single store gives teams one place to see their findings and gives the organization one
 place to measure them.
 
-**What it includes.** Ingestion of standard formats such as SARIF and software bills of materials;
+**What it includes.** Ingestion of standard formats such as [SARIF]{source=sarif-2-1-0} and software bills of materials;
 deduplication across tools; mapping of findings to services and owners from the service catalogue; status,
 triage decisions and history; and an interface for teams and reports for leadership. An open source
 example is OWASP Dependency-Track for composition results.
@@ -804,7 +804,7 @@ could not disrupt delivery during two sale periods.
 
 **Outcome.** The platform team chose one baseline. It published a reusable pipeline workflow that ran one
 pattern-based static analyser with the curated rule set and the custom rules, one composition tool with
-reachability, and secrets scanning, all reporting in SARIF to the pull request and to a findings store
+reachability, and secrets scanning, all reporting in [SARIF]{source=sarif-2-1-0} to the pull request and to a findings store
 mapped to the service catalogue. Each repository adopted the workflow through a small pull request; on
 adoption, baselines were recorded and push protection enabled. Gates followed the staged introduction of
 section 7.5, starting with secrets. Teams kept the option to run additional tools, but only the baseline
@@ -868,11 +868,15 @@ repository registration checklist.
 
 ## 7.8 Further Reading
 
-- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version
-  1.1*. NIST SP 800-218, 2022 (practices PW.7 and PW.8).
+<!-- library:further-reading ch07 -->
+- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+  Version 1.1*, SP 800-218. 2022.
 - OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.
 - OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.
 - Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.
 - OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard, 2020.
 - FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.
-- CISA. *Known Exploited Vulnerabilities Catalog*. CISA, continuously updated.
+- Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*.
+  Continuously updated.
+
+<!-- /library -->

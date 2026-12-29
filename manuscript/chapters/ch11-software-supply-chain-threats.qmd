@@ -27,7 +27,7 @@ integrity, transparency and the CI/CD system in turn. The chapter builds on the 
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
 Map the whole supply chain, from source to running service, and consider attacks on every link: sources,
-dependencies, build, distribution and the delivery system itself; use frameworks such as SLSA and NIST SP
+dependencies, build, distribution and the delivery system itself; use frameworks such as [SLSA]{source=slsa-spec} and NIST SP
 800-161 and 800-204D to organize controls; rank exposure by where a compromise would reach furthest; and
 write specific, verifiable requirements for suppliers.
 :::
@@ -68,7 +68,7 @@ Each link of the chain can be attacked in its own way, as the table summarizes.
 **Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
 and attackers choose the weakest link.
 
-The SLSA framework describes the chain in similar terms and uses it to name threats at each step: an
+The [SLSA]{source=slsa-spec} framework describes the chain in similar terms and uses it to name threats at each step: an
 attacker may submit unauthorized changes to source, compromise the source repository, build from modified
 source, compromise the build process, use a compromised dependency, upload a modified package or
 compromise the package registry. This book uses that model throughout Part III. It applies equally to the
@@ -160,7 +160,7 @@ secrets into public logs, for example, gives an attacker access to every system 
 CI/CD hardening of Chapter 15 and the secrets reduction of [Chapter 7](ch07-static-and-composition-analysis.qmd)
 address this class.
 
-**Example.** The reference retailer's product security team used the SLSA threat model to classify the
+**Example.** The reference retailer's product security team used the [SLSA]{source=slsa-spec} threat model to classify the
 supply chain risks recorded in its risk register and found that 14 of 17 entries were about dependency
 vulnerabilities. There were no entries for source compromise, build compromise, malicious packages or
 pipeline actions. The team rewrote the register using the taxonomy, producing 23 entries across all five
@@ -206,11 +206,11 @@ inserted a backdoor into Orion during compilation; the signed updates were distr
 customers, of which a smaller number were selected for further intrusion, including government agencies.
 
 **Why it is needed.** The incident changed public policy, leading among other things to the US Executive
-Order 14028 of 2021 and to NIST's Secure Software Development Framework.
+Order 14028 of 2021 and to NIST's [Secure Software Development Framework]{source=nist-2022-secure-software-development}.
 
 The lessons are build isolation, so that a compromised build system cannot persist between builds;
 provenance that records the inputs and process of each build; and ideally reproducible builds that allow
-an independent rebuild to detect tampering. These are the build levels of SLSA and the subject of
+an independent rebuild to detect tampering. These are the build levels of [SLSA]{source=slsa-spec} and the subject of
 Chapter 13. The incident also showed the value of monitoring software behaviour after installation, since
 the backdoor was eventually found through its network activity.
 
@@ -344,7 +344,7 @@ together.
 
 ### 11.3.1 SLSA
 
-**Definition.** Supply-chain Levels for Software Artifacts (SLSA) is a framework from the Open Source
+**Definition.** Supply-chain Levels for Software Artifacts ([SLSA]{source=slsa-spec}) is a framework from the Open Source
 Security Foundation that defines tracks and levels of increasing assurance about how software artefacts are
 produced.
 
@@ -416,17 +416,17 @@ component verification or regulatory obligations.
 
 **Purpose.** These frameworks fill gaps and provide detailed controls for particular audiences.
 
-**What it includes.** The OpenSSF Secure Supply Chain Consumption Framework (S2C2F), which describes
-maturity levels for consuming open source; the OWASP Software Component Verification Standard (SCVS); the
-Secure Software Development Framework (NIST SP 800-218) practices on protecting software and verifying
-third-party components; and regulatory frameworks such as the EU Cyber Resilience Act, which requires
+**What it includes.** The OpenSSF Secure Supply Chain Consumption Framework ([S2C2F]{source=openssf-s2c2f}), which describes
+maturity levels for consuming open source; the OWASP Software Component Verification Standard ([SCVS]{source=owasp-scvs}); the
+[Secure Software Development Framework]{source=nist-2022-secure-software-development} (NIST SP 800-218) practices on protecting software and verifying
+third-party components; and regulatory frameworks such as the EU [Cyber Resilience Act]{source=eu-regulation-2024-2847}, which requires
 manufacturers to exercise due diligence on third-party components.
 
 The main supply chain frameworks focus on different parts of the chain, as the table compares.
 
 | Framework | Focus | Form |
 | :--- | :--- | :--- |
-| SLSA | Build and source integrity | Tracks with levels |
+| [SLSA]{source=slsa-spec} | Build and source integrity | Tracks with levels |
 | OpenSSF S2C2F | Consuming open source | Maturity levels of practices |
 | OWASP SCVS | Verifying components and their supply chain | Verification requirements |
 | NIST SP 800-218 (SSDF) | Secure development as a whole | Practices and tasks |
@@ -448,8 +448,8 @@ organization's own control set, so that one implementation satisfies several sou
 
 **Purpose.** Mapping avoids duplicate work and shows gaps.
 
-**What it includes.** A control catalogue for supply chain security; mappings to SLSA levels, S2C2F
-practices, SSDF tasks, SP 800-204D strategies and regulatory requirements; owners and evidence for each
+**What it includes.** A control catalogue for supply chain security; mappings to [SLSA]{source=slsa-spec} levels, [S2C2F]{source=openssf-s2c2f}
+practices, [SSDF]{source=nist-2022-secure-software-development} tasks, SP 800-204D strategies and regulatory requirements; owners and evidence for each
 control; and a roadmap prioritized by risk.
 
 **Why it is needed.** Teams faced with several frameworks either implement one and ignore the others or
@@ -643,7 +643,7 @@ as those described in section 11.2, affect many customers at once.
 ### 11.5.2 Secure Development Attestations
 
 **Definition.** A secure development attestation is a supplier's formal statement that its software is
-developed according to specified secure practices, such as those of the NIST SSDF.
+developed according to specified secure practices, such as those of the NIST [SSDF]{source=nist-2022-secure-software-development}.
 
 **Purpose.** Attestations give buyers a standard, comparable statement of practice and a basis for
 contractual accountability.
@@ -670,7 +670,7 @@ and build provenance.
 **Purpose.** These artefacts let the organization verify supplier claims and respond quickly to new
 vulnerabilities in supplied software.
 
-**What it includes.** SBOMs in a standard format, such as SPDX or CycloneDX, for each release; VEX documents
+**What it includes.** SBOMs in a standard format, such as [SPDX]{source=spdx-2024-spdx-specification-3} or [CycloneDX]{source=ecma-424}, for each release; VEX documents
 stating whether known vulnerabilities affect the product; provenance for releases; and delivery of these
 artefacts with each version.
 
@@ -700,7 +700,7 @@ suppliers.
 supplier that is slow to fix or disclose.
 
 Requirements should be specific and verifiable. "The supplier shall follow industry best practice" cannot be
-checked; "the supplier shall provide a CycloneDX or SPDX SBOM with each release and notify the customer of
+checked; "the supplier shall provide a [CycloneDX]{source=ecma-424} or [SPDX]{source=spdx-2024-spdx-specification-3} SBOM with each release and notify the customer of
 vulnerabilities rated critical within five working days" can. Regulatory requirements, such as the Cyber
 Resilience Act's obligations on manufacturers and NIS2's requirements on supply chain security, also shape
 these terms, and procurement and legal teams need guidance from security on what to ask.
@@ -728,7 +728,7 @@ what access the supplier has and what actions to take, connected to the incident
 **Example.** The reference retailer classified its software suppliers and identified 14 critical ones for
 delivery, including the source control and CI/CD platform, the payment provider's client libraries, the
 commercial static analyser and the content delivery service. New contracts and renewals for these 14
-included SSDF-based attestation, SBOMs with each release in SPDX or CycloneDX, notification of critical
+included SSDF-based attestation, SBOMs with each release in [SPDX]{source=spdx-2024-spdx-specification-3} or [CycloneDX]{source=ecma-424}, notification of critical
 vulnerabilities within five working days and of build environment compromises within 24 hours. In the first
 year, 9 of the 14 supplied SBOMs; two were missing transitive components and were returned.
 
@@ -765,7 +765,7 @@ campaign.
 | :--- | :--- | :--- |
 | Composition analysis report | Summarize dependency vulnerabilities across repositories | Answers the wrong question; ignores pipelines and build |
 | External supply chain audit | Consultancy assesses the chain against frameworks | Costly; findings arrive after the planning cycle |
-| Internal map, reach ranking, scenarios and framework gaps | Generate the map, rank components, run scenarios, assess against SLSA and S2C2F | Platform team time; depends on automated discovery |
+| Internal map, reach ranking, scenarios and framework gaps | Generate the map, rank components, run scenarios, assess against [SLSA]{source=slsa-spec} and [S2C2F]{source=openssf-s2c2f} | Platform team time; depends on automated discovery |
 
 **Outcome.** The platform team built the map from manifests, lock files, pipeline definitions, image
 manifests and runner configurations, as described in section 11.4. It ranked components by reach and
@@ -814,7 +814,7 @@ supply chain map as a link in their own right.
   cover each link.
 - Public incidents are the best teachers of supply chain security because they show what attackers
   actually do.
-- SLSA, NIST SP 800-161, SP 800-204D and S2C2F differ in scope and audience, and an organization's
+- [SLSA]{source=slsa-spec}, NIST SP 800-161, SP 800-204D and [S2C2F]{source=openssf-s2c2f} differ in scope and audience, and an organization's
   own control set can map to several.
 - Not every link carries the same risk; reach and health signals decide how a component is handled.
 - Suppliers are part of the supply chain, so requirements for them range from questionnaires to
@@ -824,7 +824,7 @@ supply chain map as a link in their own right.
 
 1. What scope should supply chain security cover, and what does each scope leave out (Section 11.1)?
 2. How can public incidents be used beyond responding to each one as it happens (Section 11.2)?
-3. When should SLSA or S2C2F be the main reference, and when an own control set mapped to several
+3. When should [SLSA]{source=slsa-spec} or [S2C2F]{source=openssf-s2c2f} be the main reference, and when an own control set mapped to several
    frameworks (Section 11.3)?
 4. How should a high-reach third-party component with weak health signals be handled (Section 11.4)?
 5. In mapping the checkout's supply chain, how did a malicious package reach developer laptops, and
@@ -832,16 +832,21 @@ supply chain map as a link in their own right.
 
 ## 11.8 Further Reading
 
-- Open Source Security Foundation. *Supply-chain Levels for Software Artifacts (SLSA)*, version 1.2. 2025.
-- Boyens, J. and others. *Cybersecurity Supply Chain Risk Management Practices for Systems and
-  Organizations*. NIST SP 800-161 Rev. 1, 2022.
-- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in DevSecOps
-  CI/CD Pipelines*. NIST SP 800-204D, 2024.
-- Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.
+<!-- library:further-reading ch11 -->
+- OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.
+- Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
+  Organizations*. NIST SP 800-161 Revision 1, 2022.
+- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in
+  DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
+- Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current
+  version.
 - Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.
 - ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
-- ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise Consumers:
-  Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA, 2024.
+- ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise
+  Consumers: Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA,
+  2024.
 - ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
-- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by Demand Guide: How
-  Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by
+  Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.
+
+<!-- /library -->

@@ -243,7 +243,7 @@ and network rules that block direct access to public registries from build envir
 published there can reach developers and pipelines immediately, and that the organization has no record of
 what was downloaded.
 
-The internal registry is the main enforcement point for consumption controls described in S2C2F. It turns
+The internal registry is the main enforcement point for consumption controls described in [S2C2F]{source=openssf-s2c2f}. It turns
 policy into something that happens automatically: a package version reported as malicious is blocked once,
 for everyone; a newly published version waits a few days before it can be installed; every download is
 logged. The value depends on coverage. If developer laptops still install from public registries, as in the
@@ -840,14 +840,21 @@ security fix.
 
 ## 12.8 Further Reading
 
-- Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF, 2023.
-- Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF, 2023.
+<!-- library:further-reading ch12 -->
+- Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF,
+  2023.
+- Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF,
+  2023.
 - Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.
-- Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.
-- Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies". 2021.
-- Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package
-  Repository Security*. OpenSSF, 2024.
-- Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting npm
-  Ecosystem". CISA alert, 23 September 2025.
-- Akamai Security Intelligence Group. "Mini Shai-Hulud: The Worm Returns and Goes Public". Akamai, 15 May
-  2026.
+- Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current
+  version.
+- Birsan, A. "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other
+  Companies". 2021.
+- Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles
+  for Package Repository Security*. OpenSSF, 2024.
+- Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting
+  npm Ecosystem". CISA alert, 23 September 2025.
+- Akamai Security Intelligence Group. "Mini Shai-Hulud: The Worm Returns and Goes Public". Akamai,
+  15 May 2026.
+
+<!-- /library -->
