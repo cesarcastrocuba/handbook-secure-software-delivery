@@ -807,7 +807,7 @@ pattern-based static analyser with the curated rule set and the custom rules, on
 reachability, and secrets scanning, all reporting in [SARIF]{source=sarif-2-1-0} to the pull request and to a findings store
 mapped to the service catalogue. Each repository adopted the workflow through a small pull request; on
 adoption, baselines were recorded and push protection enabled. Gates followed the staged introduction of
-section 7.5, starting with secrets. Teams kept the option to run additional tools, but only the baseline
+Section 7.5, starting with secrets. Teams kept the option to run additional tools, but only the baseline
 results counted for gates and measures. Adoption took 14 weeks; the last repositories migrated after the
 second sale period.
 

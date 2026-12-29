@@ -8,5 +8,5 @@ digraph G {
  test [label="Test environment\nauthenticated dynamic tests"];
  prod [class="focal", label="Production\nruntime, exposure,\nnew vulnerabilities"];
  ed -> pr -> merge -> test -> prod;
- prod -> pr [style=dashed, label=" feedback:\n new tests and policies"];
+ prod -> pr [style=dashed, constraint=false, tailport=n, headport=s, taillabel="feedback:\nnew tests and policies", labelangle=-60, labeldistance=6];
 }

@@ -85,6 +85,11 @@ packages, a deeper review by a champion or product security for packages that wi
 authentication or cryptography, or that will be used across many services. Automated signals help, but a
 human should check the important ones, such as whether the package is the real one and not a lookalike.
 
+For products with digital elements, the [Cyber Resilience Act]{source=eu-regulation-2024-2847} requires due diligence when integrating
+third-party components, open source included (Article 13(5)). The evaluation record, the SBOM entry and the update
+history are the evidence. A manufacturer that finds a vulnerability in a component must report it to the maintainer
+(Article 13(6)). [Chapter 22](ch22-compliance-and-assurance-for-delivery.qmd) shows how this evidence enters the technical documentation.
+
 ### 12.1.3 Approved Packages and Alternatives
 
 **Definition.** An approved package list records the dependencies already evaluated and accepted for use,
@@ -100,8 +105,8 @@ discouraged or banned with reasons and alternatives; and an owner who maintains 
 **Why it is needed.** Without guidance, each team picks its own package for the same purpose, multiplying
 the number of dependencies the organization must track and update.
 
-The approved list works best as guidance with a light exception path rather than a strict whitelist that
-blocks all other packages. Strict whitelists in fast-moving ecosystems create queues and workarounds.
+The approved list works best as guidance with a light exception path rather than a strict allow-list that
+blocks all other packages. Strict allow-lists in fast-moving ecosystems create queues and workarounds.
 Preferred choices for common functions capture most of the benefit: when every service uses the same HTTP
 client and JSON library, the organization updates them once and knows their behaviour. Banned packages,
 such as those with known malicious history or incompatible licences, can be enforced by tools.
@@ -489,7 +494,7 @@ install malware with the same ease as the real package.
 
 The internal registry is the best defence, because it can block packages that are newly published, have very
 few downloads or closely resemble popular names, and it can require evaluation for packages not yet used in
-the organization. Evaluation at adoption, as described in section 12.1, catches lookalikes when a human checks
+the organization. Evaluation at adoption, as described in Section 12.1, catches lookalikes when a human checks
 that the package is the intended one. Review of new dependencies in pull requests adds another check.
 
 ### 12.4.3 Install Scripts
@@ -529,7 +534,8 @@ which then reaches every consumer.
 
 Publishing from CI with federated identity removes long-lived publishing tokens, which have been the target of
 several recent campaigns, including self-replicating malware that used tokens found on developer machines to
-publish infected versions. Registries increasingly support this model and can show consumers that a version was
+publish infected versions. The largest JavaScript registry revoked all classic publishing tokens in December 2025 and
+shortened the life of the remaining ones. Registries increasingly support this model and can show consumers that a version was
 built and published from a specific repository and workflow. The organization's loyalty app SDK and any open
 source projects it maintains should use it.
 
@@ -666,7 +672,7 @@ Licence obligations depend on the category and on how the software is distribute
 | Permissive | MIT, Apache 2.0, BSD | Keep notices | Notice files in distributed products |
 | Weak copyleft | LGPL, MPL | Share changes to the licensed component | Linking rules in mobile apps and firmware |
 | Strong copyleft | GPL | Share the source of the combined work when distributed | Device firmware and distributed apps |
-| Network copyleft | AGPL | Share the source when users interact over a network | Web applications and services |
+| Network copyleft | AGPL | Share the source of a modified version with users who interact with it over a network | Web applications and services |
 
 **Why it is needed.** Distributed products, such as mobile apps and firmware, carry obligations that can
 require publishing source code or notices; failing to meet them creates legal and reputational risk.
@@ -779,7 +785,7 @@ packages in the organization's scope, and required a short evaluation by a champ
 anywhere in the organization. Install scripts were disabled by default, with 14 packages on an allow-list.
 Pipelines installed strictly from lock files; developer machines were configured through device management.
 Before switching, the team removed 23 unused and 15 redundant or unmaintained dependencies, as described in
-section 12.1. Automated updates resolved through the registry, grouped weekly, with patch updates merging
+Section 12.1. Automated updates resolved through the registry, grouped weekly, with patch updates merging
 automatically when tests passed.
 
 ![Figure 12.5 — The curated registry between public npm and the storefront](../../assets/diagrams/rendered/ch12-curated-registry.png){#fig-12-5 width="100%"}

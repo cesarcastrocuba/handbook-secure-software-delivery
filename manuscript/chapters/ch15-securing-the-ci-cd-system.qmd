@@ -101,7 +101,7 @@ visibility.
 less likely to have a blind spot.
 
 The list maps closely to the structure of this book. Flow control and source control protection are covered in
-section 15.4 and in [Chapter 6](ch06-secure-code-review.qmd); dependency chain abuse in
+Section 15.4 and in [Chapter 6](ch06-secure-code-review.qmd); dependency chain abuse in
 [Chapter 12](ch12-dependency-management.qmd); artefact integrity in
 [Chapter 13](ch13-build-integrity-and-provenance.qmd); and identity, pipeline-based access, credentials,
 configuration and logging in this chapter. Government guidance from CISA and the NSA on defending CI/CD
@@ -760,7 +760,7 @@ Choose where pipeline secrets live.
 
 **Context and constraints.** The reference retailer's checkout delivery platform at the start of the programme had
 the weaknesses found in the baseline of [Chapter 1](ch01-secure-software-delivery-foundations.qmd) and the threat
-model of section 15.1: long-lived cloud credentials in pipelines, shared stateful runners, workflow files editable
+model of Section 15.1: long-lived cloud credentials in pipelines, shared stateful runners, workflow files editable
 by all, branch protection on 27 of 40 repositories, pull request builds with access to deployment secrets and
 platform administrators on everyday accounts. Around 120 production deployments a week had to continue, including
 through the sale season, and the platform team of eight had other commitments.

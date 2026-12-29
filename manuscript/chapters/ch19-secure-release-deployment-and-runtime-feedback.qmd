@@ -191,7 +191,7 @@ only with real users, data and traffic.
 Each technique has security implications. Canaries mix old and new versions, so both must be compatible with the same
 data and sessions. Blue-green environments double the infrastructure that must be patched and monitored. Feature
 flags move part of the release decision from deployment to configuration, so the flag system becomes a security
-control, as section 19.2.4 discusses.
+control, as Section 19.2.4 discusses.
 
 ### 19.2.2 Security Signals in Canary Analysis
 

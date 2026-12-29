@@ -102,7 +102,7 @@ build image and the base image by digest, so that a later rebuild can be traced 
 application is compromised.
 
 **Purpose.** Hardening ensures that the image itself does not depend on privileges or writable locations that the
-workload settings in section 18.3 will remove.
+workload settings in Section 18.3 will remove.
 
 **What it includes.** A non-root user with a fixed numeric identifier; no setuid binaries; application files owned
 by root and read-only to the runtime user; no secrets in layers or environment variables; explicit labels for
@@ -250,7 +250,7 @@ vulnerability.
 
 Rebuild chains depend on trust in automated tests. If a service's tests are weak, teams will not accept automatic
 redeployment after a base change, and the chain stops at a pull request waiting for review. Investing in tests for
-low-change services is therefore part of image security, not only of quality. The worked example in section 18.6
+low-change services is therefore part of image security, not only of quality. The worked example in Section 18.6
 shows how the reference retailer measured this.
 
 ### 18.2.5 Registry Hygiene
@@ -270,7 +270,7 @@ an image that is already approved.
 
 References by digest are the strongest guarantee that what was tested is what runs. Tags are convenient for
 humans, but a tag can be moved. Deployment manifests should reference images by digest, with the tag kept as an
-annotation for readability, and the signature verification at admission described in section 18.4 should check the
+annotation for readability, and the signature verification at admission described in Section 18.4 should check the
 digest that will actually run.
 
 **Example.** The reference retailer rebuilt its four base images weekly and on every critical upstream fix.
@@ -705,7 +705,7 @@ upstream patch, without weekend heroics.
 | Automated rebuild chain | Few approved bases, automatic rebuild, test and progressive deploy, image age limit | Requires base consolidation and reliable tests for every service |
 
 **Outcome.** The platform team chose the automated rebuild chain. It consolidated base images to the four approved
-bases described in section 18.1, moved every service onto the trusted build template and the workload chart, and
+bases described in Section 18.1, moved every service onto the trusted build template and the workload chart, and
 built a dependency graph from provenance records linking each service image to its base. Dependency update tooling
 triggered rebuilds when a base changed. Tier 2 and 3 services with passing tests deployed automatically through
 progressive delivery; tier 1 services opened pull requests that the owning team approved. An admission policy on

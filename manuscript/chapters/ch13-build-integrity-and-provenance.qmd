@@ -153,7 +153,7 @@ Reusable build templates, maintained by the platform team and referenced by comm
 make it possible to reach higher [SLSA]{source=slsa-spec} levels across many repositories at once. When the provenance
 generation and signing happen in a template that application teams reference but cannot modify, the build
 platform can vouch for them in a way that a repository-specific script cannot. This is the basis of the
-approach in the worked example of section 13.6.
+approach in the worked example of Section 13.6.
 
 **Example.** The reference retailer replaced its three shared self-hosted runners with ephemeral runners
 created per job from a hardened image, and moved most checkout builds to hosted runners. Base images and
@@ -278,8 +278,8 @@ practices.
 
 **What it includes.** The source track, with levels for source control practices such as history
 retention, protected branches and review; dependency controls from [Chapter 12](ch12-dependency-management.qmd);
-hermetic and reproducible builds from section 13.1; and the verification of provenance at deployment from
-section 13.5.
+hermetic and reproducible builds from Section 13.1; and the verification of provenance at deployment from
+Section 13.5.
 
 **Why it is needed.** An artefact built at level 3 from unreviewed source, or with a malicious dependency, is
 still compromised; the build track guarantees the build, not its inputs.
@@ -382,7 +382,7 @@ assurance; separation of producer and attested subject is what gives it value.
 The identity of the signer is the key element. If every attestation is signed by the same pipeline identity
 that ran the build steps, a compromised step could sign anything. If provenance is signed by the platform,
 scan results by the scanning job's identity and so on, verification can check that each attestation came from
-the component that should have produced it. Short-lived identities, discussed in section 13.4, make this
+the component that should have produced it. Short-lived identities, discussed in Section 13.4, make this
 practical without managing many keys.
 
 ### 13.3.4 Storing and Distributing Attestations

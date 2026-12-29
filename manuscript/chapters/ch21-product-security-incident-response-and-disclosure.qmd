@@ -254,7 +254,7 @@ advisories.
 
 SDKs make this concrete. When the retailer's loyalty app SDK has a vulnerability, every partner app that embeds it is
 affected, and the partners must update and release their apps. The PSIRT must know who the partners are, how to reach
-their security contacts and how long they need, which the failure scenario in section 21.6 shows is easy to get wrong.
+their security contacts and how long they need, which the failure scenario in Section 21.6 shows is easy to get wrong.
 
 ### 21.2.5 Embargo and Information Handling
 
@@ -527,7 +527,7 @@ measures; structured, machine-readable formats where appropriate; and coordinati
 
 **Why it is needed.** Users cannot protect themselves from risks they do not know about.
 
-The notification tools of section 21.3.4, such as in-app messages and device notifications, serve this obligation.
+The notification tools of Section 21.3.4, such as in-app messages and device notifications, serve this obligation.
 [CSAF]{source=csaf-2-0} advisories provide the machine-readable form. Agreeing the message with the coordinating CSIRT, especially when the
 fix is not yet available, avoids contradictory public communication.
 

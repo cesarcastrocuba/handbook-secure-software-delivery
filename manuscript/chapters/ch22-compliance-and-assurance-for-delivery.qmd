@@ -47,7 +47,7 @@ obligations for how software is designed, built, tested, released and maintained
 **Purpose.** Knowing which standards apply defines the scope of compliance work for the delivery system.
 
 **What it includes.** Secure development frameworks such as NIST [SSDF]{source=nist-2022-secure-software-development}; information security management standards
-such as [ISO/IEC 27001:2022]{source=iso-iec-27001} with its Annex A controls 8.25 to 8.31; sector requirements such as [PCI DSS]{source=pci-dss-4-0-1} requirement 6;
+such as [ISO/IEC 27001:2022]{source=iso-iec-27001} with its Annex A controls 8.25 to 8.31, together with 8.4, 8.32 and 8.33; sector requirements such as [PCI DSS]{source=pci-dss-4-0-1} requirement 6;
 product regulations such as the [Cyber Resilience Act]{source=eu-regulation-2024-2847}; procurement requirements such as secure development
 attestations; and customer contracts.
 
@@ -57,7 +57,8 @@ controls serve which obligations.
 ISO/IEC 27001:2022 Annex A groups secure development into a compact set of controls: secure development life cycle
 (8.25), application security requirements (8.26), secure system architecture and engineering principles (8.27),
 secure coding (8.28), security testing in development and acceptance (8.29), outsourced development (8.30) and
-separation of development, test and production environments (8.31). PCI DSS requirement 6 covers similar ground with
+separation of development, test and production environments (8.31). Three further controls also govern delivery:
+access to source code (8.4), change management (8.32) and test information (8.33). PCI DSS requirement 6 covers similar ground with
 more prescriptive detail for payment environments. The SSDF provides a vocabulary that most of these map to.
 
 AI adds three references for teams that build or embed models. [NIST SP 800-218A]{source=nist-2024-secure-software-development}, published in July 2024, is an SSDF
@@ -92,7 +93,7 @@ Control statements should be written so that a test can show whether they hold. 
 reviewed" is hard to test; "every change merged to a protected branch of an in-scope repository has
 at least one approving review by someone other than the author" can be tested with a query over the
 evidence store. Writing controls in this testable form from the start makes the continuous
-monitoring of section 22.3 a matter of turning each statement into a query, and gives auditors an
+monitoring of Section 22.3 a matter of turning each statement into a query, and gives auditors an
 unambiguous description of what the organization claims.
 
 ### 22.1.3 Mapping at the Right Level
@@ -150,8 +151,9 @@ when controls change; versioning of the mapping; and change records.
 controls evolve; stale mappings lead to failed audits or false assurance.
 
 The CRA is a current example. Its essential requirements are being supported by harmonized standards that will give a
-presumption of conformity, and guidance continues to appear. A mapping written in 2025 will need revision as these are
-published. Assigning an owner for each regulation and reviewing the mapping at least twice a year keeps up with such
+presumption of conformity, and guidance continues to appear. The Commission published CRA guidance in July 2026, on scope,
+support periods, conformity assessment and reporting; mappings should be checked against it. A mapping written in 2025
+will need revision as harmonized standards are published. Assigning an owner for each regulation and reviewing the mapping at least twice a year keeps up with such
 changes.
 
 **Example.** The reference retailer's product security team built a common control set of 42 delivery controls for
@@ -180,8 +182,8 @@ Choose a base framework for the common control set.
 ## 22.2 CRA Conformity for Products With Digital Elements {#sec-cra-conformity}
 
 The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets horizontal cybersecurity requirements for products with digital elements placed on the
-EU market. Its main obligations apply from 11 December 2027, with vulnerability and incident reporting applying earlier,
-from 11 September 2026. This section describes what conformity means for the delivery system.
+EU market. Its main obligations apply from 11 December 2027; vulnerability and incident reporting has applied since
+11 September 2026. This section describes what conformity means for the delivery system.
 
 ![Figure 22.2 — CRA conformity built from delivery evidence](../../assets/diagrams/rendered/ch22-cra-conformity.png){#fig-22-2 width="100%"}
 
@@ -228,9 +230,9 @@ these practices has most of the evidence; what remains is to organize it as tech
 
 The requirement to place products on the market without known exploitable vulnerabilities deserves
 particular attention, because it ties the release decision directly to vulnerability management. A
-release gate that checks the SBOM of each firmware or app release against known exploited
-vulnerabilities and against open Act findings, as described in Chapters 19 and 20, turns this
-requirement into a pipeline control with evidence for every release. Exceptions, if any, need a
+release gate checks the SBOM of each product release against known exploited vulnerabilities
+and open findings in the Act category of Chapter 20. Described in Chapters 19 and 20, this
+gate turns the requirement into a pipeline control with evidence for every release. Exceptions, if any, need a
 documented rationale in the technical file.
 
 ### 22.2.3 Technical Documentation
@@ -262,7 +264,7 @@ requirements, such as internal control, EU-type examination by a notified body, 
 
 **What it includes.** Internal control for default products; harmonized standards or certification schemes that can
 simplify assessment for important class I products; third-party assessment for important class II products; and
-certification for critical products where required.
+European cybersecurity certification for critical products where a delegated act requires it.
 
 The conformity route depends on the product's class, as the table summarizes.
 
@@ -271,7 +273,7 @@ The conformity route depends on the product's class, as the table summarizes.
 | Default | Internal control by the manufacturer |
 | Important, class I | Internal control simplified by harmonized standards or certification schemes; otherwise third-party assessment |
 | Important, class II | Third-party assessment |
-| Critical | Certification where required |
+| Critical | European cybersecurity certification where a delegated act requires it; otherwise third-party assessment as for class II |
 
 **Why it is needed.** Placing a product on the market without the correct assessment is a breach of the regulation.
 
@@ -325,27 +327,22 @@ data not used for professional purposes. Courts can order disclosure of evidence
 is presumed in some cases, such as when the manufacturer fails to disclose. Claims expire ten years
 after the product was placed on the market, or 25 years for latent personal injury.
 
-For delivery, the consequences are practical. The evidence of Section 22.3 becomes the defence: it
-shows which version was released, which vulnerabilities were known and when updates were offered.
-The support period declared under the CRA defines how long updates are expected. Components from
-suppliers need contracts that pass liability back where their defect caused the damage.
-
 **Why it is needed.** Under the old Directive, software was rarely treated as a product, and
 victims had to prove fault. Now a missing security update can found a claim without proof of
 negligence. Organizations that sell software or devices with software must keep their delivery
 evidence for at least as long as claims can be made.
 
+For delivery, the consequences are practical. The evidence of Section 22.3 becomes the defence: it
+shows which version was released, which vulnerabilities were known and when updates were offered.
+The support period declared under the CRA defines how long updates are expected. Components from
+suppliers need contracts that pass liability back where their defect caused the damage.
+
 **Example.** The reference retailer sells own-brand smart scales and a mobile app for its loyalty
 programme. Its legal team classified the scales' firmware and the app as products under the new
 Directive. The delivery team extended the retention of release evidence for these two products from
-three years to eleven, and the supplier contract for the scales' firmware was amended to cover
-security updates for the declared support period.
-
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Deleting evidence on the usual schedule. Pipelines keep logs and attestations for months, while
-claims can come years later. Set retention for products under the Directive from the liability
-period, not from the storage budget.
-:::
+13 months to eleven years: the ten-year expiry plus time for proceedings already started. Retention
+was set from the liability period, not from the storage budget. The supplier contract for the
+scales' firmware was amended to cover security updates for the declared support period.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 CRA as a document project. The organization hires consultants to write a technical file once, disconnected from the
@@ -427,10 +424,11 @@ requirement; and tests that evidence can be retrieved.
 **Why it is needed.** Evidence that the audited team could alter has little value, and evidence deleted by default tool
 retention before the audit is useless.
 
-Retention periods vary. A [PCI DSS]{source=pci-dss-4-0-1} assessment typically looks back over the period since the previous assessment;
+Retention periods vary. A [PCI DSS]{source=pci-dss-4-0-1} assessment typically looks back over the period since the previous assessment.
+PCI DSS requirement 10.5.1 asks for audit log history of at least twelve months, three of them immediately available;
 the CRA requires technical documentation for at least ten years; customer contracts may add their own terms. Default
 retention in many source control and pipeline platforms is much shorter, often 90 days for logs. The failure scenario
-in section 22.6 shows what happens when this is missed.
+in Section 22.6 shows what happens when this is missed.
 
 ### 22.3.4 Continuous Control Monitoring
 
@@ -467,9 +465,9 @@ how the collection is monitored, ideally with the auditor's own sample traced en
 established, it carries over from audit to audit.
 
 **Example.** The reference retailer built an evidence store fed by source control, the pipelines, the registry, the policy
-engines and the findings store, with release records linking them. Records were written to write-once storage with a
-13-month retention for operational evidence and ten years for product technical documentation. Continuous monitoring
-ran 18 control queries daily, such as reviewed changes for every production deployment and signature verification for
+engines and the findings store, with release records linking them. Records were written to write-once storage.
+Operational evidence was kept 13 months; release evidence and technical documentation of the scales and the loyalty
+app, eleven years. Continuous monitoring ran 18 control queries daily, such as reviewed changes for every production deployment and signature verification for
 every tier 1 image, with a dashboard reviewed monthly by the product security lead.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -490,7 +488,7 @@ Choose how auditors access evidence.
 
 ## 22.4 Secure Development Attestations {#sec-attestations}
 
-Customers and public buyers increasingly ask suppliers to attest that their software is developed securely. An
+Customers and public buyers often ask suppliers to attest that their software is developed securely. An
 attestation is a formal statement, often signed by an officer of the company, that carries legal weight. It should
 be backed by evidence, not by hope.
 
@@ -507,12 +505,13 @@ practices meet a defined set of secure development requirements.
 exceptions or plans of action; and supporting evidence available on request.
 
 **Why it is needed.** Software buyers, especially in the public sector, need a basis to trust their suppliers' development
-practices; regulations and procurement rules increasingly require it.
+practices; many contracts and some procurement rules ask for it.
 
-The CISA Secure Software Development Attestation Form, used for software sold to US federal agencies, is a prominent
-example. It asks producers to attest to practices such as secure development environments, trusted source code supply
-chains, provenance for internal and third-party components, and vulnerability management. Similar requests appear in
-private contracts, often adapted from the same form.
+The CISA Secure Software Development Attestation Form was required for software sold to US federal agencies until
+January 2026. OMB memorandum M-26-05 made it optional; agencies may still request it under a risk-based approach. It
+asks producers to attest to practices such as secure development environments, trusted source code supply chains,
+provenance for internal and third-party components, and vulnerability management. Similar requests appear in private
+contracts, many of them still adapted from the same form.
 
 ### 22.4.2 Backing Attestations With Evidence
 
@@ -527,7 +526,7 @@ references; known exceptions with remediation plans; and review by product secur
 **Why it is needed.** An attestation signed without evidence exposes the signatory and the company to legal risk if it
 turns out to be untrue.
 
-Because the attestation requirements largely follow the [SSDF]{source=nist-2022-secure-software-development}, the common control set of section 22.1 already maps to
+Because the attestation requirements largely follow the [SSDF]{source=nist-2022-secure-software-development}, the common control set of Section 22.1 already maps to
 them. Producing an attestation becomes a matter of checking coverage and evidence for the products in scope, noting any
 gaps honestly, and obtaining the signature. The same evidence answers follow-up questions from customers.
 
@@ -835,7 +834,8 @@ evidence export is missing for more than a day.
 - Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*.
   CISA, 2024.
 - ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
-  Security Management Systems — Requirements*. Annex A controls 8.25 to 8.31.
+  Security Management Systems — Requirements*. Annex A controls 8.25 to 8.31, with 8.4, 8.32 and
+  8.33.
 - National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
   Version 1.1*, SP 800-218. 2022.
 - Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition,
