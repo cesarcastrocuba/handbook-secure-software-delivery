@@ -771,3 +771,4 @@ exist, and a release record field listing test accounts and their removal.
 - Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1*. NIST SP
   800-218, 2022.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
+- Section 19.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without Personal Data]({DE:16.5}) and [Section 19.2, Environments and Test Data]({DE:19.2}).

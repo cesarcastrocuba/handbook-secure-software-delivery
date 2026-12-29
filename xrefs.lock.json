@@ -1,68 +1,84 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.7.0",
+      "edition": "1.9.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.7.0/book-source.zip",
-      "source_sha256": "928ea6cd9fd67a8ea20eb1b419bef6a97aa5c785464cdc4c4f6356a6d9b1d2a6",
-      "tag": "v1.7.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.1/book-source.zip",
+      "source_sha256": "f1877c7a5f53c2801e9b77506687e69f9c1be949ac64b19b007d62d52e50185e",
+      "tag": "v1.9.1"
     },
     "AIG": {
-      "edition": "1.6.1",
+      "edition": "1.7.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
       "slug": "enterprise-ai-governance-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.6.1/book-source.zip",
-      "source_sha256": "d59fc5df88934b13158da52874209e822f4955d214758eebcdb86d3798ef9dda",
-      "tag": "v1.6.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.7.0/book-source.zip",
+      "source_sha256": "db819763568ae39db20e014e322ba8d87e87fc37b89d13be5400cebd5075e157",
+      "tag": "v1.7.0"
     },
     "AIS": {
-      "edition": "1.6.0",
+      "edition": "1.8.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.6.0/book-source.zip",
-      "source_sha256": "94bbc66b202a8ce2fa6895d98018780283cea1f205949fe8211eb8cfa5e84590",
-      "tag": "v1.6.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "843a08c9a6b7851c3dcdc8db3698939d83960876723886d74a4ddd52333d53fa",
+      "tag": "v1.8.0"
+    },
+    "DE": {
+      "edition": "1.0.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-engineering/",
+      "slug": "data-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-engineering/releases/download/v1.0.0/book-source.zip",
+      "source_sha256": "27c8d676bb922d9e2d33eeaa629f975bc44f7cc7616fe51292d5450ada8688b5",
+      "tag": "v1.0.0"
+    },
+    "DG": {
+      "edition": "1.0.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-governance/",
+      "slug": "data-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-governance/releases/download/v1.0.1/book-source.zip",
+      "source_sha256": "37fb295026e7f60b1bf525d868286a7db931fd8f9f041e584dff5177ecae60a0",
+      "tag": "v1.0.1"
     },
     "DIR": {
-      "edition": "1.12.0",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.12.0/book-source.zip",
-      "source_sha256": "7b38197b701cdb6466b323eb1d5258f98ae0753dac1055b4998c2c33b5b7e3d6",
-      "tag": "v1.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "2a911798f4e17b74a6f914da93457358f1ab643cc7038c38ada6012a4a1528b0",
+      "tag": "v1.13.1"
     },
     "EA": {
-      "edition": "1.9.0",
+      "edition": "1.10.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.9.0/book-source.zip",
-      "source_sha256": "03c0e2c021f1ef074f072a782297b0b9c7ba310bf5aa663ecdb5417a0c444d05",
-      "tag": "v1.9.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.10.1/book-source.zip",
+      "source_sha256": "c22f425bff17643ad5a14a3c308f526aba1ee507d4471d1009d456ed081e5837",
+      "tag": "v1.10.1"
     },
     "SA": {
-      "edition": "6.12.0",
+      "edition": "6.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.12.0/book-source.zip",
-      "source_sha256": "e3b7a9e41f724b88299e0762e27c4a1d3f7f1d5089e18067d705b9346ee0258b",
-      "tag": "v6.12.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.1/book-source.zip",
+      "source_sha256": "7fab16eab49d4fc58099ecfb45bc0378f4f1377faa73a284ca393252e85893a8",
+      "tag": "v6.13.1"
     },
     "SEC": {
-      "edition": "1.12.1",
+      "edition": "1.13.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.12.1/book-source.zip",
-      "source_sha256": "1f768eadd2b3108be31df3e188ef943f0b0738e66f12fb6748e753f1358773ab",
-      "tag": "v1.12.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.1/book-source.zip",
+      "source_sha256": "dd4ee5880d4e9eba90abc081cb68ef08b304eed91b6db446a978330629ba668c",
+      "tag": "v1.13.1"
     },
     "SW": {
-      "edition": "1.9.0",
+      "edition": "1.10.2",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.9.0/book-source.zip",
-      "source_sha256": "a4dfbac092e3987d794b02320fe81a0bc21ff436c2d41927e38b31d68d93988e",
-      "tag": "v1.9.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.2/book-source.zip",
+      "source_sha256": "3a5941bb56c98290faf0e4a076b15926d43874f98ea7bc23d6cfc4525e0d6f0d",
+      "tag": "v1.10.2"
     }
   },
   "companions": [
@@ -214,6 +230,21 @@
       "number": "1.1",
       "title": "1.1 What an AI System Is Made Of",
       "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch01-ai-systems-architecture-foundations.html#sec-what-ai-system-is-made-of"
+    },
+    "DE:16.5": {
+      "number": "16.5",
+      "title": "16.5 Test Data without Personal Data",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch16-privacy-engineering-in-pipelines.html#sec-test-data"
+    },
+    "DE:19.2": {
+      "number": "19.2",
+      "title": "19.2 Environments and Test Data",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-engineering/manuscript/chapters/ch19-dataops-delivery-observability-and-cost.html#sec-environments-and-test-data"
+    },
+    "DG:19.4": {
+      "number": "19.4",
+      "title": "19.4 Provenance and Data Documentation for Models",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-governance/manuscript/chapters/ch19-governing-data-for-ai.html#sec-provenance-and-documentation"
     },
     "DIR:15.2": {
       "number": "15.2",
