@@ -715,8 +715,8 @@ versions were blocked in the first year of the internal registry, and the share 
 checks find real problems rose from 38 to 71 percent.
 
 **Failure scenario.** Preparing the review exposed a gap that the scorecard had hidden. All coverage measures were computed
-over the 40 checkout repositories in the service catalogue, but the acquired chain's e-commerce systems, about 15
-repositories with their own pipelines, had never been added. Their coverage was close to the original baseline. The
+over the 40 checkout repositories in the service catalogue, but the acquired chain's remaining systems had never been
+added: about 15 repositories with their own pipelines, for its supplier portal and the integrations of two SaaS tools. Their coverage was close to the original baseline. The
 review reported this openly, added the acquired systems to the scorecard with their own baseline, and made bringing them
 onto the paved road the first priority for the third year.
 

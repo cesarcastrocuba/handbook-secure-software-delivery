@@ -8,6 +8,7 @@ digraph G {
  ci [label="Pipelines\n14 long-lived cloud keys"];
  job [label="Scheduled job\nlong-lived key"];
  console [label="Deployment tool\nadmin console"];
- prod [class="focal", label="Checkout production\n60 services"];
- eng -> wf -> ci -> prod; script -> prod; job -> prod; console -> prod;
+ runners [label="3 shared self-hosted runners\nstate kept between jobs"];
+ prod [class="focal", label="Checkout production"];
+ eng -> wf -> ci -> runners -> prod; script -> prod; job -> prod; console -> prod;
 }

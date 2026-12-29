@@ -82,7 +82,7 @@ There is a tension between briefing and realism. An attacker does not receive di
 so a fully briefed test may find weaknesses an attacker would take longer to find. That is usually the
 point: the organization wants to know what weaknesses exist, not how long an outsider takes to find them.
 Tests that measure an outsider's progress, such as red team exercises, have a different purpose and are
-discussed in section 9.2.
+discussed in Section 9.2.
 
 ### 9.1.3 Rules of Engagement
 

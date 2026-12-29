@@ -6,5 +6,7 @@ digraph G {
  eval [class="focal", label="Evaluate candidate:\nmaintenance, health,\nlicence, tree size"];
  adopt [label="Adopt and record"];
  write [label="Write internally"];
- need -> std; std -> use [label="yes"]; std -> eval [label="no"]; eval -> adopt [label="passes"]; eval -> write [label="trivial or unhealthy"];
+ other [label="Evaluate another\ncandidate"];
+ need -> std; std -> use [label="yes"]; std -> eval [label="no"]; eval -> adopt [label="passes"]; eval -> write [label="trivial"];
+ eval -> other [label="unhealthy"]; other -> eval [style=dashed];
 }

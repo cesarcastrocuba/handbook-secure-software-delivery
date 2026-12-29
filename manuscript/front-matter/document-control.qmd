@@ -5,7 +5,7 @@
 | Title | Secure Software Delivery Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.14.0 |
+| Version | 1.14.1 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, in 22 of the 23 chapters (Chapter 6 already had a figure in every section), such as failing closed (Chapter 5), keyless signing (Chapter 13), exceptions as code (Chapter 17) and the evidence store (Chapter 22), for 122 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 19 sources, among them CISA's *Product Security Bad Practices* and *Secure by Demand Guide*, NISTIR 8397, the OpenSSF *Principles for Package Repository Security*, *Framing Software Component Transparency* and books on threat modelling, secure coding, SBOMs and vulnerability management; Appendix G lists the new standards and guides; toolkit 0.44.1: on a phone, the table of contents opens on the left |
+| 1.14.1 | December 2026 | Corrections after review: the US attestation form is optional since OMB M-26-05 (2, 11, 22, G); retention, ISO/IEC 27001 controls, CRA routes and PCI log retention corrected in Chapter 22; Chapter 12 adds CRA component duties, fixes the AGPL row and three figures; Chapter 1 fixes the Part mapping and two figures; the acquired chain's remaining systems are named (23, I). |
 | 1.14.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records; glossary entries carry the shared names where the concept is shared. Every chapter was reviewed, with no corrections needed. The Introduction notes that the security trilogy goes by stage (design, build and deliver, detect and respond), not one level per book (toolkit 0.53.0). |
 | 1.13.2 | December 2026 | Links to the data trilogy: The Further Reading of Chapters 10 and 19 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (3 links). The link lock is refreshed. No other text changes. |
 | 1.13.1 | December 2026 | Narrated videos on the web: the home page and each chapter get Watch and Listen buttons for the book's overview and chapter videos and their audio, with captions, and the home page links to the podcast feed and to Spotify (toolkit 0.52.2). No text changes. |

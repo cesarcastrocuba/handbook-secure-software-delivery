@@ -231,7 +231,7 @@ combined; the plan shows the final result.
 Plan checks are where policy as code, the subject of Chapter 17, meets infrastructure. A policy such as "no storage
 may be publicly readable unless it is tagged as a public website and in the designated account" is easier to
 express and verify on the plan than on source files. Plans may contain sensitive values, so they should be handled
-with the same care as state, discussed in section 16.5.
+with the same care as state, discussed in Section 16.5.
 
 ### 16.2.3 Testing Infrastructure Behaviour
 
@@ -714,7 +714,7 @@ Choose how secrets for IaC-managed resources are handled.
 **Context and constraints.** The reference retailer's cloud landing zone, described in the *Security Architecture
 Handbook*, provided accounts, networks, identity and logging for all workloads. Product teams created their own
 resources inside the accounts with infrastructure code, mostly copied from two old templates. The misconfiguration
-scan in section 16.1 traced 24 of 31 high findings to those templates. The platform team wanted to replace copied code
+scan in Section 16.1 traced 24 of 31 high findings to those templates. The platform team wanted to replace copied code
 with secure modules without slowing checkout teams before the spring campaign.
 
 **Alternatives considered.** Three approaches were compared.
@@ -726,7 +726,7 @@ with secure modules without slowing checkout teams before the spring campaign.
 | Secure modules on a golden path, with plan checks | Versioned modules with fixed security settings, golden path, plan policy, migration support | Module development effort; migration of existing resources |
 
 **Outcome.** The platform team built secure modules for the five most used resource types and a golden path for new
-services, as described in section 16.4. Plan-based policy checks blocked the five high-impact conditions of section
+services, as described in Section 16.4. Plan-based policy checks blocked the five high-impact conditions of section
 16.2 for all infrastructure, whether module-based or custom. Existing resources were migrated team by team, using the
 IaC tool's import features to adopt resources into module-managed state without recreating them. Each migration
 pull request showed a plan with no destructive changes. Apply pipelines were split by layer and environment, with

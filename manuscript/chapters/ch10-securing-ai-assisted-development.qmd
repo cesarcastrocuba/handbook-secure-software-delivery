@@ -141,7 +141,7 @@ agent that can read secrets can be tricked into sending them somewhere.
 
 Agents run on developer laptops are a particular concern. A developer's machine typically holds cloud
 credentials, source control tokens and access to internal systems. An agent running there with broad
-command permissions has access to all of it. Sandboxing, as described in section 10.2, and separate,
+command permissions has access to all of it. Sandboxing, as described in Section 10.2, and separate,
 narrowly scoped credentials for agents reduce this exposure. The delivery system's own credential
 practices, described in Chapter 15, apply to agents as to any other non-human identity.
 

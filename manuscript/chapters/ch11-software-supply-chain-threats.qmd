@@ -136,7 +136,7 @@ Build attacks are the hardest to detect, because the source code looks clean and
 producer's signature. The defences are build isolation, hermetic and reproducible builds, and provenance
 that records exactly how an artefact was produced, so that consumers can verify it. Chapter 13 covers these
 in depth. Release archives that differ from the source repository deserve specific mention, because they
-were the hiding place for one of the most sophisticated attacks described in section 11.2.
+were the hiding place for one of the most sophisticated attacks described in Section 11.2.
 
 ### 11.1.5 Attacks on the Delivery System Itself
 
@@ -306,7 +306,7 @@ organization's own.
 
 The lesson from Log4Shell is the value of a current inventory of components, by product and service, which
 software bills of materials provide, as described in Chapter 14. The lesson from 3CX is that a supplier's
-own supply chain is part of the organization's, and requirements for suppliers, discussed in section 11.5,
+own supply chain is part of the organization's, and requirements for suppliers, discussed in Section 11.5,
 must cover how they build and protect their software.
 
 **Example.** The reference retailer ran a tabletop exercise for each of the five incident classes with the
@@ -638,7 +638,7 @@ attention to the few that matter most.
 Suppliers of delivery tools are easily overlooked. A CI/CD platform, a source control service or a
 commercial package registry has access to all the organization's source code and often to its deployment
 credentials. Their security is as important as that of any production supplier, and their incidents, such
-as those described in section 11.2, affect many customers at once.
+as those described in Section 11.2, affect many customers at once.
 
 ### 11.5.2 Secure Development Attestations
 
@@ -651,7 +651,8 @@ contractual accountability.
 **What it includes.** Attestation forms such as the US government's secure software development
 attestation form, which refers to SSDF practices; statements about build environments, provenance,
 vulnerability management and component inventories; signature by an accountable officer; and references to
-supporting evidence.
+supporting evidence. The US form has been optional for federal agencies since January 2026 (OMB memorandum
+M-26-05).
 
 **Why it is needed.** Generic security questionnaires ask about policies, not about how software is built;
 attestations focus on development and delivery practices.
@@ -768,7 +769,7 @@ campaign.
 | Internal map, reach ranking, scenarios and framework gaps | Generate the map, rank components, run scenarios, assess against [SLSA]{source=slsa-spec} and [S2C2F]{source=openssf-s2c2f} | Platform team time; depends on automated discovery |
 
 **Outcome.** The platform team built the map from manifests, lock files, pipeline definitions, image
-manifests and runner configurations, as described in section 11.4. It ranked components by reach and
+manifests and runner configurations, as described in Section 11.4. It ranked components by reach and
 privilege, ran tabletop scenarios for the five attack classes, and assessed checkout against SLSA build
 levels and S2C2F. The answer to the board's question was yes: six pipeline actions used across most
 repositories ran with long-lived cloud credentials, so a compromise like the one in the news would have

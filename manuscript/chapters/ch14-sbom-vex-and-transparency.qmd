@@ -57,7 +57,7 @@ source and build, which consumers of commercial software and even internal teams
 
 An SBOM describes contents, not quality or risk. It does not say whether a component is vulnerable, only
 which version is present; vulnerability information comes from databases and from VEX documents discussed in
-section 14.3. Keeping these separate is deliberate: the SBOM for a released version does not change, while
+Section 14.3. Keeping these separate is deliberate: the SBOM for a released version does not change, while
 knowledge about vulnerabilities in its components changes daily.
 
 ### 14.1.2 SPDX
@@ -689,7 +689,7 @@ teams should know which changes affect them. A short quarterly note from product
 with any actions for the platform team, keeps the two connected.
 
 **Example.** The reference retailer mapped its SBOM obligations: CRA for the kitchen scales and loyalty app, [PCI DSS]{source=pci-dss-4-0-1}
-inventory requirements for checkout, NIS2 supply chain requirements for its essential services, and contractual
+inventory requirements for checkout, NIS2 supply chain requirements as an important entity, and contractual
 requests from two business partners. All were met from the same build-time SBOMs and inventory, with exports per
 product version and long-term retention for firmware releases. The CRA technical documentation for the kitchen
 scales referenced the SBOM store, and a quarterly check validated SBOMs against the German technical guideline as a

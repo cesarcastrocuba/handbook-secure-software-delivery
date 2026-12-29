@@ -637,7 +637,7 @@ reasoning, the decision table and the worked example. Try each question before r
    quantified scenarios are persuasive and comparable, at the cost of analysis effort (Section
    23.4).
 5. All coverage measures were computed over the 40 checkout repositories in the service catalogue,
-   but the acquired chain's e-commerce systems, about 15 repositories with their own pipelines, had
-   never been added, and their coverage was close to the original baseline. The review reported this
-   openly, added the acquired systems to the scorecard with their own baseline, and made bringing
+   but the acquired chain's remaining systems (supplier portal and two SaaS integrations), about 15
+   repositories with their own pipelines, had never been added, and their coverage was close to the
+   original baseline. The review reported this openly, added the acquired systems to the scorecard with their own baseline, and made bringing
    them onto the paved road the first priority for the third year (Section 23.6).

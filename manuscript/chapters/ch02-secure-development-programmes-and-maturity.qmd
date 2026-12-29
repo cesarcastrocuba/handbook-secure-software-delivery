@@ -107,10 +107,11 @@ practices.
 
 **What it includes.** The practices attested to, the scope of products and versions, the signatory,
 and where required, evidence or a plan of action for practices not yet met. The CISA Secure Software
-Development Attestation Form, used for software sold to US federal agencies, is based on a subset of
-the [SSDF]{source=nist-2022-secure-software-development}.
+Development Attestation Form is based on a subset of the [SSDF]{source=nist-2022-secure-software-development}. It was required for software sold to US
+federal agencies until January 2026, when OMB memorandum M-26-05 made it optional; agencies may still
+request it under a risk-based approach.
 
-**Why it is needed.** Customers and regulators increasingly ask for such statements. Signing one
+**Why it is needed.** Customers, public buyers and regulators often ask for such statements. Signing one
 without evidence creates legal and reputational risk.
 
 Chapter 22 covers attestations in more detail. For programme design the lesson is simple: an

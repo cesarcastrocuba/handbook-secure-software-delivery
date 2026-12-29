@@ -284,7 +284,7 @@ pitch, resulting in overlap in some classes and no coverage in others.
 
 The mapping usually shows that static and dynamic tools overlap heavily on injection and cross-site
 scripting, while authorization and business logic are covered mainly by tests written by people. That is
-why section 8.5 matters more for most organizations than any additional scanner. A portfolio that funds
+why Section 8.5 matters more for most organizations than any additional scanner. A portfolio that funds
 authorization testing before a third scanner reflects where real risk lies.
 
 **Example.** The reference retailer piloted an interactive testing agent on the order service, whose
@@ -369,7 +369,7 @@ especially the authorization classes at the top of the list.
 Three of the top five risks are authorization failures at different levels: the object, the property
 and the function. None of them can be detected by looking at a single request and response without
 knowing the authorization rules. Testing them needs either a description of who should be able to do what,
-or a comparison of responses for different users, which is the approach of section 8.5.
+or a comparison of responses for different users, which is the approach of Section 8.5.
 
 ### 8.3.3 Specification-Driven Testing
 

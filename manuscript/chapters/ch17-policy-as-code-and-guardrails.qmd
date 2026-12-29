@@ -290,7 +290,7 @@ tier; registry restrictions; and checks on configuration such as secrets referen
 **Why it is needed.** Pipelines can be bypassed by operators, attackers with stolen credentials or misconfigured tools;
 admission control applies to every request.
 
-Admission control is the subject of section 17.3. The principle for placement is that rules which must hold in
+Admission control is the subject of Section 17.3. The principle for placement is that rules which must hold in
 production should be enforced at admission, even if they are also checked earlier for feedback. Checking a rule only
 in the pipeline leaves the platform open to anything that bypasses the pipeline.
 
@@ -747,7 +747,7 @@ policies, each mapped to its standard in the policy repository and tested. Stand
 impact and readiness, starting with those with fewest existing violations. Each policy ran two weeks in audit, two weeks
 in warn and then enforced, with a dashboard of affected resources by owner. Exceptions were recorded as code with expiry.
 The last wave, network policy for every namespace, needed a new egress gateway module before enforcement, as described
-in section 17.4.
+in Section 17.4.
 
 ![Figure 17.5 — Each wave of policies moves from audit to warn to enforce](../../assets/diagrams/rendered/ch17-warn-to-enforce.png){#fig-17-5 width="100%"}
 

@@ -694,7 +694,7 @@ Activity measures are easy to collect from the source control platform and are u
 not as goals. A team pressed to raise its number of review comments will produce more comments, not
 better reviews. The most useful activity measure for security is the share of high-risk changes that
 received the required review level, because it shows whether the classification and ownership rules of
-section 6.2 work.
+Section 6.2 work.
 
 ### 6.5.2 Outcome Measures
 

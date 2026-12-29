@@ -114,9 +114,9 @@ The four assurances cover different parts of delivery and are shown by different
 **Why it is needed.** Attackers who cannot break the code attack its inputs and its build. An
 organization that secures only what it wrote leaves the other three assurances to chance.
 
-The four assurances are used throughout this book as a checklist for any delivery change. Part II of
-the book covers the first, Part III the second and third, and Parts IV and V the fourth together with
-release and vulnerability management.
+The four assurances are used throughout this book as a checklist for any delivery change. Parts I and
+II cover the first, Part III the second and third, Part IV the build and deployment platform, and Part
+V the fourth.
 
 ### 1.1.4 The Secure Software Development Framework
 
@@ -636,7 +636,7 @@ produce.
 maintained. Platform controls are consistent, but the platform becomes a high-value target, which
 Chapter 15 addresses.
 
-The *Software Architecture Handbook* describes team types and interaction modes; a platform team
+The *Software Architecture Handbook* describes team types and interaction modes in {SW:24.2}; a platform team
 offering security controls "as a service" is one of the most effective of these interactions for
 security.
 

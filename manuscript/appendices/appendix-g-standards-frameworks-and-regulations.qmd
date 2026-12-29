@@ -119,8 +119,8 @@ edition before relying on a specific clause.
 | Product Liability Directive | EU, [Directive (EU) 2024/2853]{source=eu-directive-2024-2853}; transposition by 9 December 2026 | No-fault liability for defective products, software included; missing security updates as a defect | 22.2.6 |
 | Cyber Resilience Act | EU, [Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
 | [PCI DSS]{source=pci-dss-4-0-1} | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
-| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition, Annex A 8.25–8.31 | Secure development controls in an ISMS | 22 |
-| Secure Software Development Attestation Form | CISA (2024) | Attestation of secure development practices | 2, 22 |
+| [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition, Annex A 8.25–8.31, with 8.4, 8.32 and 8.33 | Secure development controls in an ISMS | 22 |
+| Secure Software Development Attestation Form | CISA (2024); optional for US federal agencies since OMB memorandum M-26-05 (January 2026) | Attestation of secure development practices | 2, 11, 22 |
 | AI RMF [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
 | [SSDF]{source=nist-2022-secure-software-development} Community Profile for Generative AI | NIST, [SP 800-218A]{source=nist-2024-secure-software-development} (2024) | AI-specific secure development practices for model and AI system producers and acquirers | 10, 22 |
 | [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 edition | AI management system | 22 |
