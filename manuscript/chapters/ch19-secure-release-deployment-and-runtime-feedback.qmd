@@ -347,7 +347,7 @@ subresource integrity; monitoring for unauthorized changes to scripts and securi
 team.
 
 **Why it is needed.** Attacks that inject skimming scripts into checkout pages through compromised third-party scripts
-have caused large card data breaches; PCI DSS 4.0 added specific requirements for payment page scripts.
+have caused large card data breaches; [PCI DSS]{source=pci-dss-4-0-1} 4.0 added specific requirements for payment page scripts.
 
 PCI DSS v4.0 requirement 6.4.3 asks for an inventory and authorization of scripts on payment pages, and requirement
 11.6.1 for a mechanism that detects unauthorized changes to those pages. Both fit naturally in the delivery system:
@@ -602,7 +602,7 @@ signed artefacts rather than rebuilding per environment.
 **Why it is needed.** Lower environments usually have weaker controls and broader access; if they can reach
 production systems or hold production credentials, they become the easiest path to production.
 
-PCI DSS v4.0 requirement 6.5.3 asks that pre-production environments are separated from production, and 6.5.4 that
+[PCI DSS]{source=pci-dss-4-0-1} v4.0 requirement 6.5.3 asks that pre-production environments are separated from production, and 6.5.4 that
 roles and functions are separated between them. The account-per-environment structure from
 [Chapter 16](ch16-infrastructure-as-code-security.qmd), with pipelines scoped per environment and artefacts promoted
 by digest, meets these requirements as a side effect of good design.
@@ -621,7 +621,7 @@ detection of real personal data in lower environments.
 **Why it is needed.** Production data copied to test environments is one of the most common causes of data breaches
 and regulatory findings, because test environments are rarely protected to production standards.
 
-PCI DSS v4.0 requirement 6.5.5 states that live primary account numbers are not used in pre-production environments,
+[PCI DSS]{source=pci-dss-4-0-1} v4.0 requirement 6.5.5 states that live primary account numbers are not used in pre-production environments,
 except where those environments meet all applicable requirements. Data protection law imposes similar constraints on
 personal data. Synthetic data that respects the schema and business rules, generated as part of the test pipeline,
 is usually cheaper in the long run than maintaining masking for every production copy.
@@ -640,7 +640,7 @@ leftovers.
 **Why it is needed.** Test accounts with weak passwords, debug endpoints and bypass flags left in production are a
 recurring source of breaches.
 
-PCI DSS v4.0 requirement 6.5.6 asks for test data and test accounts to be removed from system components before the
+[PCI DSS]{source=pci-dss-4-0-1} v4.0 requirement 6.5.6 asks for test data and test accounts to be removed from system components before the
 system goes into production. Automated checks are more reliable than procedures here: a policy that rejects
 deployments containing known debug flags, and a scheduled job that searches production for accounts with test naming
 patterns or creation by test tools, catch what people forget.
@@ -692,7 +692,7 @@ Choose a test data approach.
 pay with a stored card token held by the payment provider, with step-up authentication for higher amounts. The change
 touched the payment service, the checkout BFF and the payment page. Under the previous process, payment changes went
 to the weekly change board, a manual security review and a release every two weeks, with a freeze of six weeks before
-the peak sale. The PCI DSS assessment was due in four months, and the qualified security assessor would review
+the peak sale. The [PCI DSS]{source=pci-dss-4-0-1} assessment was due in four months, and the qualified security assessor would review
 requirement 6 evidence for this change. The team wanted to release within the quarter without a big-bang deployment.
 
 **Alternatives considered.** Three approaches were compared.
@@ -759,16 +759,23 @@ exist, and a release record field listing test accounts and their removal.
 2. Which progressive delivery technique suits tier 1 services, and why (Section 19.2)?
 3. Where should runtime protection rules be managed (Section 19.3)?
 4. Where should security experiments run (Section 19.4)?
-5. In releasing a payment change under PCI DSS, why were test accounts left in production, and which
+5. In releasing a payment change under [PCI DSS]{source=pci-dss-4-0-1}, why were test accounts left in production, and which
    gate was added (Section 19.6)?
 
 ## 19.8 Further Reading
 
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*. Version 4.0.1, 2024, Requirement 6.
-- Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software and Systems*.
-  O'Reilly, 2023.
-- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.
-- Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1*. NIST SP
-  800-218, 2022.
+<!-- library:further-reading ch19 -->
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024. Requirement 6.
+- Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software
+  and Systems*. O'Reilly, 2023.
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
+- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+  Version 1.1*, SP 800-218. 2022.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
-- Section 19.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without Personal Data]({DE:16.5}) and [Section 19.2, Environments and Test Data]({DE:19.2}).
+
+<!-- /library -->
+
+- Section 19.5 in the data trilogy: *Data Engineering Handbook*, [Section 16.5, Test Data without
+  Personal Data]({DE:16.5}) and [Section 19.2, Environments and Test Data]({DE:19.2}).

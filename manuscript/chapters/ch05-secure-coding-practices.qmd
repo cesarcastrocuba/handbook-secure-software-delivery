@@ -43,7 +43,7 @@ public catalogues of weaknesses and how to trace each class to the design decisi
 
 **Definition.** A weakness catalogue is a curated list of software weakness types with identifiers,
 descriptions and examples. The Common Weakness Enumeration (CWE), maintained by MITRE, is the reference
-catalogue; the CWE Top 25 Most Dangerous Software Weaknesses and the OWASP Top 10 summarize the most
+catalogue; the [CWE Top 25]{source=cwe-top-25-2025} Most Dangerous Software Weaknesses and the [OWASP Top 10]{source=owasp-top-10-2025} summarize the most
 important entries for general software and web applications.
 
 **Purpose.** A shared catalogue gives findings from different tools, tests and reports a common
@@ -129,7 +129,7 @@ input. Text returned by a model can contain markup, links, query fragments or sh
 attacker steered it through prompt injection or because the model simply produced them. Code that renders
 model output in a page must encode it like any user content; code that passes it to a query, a template,
 a file path or a command must first validate it against a strict schema; and no code should execute it.
-The OWASP Top 10 for LLM Applications 2026 calls this improper output handling. Structured output modes,
+The [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026 calls this improper output handling. Structured output modes,
 in which the model is asked to return data matching a schema, help, but the schema check belongs in the
 calling code, not in the prompt.
 
@@ -150,7 +150,7 @@ per-device credentials for embedded products; and coding standards and tests for
 **Why it is needed.** Many organizations apply secure coding attention only to server code, while their
 clients hold tokens, personal data and, for devices, a regulatory duty of care.
 
-For products with digital elements under the EU Cyber Resilience Act, device and app weaknesses are not
+For products with digital elements under the EU [Cyber Resilience Act]{source=eu-regulation-2024-2847}, device and app weaknesses are not
 only a security issue but a compliance one: the manufacturer must deliver products without known
 exploitable vulnerabilities and handle vulnerabilities for the support period. The reference retailer's
 own-brand smart kitchen scales and loyalty mobile app fall under this regime, which made their coding
@@ -501,7 +501,7 @@ Choose where security settings live.
 
 Errors are where assumptions break. A service that handles the expected path correctly may, under an
 unexpected condition, skip an authorization check, leak a stack trace, leave a transaction half-done or
-fall back to an insecure mode. The OWASP Top 10:2025 lists mishandling of exceptional conditions as its
+fall back to an insecure mode. The [OWASP Top 10:2025]{source=owasp-top-10-2025} lists mishandling of exceptional conditions as its
 own category. This section covers how to design error handling that fails closed and reveals nothing
 useful to attackers.
 
@@ -657,7 +657,7 @@ consistently.
 
 **What it includes.** A common part that applies to all languages (input handling, output encoding,
 authorization, secrets, logging, error handling); a part per language family; references to public
-standards such as the OWASP Cheat Sheet Series and the SEI CERT coding standards; and a version history
+standards such as the OWASP Cheat Sheet Series and the [SEI CERT coding standards]{source=sei-cert-coding-standards}; and a version history
 with an owner.
 
 **Why it is needed.** Without a standard, reviewers apply their personal preferences, scanners use
@@ -865,11 +865,15 @@ of active suppressions to the champions' meeting.
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
 - OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
-- Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding Standard for
-  Java*. Carnegie Mellon University, current editions.
+- Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding Standard
+  for Java*. Carnegie Mellon University, current editions.
 - CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.
-- CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*. 2025.
-- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.
+- CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*.
+  2025.
+- Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025. Recommended acquisition.
+
+<!-- /library -->

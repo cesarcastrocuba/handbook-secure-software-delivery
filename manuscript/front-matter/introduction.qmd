@@ -37,16 +37,16 @@ leader responsible for the security of software delivery:
 
 ## Scope
 
-**In scope.** Secure development programmes and maturity models, including NIST SSDF, OWASP SAMM and BSIMM; the
+**In scope.** Secure development programmes and maturity models, including NIST [SSDF]{source=nist-2022-secure-software-development}, [OWASP SAMM]{source=owasp-samm-2} and [BSIMM]{source=bsimm16}; the
 product security engineer role and security champions. Security requirements, abuse cases and verification standards
-such as OWASP ASVS and MASVS. Threat modelling in delivery teams. Secure coding practices and standards, memory safety
+such as OWASP [ASVS]{source=owasp-2025-application-security-verification} and [MASVS]{source=owasp-masvs}. Threat modelling in delivery teams. Secure coding practices and standards, memory safety
 and secure code review. Static analysis, software composition analysis, secrets scanning, dynamic, interactive and API
 testing, fuzzing, penetration testing, bug bounty and vulnerability disclosure programmes. Securing AI-assisted
-development. Software supply chain threats, dependency management, build integrity, provenance and signing, SLSA,
+development. Software supply chain threats, dependency management, build integrity, provenance and signing, [SLSA]{source=slsa-spec},
 SBOMs, VEX and advisories. Security of source control, CI/CD pipelines, runners and pipeline identities. Infrastructure
 as code security, policy as code, container and Kubernetes delivery security. Secure release, progressive delivery,
 runtime feedback, security chaos engineering, secure configuration and test data. Vulnerability management, product
-security incident response, coordinated disclosure, CVE and CSAF, reporting under the Cyber Resilience Act, compliance
+security incident response, coordinated disclosure, CVE and [CSAF]{source=csaf-2-0}, reporting under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, compliance
 evidence and attestations, metrics, developer experience and paved roads.
 
 **Out of scope.** The design of the organization's security architecture — identity, network, cloud, data,
@@ -222,7 +222,7 @@ trilogy and focuses on its online checkout and the platform that delivers it. It
 - Code is hosted on a cloud source control platform; pipelines run on hosted runners and self-hosted runners in the
   primary cloud; services run on managed Kubernetes. The teams make about 120 production deployments a week, and the
   checkout takes up to 1,500 orders per second in the annual sale.
-- The retailer also makes products with digital elements under the Cyber Resilience Act: own-brand smart kitchen scales
+- The retailer also makes products with digital elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}: own-brand smart kitchen scales
   with firmware and a companion app, and a loyalty mobile app whose SDK is embedded by partners.
 - Product security sits in a small team of product security specialists working with a network of security champions,
   alongside a security architecture practice and a security operations centre described in the sibling books.

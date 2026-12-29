@@ -10,7 +10,7 @@ attestations, policy decision logs, release records and vulnerability timelines.
 prepare for audits by asking engineers to take screenshots, fill spreadsheets and write narratives about what they
 did months ago. That approach is slow, error-prone and disliked, and it says little about whether controls work
 between audits. This chapter shows how to use the delivery system itself as the source of assurance: mapping
-delivery controls to standards and regulations, meeting the Cyber Resilience Act's requirements for products with
+delivery controls to standards and regulations, meeting the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s requirements for products with
 digital elements, collecting evidence from pipelines, producing secure development attestations, and auditing
 continuous delivery. It applies the control framework and continuous compliance practices in {EA:15.5.2} and
 {EA:15.5.4} to software delivery, uses the security reference in Appendix G of the *Solutions Architecture
@@ -18,7 +18,7 @@ Handbook*, and leaves enterprise security governance to the [*Security Architect
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Audit preparation takes weeks of engineers' time for screenshots and narratives.
-- Several standards and regulations, such as PCI DSS, ISO/IEC 27001 and the CRA, ask for overlapping evidence.
+- Several standards and regulations, such as [PCI DSS]{source=pci-dss-4-0-1}, [ISO/IEC 27001]{source=iso-iec-27001} and the CRA, ask for overlapping evidence.
 - Auditors are uncomfortable with continuous delivery and ask for change boards and release windows.
 - Customers or public sector buyers ask for secure development attestations.
 - The organization manufactures products with digital elements and must prepare CRA conformity.
@@ -46,9 +46,9 @@ obligations for how software is designed, built, tested, released and maintained
 
 **Purpose.** Knowing which standards apply defines the scope of compliance work for the delivery system.
 
-**What it includes.** Secure development frameworks such as NIST SSDF; information security management standards
-such as ISO/IEC 27001:2022 with its Annex A controls 8.25 to 8.31; sector requirements such as PCI DSS requirement 6;
-product regulations such as the Cyber Resilience Act; procurement requirements such as secure development
+**What it includes.** Secure development frameworks such as NIST [SSDF]{source=nist-2022-secure-software-development}; information security management standards
+such as [ISO/IEC 27001:2022]{source=iso-iec-27001} with its Annex A controls 8.25 to 8.31; sector requirements such as [PCI DSS]{source=pci-dss-4-0-1} requirement 6;
+product regulations such as the [Cyber Resilience Act]{source=eu-regulation-2024-2847}; procurement requirements such as secure development
 attestations; and customer contracts.
 
 **Why it is needed.** Without a clear list, teams receive requests from each auditor separately and cannot see which
@@ -60,10 +60,10 @@ secure coding (8.28), security testing in development and acceptance (8.29), out
 separation of development, test and production environments (8.31). PCI DSS requirement 6 covers similar ground with
 more prescriptive detail for payment environments. The SSDF provides a vocabulary that most of these map to.
 
-AI adds three references for teams that build or embed models. NIST SP 800-218A, published in July 2024, is an SSDF
+AI adds three references for teams that build or embed models. [NIST SP 800-218A]{source=nist-2024-secure-software-development}, published in July 2024, is an SSDF
 community profile for generative AI and dual-use foundation models; it adds AI-specific practices, tasks and
 considerations to SSDF 1.1 for producers of AI models, producers of AI systems that use them and acquirers of those
-systems. ISO/IEC 42001 sets requirements for an AI management system. The EU AI Act places obligations on providers and
+systems. [ISO/IEC 42001]{source=iso-iec-42001} sets requirements for an AI management system. The [EU AI Act]{source=eu-regulation-2024-1689} places obligations on providers and
 deployers of high-risk AI systems, with the main obligations for Annex III systems applying from 2 December 2027. For
 delivery teams that embed third-party models in their features, SP 800-218A is closest to daily practice, and it fits
 the common control set as additional tasks under existing SSDF practices rather than as a separate framework.
@@ -76,8 +76,8 @@ external requirements it satisfies.
 **Purpose.** A common control set lets one control and one body of evidence satisfy many requirements.
 
 **What it includes.** Control statements in the organization's own words; owners; the implementation, such as a
-policy, pipeline step or template; the evidence produced; and mappings to SSDF practices, ISO/IEC 27001 controls,
-PCI DSS requirements, CRA essential requirements and customer clauses.
+policy, pipeline step or template; the evidence produced; and mappings to [SSDF]{source=nist-2022-secure-software-development} practices, [ISO/IEC 27001]{source=iso-iec-27001} controls,
+[PCI DSS]{source=pci-dss-4-0-1} requirements, CRA essential requirements and customer clauses.
 
 **Why it is needed.** Answering each standard separately multiplies work and produces inconsistent descriptions of
 the same control.
@@ -126,7 +126,7 @@ with no mapped requirement and no clear risk rationale; and a plan for each gap.
 that matter but are rarely examined.
 
 Controls without a mapped requirement are not necessarily waste. Some controls exist because of the organization's
-own threat model, such as SLSA Build Level 3 for tier 1 services, which no standard yet requires. The analysis should
+own threat model, such as [SLSA]{source=slsa-spec} Build Level 3 for tier 1 services, which no standard yet requires. The analysis should
 distinguish these from genuinely redundant controls, such as two scanners producing the same findings.
 
 Gap analysis should also look at scope. A control may be implemented perfectly in checkout but not
@@ -155,7 +155,7 @@ published. Assigning an owner for each regulation and reviewing the mapping at l
 changes.
 
 **Example.** The reference retailer's product security team built a common control set of 42 delivery controls for
-checkout and its products, each mapped to SSDF practices, ISO/IEC 27001:2022 Annex A, PCI DSS requirement 6 and the
+checkout and its products, each mapped to [SSDF]{source=nist-2022-secure-software-development} practices, [ISO/IEC 27001:2022]{source=iso-iec-27001} Annex A, [PCI DSS]{source=pci-dss-4-0-1} requirement 6 and the
 CRA essential requirements. The mapping lived in the policy repository next to the policies that implemented 27 of the
 controls. Gap analysis found five requirements with partial coverage, including the confirmation of security
 requirements after significant changes in PCI DSS 6.5.2, and four controls with no external mapping, all retained for
@@ -179,7 +179,7 @@ Choose a base framework for the common control set.
 
 ## 22.2 CRA Conformity for Products With Digital Elements {#sec-cra-conformity}
 
-The Cyber Resilience Act sets horizontal cybersecurity requirements for products with digital elements placed on the
+The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets horizontal cybersecurity requirements for products with digital elements placed on the
 EU market. Its main obligations apply from 11 December 2027, with vulnerability and incident reporting applying earlier,
 from 11 September 2026. This section describes what conformity means for the delivery system.
 
@@ -427,7 +427,7 @@ requirement; and tests that evidence can be retrieved.
 **Why it is needed.** Evidence that the audited team could alter has little value, and evidence deleted by default tool
 retention before the audit is useless.
 
-Retention periods vary. A PCI DSS assessment typically looks back over the period since the previous assessment;
+Retention periods vary. A [PCI DSS]{source=pci-dss-4-0-1} assessment typically looks back over the period since the previous assessment;
 the CRA requires technical documentation for at least ten years; customer contracts may add their own terms. Default
 retention in many source control and pipeline platforms is much shorter, often 90 days for logs. The failure scenario
 in section 22.6 shows what happens when this is missed.
@@ -503,7 +503,7 @@ practices meet a defined set of secure development requirements.
 
 **Purpose.** Attestations give customers assurance about practices they cannot inspect directly.
 
-**What it includes.** The requirements attested to, often derived from NIST SSDF; the scope of products; the signatory;
+**What it includes.** The requirements attested to, often derived from NIST [SSDF]{source=nist-2022-secure-software-development}; the scope of products; the signatory;
 exceptions or plans of action; and supporting evidence available on request.
 
 **Why it is needed.** Software buyers, especially in the public sector, need a basis to trust their suppliers' development
@@ -527,7 +527,7 @@ references; known exceptions with remediation plans; and review by product secur
 **Why it is needed.** An attestation signed without evidence exposes the signatory and the company to legal risk if it
 turns out to be untrue.
 
-Because the attestation requirements largely follow the SSDF, the common control set of section 22.1 already maps to
+Because the attestation requirements largely follow the [SSDF]{source=nist-2022-secure-software-development}, the common control set of section 22.1 already maps to
 them. Producing an attestation becomes a matter of checking coverage and evidence for the products in scope, noting any
 gaps honestly, and obtaining the signature. The same evidence answers follow-up questions from customers.
 
@@ -539,7 +539,7 @@ supported.
 
 ### 22.4.3 Machine-Readable Attestations
 
-**Definition.** Machine-readable attestations are signed statements about software artefacts, such as SLSA provenance or
+**Definition.** Machine-readable attestations are signed statements about software artefacts, such as [SLSA]{source=slsa-spec} provenance or
 SBOM attestations, that tools can verify automatically.
 
 **Purpose.** Machine-readable attestations let customers verify claims about specific artefacts, not only about
@@ -593,7 +593,7 @@ signatory "we cannot attest to this yet" without pressure to sign anyway is part
 based on the CISA form. The product security team mapped each statement to the common control set and found evidence for
 all but one: provenance for third-party components of the SDK was complete for direct dependencies but not yet verified
 for all transitive ones. The attestation was signed by the CTO with that item declared as a plan of action due within
-two quarters, and SLSA provenance attestations were published with each SDK release.
+two quarters, and [SLSA]{source=slsa-spec} provenance attestations were published with each SDK release.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Sign first, check later. An attestation arrives with a sales deadline and is signed by an executive without checking the
@@ -729,7 +729,7 @@ Internal audit is a natural ally. Involving it in the design of the evidence sto
 that internal audit trusts, which in turn helps external auditors rely on it.
 
 **Example.** The reference retailer's internal audit function reviewed the checkout delivery controls in a series of
-walk-throughs before the PCI DSS assessment period. It agreed on population queries for review, segregation of duties,
+walk-throughs before the [PCI DSS]{source=pci-dss-4-0-1} assessment period. It agreed on population queries for review, segregation of duties,
 signature verification and environment separation, and on a reconciliation of release records against cluster
 deployment events. In the first quarter, reconciliation found 12 deployments without release records, all from a batch
 job scheduler that bypassed the GitOps path; the scheduler was moved onto the standard path.
@@ -752,7 +752,7 @@ Choose how segregation of duties is enforced.
 
 ## 22.6 Worked Example — PCI DSS Requirement 6 Evidence Without Manual Screenshots {#sec-compliance-worked-example}
 
-**Context and constraints.** In the year before the programme, the reference retailer's preparation for its PCI DSS
+**Context and constraints.** In the year before the programme, the reference retailer's preparation for its [PCI DSS]{source=pci-dss-4-0-1}
 assessment of requirement 6 took about 30 person-days of engineering time. Engineers collected about 400 screenshots of
 pull requests, pipeline runs and scan results for sampled changes, and wrote narratives for the qualified security
 assessor. The assessor raised two findings: inconsistent evidence of code review for one service and no evidence that
@@ -776,7 +776,7 @@ directly from complete populations, re-performing three of the population querie
 ![Figure 22.6 — From release records to assessor-tested evidence for requirement 6](../../assets/diagrams/rendered/ch22-pci-evidence.png){#fig-22-6 width="100%"}
 
 **Costs and measures.** Building the evidence store, the mappings and the queries took about 40 person-days of platform
-and product security time, reused for ISO/IEC 27001 surveillance audits and CRA documentation. Preparation for the next
+and product security time, reused for [ISO/IEC 27001]{source=iso-iec-27001} surveillance audits and CRA documentation. Preparation for the next
 assessment took about 8 person-days. The assessor sampled 25 changes from the release records and tested segregation of
 duties across all in-scope deployments. No findings were raised on requirement 6, and the previous two findings were
 closed.
@@ -821,18 +821,24 @@ evidence export is missing for more than a day.
 2. How should CRA technical documentation be produced (Section 22.2)?
 3. How should auditors access evidence from pipelines (Section 22.3)?
 4. What should be offered to customers as assurance about secure development (Section 22.4)?
-5. In the PCI DSS Requirement 6 evidence, why were some scan results missing, and how did the
+5. In the [PCI DSS]{source=pci-dss-4-0-1} Requirement 6 evidence, why were some scan results missing, and how did the
    assessor accept the gap (Section 22.6)?
 
 ## 22.8 Further Reading
 
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*. Version 4.0.1, 2024.
-- European Parliament and Council. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*, Annex I and conformity
-  assessment procedures. Official Journal of the European Union, 2024.
-- Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*. CISA, 2024.
-- ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management
-  systems — Requirements*, Annex A controls 8.25 to 8.31.
-- Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1*. NIST SP
-  800-218, 2022.
-- Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution,
-  2021.
+<!-- library:further-reading ch22 -->
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act). Annex I and conformity assessment procedures. Official Journal of
+  the European Union, 2024.
+- Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*.
+  CISA, 2024.
+- ISO/IEC 27001:2022. *Information Security, Cybersecurity and Privacy Protection — Information
+  Security Management Systems — Requirements*. Annex A controls 8.25 to 8.31.
+- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+  Version 1.1*, SP 800-218. 2022.
+- Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition,
+  IT Revolution, 2021. Recommended acquisition.
+
+<!-- /library -->

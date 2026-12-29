@@ -78,7 +78,7 @@ and integrations.
 **Why it is needed.** Pipelines are designed to execute code from changes; each entry point is a way to make them
 execute an attacker's code.
 
-The OWASP Top 10 CI/CD Security Risks names poisoned pipeline execution as one of the main risks: an attacker who
+The [OWASP Top 10 CI/CD Security Risks]{source=owasp-top-10-ci-cd-2022} names poisoned pipeline execution as one of the main risks: an attacker who
 can change a workflow file, a build script or a file the build reads can make the pipeline run their code with its
 privileges. This can happen directly, by editing a workflow in a branch that triggers it, or indirectly, by
 modifying a script, a test or a configuration file that the pipeline executes. Every file the pipeline reads is
@@ -86,7 +86,7 @@ part of the attack surface.
 
 ### 15.1.3 The OWASP CI/CD Risk List
 
-**Definition.** The OWASP Top 10 CI/CD Security Risks is a list of the most significant risks in CI/CD
+**Definition.** The [OWASP Top 10 CI/CD Security Risks]{source=owasp-top-10-ci-cd-2022} is a list of the most significant risks in CI/CD
 environments, developed from analysis of real attacks.
 
 **Purpose.** The list gives a structured checklist for assessing a delivery platform.
@@ -204,12 +204,12 @@ compliance; and hybrid models with hosted runners for most jobs and self-hosted 
 
 | Platform | Hosted and self-hosted runners | Workload identity federation | Notes |
 | :--- | :--- | :--- | :--- |
-| Azure DevOps (Azure Pipelines) | Both | Yes, to Azure and other clouds | Integrated with Azure Boards and Repos |
-| GitHub Actions | Both | Yes (OIDC) | Marketplace of third-party actions to pin and review |
-| GitLab CI/CD | Both | Yes (OIDC) | Self-managed edition for full control |
-| Jenkins | Self-hosted only | Through plug-ins | Largest plug-in ecosystem; plug-ins are a supply chain |
-| Buildkite, CircleCI | Both or hosted | Yes (OIDC) | Hosted control plane with own agents |
-| Argo CD, Flux, Tekton | Self-hosted, on Kubernetes | Through Kubernetes identities | Pull-based deployment (GitOps) and pipelines as Kubernetes resources |
+| [Azure DevOps (Azure Pipelines)]{product=azure-pipelines} | Both | Yes, to Azure and other clouds | Integrated with Azure Boards and Repos |
+| [GitHub Actions]{product=github-actions} | Both | Yes (OIDC) | Marketplace of third-party actions to pin and review |
+| [GitLab CI/CD]{product=gitlab-ci-cd} | Both | Yes (OIDC) | Self-managed edition for full control |
+| [Jenkins]{product=jenkins} | Self-hosted only | Through plug-ins | Largest plug-in ecosystem; plug-ins are a supply chain |
+| [Buildkite]{product=buildkite}, [CircleCI]{product=circleci} | Both or hosted | Yes (OIDC) | Hosted control plane with own agents |
+| [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [Tekton]{product=tekton} | Self-hosted, on Kubernetes | Through Kubernetes identities | Pull-based deployment (GitOps) and pipelines as Kubernetes resources |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -500,10 +500,10 @@ platform:
 
 | Platform | Branch protection | Required reviewers | Required checks |
 | :--- | :--- | :--- | :--- |
-| Azure Repos | Branch policies | Required reviewers, automatically included reviewers | Build validation |
-| Bitbucket | Branch restrictions | Default reviewers, merge checks | Required builds |
-| GitHub | Rulesets and branch protection | CODEOWNERS with required review | Required status checks |
-| GitLab | Protected branches, push rules | CODEOWNERS, approval rules | Pipelines must succeed |
+| [Azure Repos]{product=azure-repos} | Branch policies | Required reviewers, automatically included reviewers | Build validation |
+| [Bitbucket]{product=bitbucket} | Branch restrictions | Default reviewers, merge checks | Required builds |
+| [GitHub]{product=github} | Rulesets and branch protection | CODEOWNERS with required review | Required status checks |
+| [GitLab]{product=gitlab} | Protected branches, push rules | CODEOWNERS, approval rules | Pipelines must succeed |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -518,7 +518,7 @@ bypassing review and checks.
 Organization-level rulesets are more reliable than per-repository settings, because they apply to new
 repositories automatically and cannot be weakened by repository administrators. The baseline in
 [Chapter 1](ch01-secure-software-delivery-foundations.qmd) found branch protection on only 27 of 40 checkout
-repositories; organization rulesets close such gaps permanently. The SLSA source track describes levels of source
+repositories; organization rulesets close such gaps permanently. The [SLSA]{source=slsa-spec} source track describes levels of source
 protection that these rules help meet.
 
 ### 15.4.2 Protecting Workflow and Ownership Files
@@ -841,10 +841,14 @@ change process.
 
 ## 15.8 Further Reading
 
+<!-- library:further-reading ch15 -->
 - OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.
 - NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*. 2023.
-- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in DevSecOps
-  CI/CD Pipelines*. NIST SP 800-204D, 2024.
-- Open Source Security Foundation. *SLSA Specification*, version 1.2, source track. 2025.
-- Open Source Security Foundation. *OpenSSF Scorecard* checks for dangerous workflows and token permissions.
-  Current version.
+- Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in
+  DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
+- OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.
+  Source track.
+- Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version. Checks for
+  dangerous workflows and token permissions.
+
+<!-- /library -->

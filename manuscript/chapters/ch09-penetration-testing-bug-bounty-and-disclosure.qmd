@@ -51,7 +51,7 @@ damaging.
 **What it includes.** Systems ranked by service tier and exposure; changes since the last test, such as
 new features, new integrations and new authentication methods; findings and incidents from the past year;
 threat models and their open questions; regulatory requirements, such as annual and post-change testing
-under PCI DSS; and explicit exclusions with reasons.
+under [PCI DSS]{source=pci-dss-4-0-1}; and explicit exclusions with reasons.
 
 **Why it is needed.** Scopes copied from the previous year test what was risky last year. Scopes chosen
 by budget alone test what is cheap.
@@ -186,9 +186,9 @@ activities and outputs of a test.
 
 **Purpose.** Methodologies make tests repeatable and help buyers check that important areas were covered.
 
-**What it includes.** The Penetration Testing Execution Standard (PTES), with phases from pre-engagement
+**What it includes.** The Penetration Testing Execution Standard ([PTES]{source=ptes}), with phases from pre-engagement
 through intelligence gathering, threat modelling, vulnerability analysis, exploitation, post-exploitation
-and reporting; NIST SP 800-115, a technical guide to information security testing; the OWASP Web Security
+and reporting; [NIST SP 800-115]{source=nist-sp-800-115}, a technical guide to information security testing; the OWASP Web Security
 Testing Guide for web applications; and the OWASP Mobile Application Security Testing Guide for mobile
 apps.
 
@@ -198,7 +198,7 @@ The published methodologies differ in scope and in what they are best used for, 
 | :--- | :--- | :--- |
 | PTES | Whole engagement, from pre-engagement to reporting | Agreeing phases and deliverables with a tester |
 | NIST SP 800-115 | Technical security testing in general | Planning and governing a testing programme |
-| OWASP Web Security Testing Guide | Web applications | Test cases for web and API applications |
+| [OWASP Web Security Testing Guide]{source=owasp-wstg-4-2} | Web applications | Test cases for web and API applications |
 | OWASP Mobile Application Security Testing Guide | Mobile apps | Test cases for app storage, communication and platform use |
 
 **Why it is needed.** Without a methodology, the scope of a test depends on what each tester happens to
@@ -276,7 +276,7 @@ under the rules of card schemes.
 and attack surfaces that web testers do not cover.
 
 Device testing is a good example. The reference retailer's kitchen scales are a product with digital
-elements under the Cyber Resilience Act; testing them involves opening the device, examining its
+elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}; testing them involves opening the device, examining its
 firmware, attacking its wireless interfaces and its companion app. Few web testing firms do this well. The
 scope for such products should name the specialized skills needed, and selection should check them.
 
@@ -378,7 +378,7 @@ instead of public posts, sales on markets or nothing at all.
 **What it includes.** Scope of systems and products covered; how to report, such as a form or address;
 what information to include; a commitment to acknowledge and keep reporters informed; safe harbour
 language stating the organization will not pursue legal action for good-faith research within the policy;
-expectations on coordinated disclosure timing; and a security.txt file (RFC 9116) on websites pointing to
+expectations on coordinated disclosure timing; and a [security.txt]{source=rfc-9116} file (RFC 9116) on websites pointing to
 the policy.
 
 **Why it is needed.** Without a VDP, a reporter does not know whom to contact or whether they will be
@@ -386,9 +386,9 @@ threatened, and many simply do not report.
 
 Templates make writing a VDP straightforward. The disclose.io project publishes policy templates with safe
 harbour language, and CISA has published a template for US federal agencies that many private
-organizations adapt. ISO/IEC 29147 describes vulnerability disclosure, and ISO/IEC 30111 describes the
+organizations adapt. [ISO/IEC 29147]{source=iso-iec-29147} describes vulnerability disclosure, and [ISO/IEC 30111]{source=iso-iec-30111} describes the
 handling processes behind it. For manufacturers of products with digital elements, a coordinated
-vulnerability disclosure policy is an obligation under the Cyber Resilience Act, which makes a VDP a
+vulnerability disclosure policy is an obligation under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, which makes a VDP a
 requirement rather than a choice.
 
 ### 9.3.2 From Disclosure to Bounty
@@ -420,7 +420,7 @@ from researchers.
 **Purpose.** Fast, fair triage keeps researchers engaged and gets real weaknesses to the right teams.
 
 **What it includes.** Acknowledgement within a published time; reproduction and validation; duplicate
-detection; severity rating with a consistent scheme such as CVSS with organizational context; routing to
+detection; severity rating with a consistent scheme such as [CVSS]{source=cvss-4-0} with organizational context; routing to
 the owning team through the service catalogue; communication with the researcher about status; and
 decisions on rewards.
 
@@ -475,7 +475,7 @@ should include a step to assess this, with the data protection officer, as part 
 described for incidents in the [*Security Architecture Handbook*]({SEC:22.2}). Handling of demands for payment outside
 the programme, sometimes called beg bounties or extortion depending on tone, should be decided in advance.
 
-**Example.** The reference retailer published a VDP with safe harbour language and a security.txt file,
+**Example.** The reference retailer published a VDP with safe harbour language and a [security.txt]{source=rfc-9116} file,
 then ran a private bounty for checkout APIs with 40 invited researchers for six months before going public.
 In the first public year, the programme received 1,140 reports, of which 92 were valid and unique; 7 were
 rated high or critical. The median time to first response was 1.5 days and to triage 4 days, and rewards
@@ -535,7 +535,7 @@ environment, rather than by a generic score alone.
 
 **Purpose.** Contextual rating directs remediation to the findings that matter most for the business.
 
-**What it includes.** A base score, for example from CVSS version 4.0; adjustments for the service tier,
+**What it includes.** A base score, for example from [CVSS]{source=cvss-4-0} version 4.0; adjustments for the service tier,
 data handled, exposure and compensating controls; consideration of chains, where low-severity findings
 combine into a serious one; and agreement on the final rating between the tester, the owning team and
 product security.
@@ -586,7 +586,7 @@ leadership misses the message.
 Product owners deserve special attention because they decide priorities. A short explanation of what an
 attacker could do, in business terms such as "any customer could see another customer's address", is more
 effective than a severity score. For products with digital elements, the manufacturer's obligations to
-report actively exploited vulnerabilities under the Cyber Resilience Act mean that some findings, such as a
+report actively exploited vulnerabilities under the [Cyber Resilience Act]{source=eu-regulation-2024-2847} mean that some findings, such as a
 researcher's report of exploitation in the wild, must be escalated within hours to the product security
 incident response process described in Chapter 21.
 
@@ -669,7 +669,7 @@ becoming a project.
 **What it includes.** Scope and rules of engagement; methodology and test coverage; findings with severity;
 remediation status and dates; retest results; and summaries suitable for sharing under confidentiality.
 
-**Why it is needed.** Standards such as PCI DSS require evidence of penetration testing and remediation;
+**Why it is needed.** Standards such as [PCI DSS]{source=pci-dss-4-0-1} require evidence of penetration testing and remediation;
 customers increasingly ask for it in contracts; without a ready record, each request consumes days.
 
 When findings are tracked in the findings store with dates and links to fixes and retests, most evidence
@@ -807,7 +807,7 @@ definition of significant change that requires testing before release, even duri
 - [ ] Testers receive specifications, test accounts, threat models and the questions to answer.
 - [ ] Rules of engagement are written, authorized and cover third parties and emergency contacts.
 - [ ] Testers report against a methodology and state which test cases were not performed.
-- [ ] A vulnerability disclosure policy with safe harbour and security.txt exists before any bounty.
+- [ ] A vulnerability disclosure policy with safe harbour and [security.txt]{source=rfc-9116} exists before any bounty.
 - [ ] External reports are acknowledged and triaged within published times.
 - [ ] Human findings are imported as data into the findings store and owning teams' backlogs.
 - [ ] Every fix has a regression test, and high and critical findings are retested.
@@ -845,15 +845,20 @@ definition of significant change that requires testing before release, even duri
 
 ## 9.8 Further Reading
 
-- PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current version.
+<!-- library:further-reading ch09 -->
+- PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current
+  version.
 - Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*. NIST SP
   800-115, 2008.
 - OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.
 - ISO/IEC 29147:2018. *Information technology — Security techniques — Vulnerability disclosure*.
-- ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling processes*.
+- ISO/IEC 30111:2019. *Information technology — Security techniques — Vulnerability handling
+  processes*.
 - disclose.io. *Vulnerability disclosure policy templates*. Current version.
 - CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.
-- Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*. RFC 9116,
-  IETF, 2022.
-- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE. OWASP,
-  current version.
+- Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*. RFC
+  9116, IETF, 2022.
+- OWASP Foundation. *Mobile Application Security Verification Standard (MASVS)*, MASVS-RESILIENCE.
+  OWASP, current version.
+
+<!-- /library -->

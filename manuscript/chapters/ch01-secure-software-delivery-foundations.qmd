@@ -120,7 +120,7 @@ release and vulnerability management.
 
 ### 1.1.4 The Secure Software Development Framework
 
-**Definition.** The Secure Software Development Framework (SSDF), published by NIST as SP 800-218,
+**Definition.** The [Secure Software Development Framework]{source=nist-2022-secure-software-development} (SSDF), published by NIST as SP 800-218,
 is a set of outcome-based secure development practices grouped into four practice groups: Prepare
 the Organization (PO), Protect the Software (PS), Produce Well-Secured Software (PW) and Respond to
 Vulnerabilities (RV).
@@ -185,7 +185,7 @@ Choose the backbone of the secure delivery approach.
 | :--- | :--- | :--- |
 | Phase-based SDL with gates | Few releases a year; regulated product with formal release | Clear accountability; does not scale to frequent delivery |
 | Continuous checks with risk-based review | Frequent delivery; platform team can host controls | Scales with delivery; needs tuning and ownership of tools |
-| Outcome framework (SSDF) with team-chosen practices | Many diverse teams; attestation required | Flexible and auditable; uneven depth without a platform |
+| Outcome framework ([SSDF]{source=nist-2022-secure-software-development}) with team-chosen practices | Many diverse teams; attestation required | Flexible and auditable; uneven depth without a platform |
 :::
 
 ## 1.2 The Delivery System as an Attack Surface {#sec-delivery-attack-surface}
@@ -230,7 +230,7 @@ instead of from memory.
 **What it includes.** Submitting unauthorized changes to source; compromising the source repository
 or a developer account; building from modified sources; compromising the build process or runner;
 injecting a malicious or vulnerable dependency; uploading a modified package; compromising the
-package registry; and stealing pipeline credentials to reach production directly. The SLSA
+package registry; and stealing pipeline credentials to reach production directly. The [SLSA]{source=slsa-spec}
 framework uses a similar list to define its threats, covered in Chapter 11.
 
 **Why it is needed.** Public incidents have exploited every one of these classes, from compromised
@@ -553,7 +553,7 @@ outcomes.
 
 ### 1.4.5 Secure by Default Under the Cyber Resilience Act
 
-**Definition.** The Cyber Resilience Act (Regulation (EU) 2024/2847) sets essential cybersecurity
+**Definition.** The Cyber Resilience Act ([Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}) sets essential cybersecurity
 requirements for products with digital elements placed on the EU market, including that they are
 made available with a secure-by-default configuration.
 
@@ -742,7 +742,7 @@ asked for a baseline of the checkout delivery system within six weeks, without s
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
 | Tool-driven scan | Run commercial scanners on all repositories and report findings | Measures code, not the delivery system; thousands of findings, no priorities |
-| Framework assessment | Assess every SSDF practice for the checkout | Thorough but slow; little technical depth on pipelines |
+| Framework assessment | Assess every [SSDF]{source=nist-2022-secure-software-development} practice for the checkout | Thorough but slow; little technical depth on pipelines |
 | Attack surface map plus targeted checks | Map paths to production, then check each against the four assurances | Depends on access to platform engineers' time |
 
 **Outcome.** The retailer chose the attack surface map with targeted checks, run by two product
@@ -802,7 +802,7 @@ following quarter.
 ### 1.7.2 Review Questions
 
 1. What are the trade-offs between a phase-based SDL with gates, continuous checks with risk-based
-   review and an outcome framework such as the SSDF (Section 1.1)?
+   review and an outcome framework such as the [SSDF]{source=nist-2022-secure-software-development} (Section 1.1)?
 2. Why is the delivery system an attack surface, and how can its security be managed (Section 1.2)?
 3. Where should a slow or noisy security check run, and what does each choice cost (Section 1.3)?
 4. When is a secure framework default or a platform change a better answer to a recurring
@@ -812,19 +812,22 @@ following quarter.
 
 ## 1.8 Further Reading
 
-- Souppaya, M., Scarfone, K. and Dodson, D. *Secure Software Development Framework (SSDF) Version 1.1:
-  Recommendations for Mitigating the Risk of Software Vulnerabilities*. NIST Special Publication
-  800-218, 2022.
+<!-- library:further-reading ch01 -->
+- National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
+  Version 1.1*, SP 800-218. 2022.
 - National Institute of Standards and Technology. *Secure Software Development Framework (SSDF)
   Version 1.2*. NIST Special Publication 800-218r1, initial public draft, 2025.
 - Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design: Shifting
   the Balance of Cybersecurity Risk*. 2023.
-- Regulation (EU) 2024/2847 of the European Parliament and of the Council on horizontal cybersecurity
-  requirements for products with digital elements (Cyber Resilience Act). 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
 - Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.
 - Johnsson, D. B., Deogun, D. and Sawano, D. *Secure by Design*. Manning, 2019.
-- Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and
-  Reliable Systems*. O'Reilly, 2020.
+- Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building
+  Secure and Reliable Systems*. O'Reilly, 2020. Recommended acquisition.
 - Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.
-- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product Security Bad
-  Practices*. Version 2, CISA, 2025.
+  Recommended acquisition.
+- Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
+  Security Bad Practices*. Version 2, CISA, 2025.
+
+<!-- /library -->

@@ -100,7 +100,7 @@ responsibly (Chapters 14, 21 and 22).
 | The signing key is held in a hardware security module, with rehearsed revocation | Key ceremony and drill records | 13.4, 21.5 |
 | The product is in PSIRT scope with named product contacts | PSIRT scope list | 21.1 |
 | A disclosure policy covers the product, and partners have verified security contacts | Policy; contact verification | 21.2 |
-| Advisories are published with CVE identifiers and CSAF documents | Advisory page; provider metadata | 21.3 |
+| Advisories are published with CVE identifiers and [CSAF]{source=csaf-2-0} documents | Advisory page; provider metadata | 21.3 |
 | Installed versions are measured and users can be notified or required to update | Telemetry; minimum version mechanism | 21.3 |
 | CRA reporting roles, templates and access are in place and rehearsed | Exercise records | 21.4 |
 | Technical documentation is generated per release | Documentation build | 22.2 |
@@ -123,8 +123,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 
 ### D.6.2 Chapter 2: Secure Development Programmes and Maturity
 
-- [ ] The programme uses the SSDF for required outcomes and keeps evidence for attestation.
-- [ ] A SAMM (or equivalent) assessment exists, with scores per stream and a date.
+- [ ] The programme uses the [SSDF]{source=nist-2022-secure-software-development} for required outcomes and keeps evidence for attestation.
+- [ ] A [SAMM]{source=owasp-samm-2} (or equivalent) assessment exists, with scores per stream and a date.
 - [ ] Target maturity is set per stream from risks and obligations, not uniformly.
 - [ ] Gaps are grouped into a small number of funded initiatives with owners and outcomes.
 - [ ] Programme governance reuses existing forums and reports measures at least quarterly.
@@ -134,7 +134,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 ### D.6.3 Chapter 3: Security Requirements and Abuse Cases
 
 - [ ] Each product has one consolidated, versioned set of security requirements with sources.
-- [ ] Generic requirements come from a per-tier subset of a standard such as OWASP ASVS.
+- [ ] Generic requirements come from a per-tier subset of a standard such as OWASP [ASVS]{source=owasp-2025-application-security-verification}.
 - [ ] Security capabilities are stories; baseline requirements are in a short definition of done.
 - [ ] Abuse cases are written for tier 1 and fraud-prone features with realistic attacker personas.
 - [ ] Every security-relevant story has testable criteria, including negative ones.
@@ -204,7 +204,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Testers receive specifications, test accounts, threat models and the questions to answer.
 - [ ] Rules of engagement are written, authorized and cover third parties and emergency contacts.
 - [ ] Testers report against a methodology and state which test cases were not performed.
-- [ ] A vulnerability disclosure policy with safe harbour and security.txt exists before any bounty.
+- [ ] A vulnerability disclosure policy with safe harbour and [security.txt]{source=rfc-9116} exists before any bounty.
 - [ ] External reports are acknowledged and triaged within published times.
 - [ ] Human findings are imported as data into the findings store and owning teams' backlogs.
 - [ ] Every fix has a regression test, and high and critical findings are retested.
@@ -222,7 +222,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Instructions files are owned, reviewed and checked for hidden characters.
 - [ ] Provenance of agent-produced changes is recorded automatically, with a human author and a different approver.
 - [ ] Models come from an internal registry in safe formats, with checksums in a machine learning bill of materials.
-- [ ] Agent designs are reviewed against the OWASP Top 10 for Agentic Applications, including memory and context poisoning.
+- [ ] Agent designs are reviewed against the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10}, including memory and context poisoning.
 - [ ] AI features have abuse cases, output handling rules and an evaluation suite that gates changes to models, prompts, sources and tools.
 - [ ] Local agents have central settings, named folders and no way to switch off all confirmations outside a sandbox.
 - [ ] Skills, plug-ins and hooks are reviewed, fixed in version and listed in a catalogue.
@@ -234,7 +234,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Components are ranked by reach and privilege, and high-reach components have specific controls.
 - [ ] Health signals are reviewed for high-reach third-party components.
 - [ ] Tabletop exercises have tested the organization's response to each class of public incident.
-- [ ] Targets are set against SLSA build levels and S2C2F, mapped to the organization's control set.
+- [ ] Targets are set against [SLSA]{source=slsa-spec} build levels and [S2C2F]{source=openssf-s2c2f}, mapped to the organization's control set.
 - [ ] Developer workstations are treated as a link in the supply chain.
 - [ ] Critical software suppliers are identified, including delivery tool suppliers.
 - [ ] Contracts with critical suppliers require attestations, transparency artefacts and notification times.
@@ -259,7 +259,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Builds run in ephemeral, isolated environments, with no writable state shared with untrusted builds.
 - [ ] Inputs are declared and pinned, and critical builds run without network access during compilation.
 - [ ] Critical artefacts and distributed products are reproducible or on a path toward it.
-- [ ] SLSA build level targets are set per artefact class, including base images and products.
+- [ ] [SLSA]{source=slsa-spec} build level targets are set per artefact class, including base images and products.
 - [ ] Provenance is generated and signed by a component that build steps cannot modify.
 - [ ] Attestations are stored with artefacts and kept for the required retention period.
 - [ ] Signing uses short-lived workload identities, or keys held in hardware and used only by trusted jobs.
@@ -349,7 +349,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Findings are deduplicated and grouped by root cause before reaching teams.
 - [ ] Every finding has an owner from the service catalogue, and unowned components are escalated.
 - [ ] Not-affected decisions are recorded as VEX statements.
-- [ ] Prioritization uses exploitation, exposure and business context, for example through SSVC.
+- [ ] Prioritization uses exploitation, exposure and business context, for example through [SSVC]{source=cisa-ssvc}.
 - [ ] Remediation targets per decision class match what the delivery system can achieve.
 - [ ] Risk acceptances are explicit, approved at the right level and expire.
 - [ ] Most fixes flow through automated updates and rebuilds, ordered by the dependency graph.
@@ -367,7 +367,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] A public disclosure policy sets timelines, safe harbour and disclosure expectations.
 - [ ] Embargoed fixes, releases and advisories are coordinated to appear together.
 - [ ] Partners and downstream vendors are identified and have verified security contacts.
-- [ ] Advisories state affected versions, risk and actions, with CVE identifiers and CSAF twins.
+- [ ] Advisories state affected versions, risk and actions, with CVE identifiers and [CSAF]{source=csaf-2-0} twins.
 - [ ] Users are actively notified through in-app, device and partner channels.
 - [ ] CRA reporting roles, templates, access and criteria for active exploitation are in place and rehearsed.
 - [ ] Escalation criteria and joint handling with incident response are agreed in advance.

@@ -22,7 +22,7 @@ inventory of [Chapter 12](ch12-dependency-management.qmd) and the attestations o
 - SBOMs are generated once for a compliance request and never used again.
 - Customers ask for SBOMs or VEX documents and the organization cannot produce them consistently.
 - Suppliers send SBOMs that nobody loads or checks.
-- Products with digital elements must meet SBOM obligations under the Cyber Resilience Act.
+- Products with digital elements must meet SBOM obligations under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
@@ -62,7 +62,7 @@ knowledge about vulnerabilities in its components changes daily.
 
 ### 14.1.2 SPDX
 
-**Definition.** The Software Package Data Exchange (SPDX) is an open standard for describing software
+**Definition.** The Software Package Data Exchange ([SPDX]{source=spdx-2024-spdx-specification-3}) is an open standard for describing software
 components, licences, relationships and security information, maintained by the Linux Foundation; version
 2.2.1 is published as ISO/IEC 5962:2021, and version 3.0 was released in 2024.
 
@@ -84,7 +84,7 @@ while preparing to move.
 
 ### 14.1.3 CycloneDX
 
-**Definition.** CycloneDX is an open standard for bills of materials, developed by the OWASP community and
+**Definition.** [CycloneDX]{source=ecma-424} is an open standard for bills of materials, developed by the OWASP community and
 standardized by Ecma International as ECMA-424 in 2024.
 
 **Purpose.** CycloneDX provides a lightweight, security-focused format for SBOMs and related bills of
@@ -139,8 +139,8 @@ licences or VEX; and a policy to accept both formats from suppliers.
 without benefit.
 
 A common policy is to produce one format internally, chosen for tool support, and to be able to export the
-other on request, while accepting both from suppliers. The reference retailer chose CycloneDX for its own
-artefacts because its composition analysis and inventory tools used it natively, and accepted SPDX or
+other on request, while accepting both from suppliers. The reference retailer chose [CycloneDX]{source=ecma-424} for its own
+artefacts because its composition analysis and inventory tools used it natively, and accepted [SPDX]{source=spdx-2024-spdx-specification-3} or
 CycloneDX from suppliers, as stated in the supplier requirements of
 [Chapter 11](ch11-software-supply-chain-threats.qmd).
 
@@ -233,7 +233,7 @@ it with the artefact for retrieval.
 **Purpose.** Attestation lets consumers trust that an SBOM was produced by the expected component for the
 artefact they hold; storage makes it findable.
 
-**What it includes.** An in-toto attestation with the SBOM as predicate and the artefact digest as subject;
+**What it includes.** An [in-toto attestation]{source=in-toto-attestation-framework} with the SBOM as predicate and the artefact digest as subject;
 signing by the SBOM generation job's identity; storage in the container registry next to the artefact; copies
 in the central inventory; and retention for the life of the artefact and any regulatory period.
 
@@ -291,7 +291,7 @@ services and products use it, at which version and from which source. Recording 
 learning bill of materials at build time, and loading them into the same inventory as other SBOMs, gives that
 answer; without it, model use is discovered by asking around, as library use was before SBOMs.
 
-**Example.** The reference retailer's trusted build template generated a CycloneDX SBOM for every image,
+**Example.** The reference retailer's trusted build template generated a [CycloneDX]{source=ecma-424} SBOM for every image,
 covering application dependencies and base image layers, attested it with the SBOM job's identity and stored it
 in the registry. The inventory ingested SBOMs automatically and linked them to running workloads through the
 Kubernetes clusters' records of deployed digests. After three months, 100% of checkout production images and 91%
@@ -356,7 +356,7 @@ with customers of distributed products, saving them the analysis and the questio
 ### 14.3.2 VEX Formats
 
 **Definition.** VEX can be expressed in several formats: as a profile of the Common Security Advisory
-Framework (CSAF), in CycloneDX, or in lightweight formats such as OpenVEX.
+Framework ([CSAF]{source=csaf-2-0}), in [CycloneDX]{source=ecma-424}, or in lightweight formats such as OpenVEX.
 
 **Purpose.** Standard formats let VEX statements be consumed automatically by vulnerability management tools.
 
@@ -402,7 +402,7 @@ affected versions, impact, remediation and, where relevant, workarounds.
 
 **What it includes.** Vulnerability identifiers, including CVE identifiers assigned by a CVE numbering authority;
 affected and fixed versions; severity; description of impact without unnecessary exploit detail; remediation and
-workarounds; credits to reporters; and machine-readable versions, such as CSAF documents.
+workarounds; credits to reporters; and machine-readable versions, such as [CSAF]{source=csaf-2-0} documents.
 
 **Why it is needed.** Customers of products, including connected devices and SDKs, depend on advisories to know
 when to update; regulation increasingly requires them.
@@ -410,7 +410,7 @@ when to update; regulation increasingly requires them.
 Organizations that ship products regularly may become CVE numbering authorities for their own products, which
 lets them assign identifiers promptly as part of their disclosure process. Advisories are the public end of the
 vulnerability handling process covered in Chapters 20 and 21, and of the disclosure programme of
-[Chapter 9](ch09-penetration-testing-bug-bounty-and-disclosure.qmd). For products under the Cyber Resilience Act,
+[Chapter 9](ch09-penetration-testing-bug-bounty-and-disclosure.qmd). For products under the [Cyber Resilience Act]{source=eu-regulation-2024-2847},
 manufacturers must also share information about fixed vulnerabilities with users.
 
 ### 14.3.5 Consuming VEX and Advisories
@@ -420,7 +420,7 @@ projects to filter and prioritize vulnerability findings.
 
 **Purpose.** Consumption reduces noise by applying producers' assessments automatically.
 
-**What it includes.** Ingestion of VEX documents and CSAF advisories from suppliers and projects; matching to
+**What it includes.** Ingestion of VEX documents and [CSAF]{source=csaf-2-0} advisories from suppliers and projects; matching to
 products in the inventory; suppression of findings marked "not affected" with the justification recorded;
 escalation of findings marked "affected"; and policies on which producers' statements are trusted.
 
@@ -476,8 +476,8 @@ an API or attachment to the artefact; and confidentiality terms where suppliers 
 
 **Why it is needed.** Vague requests produce PDFs, spreadsheets or partial lists that cannot be loaded into tools.
 
-The supplier requirements of [Chapter 11](ch11-software-supply-chain-threats.qmd) set the frame: SPDX or
-CycloneDX, with each release, meeting minimum elements. Specificity helps suppliers comply: naming the formats,
+The supplier requirements of [Chapter 11](ch11-software-supply-chain-threats.qmd) set the frame: [SPDX]{source=spdx-2024-spdx-specification-3} or
+[CycloneDX]{source=ecma-424}, with each release, meeting minimum elements. Specificity helps suppliers comply: naming the formats,
 the required fields, whether transitive dependencies must be included, and how SBOMs are delivered avoids
 disputes. Some suppliers will resist, citing confidentiality; sharing under a non-disclosure agreement, or
 accepting VEX statements in place of full SBOMs for some products, are possible compromises.
@@ -592,7 +592,7 @@ through everyday practice. It is not legal advice.
 
 ### 14.5.1 The EU Cyber Resilience Act
 
-**Definition.** The Cyber Resilience Act (CRA) is the EU regulation that sets cybersecurity requirements for
+**Definition.** The [Cyber Resilience Act]{source=eu-regulation-2024-2847} (CRA) is the EU regulation that sets cybersecurity requirements for
 products with digital elements placed on the EU market, including an obligation for manufacturers to identify and
 document components, including by drawing up an SBOM.
 
@@ -621,7 +621,7 @@ requirements, sector regulations and payment industry standards.
 **Purpose.** Knowing the obligations in each market and sector avoids surprises and duplicate work.
 
 **What it includes.** US Executive Order 14028 and federal guidance asking software suppliers for SBOMs on request;
-sector regulators that require SBOMs for regulated devices; PCI DSS version 4.0 requirements to maintain an
+sector regulators that require SBOMs for regulated devices; [PCI DSS]{source=pci-dss-4-0-1} version 4.0 requirements to maintain an
 inventory of bespoke and custom software and its third-party components; NIS2 supply chain security requirements
 for essential and important entities; and national technical guidelines on SBOM content.
 
@@ -688,7 +688,7 @@ The compliance function described in the [*Security Architecture Handbook*]({SEC
 teams should know which changes affect them. A short quarterly note from product security on SBOM-related changes,
 with any actions for the platform team, keeps the two connected.
 
-**Example.** The reference retailer mapped its SBOM obligations: CRA for the kitchen scales and loyalty app, PCI DSS
+**Example.** The reference retailer mapped its SBOM obligations: CRA for the kitchen scales and loyalty app, [PCI DSS]{source=pci-dss-4-0-1}
 inventory requirements for checkout, NIS2 supply chain requirements for its essential services, and contractual
 requests from two business partners. All were met from the same build-time SBOMs and inventory, with exports per
 product version and long-term retention for firmware releases. The CRA technical documentation for the kitchen
@@ -769,8 +769,8 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 
 ### 14.7.1 Key Takeaways
 
-- An SBOM is useful only if machines can read it and people agree on what it contains; SPDX and
-  CycloneDX dominate.
+- An SBOM is useful only if machines can read it and people agree on what it contains; [SPDX]{source=spdx-2024-spdx-specification-3} and
+  [CycloneDX]{source=ecma-424} dominate.
 - SBOMs can describe software as designed, written, built, deployed or running, and each stage sees
   different things.
 - VEX statements tell consumers whether a known vulnerability actually affects a product.
@@ -790,17 +790,20 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 
 ## 14.8 Further Reading
 
-- Linux Foundation. *SPDX Specification*, version 3.0. 2024; ISO/IEC 5962:2021 for version 2.2.1.
+<!-- library:further-reading ch14 -->
+- SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
 - Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
-- National Telecommunications and Information Administration. *The Minimum Elements for a Software Bill of
-  Materials (SBOM)*. 2021.
+- National Telecommunications and Information Administration. *The Minimum Elements for a Software
+  Bill of Materials (SBOM)*. 2021.
 - CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
 - CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
 - OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
-- European Union. *Regulation (EU) 2024/2847 (Cyber Resilience Act)*. Official Journal of the European Union,
-  2024.
-- Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency: Establishing a Common
-  Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
+- Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency:
+  Establishing a Common Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
 - OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP, 2020.
-- Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*.
-  Wiley, 2023.
+- Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
+  Software-Driven Society*. Wiley, 2023. Recommended acquisition.
+
+<!-- /library -->

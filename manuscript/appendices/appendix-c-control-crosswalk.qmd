@@ -1,8 +1,8 @@
 # Appendix C — Control Crosswalk
 
 This appendix maps the practices of the handbook to five frameworks that delivery organizations are most often asked to
-show: the NIST Secure Software Development Framework (SSDF), OWASP SAMM, the SLSA build track, OWASP ASVS and the essential
-requirements of the Cyber Resilience Act. It is meant to help a product security engineer answer "where does the
+show: the NIST [Secure Software Development Framework]{source=nist-2022-secure-software-development} (SSDF), [OWASP SAMM]{source=owasp-samm-2}, the [SLSA]{source=slsa-spec} build track, OWASP [ASVS]{source=owasp-2025-application-security-verification} and the essential
+requirements of the [Cyber Resilience Act]{source=eu-regulation-2024-2847}. It is meant to help a product security engineer answer "where does the
 handbook cover this requirement?" and an auditor answer "which practice implements it?". It is a starting point for the
 organization's own common control set (Section 22.1), not a replacement for it: each organization maps its own controls,
 with its own evidence, to the editions that apply to it.
@@ -13,7 +13,7 @@ concern, the table says which sibling book covers the rest. Tables have at most 
 
 ## C.1 NIST SSDF Version 1.1
 
-The SSDF (NIST SP 800-218) groups 19 practices in four groups: prepare the organization (PO), protect the software (PS),
+The SSDF ([NIST SP 800-218]{source=nist-2022-secure-software-development}) groups 19 practices in four groups: prepare the organization (PO), protect the software (PS),
 produce well-secured software (PW) and respond to vulnerabilities (RV).
 
 | Practice | Short name | Main chapters | Key sections |
@@ -42,7 +42,7 @@ produce well-secured software (PW) and respond to vulnerabilities (RV).
 
 ## C.2 OWASP SAMM Version 2
 
-SAMM organizes 15 security practices in five business functions, each with maturity levels from 1 to 3. The retailer
+[SAMM]{source=owasp-samm-2} organizes 15 security practices in five business functions, each with maturity levels from 1 to 3. The retailer
 assessed itself against SAMM in Section 2.6.
 
 | Business function | Practice | Main chapters | Notes |
@@ -67,7 +67,7 @@ assessed itself against SAMM in Section 2.6.
 
 ## C.3 SLSA Version 1.2 Build Track
 
-The SLSA build track defines levels of assurance that an artefact was built as claimed. Chapter 13 describes the levels
+The [SLSA]{source=slsa-spec} build track defines levels of assurance that an artefact was built as claimed. Chapter 13 describes the levels
 and the retailer's path to Build Level 3.
 
 | Level | Requirement in summary | Main chapters | Retailer status |
@@ -81,7 +81,7 @@ and the retailer's path to Build Level 3.
 
 ## C.4 OWASP ASVS Version 5.0
 
-ASVS 5.0 groups verification requirements in 17 chapters. The handbook treats requirements as delivery inputs in
+[ASVS]{source=owasp-2025-application-security-verification} 5.0 groups verification requirements in 17 chapters. The handbook treats requirements as delivery inputs in
 Chapter 3, and their verification in Chapters 6 to 9; the design of the controls behind them is covered in the
 [*Security Architecture Handbook*]({SEC:5}).
 

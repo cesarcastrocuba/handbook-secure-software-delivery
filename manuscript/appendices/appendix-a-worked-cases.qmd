@@ -21,7 +21,7 @@ control platform, pipelines run on hosted and self-hosted runners in the primary
 Kubernetes. The teams make about 120 production deployments a week; the checkout takes up to 1,500 orders per second in
 the annual sale.
 
-**Products.** The retailer manufactures two products with digital elements under the Cyber Resilience Act: own-brand smart
+**Products.** The retailer manufactures two products with digital elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}: own-brand smart
 kitchen scales, with about 180,000 lines of C firmware and a companion app, supported for six years; and a loyalty mobile
 app with about 1.8 million active installations, whose SDK is embedded by six partner apps.
 
@@ -35,7 +35,7 @@ described in the sibling books, design the controls and detect attacks.
 | Chapter | Worked example | Decision taken | What went wrong |
 | :--- | :--- | :--- | :--- |
 | 1 | Baseline of the checkout delivery system | Attack surface map with targeted checks; about 60 person-days | Credentials moved to a secrets manager but still long-lived |
-| 2 | From SAMM assessment to an 18-month plan | Risk-based targets for nine streams; SAMM 1.1 to 1.8 | Accepted findings rose from 6 to 31 percent |
+| 2 | From [SAMM]{source=owasp-samm-2} assessment to an 18-month plan | Risk-based targets for nine streams; SAMM 1.1 to 1.8 | Accepted findings rose from 6 to 31 percent |
 | 3 | Security requirements for saved carts | Catalogue baseline plus abuse case session; 18 requirements, 11 abuse cases | Share token leaked through a marketing email tool |
 | 4 | Threat modelling a change, not a system | Change model on the living system model for SMS code sign-in | A rule enforced in an old client library was bypassed |
 | 5 | Removing a class of injection bugs | Typed query builder; 37 string-built SQL call sites to none | Suppression without expiry in a shared library |
@@ -46,15 +46,15 @@ described in the sibling books, design the controls and detect attacks.
 | 10 | Letting a coding agent open pull requests safely | Managed sandbox with its own identity and egress limits | Hidden changelog instruction, blocked by egress |
 | 11 | Mapping the checkout's supply chain | Full map, risk-ranked; plan of about 0.8 million euros | Malicious test-reporting package on 12 laptops |
 | 12 | A curated registry for the storefront | Internal registry, preferred packages, 3-day minimum age | Critical fix held 26 hours by the delay |
-| 13 | Reaching SLSA Build Level 3 for the order service | Trusted reusable build template; L3 in four months | Copied verification policy matched the wrong repositories |
+| 13 | Reaching [SLSA]{source=slsa-spec} Build Level 3 for the order service | Trusted reusable build template; L3 in four months | Copied verification policy matched the wrong repositories |
 | 14 | Answering "are we affected?" in one hour | SBOMs and VEX; 23 images and 2 products found in 40 minutes | Reporting tool on VMs without SBOMs |
 | 15 | Hardening the shared build platform | Federation, ephemeral runners, rulesets; about 110 person-days | Imported gift card repository outside the ruleset pattern |
 | 16 | Secure modules for the landing zone | Modules and plan checks; high findings 31 to 3 | Wildcard replication role in the storage module |
 | 17 | From warn to enforce for 18 standards | 34 policies in four waves; all enforced by month ten | Encryption policy blocked a data team's analytics service |
 | 18 | Rebuilding every image within 48 hours | Four approved bases and automated rebuild chain; 68 of 70 in 31 hours | Vendored library in a loyalty batch job escaped the chain |
-| 19 | Releasing a payment change under PCI DSS | Risk-based release with evidence and staged flag | Staff test accounts left in production |
+| 19 | Releasing a payment change under [PCI DSS]{source=pci-dss-4-0-1} | Risk-based release with evidence and staged flag | Staff test accounts left in production |
 | 20 | A critical library flaw across 60 services | Graph-driven update with interim gateway rule; all fixed in six days | Internal library override kept seven services vulnerable |
-| 21 | Disclosing a flaw in the retailer's mobile app | Coordinated disclosure with partners, CVE and CSAF | A partner's security contact had left |
+| 21 | Disclosing a flaw in the retailer's mobile app | Coordinated disclosure with partners, CVE and [CSAF]{source=csaf-2-0} | A partner's security contact had left |
 | 22 | PCI DSS requirement 6 evidence without manual screenshots | Evidence store and population queries; preparation 30 to 8 person-days | Default 90-day retention lost three months of scan logs |
 | 23 | Two years of the programme in numbers | Scorecard with stories; about 1.4 million euros over two years | Acquired repositories never entered the scorecard |
 
@@ -74,7 +74,7 @@ fix critical dependency vulnerabilities. The plan for the first year cost about 
 | Protect source | Rulesets on all 40 repositories; workflow files owned by the platform team; 17 workflow injections fixed | 15.1, 15.4 |
 | Remove long-lived secrets | Federation for pipelines; 14 credentials to none over two years; revocation drill in 50 minutes | 15.3, 15.5 |
 | Isolate builds | Ephemeral and hosted runners replace shared ones; fetch and build phases separated | 13.2, 15.2 |
-| Prove provenance | Trusted reusable build template; SLSA Build Level 3 for order, payments and checkout | 13.3, 13.6 |
+| Prove provenance | Trusted reusable build template; [SLSA]{source=slsa-spec} Build Level 3 for order, payments and checkout | 13.3, 13.6 |
 | Control dependencies | Internal registry, 3-day minimum release age, install scripts off by default | 12.2, 12.3 |
 | Enforce at admission | Signature verification fails closed for tier 1; 34 policies enforced | 17.3, 17.6 |
 
@@ -106,7 +106,7 @@ change management findings for checkout (Sections 19.6 and 22.6).
 **The vulnerability.** A critical remote code execution flaw in a JSON processing library for the JVM, with exploitation
 reported within hours and added to the KEV catalogue the next day (Section 20.6).
 
-**Steps.** The SBOMs of Section 14.2 located the library in 60 components within 20 minutes. The SSVC tree of Section
+**Steps.** The SBOMs of Section 14.2 located the library in 60 components within 20 minutes. The [SSVC]{source=cisa-ssvc} tree of Section
 20.2 classified 14 internet-facing services as Act. A gateway rule mitigated the known payload within three hours. The
 platform team updated the central platform file and released four internal libraries first, following the dependency
 graph of Section 20.4; update tooling opened pull requests on all dependants, and tier 2 and 3 services deployed
@@ -121,7 +121,7 @@ the SBOM of the deployed image, after an internal library override was found to 
 
 **The image.** A checkout service image built on the minimal JVM base (Section 18.1).
 
-**Steps.** The base is one of four approved images built on the trusted template at SLSA Build Level 3, rebuilt weekly and
+**Steps.** The base is one of four approved images built on the trusted template at [SLSA]{source=slsa-spec} Build Level 3, rebuilt weekly and
 on critical upstream fixes. The service image is built in multiple stages on an ephemeral runner, signed, and published
 with an SBOM to the internal registry. Its manifest comes from the workload chart, with a restricted security context,
 resource limits, its own federated identity and a default deny network policy (Section 18.3). Admission verifies the
@@ -140,7 +140,7 @@ session token to an attacker, a flaw in the SDK used by six partner apps (Sectio
 **Steps.** The PSIRT acknowledged the report within its published two working days and triaged it within one; no
 exploitation was found, so CRA reporting was not triggered and the decision was recorded (Section 21.4). The fix
 validated deep link targets and bound tokens to the app instance; app and SDK were released on day 9. Partners were
-notified under embargo; the advisory, CVE record and CSAF document were published on day 30, and the minimum supported
+notified under embargo; the advisory, CVE record and [CSAF]{source=csaf-2-0} document were published on day 30, and the minimum supported
 app version was raised (Section 21.3). A deep link abuse case and a static analysis rule followed (Section 21.5).
 
 **Result.** 93 percent of active installations were on the fixed version within 30 days. One partner was reached only
@@ -148,7 +148,7 @@ through its account manager, which led to annual verification of partner securit
 
 ## A.8 One Audit From Evidence to Assessment
 
-**The audit.** The PCI DSS assessment of requirement 6 for checkout, covering a year of continuous delivery (Section 22.6).
+**The audit.** The [PCI DSS]{source=pci-dss-4-0-1} assessment of requirement 6 for checkout, covering a year of continuous delivery (Section 22.6).
 
 **Steps.** The 42 controls of the common control set were mapped to the sub-requirements in scope (Section 22.1). Release
 records linked each deployment to its reviews, scans, signatures and test leftover checks (Section 19.1). The evidence
@@ -169,7 +169,7 @@ and raised no findings on requirement 6.
 | Peak load | 1,500 orders per second in the annual sale | 1.1 |
 | Engineers with write access | 46 | 1.2 |
 | Commerce product line | 140 engineers in 16 teams; 4 then 5 product security specialists; 11 champions | 2.6 |
-| SSDF coverage at start | 14 of 19 practices | 2.1 |
+| [SSDF]{source=nist-2022-secure-software-development} coverage at start | 14 of 19 practices | 2.1 |
 | Requirement catalogue | 64 requirements, 41 met by the platform | 3.1 |
 | Threat model triggers | Five trigger questions; 87 percent of triggered changes with a model | 4.1, 4.5 |
 | Firmware | About 180,000 lines of C; Rust for new components; six-year support period | 3.6, 5.2 |
@@ -182,7 +182,7 @@ and raised no findings on requirement 6.
 | Critical delivery suppliers | 14, with SSDF attestation, SBOMs and 5-day critical notice | 11.5 |
 | Storefront dependencies | 187 direct; tree about 1,640 to 1,190 packages | 12.1, 12.6 |
 | Malicious versions blocked | 37 in the first year of the internal registry | 12.6 |
-| Provenance | SLSA Build Level 3 for order, payments, checkout, base images and firmware | 13.6 |
+| Provenance | [SLSA]{source=slsa-spec} Build Level 3 for order, payments, checkout, base images and firmware | 13.6 |
 | SBOM coverage | All checkout production images; 91 percent of all production | 14.2 |
 | Non-human identities | 61, of which 19 removed | 15.3 |
 | IaC findings | 212 misconfigurations, 31 high, reduced to 3 high | 16.1, 16.6 |

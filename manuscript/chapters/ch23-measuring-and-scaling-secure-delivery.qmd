@@ -465,7 +465,7 @@ penalties.
 
 The organization's own data is more persuasive than generic statistics. Comparing the 9 days and an estimated 60
 person-days of the Log4Shell response with the 6 days and 12 person-days for the JSON library flaw in Chapter 20, or the 30
-and 8 person-days of PCI DSS preparation in Chapter 22, shows concrete savings that leaders recognize.
+and 8 person-days of [PCI DSS]{source=pci-dss-4-0-1} preparation in Chapter 22, shows concrete savings that leaders recognize.
 
 Benefits also include speed that would not otherwise be possible. The payment change in Chapter 19
 reached customers in five weeks instead of about three months, because evidence was produced by the
@@ -530,7 +530,7 @@ measures and a failure. Telling leadership the failure as well as the success bu
 the programme learns and is honest about its limits.
 
 **Example.** The reference retailer's annual programme review presented costs, the scorecard and six short stories drawn
-from real events, including the JSON library response, the CRA tabletop and the PCI DSS assessment. It compared effort and
+from real events, including the JSON library response, the CRA tabletop and the [PCI DSS]{source=pci-dss-4-0-1} assessment. It compared effort and
 exposure before and after for each. Leadership approved continued funding at a slightly lower level for the third year,
 reflecting the shift from building controls to maintaining them.
 
@@ -559,7 +559,7 @@ section describes how to keep the roadmap current and which developments are lik
 
 ### 23.5.1 Maturity Models as a Guide
 
-**Definition.** Maturity models such as OWASP SAMM and BSIMM describe software security practices and levels of
+**Definition.** Maturity models such as [OWASP SAMM]{source=owasp-samm-2} and [BSIMM]{source=bsimm16} describe software security practices and levels of
 maturity, allowing an organization to assess itself and plan improvements.
 
 **Purpose.** Maturity models give structure to the roadmap and allow comparison over time.
@@ -588,8 +588,8 @@ secure delivery.
 
 **Purpose.** Tracking the horizon allows preparation before obligations apply.
 
-**What it includes.** The Cyber Resilience Act's main obligations from December 2027 and harmonized standards; sector
-regulations such as those for financial services; updates to PCI DSS and other standards; public procurement attestation
+**What it includes.** The [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s main obligations from December 2027 and harmonized standards; sector
+regulations such as those for financial services; updates to [PCI DSS]{source=pci-dss-4-0-1} and other standards; public procurement attestation
 requirements; and AI regulation affecting AI-assisted development and AI products.
 
 **Why it is needed.** Regulations often require capabilities, such as SBOMs or vulnerability reporting, that take a year
@@ -624,7 +624,7 @@ as memory-safe language migration, reproducible builds at scale and artefact-lev
 **Purpose.** Watching emerging practices helps the organization adopt them at the right time.
 
 **What it includes.** Memory-safe languages for new components; reproducible builds and independent rebuilds;
-transparency logs for releases; higher SLSA levels and source track requirements; policy-driven supply chain verification
+transparency logs for releases; higher [SLSA]{source=slsa-spec} levels and source track requirements; policy-driven supply chain verification
 by customers; and automated remediation.
 
 **Why it is needed.** Some emerging practices will become baseline expectations within a few years; adopting them early
@@ -658,7 +658,7 @@ Acquisitions deserve special attention. Several failure scenarios in this book i
 that fell outside controls. Each acquisition should trigger an assessment of its delivery systems against the baseline and
 a plan to bring them onto the paved road.
 
-**Example.** The reference retailer's second-year roadmap review used the SAMM reassessment, the scorecard, the failure
+**Example.** The reference retailer's second-year roadmap review used the [SAMM]{source=owasp-samm-2} reassessment, the scorecard, the failure
 scenarios of the year and the regulatory horizon. It set three priorities for year three: bringing the systems of the
 acquired chain onto the paved road, preparing CRA technical documentation for December 2027, and extending AI-assisted
 remediation to Track findings under the same review and policy controls as human changes.
@@ -693,13 +693,13 @@ the third year.
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
 | Activity report | List of tools deployed and practices introduced | Shows effort, not results |
-| Maturity score | SAMM before and after | Abstract; little link to business outcomes |
+| Maturity score | [SAMM]{source=owasp-samm-2} before and after | Abstract; little link to business outcomes |
 | Scorecard with stories | Baseline and current values for delivery, security, coverage and experience, plus real events | Requires reliable data for every measure |
 
 **Outcome.** The programme team chose the scorecard with stories. Every baseline weakness from Chapter 1 had a current
 value: long-lived pipeline credentials from 14 to none, with the last three retired with the legacy registry; shared
 runners replaced by ephemeral and hosted runners; branch protection and workflow file ownership on all 40 repositories;
-SBOMs for all checkout production images; provenance at SLSA Build Level 3 for order, payments and checkout; and a
+SBOMs for all checkout production images; provenance at [SLSA]{source=slsa-spec} Build Level 3 for order, payments and checkout; and a
 three-page open source policy with an internal registry. Median time to fix critical dependency vulnerabilities fell from
 31 to 9 days. Delivery held at about 120 deployments a week, while lead time from merge to production fell from three days
 to under four hours.
@@ -709,7 +709,7 @@ to under four hours.
 **Costs and measures.** Over the two years, the programme cost about 1.4 million euros for checkout: the 0.6 million of the
 first 12-month plan (Section 1.6), about 0.4 million for a second year of platform and product security time, and about
 0.4 million for external testing and the bug bounty, which that plan did not contain. Measured savings included the response to a critical
-library flaw in 12 person-days instead of an estimated 60, PCI DSS preparation in 8 person-days instead of 30, and audit
+library flaw in 12 person-days instead of an estimated 60, [PCI DSS]{source=pci-dss-4-0-1} preparation in 8 person-days instead of 30, and audit
 evidence produced continuously. Vulnerability escapes to production fell from 23 to 13 a year, 37 malicious package
 versions were blocked in the first year of the internal registry, and the share of engineers who agreed that security
 checks find real problems rose from 38 to 71 percent.
@@ -761,13 +761,18 @@ onto the paved road the first priority for the third year.
 
 ## 23.8 Further Reading
 
-- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.
-- DORA. *Accelerate State of DevOps Report*. Google Cloud, current edition.
-- Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of Developer
-  Productivity". *ACM Queue* 19(1), 2021.
+<!-- library:further-reading ch23 -->
+- Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
+  Revolution, 2018.
+- DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
+- Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
+  Developer Productivity". *ACM Queue*, 19(1), 2021.
 - Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
-- OWASP Foundation. *Software Assurance Maturity Model (SAMM)*. Version 2.
-- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People Leaders*. O'Reilly,
-  2024.
-- Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in
-  the AI Era*. Shift Key Press, 2025.
+- OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later
+  updates.
+- Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People
+  Leaders*. O'Reilly Media, 2024.
+- Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace
+  Your Competition in the AI Era*. Shift Key Press, 2025. Recommended acquisition.
+
+<!-- /library -->

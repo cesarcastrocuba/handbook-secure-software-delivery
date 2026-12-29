@@ -1,0 +1,508 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: SSD
+references:
+  groups:
+    part-i-foundations-and-programme:
+    - adkins-2020-building-secure-reliable
+    - bell-2017-agile-application-security
+    - bsimm16
+    - cisa-fbi-2025-product-security-bad-practices
+    - cisa-2023-secure-by-design
+    - cisa-secure-software-attestation-form
+    - eu-regulation-2024-1689
+    - eu-regulation-2024-2847
+    - janca-2020-alice-bob-learn
+    - johnsson-2019-secure-design
+    - kohnfelder-2021-designing-secure-software
+    - madden-2020-api-security-action
+    - mcgraw-2006-software-security-building
+    - mitre-atlas-adversarial-threat
+    - nist-sp-800-218r1-ipd
+    - owasp-2025-application-security-verification
+    - owasp-api-security-top-10-2023
+    - ogsp-2025-owasp-top-10
+    - ogsp-2026-owasp-top-10
+    - owasp-top-10-2025
+    - owasp-samm-2
+    - pci-dss-4-0-1
+    - shostack-2014-threat-modeling-designing
+    - skelton-2019-team-topologies
+    - nist-2022-secure-software-development
+    - tarandach-2020-threat-modeling-practical
+    - tmm-2020-threat-modeling-manifesto
+    - linddun
+    part-ii-writing-and-verifying-secure-code:
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    - bacchelli-2013-expectations-outcomes-challenges
+    - ball-2022-hacking-apis-breaking
+    - bar-2025-s1ngularity-supply-chain
+    - nistir-8397
+    - nist-2024-secure-software-development
+    - cisa-2025-memory-safe-languages
+    - cisa-2023-case-memory-safe
+    - cisa-vulnerability-disclosure-policy
+    - cisa-kev
+    - cyclonedx-machine-learning-bill
+    - disclose-io-vulnerability-disclosure-policy
+    - first-epss
+    - rfc-9116
+    - gawande-2009-checklist-manifesto
+    - google-oss-fuzz-documentation
+    - gtig-2026-gtig-ai-threat
+    - iso-iec-29147
+    - iso-iec-30111
+    - janca-2025-alice-bob-learn
+    - rfc-9700
+    - mandiant-2026-m-trends-2026
+    - meyer-2026-when-malware-borrows
+    - cwe-top-25-2025
+    - nist-2024-artificial-intelligence-risk
+    - sarif-2-1-0
+    - openssf-ai-code-assistant-guide
+    - openssf-scorecard
+    - owasp-masvs
+    - owasp-agentic-skills-top-10
+    - owasp-foundation-owasp-ai-exchange
+    - owasp-cheat-sheet-series
+    - owasp-code-review-guide-2
+    - owasp-dependency-track
+    - owasp-wstg-4-2
+    - owasp-source-code-analysis-tools
+    - pearce-2022-asleep-keyboard-assessing
+    - perry-2023-do-users-write
+    - ptes
+    - nist-sp-800-115
+    - rfc-8725
+    - sei-cert-coding-standards
+    - sutton-2007-fuzzing-brute-force
+    - winters-2020-software-engineering-google
+    part-iii-the-software-supply-chain:
+    - asig-2026-mini-shai-hulud
+    - birsan-2021-dependency-confusion-how
+    - boyens-2022-cybersecurity-supply-chain
+    - chandramouli-2024-strategies-integration-software
+    - cisa-2023-vex-minimum-requirements
+    - cisa-2023-sbom-types
+    - crossley-2024-software-supply-chain
+    - cisa-fbi-2024-secure-by-demand
+    - cisa-2024-framing-sbom
+    - cisa-2025-widespread-supply-chain
+    - ecma-424
+    - enisa-2023-supply-chain-good-practices
+    - enisa-2021-supply-chain-threat-landscape
+    - hughes-2023-software-transparency-supply
+    - ict-scrm-2024-software-acquisition-guide
+    - in-toto-attestation-framework
+    - spdx-2024-spdx-specification-3
+    - ntia-2021-sbom-minimum-elements
+    - newman-2022-sigstore-software-signing
+    - nsa-cisa-2023-defending-ci-cd
+    - csaf-2-0
+    - openssf-2023-concise-guide-developing
+    - openssf-2023-concise-guide-evaluating
+    - openssf-s2c2f
+    - openssf-cisa-2024-package-repository-security
+    - slsa-spec
+    - owasp-top-10-ci-cd-2022
+    - owasp-scvs
+    - reproducible-builds
+    - sigstore
+    - torres-arias-2019-toto-providing-farm
+    part-iv-secure-infrastructure-and-release:
+    - cis-benchmarks
+    - cel-spec
+    - forsgren-2018-accelerate-science-lean
+    - market-iac-state-documentation
+    - humble-2010-continuous-delivery
+    - kubernetes-admission-control-docs
+    - kubernetes-pod-security-standards
+    - morris-infrastructure-as-code
+    - nsa-cisa-kubernetes-hardening-guide
+    - opa-documentation
+    - ray-2024-policy-as-code
+    - rice-2020-container-security-fundamental
+    - shortridge-2023-security-chaos-engineering
+    - nist-sp-800-190
+    part-v-vulnerabilities-compliance-and-performance:
+    - eu-directive-2024-2853
+    - enisa-euvd
+    - the-record-2025-cisa-extends-cve
+    - cve-cna-rules
+    - cisa-ssvc
+    - dora-2024-accelerate-state-devops
+    - enisa-2026-frontier-ai-view
+    - cvss-4-0
+    - first-psirt-services-framework
+    - forsgren-2025-frictionless-7-steps
+    - forsgren-2021-space-developer-productivity
+    - fournier-2024-platform-engineering-technical
+    - hughes-2024-effective-vulnerability-management
+    - iso-iec-27001
+    - iso-iec-42001
+    - kim-2021-devops-handbook
+    - magnusson-2020-practical-vulnerability-management
+    - microsoft-2026-lessons-59-linux
+    - php-foundation-2026-today-s-php
+    - php-group-2026-security-advisory-critical
+    - react-team-2025-critical-security-vulnerability
+    - vijayan-2026-ai-led-remediation
+    - xiao-2026-measuring-llms-impact
+    documentation-for-the-market-examples:
+    - market-delivery-platforms
+    - market-cncf-open-source-projects
+    - market-ai-code-review
+    - market-security-agents
+    - cedar-documentation
+    - market-ssd-vendors
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        abuse-case: 3.3.1
+        security-acceptance-criterion: 3.4.1
+        admission-control: 17.3.1
+        security-advisory: 21.3.1
+        coding-agent: 10.1.1
+        api-inventory: 8.3.1
+        asvs-acronym: 3.1.4
+        attack-tree: 4.2.2
+        artefact-attestation: 13.3.1
+        practice-attestation: 22.4.1
+        authorization-test-model: 8.5.1
+        base-image: 18.1.5
+        findings-baseline: 7.4.2
+        bola: 8.5.2
+        branch-protection: 15.4.1
+        break-glass: 7.5.3
+        bsimm: 2.3.1
+        bug-bounty: 9.3.2
+        build-cache: 13.1.4
+        canary-release: 19.2.1
+        change-advisory-board: 19.1.1
+        change-type: 6.1.2
+        cve-numbering-authority: 21.3.2
+        code-owners: 6.2.2
+        common-control-set: 22.1.2
+        software-composition-analysis: 7.2.1
+        continuous-control-monitoring: 22.3.4
+        coordinated-vulnerability-disclosure: 21.2.1
+        cyber-resilience-act: 3.5.1
+        csaf: 21.3.3
+        cve: 21.3.2
+        cvss: 20.2.1
+        cwe: 5.1.1
+        cyclonedx: 14.1.3
+        decision-record: Appendix F
+        definition-of-done: 3.2.2
+        dependency-confusion: 12.4.1
+        deployment-context: 18.5.3
+        developer-experience: 23.2.2
+        distroless-image: 18.1.2
+        drift: 16.3.1
+        dast: 8.1.1
+        disclosure-embargo: 21.2.5
+        ephemeral-environment: 19.5.5
+        ephemeral-runner: 15.2.2
+        epss: 20.2.2
+        security-escape: 6.5.2
+        euvd: 7.2.2
+        evidence-store: 22.3.2
+        exception-as-code: 17.4.2
+        evaluation-suite: 8.3.4
+        excessive-agency: 10.1.4
+        expected-behaviour-profile: 18.5.2
+        fail-closed: 5.4.1
+        false-positive: 7.4.3
+        feature-flag: 19.2.4
+        workload-identity-federation: 15.3.1
+        findings-store: 20.1.2
+        fuzzing: 8.4.1
+        delivery-gate: 7.5.1
+        gitops: 16.3.5, 18.4.2
+        golden-path: 16.4.2
+        guardrail: 17.2.1
+        hermetic-build: 13.1.2
+        hook: 10.3.6
+        infrastructure-as-code: 16.1.1
+        in-toto: 13.3.2
+        install-script: 12.4.3
+        iast: 8.2.1
+        internal-registry: 12.2.3
+        kev: 20.2.2
+        keyless-signing: 13.4.3
+        least-privilege: 15.3.3
+        living-threat-model: 4.1.4
+        lock-file: 12.2.2
+        memory-safety: 5.2.1
+        minimum-release-age: 12.3.3
+        vulnerability-mitigation: 20.3.2
+        ml-bom: 10.5.4
+        multi-stage-build: 18.1.3
+        network-policy: 18.3.4
+        non-human-identity: 15.3.5
+        openvex: 14.3.2
+        patch-gap: 20.3.6
+        paved-road: 1.4.4, 23.3.1
+        penetration-test: 9.1.1
+        pipeline: 1.2.1
+        plan-based-check: 16.2.2
+        pod-security-admission: 18.3.1
+        pod-security-standards: 18.3.1
+        policy-as-code: 17.1.1
+        policy-engine: 17.1.1
+        product-liability: 22.2.6
+        product-with-digital-elements: 3.5.1
+        progressive-delivery: 19.2.1
+        prompt-injection: 10.1.3
+        provenance: 13.3.1
+        psirt: 21.1.1
+        reachability-analysis: 7.2.3
+        rebuild-chain: 18.2.4
+        release-record: 19.1.3
+        remediation-target: 20.3.1
+        reproducible-build: 13.1.3
+        risk-acceptance: 20.3.3
+        change-risk-classification: 19.1.2
+        ruleset: 15.4.1
+        pipeline-runner: 15.2.1
+        runtime-sensor: 18.5.1
+        s2c2f: 11.3.4
+        samm: 2.2.1
+        sarif: 7.1.4
+        sbom: 14.1.1
+        secrets-scanning: 7.3.3
+        security-champion: 2.5.1
+        security-chaos-engineering: 19.4.1
+        security-context: 18.3.1
+        security-signal: 19.2.2
+        segregation-of-duties: 22.5.2
+        self-spreading-package: 12.4.6
+        shift-left: 1.3.1
+        signature-verification: 13.5.1
+        skill: 10.3.6
+        slsa-acronym: 11.3.1, 13.2
+        spdx-acronym: 14.1.2
+        ssdf-acronym: 2.1.1
+        ssvc: 20.2.4
+        sast: 7.1.1
+        stride: 4.2.1
+        supply-chain-attack: 11.1.1
+        support-period: 3.5.5, 21.4.5
+        synthetic-data: 19.5.3
+        cra-technical-documentation: 22.2.3
+        threat-model: 4.1.1
+        service-tier: 3.2.4
+        transparency-log: 13.4.4
+        triage: 7.4.1, 20.1.5
+        trigger-question: 4.1.3
+        trust-policy: 15.3.2
+        trusted-build-template: '13.6'
+        typosquatting: 12.4.2
+        vex: 14.3.1
+        virtual-patch: 19.3.1
+        vulnerability-disclosure-policy: 9.3.1, 21.2.1
+        workflow-injection: 15.4.4
+        workload-identity: 18.3.3
+      caption: Glossary of terms and acronyms
+further_reading:
+  groups:
+    ch01:
+    - nist-2022-secure-software-development
+    - nist-sp-800-218r1-ipd
+    - cisa-2023-secure-by-design
+    - eu-regulation-2024-2847
+    - janca-2020-alice-bob-learn
+    - johnsson-2019-secure-design
+    - adkins-2020-building-secure-reliable
+    - kohnfelder-2021-designing-secure-software
+    - cisa-fbi-2025-product-security-bad-practices
+    ch02:
+    - nist-2022-secure-software-development
+    - owasp-samm-2
+    - bsimm16
+    - cisa-secure-software-attestation-form
+    - mcgraw-2006-software-security-building
+    - skelton-2019-team-topologies
+    ch03:
+    - owasp-2025-application-security-verification
+    - owasp-top-10-2025
+    - owasp-api-security-top-10-2023
+    - eu-regulation-2024-2847: Annex I. 2024.
+    - bell-2017-agile-application-security
+    - pci-dss-4-0-1
+    ch04:
+    - shostack-2014-threat-modeling-designing
+    - tmm-2020-threat-modeling-manifesto
+    - linddun
+    - owasp-api-security-top-10-2023
+    - ogsp-2026-owasp-top-10
+    - ogsp-2025-owasp-top-10
+    - mitre-atlas-adversarial-threat
+    - madden-2020-api-security-action
+    - tarandach-2020-threat-modeling-practical
+    ch05:
+    - cwe-top-25-2025
+    - owasp-top-10-2025
+    - owasp-cheat-sheet-series
+    - sei-cert-coding-standards
+    - cisa-2023-case-memory-safe
+    - cisa-2025-memory-safe-languages
+    - janca-2025-alice-bob-learn
+    ch06:
+    - owasp-code-review-guide-2
+    - winters-2020-software-engineering-google: (chapter on code review).
+    - bacchelli-2013-expectations-outcomes-challenges
+    - pearce-2022-asleep-keyboard-assessing
+    - perry-2023-do-users-write
+    - gawande-2009-checklist-manifesto
+    ch07:
+    - nist-2022-secure-software-development
+    - owasp-source-code-analysis-tools
+    - owasp-dependency-track
+    - openssf-scorecard
+    - sarif-2-1-0
+    - first-epss
+    - cisa-kev
+    ch08:
+    - owasp-wstg-4-2
+    - owasp-api-security-top-10-2023
+    - sutton-2007-fuzzing-brute-force
+    - google-oss-fuzz-documentation
+    - rfc-9700
+    - rfc-8725
+    - nistir-8397
+    - ball-2022-hacking-apis-breaking
+    ch09:
+    - ptes
+    - nist-sp-800-115
+    - owasp-wstg-4-2
+    - iso-iec-29147
+    - iso-iec-30111
+    - disclose-io-vulnerability-disclosure-policy
+    - cisa-vulnerability-disclosure-policy
+    - rfc-9116
+    - owasp-masvs
+    ch10:
+    - ogsp-2026-owasp-top-10
+    - ogsp-2025-owasp-top-10
+    - nist-2024-secure-software-development
+    - nist-2024-artificial-intelligence-risk
+    - openssf-ai-code-assistant-guide
+    - owasp-foundation-owasp-ai-exchange
+    - cyclonedx-machine-learning-bill
+    - meyer-2026-when-malware-borrows
+    - bar-2025-s1ngularity-supply-chain
+    - mandiant-2026-m-trends-2026
+    - gtig-2026-gtig-ai-threat
+    - owasp-agentic-skills-top-10
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    ch11:
+    - slsa-spec
+    - boyens-2022-cybersecurity-supply-chain
+    - chandramouli-2024-strategies-integration-software
+    - openssf-s2c2f
+    - crossley-2024-software-supply-chain
+    - enisa-2021-supply-chain-threat-landscape
+    - ict-scrm-2024-software-acquisition-guide
+    - enisa-2023-supply-chain-good-practices
+    - cisa-fbi-2024-secure-by-demand
+    ch12:
+    - openssf-2023-concise-guide-evaluating
+    - openssf-2023-concise-guide-developing
+    - openssf-scorecard
+    - openssf-s2c2f
+    - birsan-2021-dependency-confusion-how
+    - openssf-cisa-2024-package-repository-security
+    - cisa-2025-widespread-supply-chain
+    - asig-2026-mini-shai-hulud
+    ch13:
+    - slsa-spec
+    - in-toto-attestation-framework
+    - sigstore
+    - reproducible-builds
+    - torres-arias-2019-toto-providing-farm
+    - newman-2022-sigstore-software-signing
+    ch14:
+    - spdx-2024-spdx-specification-3
+    - ecma-424
+    - ntia-2021-sbom-minimum-elements
+    - cisa-2023-sbom-types
+    - cisa-2023-vex-minimum-requirements
+    - csaf-2-0
+    - eu-regulation-2024-2847
+    - cisa-2024-framing-sbom
+    - owasp-scvs
+    - hughes-2023-software-transparency-supply
+    ch15:
+    - owasp-top-10-ci-cd-2022
+    - nsa-cisa-2023-defending-ci-cd
+    - chandramouli-2024-strategies-integration-software
+    - slsa-spec: Source track.
+    - openssf-scorecard: Checks for dangerous workflows and token permissions.
+    ch16:
+    - cis-benchmarks
+    - morris-infrastructure-as-code
+    - chandramouli-2024-strategies-integration-software
+    - kubernetes-pod-security-standards
+    - market-iac-state-documentation
+    ch17:
+    - opa-documentation
+    - kubernetes-admission-control-docs
+    - kubernetes-pod-security-standards
+    - ray-2024-policy-as-code
+    - cel-spec
+    ch18:
+    - nist-sp-800-190
+    - cis-benchmarks: CIS Kubernetes Benchmark.
+    - kubernetes-pod-security-standards
+    - rice-2020-container-security-fundamental
+    - nsa-cisa-kubernetes-hardening-guide
+    ch19:
+    - pci-dss-4-0-1: Requirement 6.
+    - shortridge-2023-security-chaos-engineering
+    - forsgren-2018-accelerate-science-lean
+    - nist-2022-secure-software-development
+    - humble-2010-continuous-delivery
+    ch20:
+    - cvss-4-0
+    - first-epss
+    - cisa-ssvc
+    - cisa-kev
+    - iso-iec-30111
+    - magnusson-2020-practical-vulnerability-management
+    - hughes-2024-effective-vulnerability-management
+    - microsoft-2026-lessons-59-linux
+    - php-foundation-2026-today-s-php
+    - php-group-2026-security-advisory-critical
+    - react-team-2025-critical-security-vulnerability
+    - xiao-2026-measuring-llms-impact
+    - enisa-2026-frontier-ai-view
+    - vijayan-2026-ai-led-remediation
+    - gtig-2026-gtig-ai-threat
+    ch21:
+    - first-psirt-services-framework
+    - iso-iec-29147
+    - iso-iec-30111
+    - cve-cna-rules
+    - csaf-2-0
+    - eu-regulation-2024-2847: Article 14. Official Journal of the European Union, 2024.
+    ch22:
+    - pci-dss-4-0-1
+    - eu-regulation-2024-2847: Annex I and conformity assessment procedures. Official Journal of the European
+        Union, 2024.
+    - cisa-secure-software-attestation-form
+    - iso-iec-27001: Annex A controls 8.25 to 8.31.
+    - nist-2022-secure-software-development
+    - kim-2021-devops-handbook
+    ch23:
+    - forsgren-2018-accelerate-science-lean
+    - dora-2024-accelerate-state-devops
+    - forsgren-2021-space-developer-productivity
+    - bsimm16
+    - owasp-samm-2
+    - fournier-2024-platform-engineering-technical
+    - forsgren-2025-frictionless-7-steps
