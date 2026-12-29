@@ -1,5 +1,5 @@
 {
-  "commit": "126ff47172f4d54038a1202ff660b03cb46562dc",
+  "commit": "39812144b99086e3b345fb664cf4b456c5907fda",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -1911,6 +1911,9 @@
         "security",
         "governance-compliance"
       ],
+      "book_definitions": {
+        "DIR": "EU Regulation 2024/2847, which requires manufacturers to report actively exploited vulnerabilities and severe incidents in products with digital elements."
+      },
       "definition": "Cyber Resilience Act: the EU regulation setting cybersecurity requirements for products with digital elements.",
       "example": {
         "source": "book:SSD:3.5.1",
@@ -2219,6 +2222,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DIR": "An alert raised on benign activity."
+      },
       "definition": "A reported finding that is not a real vulnerability in the context where it was found.",
       "note": "A defect of the rule, tracked per rule; too many teach engineers to ignore results.",
       "source": "book:SSD:7.4.3",
@@ -3003,6 +3009,7 @@
         "security"
       ],
       "book_definitions": {
+        "DIR": "A list of the components in a piece of software, used during incidents to find what is affected.",
         "SSD": "Software bill of materials: a formal inventory of the components of a piece of software."
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
