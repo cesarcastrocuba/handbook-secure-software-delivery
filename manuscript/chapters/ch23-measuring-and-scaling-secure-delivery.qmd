@@ -774,7 +774,7 @@ onto the paved road the first priority for the third year.
 - DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
   Developer Productivity". *ACM Queue*, 19(1), 2021.
-- Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later
   updates.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People

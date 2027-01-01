@@ -859,7 +859,7 @@ findings separately from fixed ones.
   Version 1.1*, SP 800-218. 2022.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later
   updates.
-- Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
 - Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*.
   CISA, 2024.
 - McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.

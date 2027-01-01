@@ -55,7 +55,7 @@ references:
     - rfc-9700
     - mandiant-2026-m-trends-2026
     - meyer-2026-when-malware-borrows
-    - cwe-top-25-2025
+    - cwe-top-25-2026
     - nist-2024-artificial-intelligence-risk
     - sarif-2-1-0
     - openssf-ai-code-assistant-guide
@@ -345,7 +345,7 @@ further_reading:
     - madden-2020-api-security-action
     - tarandach-2020-threat-modeling-practical
     ch05:
-    - cwe-top-25-2025
+    - cwe-top-25-2026
     - owasp-top-10-2025
     - owasp-cheat-sheet-series
     - sei-cert-coding-standards

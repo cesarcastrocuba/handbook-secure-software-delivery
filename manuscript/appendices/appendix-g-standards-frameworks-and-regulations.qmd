@@ -36,7 +36,7 @@ edition before relying on a specific clause.
 | [OWASP API Security Top 10]{source=owasp-api-security-top-10-2023} | OWASP, 2023 edition | Main API risk categories | 3, 8, Appendix E |
 | [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} | OWASP, 2026 edition | Risks of applications built on language models | 3, 4, 5, 10 |
 | [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} | OWASP, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 3, 4, 10 |
-| CWE and [CWE Top 25]{source=cwe-top-25-2025} | MITRE, 2025 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
+| CWE and [CWE Top 25]{source=cwe-top-25-2026} | MITRE, 2026 list | Weakness taxonomy for rules, findings and advisories | 5, 7, 21 |
 | [OWASP Web Security Testing Guide]{source=owasp-wstg-4-2} | OWASP, version 4.2 (2020) | Methodology for testing web applications | 8, 9 |
 | Penetration Testing Execution Standard | [PTES]{source=ptes} working group, current | Phases of a penetration test | 9 |
 | [NIST SP 800-115]{source=nist-sp-800-115} | NIST (2008) | Planning and conducting security tests | 9 |
@@ -66,7 +66,7 @@ edition before relying on a specific clause.
 | [in-toto]{source=in-toto-attestation-framework} | in-toto project, attestation framework | Format for signed statements about software artefacts | 13 |
 | [Sigstore]{source=sigstore} | Sigstore project, current | Keyless signing and transparency log | 13 |
 | [SPDX]{source=spdx-2024-spdx-specification-3} | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
-| [CycloneDX]{source=ecma-424} | Ecma International, ECMA-424 (2024) | SBOM, VEX and ML-BOM format | 10, 14 |
+| [CycloneDX]{source=ecma-424} | Ecma International, ECMA-424, 2nd edition (2025) | SBOM, VEX and ML-BOM format | 10, 14 |
 | [Minimum elements for an SBOM]{source=ntia-2021-sbom-minimum-elements} | NTIA (2021) | Baseline SBOM content | 14 |
 | [VEX minimum requirements]{source=cisa-2023-vex-minimum-requirements} | CISA (2023) | Exploitability statements | 14 |
 | [CSAF]{source=csaf-2-0} | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |

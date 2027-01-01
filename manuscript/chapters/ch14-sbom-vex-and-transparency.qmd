@@ -85,7 +85,8 @@ while preparing to move.
 ### 14.1.3 CycloneDX
 
 **Definition.** [CycloneDX]{source=ecma-424} is an open standard for bills of materials, developed by the OWASP community and
-standardized by Ecma International as ECMA-424 in 2024.
+standardized by Ecma International as ECMA-424 in 2024; the second edition, of December 2025, covers
+CycloneDX 1.7.
 
 **Purpose.** CycloneDX provides a lightweight, security-focused format for SBOMs and related bills of
 materials.
@@ -798,7 +799,8 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 
 <!-- library:further-reading ch14 -->
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
-- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
+- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition (CycloneDX
+  1.7), December 2025.
 - National Telecommunications and Information Administration. *The Minimum Elements for a Software
   Bill of Materials (SBOM)*. 2021.
 - CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.

@@ -1,11 +1,12 @@
 {
-  "commit": "c559c6c0650e3314fd97f66ce1edd0bf01c5715b",
+  "commit": "795b7e233e35ca934ea461b0d51bb6cd9340c791",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
       "category": "gitops",
       "licence": "Apache-2.0",
       "name": "Argo CD",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://argo-cd.readthedocs.io/"
     },
@@ -24,6 +25,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "Azure Repos",
+      "reviewed": "2026-10-15",
       "status": "active",
       "url": "https://azure.microsoft.com/en-us/products/devops/repos"
     },
@@ -31,6 +33,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "Bitbucket",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://bitbucket.org/"
     },
@@ -38,6 +41,7 @@
       "category": "application-security-testing",
       "licence": "proprietary",
       "name": "Black Duck",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.blackduck.com/"
     },
@@ -45,6 +49,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "Buildkite",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://buildkite.com/"
     },
@@ -52,6 +57,7 @@
       "category": "sbom-tools",
       "licence": "Apache-2.0",
       "name": "cdxgen",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/CycloneDX/cdxgen"
     },
@@ -59,6 +65,7 @@
       "category": "policy-engines",
       "licence": "Apache-2.0",
       "name": "Cedar",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cedarpolicy.com/"
     },
@@ -66,6 +73,7 @@
       "category": "application-security-testing",
       "licence": "proprietary service",
       "name": "Checkmarx One",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://checkmarx.com/"
     },
@@ -73,6 +81,7 @@
       "category": "infrastructure-security-scanners",
       "licence": "Apache-2.0",
       "name": "Checkov",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.checkov.io/"
     },
@@ -80,6 +89,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "CircleCI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://circleci.com/"
     },
@@ -90,13 +100,15 @@
       "category": "coding-agents",
       "licence": "Commercial",
       "name": "Claude Code",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.anthropic.com/claude-code"
+      "url": "https://claude.com/product/claude-code"
     },
     "claude-security": {
       "category": "security-agents",
       "licence": "proprietary service",
       "name": "Claude Security",
+      "reviewed": "2026-12-18",
       "status": "active",
       "url": "https://claude.com/solutions/cybersecurity"
     },
@@ -104,6 +116,7 @@
       "category": "security-agents",
       "licence": "proprietary",
       "name": "CodeMender",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://blog.google/technology/safety-security/ai-security-frontier-strategy-tools/"
     },
@@ -112,6 +125,7 @@
       "free for public code": null,
       "licence": "MIT (queries and libraries); CodeQL CLI under GitHub terms",
       "name": "CodeQL",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://codeql.github.com/"
     },
@@ -119,6 +133,7 @@
       "category": "ai-code-review",
       "licence": "proprietary service",
       "name": "CodeRabbit",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.coderabbit.ai/"
     },
@@ -126,13 +141,16 @@
       "category": "security-agents",
       "licence": "proprietary service",
       "name": "Codex Security",
+      "notes": "Research preview.",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://openai.com/codex/"
+      "url": "https://openai.com/index/codex-security-now-in-research-preview/"
     },
     "conftest": {
       "category": "policy-engines",
       "licence": "Apache-2.0",
       "name": "Conftest",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.conftest.dev/"
     },
@@ -140,6 +158,7 @@
       "category": "ai-code-review",
       "licence": "proprietary service",
       "name": "Copilot code review",
+      "reviewed": "2026-10-15",
       "status": "active",
       "url": "https://docs.github.com/en/copilot/concepts/agents/code-review"
     },
@@ -151,6 +170,7 @@
       "category": "coding-agents",
       "licence": "proprietary",
       "name": "Cursor",
+      "reviewed": "2026-10-27",
       "status": "active",
       "url": "https://cursor.com/"
     },
@@ -158,6 +178,7 @@
       "category": "dependency-updates",
       "licence": "Commercial (included in GitHub)",
       "name": "Dependabot",
+      "reviewed": "2026-11-02",
       "status": "active",
       "url": "https://docs.github.com/en/code-security/dependabot"
     },
@@ -165,6 +186,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Devin",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://devin.ai/"
     },
@@ -172,6 +194,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Flux",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://fluxcd.io/"
     },
@@ -179,6 +202,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Gemini CLI",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/google-gemini/gemini-cli"
     },
@@ -186,6 +210,7 @@
       "category": "secrets-detection",
       "licence": "proprietary service",
       "name": "GitGuardian",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.gitguardian.com/"
     },
@@ -193,6 +218,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "GitHub",
+      "reviewed": "2026-12-25",
       "status": "active",
       "url": "https://github.com/"
     },
@@ -200,6 +226,7 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "GitHub Actions",
+      "reviewed": "2026-12-18",
       "status": "active",
       "url": "https://github.com/features/actions"
     },
@@ -207,6 +234,8 @@
       "category": "application-security-testing",
       "licence": "proprietary service",
       "name": "GitHub Advanced Security",
+      "notes": "Sold as GitHub Secret Protection and GitHub Code Security.",
+      "reviewed": "2026-11-29",
       "status": "active",
       "url": "https://github.com/security/advanced-security"
     },
@@ -218,23 +247,28 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "GitHub Copilot",
+      "reviewed": "2026-12-08",
       "status": "active",
       "url": "https://github.com/features/copilot"
     },
     "github-copilot-coding-agent": {
       "aliases": [
+        "GitHub Copilot coding agent",
         "Copilot coding agent"
       ],
       "category": "coding-agents",
       "licence": "Commercial",
-      "name": "GitHub Copilot coding agent",
+      "name": "GitHub Copilot cloud agent",
+      "notes": "Renamed from Copilot coding agent to Copilot cloud agent in 2026 (GitHub changelog).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent"
+      "url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
     },
     "github-secret-scanning": {
       "category": "secrets-detection",
       "licence": "proprietary service",
       "name": "GitHub secret scanning",
+      "reviewed": "2026-12-09",
       "status": "active",
       "url": "https://docs.github.com/en/code-security/secret-scanning"
     },
@@ -242,6 +276,7 @@
       "category": "delivery-platforms",
       "licence": "MIT (Community Edition); enterprise editions are commercial",
       "name": "GitLab",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://about.gitlab.com/"
     },
@@ -249,6 +284,7 @@
       "category": "delivery-platforms",
       "licence": "MIT (Community Edition); enterprise editions are commercial",
       "name": "GitLab CI/CD",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.gitlab.com/ci/"
     },
@@ -256,6 +292,7 @@
       "category": "secret-scanning",
       "licence": "MIT",
       "name": "Gitleaks",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://gitleaks.io/"
     },
@@ -266,6 +303,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "Google Jules",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://jules.google/"
     },
@@ -273,6 +311,7 @@
       "category": "ai-code-review",
       "licence": "proprietary service",
       "name": "Greptile",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.greptile.com/"
     },
@@ -280,6 +319,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Grype",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/anchore/grype"
     },
@@ -290,6 +330,7 @@
       "category": "policy-engines",
       "licence": "proprietary",
       "name": "HashiCorp Sentinel",
+      "reviewed": "2026-12-28",
       "status": "active",
       "url": "https://developer.hashicorp.com/sentinel"
     },
@@ -297,6 +338,7 @@
       "category": "delivery-platforms",
       "licence": "MIT",
       "name": "Jenkins",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.jenkins.io/"
     },
@@ -304,6 +346,7 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "JetBrains AI Assistant",
+      "reviewed": "2026-10-04",
       "status": "active",
       "url": "https://www.jetbrains.com/ai/"
     },
@@ -311,6 +354,7 @@
       "category": "infrastructure-security-scanners",
       "licence": "Apache-2.0",
       "name": "KICS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://kics.io/"
     },
@@ -318,6 +362,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "Kyverno",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://kyverno.io/"
     },
@@ -325,6 +370,7 @@
       "category": "application-security-testing",
       "licence": "proprietary",
       "name": "Mend",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.mend.io/"
     },
@@ -335,6 +381,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "OPA Gatekeeper",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://open-policy-agent.github.io/gatekeeper/"
     },
@@ -342,6 +389,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -354,6 +402,7 @@
       "category": "coding-agents",
       "licence": "Commercial; CLI Apache-2.0",
       "name": "OpenAI Codex",
+      "reviewed": "2026-12-19",
       "status": "active",
       "url": "https://openai.com/codex/"
     },
@@ -361,6 +410,7 @@
       "category": "application-security-testing",
       "licence": "Apache-2.0",
       "name": "OSV-Scanner",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/google/osv-scanner"
     },
@@ -368,6 +418,7 @@
       "category": "application-security-testing",
       "licence": "Apache-2.0",
       "name": "OWASP Dependency-Check",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/jeremylong/DependencyCheck"
     },
@@ -375,6 +426,7 @@
       "category": "ai-code-review",
       "licence": "MIT",
       "name": "PR-Agent",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/qodo-ai/pr-agent"
     },
@@ -382,6 +434,7 @@
       "category": "dependency-updates",
       "licence": "AGPL-3.0",
       "name": "Renovate",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.renovatebot.com/"
     },
@@ -389,6 +442,7 @@
       "category": "application-security-testing",
       "licence": "LGPL-2.1",
       "name": "Semgrep Community Edition",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/semgrep/semgrep"
     },
@@ -396,6 +450,7 @@
       "category": "application-security-testing",
       "licence": "proprietary service",
       "name": "Snyk Code",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://snyk.io/product/snyk-code/"
     },
@@ -403,6 +458,7 @@
       "category": "application-security-testing",
       "licence": "proprietary service",
       "name": "Snyk Open Source",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://snyk.io/product/open-source-security-management/"
     },
@@ -410,6 +466,7 @@
       "category": "application-security-testing",
       "licence": "LGPL-3.0",
       "name": "SonarQube Community Build",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/SonarSource/sonarqube"
     },
@@ -417,6 +474,7 @@
       "category": "application-security-testing",
       "licence": "proprietary",
       "name": "Sonatype Lifecycle",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.sonatype.com/products/sonatype-lifecycle"
     },
@@ -424,6 +482,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Syft",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/anchore/syft"
     },
@@ -431,6 +490,7 @@
       "category": "delivery-platforms",
       "licence": "Apache-2.0",
       "name": "Tekton",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://tekton.dev/"
     },
@@ -438,6 +498,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Trivy",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://trivy.dev/"
     },
@@ -445,6 +506,7 @@
       "category": "secret-scanning",
       "licence": "AGPL-3.0",
       "name": "TruffleHog",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://trufflesecurity.com/trufflehog"
     },
@@ -452,15 +514,21 @@
       "category": "application-security-testing",
       "licence": "proprietary service",
       "name": "Veracode",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.veracode.com/"
     },
     "windsurf": {
+      "aliases": [
+        "Windsurf"
+      ],
       "category": "coding-agents",
       "licence": "proprietary",
-      "name": "Windsurf",
+      "name": "Devin Desktop",
+      "notes": "Windsurf was renamed Devin Desktop (Cognition).",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://windsurf.com/"
+      "url": "https://devin.ai/desktop"
     }
   },
   "schema_version": "1.0",
@@ -525,11 +593,12 @@
       "aliases": [
         "BSIMM16"
       ],
-      "citation": "Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.",
+      "citation": "Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.",
       "kind": "framework",
       "label": "BSIMM",
+      "reviewed": "2027-01-01",
       "title": "Building Security In Maturity Model (BSIMM16)",
-      "year": 2025
+      "year": 2026
     },
     "cedar-documentation": {
       "citation": "Cedar policy language. *Cedar documentation*.",
@@ -655,6 +724,7 @@
       "citation": "OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.",
       "kind": "standard",
       "label": "CSAF",
+      "reviewed": "2027-01-01",
       "title": "Common Security Advisory Framework (CSAF) Version 2.0",
       "year": 2022
     },
@@ -675,12 +745,15 @@
       "title": "Common Vulnerability Scoring System Version 4.0 Specification",
       "year": 2023
     },
-    "cwe-top-25-2025": {
-      "citation": "MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.",
+    "cwe-top-25-2026": {
+      "accessed": "2027-01-01",
+      "citation": "MITRE. *2026 CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, December 2026.",
       "kind": "guideline",
       "label": "CWE Top 25",
-      "title": "CWE Top 25 Most Dangerous Software Weaknesses",
-      "year": 2025
+      "reviewed": "2027-01-01",
+      "title": "2026 CWE Top 25 Most Dangerous Software Weaknesses",
+      "url": "https://cwe.mitre.org/top25/archive/2026/2026_cwe_top25.html",
+      "year": 2026
     },
     "cyclonedx-machine-learning-bill": {
       "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
@@ -711,11 +784,12 @@
       "aliases": [
         "CycloneDX"
       ],
-      "citation": "Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.",
+      "citation": "Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition (CycloneDX 1.7), December 2025.",
       "kind": "standard",
       "label": "ECMA-424",
+      "reviewed": "2027-01-01",
       "title": "ECMA-424: CycloneDX Bill of Materials Specification",
-      "year": 2024
+      "year": 2025
     },
     "enisa-2021-supply-chain-threat-landscape": {
       "citation": "ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.",
@@ -883,6 +957,7 @@
       "edition": "2018",
       "kind": "standard",
       "label": "ISO/IEC 29147",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Security techniques — Vulnerability disclosure",
       "year": 2018
     },
@@ -891,6 +966,7 @@
       "edition": "2019",
       "kind": "standard",
       "label": "ISO/IEC 30111",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Security techniques — Vulnerability handling processes",
       "year": 2019
     },
@@ -1052,6 +1128,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version 1.1*, SP 800-218. 2022.",
       "kind": "framework",
       "label": "Secure Software Development Framework",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Framework (SSDF) Version 1.1",
       "year": 2022
     },
@@ -1073,6 +1150,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.",
       "kind": "guideline",
       "label": "NIST SP 800-218A",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile",
       "year": 2024
     },
@@ -1102,6 +1180,7 @@
       "citation": "National Institute of Standards and Technology. *Secure Software Development Framework (SSDF) Version 1.2*. NIST Special Publication 800-218r1, initial public draft, 2025.",
       "kind": "framework",
       "label": "SSDF 1.2",
+      "reviewed": "2026-12-18",
       "title": "Secure Software Development Framework (SSDF) Version 1.2",
       "year": 2025
     },
@@ -1209,6 +1288,7 @@
       "citation": "OWASP Foundation. *OWASP Agentic Skills Top 10*, version 1.0 (draft under review). OWASP, 2026.",
       "kind": "guideline",
       "label": "OWASP Agentic Skills Top 10",
+      "reviewed": "2027-01-01",
       "title": "OWASP Agentic Skills Top 10",
       "year": 2026
     },
@@ -1305,6 +1385,7 @@
       "citation": "OWASP Foundation. *OWASP Web Security Testing Guide*, version 4.2. OWASP, 2020.",
       "kind": "guideline",
       "label": "OWASP Web Security Testing Guide",
+      "reviewed": "2026-10-27",
       "title": "OWASP Web Security Testing Guide",
       "year": 2020
     },
@@ -1373,6 +1454,7 @@
       "citation": "Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725, IETF, 2020.",
       "kind": "standard",
       "label": "RFC 8725",
+      "reviewed": "2026-12-31",
       "title": "JSON Web Token Best Current Practices",
       "year": 2020
     },
@@ -1592,6 +1674,7 @@
       },
       "definition": "Application Security Verification Standard",
       "full_name": "Application Security Verification Standard",
+      "reviewed": "2027-01-01",
       "term": "ASVS"
     },
     "attack-tree": {
@@ -1607,6 +1690,7 @@
         "abuse-case"
       ],
       "note": "Decomposes one attacker goal; STRIDE and abuse cases look across the whole flow.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:4.2.2",
       "term": "Attack tree"
     },
@@ -1633,6 +1717,7 @@
         "SSD": "The image from which application images are built, providing operating system libraries and runtimes."
       },
       "definition": "A standard, hardened image from which servers or containers are built.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
     },
@@ -1672,6 +1757,7 @@
         "break-glass-access"
       ],
       "note": "Bypasses a delivery control, such as a gate, and is reviewed afterwards.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:7.5.3",
       "term": "Break-glass"
     },
@@ -1716,6 +1802,7 @@
       ],
       "definition": "Stored intermediate results reused between builds; a target for poisoning if shared across trust zones.",
       "note": "Shared across trust zones, a poisoned cache entry reaches trusted builds.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:13.1.4",
       "term": "Build cache"
     },
@@ -1888,6 +1975,7 @@
       ],
       "definition": "Common Security Advisory Framework: an OASIS standard for machine-readable advisories and VEX.",
       "note": "Lets customers' tools match advisories to their inventory automatically.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:21.3.3",
       "term": "CSAF"
     },
@@ -1900,6 +1988,7 @@
         "cwe"
       ],
       "note": "An identifier, not a severity; severity comes from CVSS and priority from context.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:21.3.2",
       "term": "CVE"
     },
@@ -1933,6 +2022,7 @@
         "ssvc"
       ],
       "note": "Rates technical severity, not risk in the organization's context.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:20.2.1",
       "term": "CVSS"
     },
@@ -2016,6 +2106,7 @@
         "architecture-decision-record"
       ],
       "note": "In this book, decisions of delivery security, catalogued in Appendix F.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:Appendix F",
       "term": "Decision record"
     },
@@ -2075,6 +2166,7 @@
       ],
       "definition": "Information about a running workload — owner, version, provenance, change — that responders need.",
       "note": "Lets responders go from a running workload to its owner, change and provenance in minutes.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:18.5.3",
       "term": "Deployment context"
     },
@@ -2105,6 +2197,7 @@
       ],
       "definition": "The agreed period during which vulnerability details are kept confidential until disclosure.",
       "note": "Ends at disclosure, or earlier if the vulnerability is exploited.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:21.2.5",
       "term": "Embargo"
     },
@@ -2137,6 +2230,7 @@
         "freshness",
         "context-degradation"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:AIG:13.1.4",
       "term": "Drift"
     },
@@ -2149,6 +2243,7 @@
         "SW": "A short-lived, complete environment created on demand, for example per pull request, and destroyed after use."
       },
       "definition": "A short-lived environment created from code for one test or change and destroyed afterwards.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:8.4.2",
       "term": "Ephemeral environment"
     },
@@ -2182,6 +2277,7 @@
         "kev"
       ],
       "note": "A probability of exploitation in the next 30 days, not a severity.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:20.2.2",
       "term": "EPSS"
     },
@@ -2191,6 +2287,7 @@
       ],
       "definition": "European Vulnerability Database: ENISA's database of vulnerabilities, set up under NIS2.",
       "note": "ENISA's database set up under NIS2; consulted beside the NVD and the CVE list.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:7.2.2",
       "term": "EUVD"
     },
@@ -2201,6 +2298,7 @@
       ],
       "definition": "A set of scored test prompts, including attacks, run against an AI feature whenever its model, prompt, sources or tools change.",
       "note": "Rerun on every change of model, prompt, sources or tools, like a regression test.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:8.3.4",
       "term": "Evaluation suite"
     },
@@ -2260,6 +2358,7 @@
       ],
       "definition": "A description of what a workload normally does at run time, used by runtime sensors.",
       "note": "Generated in draft from manifests and observed behaviour, then reviewed.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:18.5.2",
       "term": "Expected behaviour profile"
     },
@@ -2286,6 +2385,7 @@
       },
       "definition": "A reported finding that is not a real vulnerability in the context where it was found.",
       "note": "A defect of the rule, tracked per rule; too many teach engineers to ignore results.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:7.4.3",
       "term": "False positive"
     },
@@ -2300,6 +2400,7 @@
       },
       "definition": "A run-time switch that enables or disables functionality for all or selected users.",
       "note": "Also a security control, since a flag can switch off a vulnerable feature in minutes.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:19.2.4",
       "term": "Feature flag"
     },
@@ -2358,6 +2459,7 @@
         "SSD": "A deployment model in which an in-cluster agent applies the desired state from a version-controlled repository."
       },
       "definition": "An operating model in which systems are declared in Git and software agents continuously reconcile them to match.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:9.1.1",
       "term": "GitOps"
     },
@@ -2370,6 +2472,7 @@
         "SSD": "See paved road."
       },
       "definition": "A supported, complete route from idea to operation in which the standards are already fulfilled.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:20.3.1",
       "term": "Golden path"
     },
@@ -2464,6 +2567,7 @@
       ],
       "definition": "A framework and format for signed attestations about the steps and artefacts of a software supply chain.",
       "note": "The common envelope for provenance, SBOM and test attestations.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:13.3.2",
       "term": "in-toto"
     },
@@ -2475,6 +2579,7 @@
         "SSD": "Defining infrastructure in declarative, version-controlled files applied by tools."
       },
       "definition": "The practice of defining infrastructure in machine-readable files that tools apply to create and change it.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:1.4.1",
       "term": "Infrastructure as code"
     },
@@ -2516,6 +2621,7 @@
         "epss"
       ],
       "note": "Evidence that exploitation has happened, which outweighs any score.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:20.2.2",
       "term": "KEV"
     },
@@ -2569,6 +2675,7 @@
       ],
       "definition": "A file recording the exact resolved versions and hashes of all dependencies.",
       "note": "Fixes versions and hashes; without it a build can resolve a new, malicious release.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:12.2.2",
       "term": "Lock file"
     },
@@ -2623,6 +2730,7 @@
       ],
       "definition": "A container build that compiles in one stage and copies only results into a minimal final stage.",
       "note": "Keeps compilers and build tools out of the image that runs.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:18.1.3",
       "term": "Multi-stage build"
     },
@@ -2635,6 +2743,7 @@
         "SSD": "A declaration of which pods may connect to which destinations in a cluster."
       },
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
     },
@@ -2666,6 +2775,7 @@
         "vex"
       ],
       "definition": "A lightweight format for VEX statements.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:14.3.2",
       "term": "OpenVEX"
     },
@@ -2675,6 +2785,7 @@
       ],
       "definition": "The time between the publication of a fix and its installation, during which the fix shows attackers where the flaw is.",
       "note": "Publishing a fix tells attackers where to look; AI shortens the time to an exploit.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:20.3.6",
       "term": "Patch gap"
     },
@@ -2738,6 +2849,7 @@
       ],
       "definition": "The machine or container that executes pipeline jobs.",
       "note": "Runs with the pipeline's credentials, so a shared runner carries one job's compromise to the next.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:15.2.1",
       "term": "Runner"
     },
@@ -2764,6 +2876,7 @@
         "pod-security-standards"
       ],
       "definition": "The Kubernetes mechanism that enforces the Pod Security Standards per namespace.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:18.3.1",
       "term": "Pod Security Admission"
     },
@@ -2774,6 +2887,7 @@
       ],
       "definition": "Kubernetes profiles — privileged, baseline and restricted — for workload security settings.",
       "note": "Three profiles; Pod Security Admission enforces them per namespace.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:18.3.1",
       "term": "Pod Security Standards"
     },
@@ -2847,6 +2961,7 @@
       ],
       "definition": "Under the CRA, a software or hardware product and its remote data processing solutions.",
       "note": "Includes remote data processing that the product needs; an internal system is not one.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:3.5.1",
       "term": "Product with digital elements"
     },
@@ -2861,6 +2976,7 @@
         "SW": "Releasing a change gradually to growing audiences, with automated checks and rollback."
       },
       "definition": "Releasing a change to a small share of users or capacity first and widening it as checks pass.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:9.3.4",
       "term": "Progressive delivery"
     },
@@ -2981,6 +3097,7 @@
         "hermetic-build"
       ],
       "note": "Lets anyone rebuild and compare; hermetic builds make it easier but do not guarantee it.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:13.1.3",
       "term": "Reproducible build"
     },
@@ -3068,6 +3185,7 @@
       ],
       "definition": "Static Analysis Results Interchange Format: an OASIS format for analysis results.",
       "note": "One format for results lets many tools feed one findings store.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:7.1.4",
       "term": "SARIF"
     },
@@ -3234,6 +3352,7 @@
         "separation-of-duties"
       ],
       "note": "In delivery, enforced by required independent review and separate deployment identities.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:22.5.2",
       "term": "Segregation of duties"
     },
@@ -3246,6 +3365,7 @@
       ],
       "definition": "A malicious package that steals publishing rights and uses them to publish infected versions of other packages.",
       "note": "Steals publishing rights from each victim, so it spreads without the attacker publishing again.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:12.4.6",
       "term": "Self-spreading package"
     },
@@ -3322,6 +3442,7 @@
       },
       "definition": "Supply-chain Levels for Software Artifacts",
       "full_name": "Supply-chain Levels for Software Artifacts",
+      "reviewed": "2027-01-01",
       "term": "SLSA"
     },
     "software-composition-analysis": {
@@ -3348,6 +3469,7 @@
       },
       "definition": "Software Package Data Exchange, a standard format for lists of software parts",
       "full_name": "Software Package Data Exchange",
+      "reviewed": "2027-01-01",
       "term": "SPDX"
     },
     "ssdf-acronym": {
@@ -3359,6 +3481,7 @@
       },
       "definition": "Secure Software Development Framework",
       "full_name": "Secure Software Development Framework",
+      "reviewed": "2027-01-01",
       "term": "SSDF"
     },
     "ssvc": {
@@ -3413,6 +3536,7 @@
       ],
       "definition": "The time during which a manufacturer must handle vulnerabilities and provide security updates.",
       "note": "Set per product and stated to buyers; vulnerability handling continues throughout.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:3.5.5",
       "term": "Support period"
     },
@@ -3458,6 +3582,7 @@
       ],
       "definition": "An append-only public or private log of signatures or certificates that can be audited.",
       "note": "Makes every signature visible, so a misused identity can be detected.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:13.4.4",
       "term": "Transparency log"
     },
@@ -3469,6 +3594,7 @@
         "SSD": "The initial assessment of a finding to confirm validity, applicability and class."
       },
       "definition": "The quick decision on what happens next with a proposal or a use.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:5.3",
       "term": "Triage"
     },
@@ -3478,6 +3604,7 @@
       ],
       "definition": "A question whose yes answer means a change needs a threat model.",
       "note": "Decides which changes need a threat model, so modelling follows change rather than calendar.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:4.1.3",
       "term": "Trigger question"
     },
@@ -3488,6 +3615,7 @@
       ],
       "definition": "The conditions under which a cloud role accepts a federated token, such as repository and branch.",
       "note": "Restricts which repository, branch and environment may assume a role; the weak point of federation.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:15.3.2",
       "term": "Trust policy"
     },
@@ -3497,6 +3625,7 @@
       ],
       "definition": "A reusable, platform-owned pipeline definition that builds, signs and attests artefacts.",
       "note": "Owned by the platform team; teams call it rather than copy it.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:13.6",
       "term": "Trusted build template"
     },
@@ -3511,6 +3640,7 @@
       "not_confused_with": [
         "package-hallucination"
       ],
+      "reviewed": "2027-01-01",
       "source": "book:SSD:12.4.2",
       "term": "Typosquatting"
     },
@@ -3537,6 +3667,7 @@
       ],
       "definition": "A runtime rule that blocks exploitation of a vulnerability until the code is fixed.",
       "note": "Blocks exploitation at run time until the code fix is deployed.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:19.3.1",
       "term": "Virtual patch"
     },
@@ -3563,6 +3694,7 @@
         "virtual-patch"
       ],
       "note": "Buys time; the fix still has to follow.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:20.3.2",
       "term": "Mitigation (vulnerability)"
     },
@@ -3572,6 +3704,7 @@
       ],
       "definition": "Untrusted input interpolated into pipeline scripts, letting an attacker run commands in the pipeline.",
       "note": "Untrusted titles or branch names reach a shell; a workflow linter finds the pattern.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:15.4.4",
       "term": "Workflow injection"
     },
