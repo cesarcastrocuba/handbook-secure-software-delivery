@@ -671,6 +671,16 @@
       "title": "Widespread Supply Chain Compromise Impacting npm Ecosystem",
       "year": 2025
     },
+    "cisa-2026-sbom-minimum-elements": {
+      "accessed": "2027-01-01",
+      "citation": "Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026 Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.",
+      "kind": "guideline",
+      "label": "SBOM minimum elements",
+      "reviewed": "2027-01-01",
+      "title": "2026 Minimum Elements for a Software Bill of Materials (SBOM)",
+      "url": "https://www.cyber.gov.au/publication/2026-minimum-elements-for-a-software-bill-of-materials-sbom",
+      "year": 2026
+    },
     "cisa-fbi-2024-secure-by-demand": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.",
       "kind": "guideline",
@@ -1207,13 +1217,6 @@
       "reviewed": "2027-01-01",
       "title": "Kubernetes Hardening Guide",
       "year": 2022
-    },
-    "ntia-2021-sbom-minimum-elements": {
-      "citation": "National Telecommunications and Information Administration. *The Minimum Elements for a Software Bill of Materials (SBOM)*. 2021.",
-      "kind": "guideline",
-      "label": "NTIA minimum elements",
-      "title": "The Minimum Elements for a Software Bill of Materials (SBOM)",
-      "year": 2021
     },
     "ogsp-2025-owasp-top-10": {
       "aliases": [

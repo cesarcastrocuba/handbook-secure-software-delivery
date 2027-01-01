@@ -94,7 +94,7 @@ references:
     - ict-scrm-2024-software-acquisition-guide
     - in-toto-attestation-framework
     - spdx-2024-spdx-specification-3
-    - ntia-2021-sbom-minimum-elements
+    - cisa-2026-sbom-minimum-elements
     - newman-2022-sigstore-software-signing
     - nsa-cisa-2023-defending-ci-cd
     - csaf-2-0
@@ -429,7 +429,7 @@ further_reading:
     ch14:
     - spdx-2024-spdx-specification-3
     - ecma-424
-    - ntia-2021-sbom-minimum-elements
+    - cisa-2026-sbom-minimum-elements
     - cisa-2023-sbom-types
     - cisa-2023-vex-minimum-requirements
     - csaf-2-0

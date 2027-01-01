@@ -161,8 +161,8 @@ sibling security books.
   2024.
 - in-toto project. *in-toto Attestation Framework*. Current specification.
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
-- National Telecommunications and Information Administration. *The Minimum Elements for a Software
-  Bill of Materials (SBOM)*. 2021.
+- Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026
+  Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.
 - Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody". *ACM
   Conference on Computer and Communications Security*, 2022.
 - NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*. 2023.

@@ -67,7 +67,7 @@ edition before relying on a specific clause.
 | [Sigstore]{source=sigstore} | Sigstore project, current | Keyless signing and transparency log | 13 |
 | [SPDX]{source=spdx-2024-spdx-specification-3} | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
 | [CycloneDX]{source=ecma-424} | Ecma International, ECMA-424, 2nd edition (2025) | SBOM, VEX and ML-BOM format | 10, 14 |
-| [Minimum elements for an SBOM]{source=ntia-2021-sbom-minimum-elements} | NTIA (2021) | Baseline SBOM content | 14 |
+| [Minimum elements for an SBOM]{source=cisa-2026-sbom-minimum-elements} | CISA, NSA, FBI and international partners (2026) | Baseline SBOM content | 14 |
 | [VEX minimum requirements]{source=cisa-2023-vex-minimum-requirements} | CISA (2023) | Exploitability statements | 14 |
 | [CSAF]{source=csaf-2-0} | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |
 | [OpenSSF Scorecard]{source=openssf-scorecard} | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |

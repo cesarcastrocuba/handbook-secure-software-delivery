@@ -111,10 +111,11 @@ SBOM to be useful.
 
 **Purpose.** Minimum elements give producers and consumers a shared baseline for what an SBOM must contain.
 
-**What it includes.** The 2021 minimum elements published by the US NTIA: supplier name, component name,
-version, other unique identifiers, dependency relationships, author of the SBOM data and timestamp, together
-with automation support and practices such as frequency and depth; and a 2025 update proposed by CISA that
-adds fields such as component hashes, licence, the generating tool and the generation context.
+**What it includes.** The [2026 minimum elements]{source=cisa-2026-sbom-minimum-elements}, published in July 2026 by CISA with the NSA, the FBI and
+15 agencies of other countries, which replace the 2021 NTIA baseline: for each component its producer,
+name, version, identifiers, hash, licence and dependency relationships; for the SBOM itself its author and
+the author's signature, a timestamp, its version, its data format and the tool and context that generated it;
+and practices such as frequency, depth and distribution.
 
 **Why it is needed.** SBOMs that omit versions, identifiers or relationships cannot be matched reliably
 against vulnerability data.
@@ -801,8 +802,8 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
 - Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition (CycloneDX
   1.7), December 2025.
-- National Telecommunications and Information Administration. *The Minimum Elements for a Software
-  Bill of Materials (SBOM)*. 2021.
+- Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026
+  Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.
 - CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
 - CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
 - OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.
