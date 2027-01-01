@@ -34,7 +34,7 @@ handler that parses untrusted data, and write systematic tests that call every e
 
 Dynamic application security testing (DAST) sends requests to a running application and analyses the
 responses for signs of weakness. Moving it from a pre-release event into pipelines changes how it must
-be configured, what it can find and how its results are handled. This section covers that move.
+be configured, what it can find and how its results are handled. This section covers that move. Figure 8.1 shows passive and active dynamic scanning in the pipeline.
 
 ![Figure 8.1 — Passive and active dynamic scanning in the pipeline](../../assets/diagrams/rendered/ch08-dast-pipeline.png){#fig-8-1 width="100%"}
 
@@ -172,7 +172,7 @@ Choose where active dynamic scans run.
 Interactive application security testing (IAST) places an agent inside the running application to
 observe how data flows through code during tests. Runtime application self-protection (RASP) uses
 similar instrumentation in production to detect and block attacks. This section explains both, where
-they help and their costs.
+they help and their costs. Figure 8.2 shows which testing technique finds which vulnerability class.
 
 ![Figure 8.2 — Which testing technique finds which vulnerability class](../../assets/diagrams/rendered/ch08-testing-portfolio.png){#fig-8-2 width="100%"}
 
@@ -318,7 +318,7 @@ APIs are now the main attack surface of most applications. Mobile apps, single-p
 partners and internal services all talk through them, and attackers do too. API weaknesses differ from
 classic web weaknesses: they are more often about authorization and data exposure than about injection.
 This section covers how to test APIs systematically. The architecture of API security is covered in the
-[*Security Architecture Handbook*]({SEC:17.2}).
+[*Security Architecture Handbook*]({SEC:17.2}). Figure 8.3 illustrates building the API inventory from three sources.
 
 ![Figure 8.3 — Building the API inventory from three sources](../../assets/diagrams/rendered/ch08-api-inventory.png){#fig-8-3 width="100%"}
 
@@ -475,7 +475,7 @@ Choose the source of truth for API testing.
 Fuzzing feeds a program large numbers of generated inputs, often millions, and watches for crashes,
 hangs and other failures. It finds defects that humans and other tools rarely find, especially in code
 that parses complex input. This section covers how fuzzing works, where to apply it and how to run it
-continuously.
+continuously. Figure 8.4 shows the coverage-guided fuzzing loop.
 
 ![Figure 8.4 — The coverage-guided fuzzing loop](../../assets/diagrams/rendered/ch08-fuzzing-loop.png){#fig-8-4 width="100%"}
 
@@ -772,7 +772,7 @@ number for authenticated customers, a list operation that returned other custome
 parameter was empty, and a carrier operation that allowed any carrier to read any delivery. All were fixed
 within two sprints. The team replaced sequential order numbers in external interfaces with random
 identifiers, kept the old numbers for customer service display only, and added the gate that fails the
-pipeline when an operation has no entry in the model.
+pipeline when an operation has no entry in the model. Figure 8.5 shows authorization tests generated from the order API model.
 
 ![Figure 8.5 — Authorization tests generated from the order API model](../../assets/diagrams/rendered/ch08-order-bola.png){#fig-8-5 width="100%"}
 

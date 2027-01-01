@@ -36,7 +36,7 @@ finding into the same backlog as other work, and retest so that evidence shows f
 The value of a penetration test is decided before it starts. A test scoped to a system that has not
 changed, or one that excludes the components attackers would actually target, produces a clean report
 and false comfort. This section covers how to choose what to test, how to brief testers and how to agree
-the rules that keep testing safe and legal.
+the rules that keep testing safe and legal. Figure 9.1 illustrates scoping a test with a fixed core and a variable part.
 
 ![Figure 9.1 — Scoping a test with a fixed core and a variable part](../../assets/diagrams/rendered/ch09-scope-core-variable.png){#fig-9-1 width="100%"}
 
@@ -175,7 +175,7 @@ Choose how penetration tests are scoped.
 Penetration testing is a craft, but it benefits from method. Published methodologies give structure, make
 results comparable and help the organization judge whether a test was thorough. Different questions also
 need different kinds of test. This section covers methodologies, test types, how to judge the quality of
-a test, and tests of resistance to reverse engineering.
+a test, and tests of resistance to reverse engineering. Figure 9.2 illustrates choosing the kind of test for the question.
 
 ![Figure 9.2 — Choosing the kind of test for the question](../../assets/diagrams/rendered/ch09-test-types.png){#fig-9-2 width="100%"}
 
@@ -368,7 +368,7 @@ Choose the kind of test for a question.
 
 People outside the organization find vulnerabilities in its products and services, whether invited or
 not. A vulnerability disclosure policy tells them how to report safely; a bug bounty programme pays them
-for valid findings. This section covers both, in the order an organization should adopt them.
+for valid findings. This section covers both, in the order an organization should adopt them. Figure 9.3 illustrates adopting disclosure and bounty in order.
 
 ![Figure 9.3 — Adopting disclosure and bounty in order](../../assets/diagrams/rendered/ch09-disclosure-ladder.png){#fig-9-3 width="100%"}
 
@@ -510,7 +510,7 @@ Choose how to receive outside reports.
 A finding that is not fixed is only a record of risk. Penetration test reports and bounty findings often
 sit in documents and inboxes, separate from the backlogs where teams plan work. This section covers how
 to turn human findings into tracked work with the same discipline as automated findings, and how to learn
-from them.
+from them. Figure 9.4 shows human findings flowing into one backlog and back into the programme.
 
 ![Figure 9.4 — Human findings flowing into one backlog and back into the programme](../../assets/diagrams/rendered/ch09-findings-backlog.png){#fig-9-4 width="100%"}
 
@@ -791,7 +791,7 @@ payments and accounts moved to April, leaving months to fix findings before the 
 covered the significant changes made over the year, scoped from threat models. The public bounty ran
 continuously. In September, a short, focused test verified the changes made for the sale, such as a new
 queue for traffic peaks and new promotion types, and retested open high findings. All findings were
-imported into the findings store and tracked with the same timeframes as other work.
+imported into the findings store and tracked with the same timeframes as other work. Figure 9.5 shows human testing spread across the year before the sale.
 
 ![Figure 9.5 — Human testing spread across the year before the sale](../../assets/diagrams/rendered/ch09-pentest-calendar.png){#fig-9-5 width="100%"}
 

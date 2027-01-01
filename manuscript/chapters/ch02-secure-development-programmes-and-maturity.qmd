@@ -32,7 +32,7 @@ security champions protected time, a clear mandate and a community.
 ## 2.1 The Secure Software Development Framework {#sec-ssdf}
 
 The [SSDF]{source=nist-2022-secure-software-development}, introduced in Chapter 1, is the most widely referenced statement of secure development
-outcomes. This section looks at its structure, how organizations use it and where it stops.
+outcomes. This section looks at its structure, how organizations use it and where it stops. Figure 2.1 shows the four practice groups of the SSDF.
 
 ![Figure 2.1 — The four practice groups of the SSDF](../../assets/diagrams/rendered/ch02-ssdf-groups.png){#fig-2-1 width="100%"}
 
@@ -196,6 +196,8 @@ Choose the depth of an SSDF assessment.
 
 The OWASP Software Assurance Maturity Model ([SAMM]{source=owasp-samm-2}) is an open maturity model for software security. It
 answers the questions the [SSDF]{source=nist-2022-secure-software-development} leaves open: how well is each practice done, and what is the next step?
+
+Figure 2.2 shows the business functions of OWASP SAMM.
 
 ![Figure 2.2 — The business functions of OWASP SAMM](../../assets/diagrams/rendered/ch02-samm-model.png){#fig-2-2 width="100%"}
 
@@ -495,7 +497,7 @@ Choose how to compare the programme with peers.
 ## 2.4 Building the Programme Roadmap {#sec-programme-roadmap}
 
 An assessment is useful only if it becomes a funded plan. This section turns gaps into a roadmap that
-leadership will fund and teams can follow.
+leadership will fund and teams can follow. Figure 2.3 illustrates sequencing initiatives in three phases.
 
 ![Figure 2.3 — Sequencing initiatives in three phases](../../assets/diagrams/rendered/ch02-roadmap-phases.png){#fig-2-3 width="100%"}
 
@@ -639,7 +641,7 @@ Choose how to fund the programme.
 
 Specialists cannot be present in every team. Security champions are developers, testers or engineers
 who take a security role within their own team. This section covers how to make the role work and
-how to train everyone else.
+how to train everyone else. Figure 2.4 shows the security champion between the team, the community and specialists.
 
 ![Figure 2.4 — The security champion between the team, the community and specialists](../../assets/diagrams/rendered/ch02-champions.png){#fig-2-4 width="100%"}
 
@@ -797,7 +799,7 @@ security requirements and defect management. Targets were set for nine streams, 
 and level 3 for secure build because of the payment service. The 22 gaps, which are the streams below
 level 2, nine with a target and 13 without, were grouped into six
 initiatives and sequenced in three phases of six months. A mapping to the SSDF showed which initiatives
-closed attestation gaps, which allowed the retailer to give the partner a dated plan of action.
+closed attestation gaps, which allowed the retailer to give the partner a dated plan of action. Figure 2.5 shows current and target SAMM maturity for the commerce product line.
 
 ![Figure 2.5 — Current and target SAMM maturity for the commerce product line](../../assets/diagrams/rendered/ch02-samm-targets.png){#fig-2-5 width="100%"}
 

@@ -35,7 +35,7 @@ which vulnerabilities matter, and meet regulatory obligations as a by-product of
 
 An SBOM is useful only if machines can read it and people agree on what it contains. Two formats dominate,
 each with a long history and broad tool support. This section describes what an SBOM contains, the main
-formats and the minimum elements that public guidance expects.
+formats and the minimum elements that public guidance expects. Figure 14.1 shows what an SBOM records.
 
 ![Figure 14.1 — What an SBOM records](../../assets/diagrams/rendered/ch14-sbom-content.png){#fig-14-1 width="100%"}
 
@@ -173,7 +173,7 @@ Choose which SBOM formats to produce.
 
 An SBOM can describe software at different stages: as designed, as written, as built, as deployed or as
 running. Each stage sees different things. This section covers when and how to generate SBOMs so that they
-are accurate, complete and connected to the artefacts they describe.
+are accurate, complete and connected to the artefacts they describe. Figure 14.2 shows SBOMs across the lifecycle feeding one inventory.
 
 ![Figure 14.2 — SBOMs across the lifecycle feeding one inventory](../../assets/diagrams/rendered/ch14-sbom-lifecycle.png){#fig-14-2 width="100%"}
 
@@ -322,7 +322,7 @@ Choose when SBOMs are generated.
 An SBOM tells consumers which components are present; vulnerability databases tell them which components
 have known vulnerabilities. Neither tells them whether a vulnerability actually affects the product. VEX
 documents and security advisories fill that gap. This section covers what they contain, how to produce them
-and how to use them.
+and how to use them. Figure 14.3 illustrates producing a VEX statement.
 
 ![Figure 14.3 — Producing a VEX statement](../../assets/diagrams/rendered/ch14-vex-flow.png){#fig-14-3 width="100%"}
 
@@ -465,7 +465,7 @@ Choose how VEX statements are published.
 
 The organization runs software it did not build: commercial applications, appliances, libraries from vendors,
 software-as-a-service agents. Supplier SBOMs extend the inventory to them. This section covers how to request,
-validate, store and use SBOMs from suppliers.
+validate, store and use SBOMs from suppliers. Figure 14.4 illustrates consuming supplier SBOMs.
 
 ![Figure 14.4 — Consuming supplier SBOMs](../../assets/diagrams/rendered/ch14-supplier-sbom.png){#fig-14-4 width="100%"}
 
@@ -745,7 +745,7 @@ rehearsed quarterly with a recent real vulnerability. Six months later, a critic
 a widely used XML processing library. Within 40 minutes, the inventory showed 23 production images containing
 affected versions, 9 of them in checkout, and 2 supplied products; VEX analysis by the end of the day classified
 14 images as not affected because the vulnerable feature was disabled, and the remaining 9 were patched within
-three days.
+three days. Figure 14.5 shows the path from vulnerability announcement to owners in under an hour.
 
 ![Figure 14.5 — From vulnerability announcement to owners in under an hour](../../assets/diagrams/rendered/ch14-are-we-affected.png){#fig-14-5 width="100%"}
 

@@ -35,7 +35,7 @@ as a secret store, and give apply pipelines narrowly scoped, federated identitie
 
 Infrastructure code can be wrong in ways that application code cannot: one line can make a database public,
 grant administrator rights to every workload or disable logging for an account. This section describes the
-main threats and the most common misconfigurations.
+main threats and the most common misconfigurations. Figure 16.1 shows apply pipelines separated by layer.
 
 ![Figure 16.1 — Apply pipelines separated by layer](../../assets/diagrams/rendered/ch16-apply-layers.png){#fig-16-1 width="100%"}
 
@@ -185,7 +185,7 @@ Choose how apply pipelines are scoped.
 
 Infrastructure code can be checked before it is applied, which is far cheaper than finding problems in running
 infrastructure. This section covers static scanning of IaC, plan-based checks, testing infrastructure behaviour and
-how to integrate these into the delivery flow.
+how to integrate these into the delivery flow. Figure 16.2 shows checks on an infrastructure change from source to runtime.
 
 ![Figure 16.2 — Checks on an infrastructure change from source to runtime](../../assets/diagrams/rendered/ch16-iac-checks.png){#fig-16-2 width="100%"}
 
@@ -330,7 +330,7 @@ Choose where IaC policy is evaluated.
 
 Infrastructure code describes intended state. Real infrastructure can diverge from it through manual changes,
 automated processes or attacks. This section covers how to detect and prevent drift and how immutable
-infrastructure makes change safer.
+infrastructure makes change safer. Figure 16.3 illustrates detecting and resolving drift.
 
 ![Figure 16.3 — Detecting and resolving drift](../../assets/diagrams/rendered/ch16-drift.png){#fig-16-3 width="100%"}
 
@@ -463,7 +463,7 @@ Choose how drift is handled.
 
 Scanning catches mistakes; good modules prevent them. A secure module packages a resource or pattern with the
 organization's standards built in, so that teams get a secure configuration by default. This section covers how
-to design, publish and govern secure modules as part of golden paths.
+to design, publish and govern secure modules as part of golden paths. Figure 16.4 shows a golden path built on secure modules.
 
 ![Figure 16.4 — A golden path built on secure modules](../../assets/diagrams/rendered/ch16-golden-path.png){#fig-16-4 width="100%"}
 
@@ -736,7 +736,7 @@ services, as described in Section 16.4. Plan-based policy checks blocked the fiv
 16.2 for all infrastructure, whether module-based or custom. Existing resources were migrated team by team, using the
 IaC tool's import features to adopt resources into module-managed state without recreating them. Each migration
 pull request showed a plan with no destructive changes. Apply pipelines were split by layer and environment, with
-federated identities limited to each team's resources, and state moved to protected per-layer storage.
+federated identities limited to each team's resources, and state moved to protected per-layer storage. Figure 16.5 shows secure modules and policy checks in the landing zone.
 
 ![Figure 16.5 — Secure modules and policy checks in the landing zone](../../assets/diagrams/rendered/ch16-landing-zone-modules.png){#fig-16-5 width="100%"}
 

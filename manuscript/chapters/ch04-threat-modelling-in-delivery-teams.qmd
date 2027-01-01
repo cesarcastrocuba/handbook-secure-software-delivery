@@ -34,7 +34,7 @@ than the number of diagrams.
 
 The classic threat model is a substantial document produced at design time. Delivery teams need
 something smaller and more frequent. This section describes the four questions at the heart of every
-technique and how to apply them continuously.
+technique and how to apply them continuously. Figure 4.1 shows the four questions applied to a change, starting from the living model.
 
 ![Figure 4.1 — The four questions applied to a change, starting from the living model](../../assets/diagrams/rendered/ch04-change-model-loop.png){#fig-4-1 width="100%"}
 
@@ -169,7 +169,7 @@ Choose the unit of threat modelling.
 ## 4.2 Techniques and When to Use Them {#sec-threat-modelling-techniques}
 
 The question "what can go wrong?" can be answered with many techniques. Each finds some kinds of
-threats well and others poorly. This section compares the main techniques and helps teams choose.
+threats well and others poorly. This section compares the main techniques and helps teams choose. Figure 4.2 illustrates choosing a technique by the main concern of the change.
 
 ![Figure 4.2 — Choosing a technique by the main concern of the change](../../assets/diagrams/rendered/ch04-technique-choice.png){#fig-4-2 width="100%"}
 
@@ -330,7 +330,7 @@ Choose the depth of threat analysis for a change.
 
 If a threat model is a document, it ages like a document. If it is code, it can be reviewed, versioned,
 tested and generated alongside the system it describes. This section covers the approaches and their
-limits.
+limits. Figure 4.3 shows a threat model as code, from model file to tests.
 
 ![Figure 4.3 — A threat model as code, from model file to tests](../../assets/diagrams/rendered/ch04-model-as-code.png){#fig-4-3 width="100%"}
 
@@ -462,7 +462,7 @@ Choose how threat models are stored and maintained.
 ## 4.4 Modelling APIs, Events and AI Features {#sec-modelling-apis-events-ai}
 
 Modern systems are made of APIs, asynchronous events and, increasingly, AI components. Each brings
-threats that classic web application models underweight. This section gives specific prompts for each.
+threats that classic web application models underweight. This section gives specific prompts for each. Figure 4.4 shows threat prompts for APIs, events, AI features and third parties in a reusable library.
 
 ![Figure 4.4 — Threat prompts for APIs, events, AI features and third parties in a reusable library](../../assets/diagrams/rendered/ch04-threat-prompts.png){#fig-4-4 width="100%"}
 
@@ -755,7 +755,7 @@ team limited code sign-in to accounts with a phone number verified for at least 
 second factor for changes to email, password or payment methods after a code sign-in. Abuse cases found
 "SMS pumping", where attackers trigger large volumes of messages to premium numbers to earn revenue
 share, which led to per-number, per-account and per-country limits and a daily spending cap with the
-provider. The session produced 12 mitigations, each linked to a backlog item and a test.
+provider. The session produced 12 mitigations, each linked to a backlog item and a test. Figure 4.5 shows threats found in the text message sign-in change.
 
 ![Figure 4.5 — Threats found in the text message sign-in change](../../assets/diagrams/rendered/ch04-sms-signin-change.png){#fig-4-5 width="100%"}
 

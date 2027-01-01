@@ -35,7 +35,7 @@ closed on errors, and keep a short coding standard per language family that tool
 A vulnerability class is a family of weaknesses with a common cause, such as mixing code and data or
 trusting a value the attacker controls. Working at the level of classes rather than individual bugs
 lets an organization invest once and prevent many future defects. This section explains how to use the
-public catalogues of weaknesses and how to trace each class to the design decision that allows it.
+public catalogues of weaknesses and how to trace each class to the design decision that allows it. Figure 5.1 shows vulnerability classes traced to root causes and structural remedies.
 
 ![Figure 5.1 — Vulnerability classes traced to root causes and structural remedies](../../assets/diagrams/rendered/ch05-root-causes.png){#fig-5-1 width="100%"}
 
@@ -209,7 +209,7 @@ Choose how to respond to a recurring vulnerability class.
 About two thirds of serious vulnerabilities in large codebases written in C and C++ have been memory
 safety defects, according to analyses published by several major software producers. Memory-safe
 languages remove most of these by design. This section covers how to decide where memory safety matters,
-how to choose languages for new code, and how to reduce risk in code that will stay unsafe.
+how to choose languages for new code, and how to reduce risk in code that will stay unsafe. Figure 5.2 shows the three moves of a memory safety roadmap.
 
 ![Figure 5.2 — The three moves of a memory safety roadmap](../../assets/diagrams/rendered/ch05-memory-roadmap.png){#fig-5-2 width="100%"}
 
@@ -363,7 +363,7 @@ Choose how to handle a memory-unsafe component.
 Modern web frameworks prevent many vulnerability classes when they are used as intended: templates
 encode output, object-relational mappers parameterize queries, and session libraries set secure cookie
 flags. Vulnerabilities appear where developers bypass these defaults or where defaults are weak. This
-section covers how to choose frameworks, keep their protections on and make bypasses visible.
+section covers how to choose frameworks, keep their protections on and make bypasses visible. Figure 5.3 shows safe defaults with a visible, reviewed exception path.
 
 ![Figure 5.3 — Safe defaults with a visible, reviewed exception path](../../assets/diagrams/rendered/ch05-safe-defaults.png){#fig-5-3 width="100%"}
 
@@ -508,7 +508,7 @@ Errors are where assumptions break. A service that handles the expected path cor
 unexpected condition, skip an authorization check, leak a stack trace, leave a transaction half-done or
 fall back to an insecure mode. The [OWASP Top 10:2025]{source=owasp-top-10-2025} lists mishandling of exceptional conditions as its
 own category. This section covers how to design error handling that fails closed and reveals nothing
-useful to attackers.
+useful to attackers. Figure 5.4 illustrates failing closed when the authorization decision does not arrive.
 
 ![Figure 5.4 — Failing closed when the authorization decision does not arrive](../../assets/diagrams/rendered/ch05-fail-closed.png){#fig-5-4 width="100%"}
 
@@ -813,7 +813,7 @@ database driver's raw query interface; at first it reported only, so that migrat
 without blocking delivery. The team migrated the call sites over two quarters, starting with the
 endpoints reachable from outside the staff network, and switched the rule to blocking once the count
 reached zero. Suppressions required a reason, an expiry date and approval from the champion, recorded in
-the repository.
+the repository. Figure 5.5 illustrates removing string-built SQL from the order service.
 
 ![Figure 5.5 — Removing string-built SQL from the order service](../../assets/diagrams/rendered/ch05-injection-removal.png){#fig-5-5 width="100%"}
 

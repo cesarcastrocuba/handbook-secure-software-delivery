@@ -40,7 +40,7 @@ works.
 The idea that security must be built into software rather than inspected into it is decades old.
 What has changed is the shape of the process it is built into. This section traces the move from a
 phase-based secure development lifecycle to secure delivery and states what secure delivery
-produces.
+produces. Figure 1.1 shows the four assurances of secure delivery.
 
 ![Figure 1.1 — The four assurances of secure delivery](../../assets/diagrams/rendered/ch01-four-assurances.png){#fig-1-1 width="100%"}
 
@@ -194,7 +194,7 @@ Choose the backbone of the secure delivery approach.
 
 Production systems are usually the best-protected part of an estate. The systems that build them are
 often not, although they hold the keys to production and the power to change what runs there. This
-section describes the delivery system, the attacks against it and how to reason about its trust.
+section describes the delivery system, the attacks against it and how to reason about its trust. Figure 1.2 shows components of a delivery system and the pipeline at its centre.
 
 ![Figure 1.2 — Components of a delivery system and the pipeline at its centre](../../assets/diagrams/rendered/ch01-delivery-system.png){#fig-1-2 width="100%"}
 
@@ -340,7 +340,7 @@ Choose how to manage the delivery system's security.
 "Shift left" became the slogan of application security: find problems earlier, when they are
 cheaper to fix. It is half of the picture. Some problems can only be seen in production, and some
 early checks cost more than they return. This section places security activities along the delivery
-flow by the quality of the feedback they give.
+flow by the quality of the feedback they give. Figure 1.3 illustrates placing security checks along the delivery flow.
 
 ![Figure 1.3 — Placing security checks along the delivery flow](../../assets/diagrams/rendered/ch01-shift-left-right.png){#fig-1-3 width="100%"}
 
@@ -476,7 +476,7 @@ Choose where a slow or noisy security check runs.
 
 Security that depends on every engineer making the right choice every time fails at scale. Secure by
 design and secure by default move the right choice into the design of products, frameworks and
-platforms. This section explains the principles and what they demand of a delivery organization.
+platforms. This section explains the principles and what they demand of a delivery organization. Figure 1.4 shows the path from secure by design principles to the paved road.
 
 ![Figure 1.4 — From secure by design principles to the paved road](../../assets/diagrams/rendered/ch01-secure-defaults.png){#fig-1-4 width="100%"}
 
@@ -603,7 +603,7 @@ Choose how to address a recurring vulnerability class.
 ## 1.5 Shared Responsibilities Across Teams {#sec-shared-responsibilities}
 
 Secure delivery involves product teams, the platform team, security specialists and suppliers. When
-responsibilities are implicit, each assumes another covers a control. This section divides them.
+responsibilities are implicit, each assumes another covers a control. This section divides them. Figure 1.5 shows shared responsibilities gathered in one responsibility matrix.
 
 ![Figure 1.5 — Shared responsibilities gathered in one responsibility matrix](../../assets/diagrams/rendered/ch01-raci.png){#fig-1-5 width="100%"}
 
@@ -764,7 +764,7 @@ on 27 of 40 repositories, no SBOM or provenance for any artefact, and a dependen
 only as a wiki page. On the positive side, all services used the shared service template, which already
 enforced authentication and structured logging. The team ranked the gaps by the threat classes of
 Section 1.2 and produced a 12-month plan: federation for all pipeline identities and ephemeral runners
-first, then branch and workflow protection, then a curated registry, SBOM and provenance.
+first, then branch and workflow protection, then a curated registry, SBOM and provenance. Figure 1.6 shows paths to production in the checkout delivery system.
 
 ![Figure 1.6 — Paths to production in the checkout delivery system](../../assets/diagrams/rendered/ch01-checkout-delivery-paths.png){#fig-1-6 width="100%"}
 

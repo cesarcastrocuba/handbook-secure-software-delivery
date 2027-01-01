@@ -38,7 +38,7 @@ log and review everything the platform does.
 Before hardening a pipeline, it helps to know how it can be attacked. A pipeline has entry points, privileges
 and assets like any system, and a threat model of it reveals risks that are invisible when the pipeline is seen
 only as plumbing. This section applies the threat modelling of
-[Chapter 4](ch04-threat-modelling-in-delivery-teams.qmd) to the delivery system.
+[Chapter 4](ch04-threat-modelling-in-delivery-teams.qmd) to the delivery system. Figure 15.1 shows entry points into a pipeline job and what it can reach.
 
 ![Figure 15.1 — Entry points into a pipeline job and what it can reach](../../assets/diagrams/rendered/ch15-pipeline-attack-surface.png){#fig-15-1 width="100%"}
 
@@ -187,7 +187,7 @@ Choose who owns the delivery platform's security.
 
 Runners are the machines that execute pipeline jobs. Every job runs code: the organization's, its
 dependencies' and, for pull requests, possibly an attacker's. How runners are isolated determines whether one
-job can affect another, steal its secrets or reach systems it should not. This section covers runner design.
+job can affect another, steal its secrets or reach systems it should not. This section covers runner design. Figure 15.2 shows runner groups as trust zones.
 
 ![Figure 15.2 — Runner groups as trust zones](../../assets/diagrams/rendered/ch15-runner-groups.png){#fig-15-2 width="100%"}
 
@@ -339,7 +339,7 @@ Choose the runner model.
 Pipelines need to authenticate to cloud providers, registries, clusters and other services. Traditionally they
 did so with stored secrets: access keys, tokens, passwords. Workload identity federation replaces these with
 short-lived tokens issued on demand, tied to the specific repository, workflow and environment. This section
-covers how to design pipeline identity.
+covers how to design pipeline identity. Figure 15.3 shows workload identity federation for a pipeline job.
 
 ![Figure 15.3 — Workload identity federation for a pipeline job](../../assets/diagrams/rendered/ch15-federation.png){#fig-15-3 width="100%"}
 
@@ -483,7 +483,7 @@ Choose how deployment to production is authorized.
 
 Source control is where the delivery system begins. Its settings decide who can change code, which changes
 need review and whether history can be rewritten. An attacker who can change those settings can remove every
-control downstream. This section covers protecting the source control platform and its repositories.
+control downstream. This section covers protecting the source control platform and its repositories. Figure 15.4 shows source control protections around the default branch.
 
 ![Figure 15.4 — Source control protections around the default branch](../../assets/diagrams/rendered/ch15-source-control.png){#fig-15-4 width="100%"}
 
@@ -636,7 +636,7 @@ Choose where branch protection is configured.
 
 Even with federation, pipelines still need some secrets: tokens for services that do not support federation,
 credentials for test environments, API keys for third parties. How these are stored, scoped, exposed and rotated
-determines how much damage a compromised job can do. This section covers secrets management in pipelines.
+determines how much damage a compromised job can do. This section covers secrets management in pipelines. Figure 15.5 illustrates remaining pipeline secrets, retrieved at run time and rotated.
 
 ![Figure 15.5 — Remaining pipeline secrets, retrieved at run time and rotated](../../assets/diagrams/rendered/ch15-pipeline-secrets.png){#fig-15-5 width="100%"}
 
@@ -787,7 +787,7 @@ workflow files in all 40 repositories. Third, pull request builds were moved to 
 secrets, and shared runners were replaced by ephemeral ones. Fourth, the 14 long-lived cloud credentials were
 replaced by federated roles generated from templates, except three for a legacy registry. Fifth, remaining secrets moved to the external secrets
 manager. Throughout, repositories adopted the shared build and deployment templates, which carried most of the new
-controls.
+controls. Figure 15.6 shows trust zones of the hardened checkout delivery platform.
 
 ![Figure 15.6 — Trust zones of the hardened checkout delivery platform](../../assets/diagrams/rendered/ch15-hardened-platform.png){#fig-15-6 width="100%"}
 

@@ -34,7 +34,7 @@ owners and expiry; and release policies like software, from warn to enforce, wit
 
 A policy engine evaluates structured input, such as a plan, a manifest or a request, against rules written in a
 policy language and returns a decision. Choosing engines and languages, and keeping their number small, shapes how
-maintainable the organization's guardrails will be. This section covers the main options and how to choose.
+maintainable the organization's guardrails will be. This section covers the main options and how to choose. Figure 17.1 shows the policy repository feeds versioned bundles to every engine.
 
 ![Figure 17.1 — The policy repository feeds versioned bundles to every engine](../../assets/diagrams/rendered/ch17-policy-repo.png){#fig-17-1 width="100%"}
 
@@ -202,7 +202,7 @@ Choose the policy engine strategy.
 ## 17.2 Guardrails at Commit, Build, Deploy and Run {#sec-guardrails-stages}
 
 A guardrail is most useful where it gives feedback early and where it cannot be bypassed. These are often different
-places. This section describes the enforcement points along the delivery flow and how to place each rule.
+places. This section describes the enforcement points along the delivery flow and how to place each rule. Figure 17.2 shows one policy bundle enforced at four points in delivery.
 
 ![Figure 17.2 — One policy bundle enforced at four points in delivery](../../assets/diagrams/rendered/ch17-enforcement-points.png){#fig-17-2 width="100%"}
 
@@ -341,7 +341,7 @@ Choose where a production-critical rule is enforced.
 
 Admission control is the mechanism by which a runtime platform, most commonly Kubernetes, evaluates requests to create
 or change resources before accepting them. It is the strongest guardrail for workloads, and also one that can stop
-production if misconfigured. This section covers how to use it well.
+production if misconfigured. This section covers how to use it well. Figure 17.3 shows admission control phases for a workload request.
 
 ![Figure 17.3 — Admission control phases for a workload request](../../assets/diagrams/rendered/ch17-admission.png){#fig-17-3 width="100%"}
 
@@ -478,7 +478,7 @@ Choose how Kubernetes admission rules are implemented.
 
 Every policy will meet a legitimate case it did not anticipate. How exceptions are granted determines whether policy as
 code remains trusted or becomes a source of friction and workarounds. This section describes handling exceptions as
-code: reviewed, owned, scoped and expiring.
+code: reviewed, owned, scoped and expiring. Figure 17.4 shows policy exceptions as code, approved by risk level and expiring automatically.
 
 ![Figure 17.4 — Policy exceptions as code, approved by risk level and expiring automatically](../../assets/diagrams/rendered/ch17-exceptions-as-code.png){#fig-17-4 width="100%"}
 
@@ -753,7 +753,7 @@ policies, each mapped to its standard in the policy repository and tested. Stand
 impact and readiness, starting with those with fewest existing violations. Each policy ran two weeks in audit, two weeks
 in warn and then enforced, with a dashboard of affected resources by owner. Exceptions were recorded as code with expiry.
 The last wave, network policy for every namespace, needed a new egress gateway module before enforcement, as described
-in Section 17.4.
+in Section 17.4. Figure 17.5 shows how each wave of policies moves from audit to warn to enforce.
 
 ![Figure 17.5 — Each wave of policies moves from audit to warn to enforce](../../assets/diagrams/rendered/ch17-warn-to-enforce.png){#fig-17-5 width="100%"}
 

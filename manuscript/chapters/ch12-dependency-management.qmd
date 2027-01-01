@@ -35,7 +35,7 @@ tools enforce.
 
 Every dependency is a long-term commitment. Once code relies on a package, removing it costs effort,
 and its risks become the organization's risks. This section covers how to decide whether to add a
-dependency and how to evaluate candidates quickly and consistently.
+dependency and how to evaluate candidates quickly and consistently. Figure 12.1 illustrates deciding whether to add a dependency.
 
 ![Figure 12.1 — Deciding whether to add a dependency](../../assets/diagrams/rendered/ch12-dependency-decision.png){#fig-12-1 width="100%"}
 
@@ -177,7 +177,7 @@ Choose how new dependencies are approved.
 
 A build should produce the same result from the same source. Without locked versions and controlled
 sources, it does not: versions float, registries change and packages can disappear or be replaced. This
-section covers how to fix versions and control where dependencies come from.
+section covers how to fix versions and control where dependencies come from. Figure 12.2 shows one internal registry for pipelines and developers.
 
 ![Figure 12.2 — One internal registry for pipelines and developers](../../assets/diagrams/rendered/ch12-registry-flow.png){#fig-12-2 width="100%"}
 
@@ -323,7 +323,7 @@ Choose the source of dependencies for builds and developers.
 
 Dependencies that are not updated accumulate vulnerabilities and become hard to upgrade. Dependencies that
 are updated instantly can bring malicious or broken versions. The goal is continuous, small, automated
-updates with enough testing and delay to catch problems. This section covers how to achieve it.
+updates with enough testing and delay to catch problems. This section covers how to achieve it. Figure 12.3 shows small, delayed, tested updates with a security fast path.
 
 ![Figure 12.3 — Small, delayed, tested updates with a security fast path](../../assets/diagrams/rendered/ch12-update-flow.png){#fig-12-3 width="100%"}
 
@@ -454,7 +454,7 @@ Choose how dependency updates are merged.
 Some of the most effective dependency attacks exploit names rather than code: a public package that takes
 the name of an internal one, or a name that differs from a popular package by one character. Others
 exploit installation itself, through scripts that run when a package is installed. This section covers
-defences against these attacks, including packages that spread themselves.
+defences against these attacks, including packages that spread themselves. Figure 12.4 shows defences against dependency confusion and lookalike packages.
 
 ![Figure 12.4 — Defences against dependency confusion and lookalike packages](../../assets/diagrams/rendered/ch12-name-attacks.png){#fig-12-4 width="100%"}
 
@@ -792,7 +792,7 @@ anywhere in the organization. Install scripts were disabled by default, with 14 
 Pipelines installed strictly from lock files; developer machines were configured through device management.
 Before switching, the team removed 23 unused and 15 redundant or unmaintained dependencies, as described in
 Section 12.1. Automated updates resolved through the registry, grouped weekly, with patch updates merging
-automatically when tests passed.
+automatically when tests passed. Figure 12.5 shows the curated registry between public npm and the storefront.
 
 ![Figure 12.5 — The curated registry between public npm and the storefront](../../assets/diagrams/rendered/ch12-curated-registry.png){#fig-12-5 width="100%"}
 

@@ -35,7 +35,7 @@ incident and how the PSIRT and the incident response team work together.
 
 A PSIRT is not the same as a security operations centre or a computer security incident response team. Its focus is
 the organization's products and the people who use them, rather than the organization's own infrastructure. This
-section describes what a PSIRT does and how to set one up at a size that fits.
+section describes what a PSIRT does and how to set one up at a size that fits. Figure 21.1 shows PSIRT services between reporters, product teams and customers.
 
 ![Figure 21.1 — PSIRT services between reporters, product teams and customers](../../assets/diagrams/rendered/ch21-psirt-services.png){#fig-21-1 width="100%"}
 
@@ -173,7 +173,7 @@ Choose how to staff the PSIRT.
 
 Coordinated vulnerability disclosure (CVD) is the process by which a reporter and a vendor work together so that
 a fix is available before details of a vulnerability are published. It balances the vendor's need for time against
-users' right to know and researchers' wish for recognition.
+users' right to know and researchers' wish for recognition. Figure 21.2 shows the coordinated disclosure timeline from report to advisory.
 
 ![Figure 21.2 — Coordinated disclosure timeline from report to advisory](../../assets/diagrams/rendered/ch21-cvd-timeline.png){#fig-21-2 width="100%"}
 
@@ -300,7 +300,7 @@ Choose a default disclosure deadline.
 
 An advisory tells users and partners about a vulnerability and what they must do. A CVE identifier gives the
 vulnerability a common name across tools and organizations. A machine-readable advisory lets customers' tools act on it
-automatically. This section covers all three.
+automatically. This section covers all three. Figure 21.3 shows the path from a confirmed vulnerability to a published advisory.
 
 ![Figure 21.3 — From a confirmed vulnerability to a published advisory](../../assets/diagrams/rendered/ch21-advisory-pipeline.png){#fig-21-3 width="100%"}
 
@@ -441,7 +441,7 @@ Choose how to obtain CVE identifiers.
 
 The [Cyber Resilience Act]{source=eu-regulation-2024-2847} introduces, from 11 September 2026, obligations for manufacturers of products with digital
 elements to report actively exploited vulnerabilities and severe incidents affecting the security of their products.
-The deadlines are short, which means the process must exist and be rehearsed before the first case.
+The deadlines are short, which means the process must exist and be rehearsed before the first case. Figure 21.4 shows the CRA reporting timeline for an actively exploited vulnerability.
 
 ![Figure 21.4 — CRA reporting timeline for an actively exploited vulnerability](../../assets/diagrams/rendered/ch21-cra-timeline.png){#fig-21-4 width="100%"}
 
@@ -580,7 +580,7 @@ Choose who decides on CRA reporting.
 
 A product vulnerability can become an incident: when it is exploited against the organization's own systems or
 customers, when it exposes customer data, or when the build and update infrastructure is compromised. This section
-describes how the PSIRT and the incident response team work together.
+describes how the PSIRT and the incident response team work together. Figure 21.5 shows when a product vulnerability becomes an incident.
 
 ![Figure 21.5 — When a product vulnerability becomes an incident](../../assets/diagrams/rendered/ch21-psirt-ir.png){#fig-21-5 width="100%"}
 
@@ -718,7 +718,7 @@ showed no evidence of exploitation, so CRA reporting was not triggered, and the 
 deep link targets against an allow list and bound session tokens to the app instance. A fixed app and SDK were released
 within nine days; a server-side change rejected token use from unbound clients for app versions with the fix, and the
 minimum supported version was raised two weeks later. Partners were notified under embargo with the fixed SDK, and the
-advisory with a CVE identifier and [CSAF]{source=csaf-2-0} document was published 30 days after the report.
+advisory with a CVE identifier and [CSAF]{source=csaf-2-0} document was published 30 days after the report. Figure 21.6 shows coordinated disclosure of the app and SDK flaw.
 
 ![Figure 21.6 — Coordinated disclosure of the app and SDK flaw](../../assets/diagrams/rendered/ch21-app-disclosure.png){#fig-21-6 width="100%"}
 

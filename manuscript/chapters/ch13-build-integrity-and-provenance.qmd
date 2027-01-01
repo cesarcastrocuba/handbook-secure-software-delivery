@@ -37,7 +37,7 @@ artefacts built by the trusted process can run.
 
 A build is trustworthy if its inputs are known and its process cannot be influenced from outside. Hermetic
 builds control the inputs; reproducible builds allow anyone to check the output. This section covers both,
-along with the isolation of build environments that underpins them.
+along with the isolation of build environments that underpins them. Figure 13.1 shows a hermetic build split into fetch and build phases.
 
 ![Figure 13.1 — A hermetic build split into fetch and build phases](../../assets/diagrams/rendered/ch13-build-phases.png){#fig-13-1 width="100%"}
 
@@ -185,7 +185,7 @@ Choose how far to take build determinism.
 The [SLSA]{source=slsa-spec} framework, introduced in [Chapter 11](ch11-software-supply-chain-threats.qmd), organizes build
 integrity into levels of increasing assurance. Each level addresses specific threats and has requirements
 for the build platform and for provenance. This section explains the levels of the build track in SLSA
-version 1.2 and how to use them as targets.
+version 1.2 and how to use them as targets. Figure 13.2 shows the SLSA build levels 1 to 3.
 
 ![Figure 13.2 — SLSA build levels 1 to 3](../../assets/diagrams/rendered/ch13-slsa-levels.png){#fig-13-2 width="100%"}
 
@@ -320,7 +320,7 @@ Choose the SLSA build level for a class of artefacts.
 Provenance is one kind of attestation: a signed statement about an artefact. Others describe test results,
 scans, SBOMs or reviews. A common framework for attestations lets the organization record many kinds of
 evidence and verify them consistently. This section covers provenance content, the attestation framework and
-how attestations are stored and used.
+how attestations are stored and used. Figure 13.3 shows attestations about one artefact, each signed by its producer.
 
 ![Figure 13.3 — Attestations about one artefact, each signed by its producer](../../assets/diagrams/rendered/ch13-attestations.png){#fig-13-3 width="100%"}
 
@@ -457,7 +457,7 @@ Choose which attestations to require for production artefacts.
 A signature binds an artefact or attestation to an identity, so that verifiers can check who produced it and
 that it has not changed. Traditional signing relies on long-lived keys, which are hard to protect and rotate.
 Newer approaches use short-lived certificates tied to workload identities. This section covers both and
-how to choose.
+how to choose. Figure 13.4 shows keyless signing with short-lived certificates and a transparency log.
 
 ![Figure 13.4 — Keyless signing with short-lived certificates and a transparency log](../../assets/diagrams/rendered/ch13-keyless-signing.png){#fig-13-4 width="100%"}
 
@@ -596,7 +596,7 @@ Choose how artefacts are signed.
 
 Provenance and signatures protect nothing until someone checks them. The most effective place to check is
 the point where artefacts enter production: the deployment platform. This section covers how to verify
-artefacts at admission, how to write policies and how to handle exceptions.
+artefacts at admission, how to write policies and how to handle exceptions. Figure 13.5 shows verification at promotion and admission.
 
 ![Figure 13.5 — Verification at promotion and admission](../../assets/diagrams/rendered/ch13-admission.png){#fig-13-5 width="100%"}
 
@@ -767,7 +767,7 @@ network access. A separate job, which application steps could not influence, gen
 signed the image and provenance keylessly with the template's workload identity. SBOM and scan attestations
 were added by their own jobs. The admission controller required, for the order service namespace, provenance
 from the template identity with the order service repository and main branch. The long-lived signing key was
-revoked.
+revoked. Figure 13.6 shows the trusted build template for the order service.
 
 ![Figure 13.6 — The trusted build template for the order service](../../assets/diagrams/rendered/ch13-order-slsa3.png){#fig-13-6 width="100%"}
 

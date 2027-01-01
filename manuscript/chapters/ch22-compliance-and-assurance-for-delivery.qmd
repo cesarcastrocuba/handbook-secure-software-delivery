@@ -35,7 +35,7 @@ reliably than periodic approvals.
 
 Most organizations face several standards and regulations at once, each with its own wording for similar
 requirements. Mapping delivery controls to all of them once, rather than answering each separately, saves effort and
-reveals gaps.
+reveals gaps. Figure 22.1 shows one delivery control mapped to several standards.
 
 ![Figure 22.1 — One delivery control mapped to several standards](../../assets/diagrams/rendered/ch22-control-mapping.png){#fig-22-1 width="100%"}
 
@@ -183,7 +183,7 @@ Choose a base framework for the common control set.
 
 The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets horizontal cybersecurity requirements for products with digital elements placed on the
 EU market. Its main obligations apply from 11 December 2027; vulnerability and incident reporting has applied since
-11 September 2026. This section describes what conformity means for the delivery system.
+11 September 2026. This section describes what conformity means for the delivery system. Figure 22.2 shows CRA conformity built from delivery evidence.
 
 ![Figure 22.2 — CRA conformity built from delivery evidence](../../assets/diagrams/rendered/ch22-cra-conformity.png){#fig-22-2 width="100%"}
 
@@ -365,7 +365,7 @@ Choose how CRA technical documentation is produced.
 ## 22.3 Evidence From Pipelines {#sec-pipeline-evidence}
 
 The delivery system already records almost everything an auditor needs. The work is to collect it, keep it
-trustworthy and present it in a form auditors can use.
+trustworthy and present it in a form auditors can use. Figure 22.3 shows pipeline evidence gathered in one evidence store.
 
 ![Figure 22.3 — Pipeline evidence gathered in one evidence store](../../assets/diagrams/rendered/ch22-evidence-store.png){#fig-22-3 width="100%"}
 
@@ -492,7 +492,7 @@ Choose how auditors access evidence.
 
 Customers and public buyers often ask suppliers to attest that their software is developed securely. An
 attestation is a formal statement, often signed by an officer of the company, that carries legal weight. It should
-be backed by evidence, not by hope.
+be backed by evidence, not by hope. Figure 22.4 shows attestation backed by evidence from the delivery system.
 
 ![Figure 22.4 — Attestation backed by evidence from the delivery system](../../assets/diagrams/rendered/ch22-attestation.png){#fig-22-4 width="100%"}
 
@@ -616,7 +616,7 @@ Choose what to offer customers as assurance.
 
 Many audit approaches were designed for infrequent, manually approved releases. Continuous delivery, with many small
 changes each day, can look to an auditor like the absence of control. This section describes how to show that it is the
-opposite.
+opposite. Figure 22.5 shows segregation of duties in automated delivery.
 
 ![Figure 22.5 — Segregation of duties in automated delivery](../../assets/diagrams/rendered/ch22-segregation.png){#fig-22-5 width="100%"}
 
@@ -776,7 +776,7 @@ delivery at about 120 production deployments a week.
 mapped to controls in the common control set and to evidence types and queries. Release records linked every deployment
 of in-scope services to pull request reviews, scans, signatures and test leftover checks. The assessor was given
 read-only access to exports from the evidence store, walked through the collection pipeline, and selected samples
-directly from complete populations, re-performing three of the population queries.
+directly from complete populations, re-performing three of the population queries. Figure 22.6 shows the path from release records to assessor-tested evidence for requirement 6.
 
 ![Figure 22.6 — From release records to assessor-tested evidence for requirement 6](../../assets/diagrams/rendered/ch22-pci-evidence.png){#fig-22-6 width="100%"}
 

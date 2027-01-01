@@ -34,7 +34,7 @@ non-production environments.
 
 A release gate is a decision point before a change reaches production. The question is not whether to have gates,
 but what they check and who decides. This section describes gates that scale with the risk of a change and rely on
-evidence rather than meetings.
+evidence rather than meetings. Figure 19.1 shows the risk-based release path from evidence to approval.
 
 ![Figure 19.1 — Risk-based release path from evidence to approval](../../assets/diagrams/rendered/ch19-release-gate.png){#fig-19-1 width="100%"}
 
@@ -169,7 +169,7 @@ Choose a release approval model.
 
 Progressive delivery exposes a change to a small part of production first, observes it and widens exposure only if it
 behaves well. It was developed for reliability, but it is equally valuable for security: a change that weakens a
-control or leaks data can be caught while it affects a few users, and rolled back before it affects everyone.
+control or leaks data can be caught while it affects a few users, and rolled back before it affects everyone. Figure 19.2 shows a canary rollout watched by security and reliability signals.
 
 ![Figure 19.2 — Canary rollout watched by security and reliability signals](../../assets/diagrams/rendered/ch19-canary-signals.png){#fig-19-2 width="100%"}
 
@@ -301,7 +301,7 @@ Choose a progressive delivery technique for tier 1 services.
 
 Some protection must operate at run time, in front of or inside the application. And everything the delivery system
 learns from production, from attacks blocked to vulnerabilities exploited, should flow back into design, code and
-pipelines. This section covers both.
+pipelines. This section covers both. Figure 19.3 shows runtime protection feeding changes back to delivery.
 
 ![Figure 19.3 — Runtime protection feeding changes back to delivery](../../assets/diagrams/rendered/ch19-runtime-feedback.png){#fig-19-3 width="100%"}
 
@@ -437,7 +437,7 @@ Choose where runtime rules are managed.
 
 Security controls are usually tested only when an attacker tests them. Security chaos engineering tests them
 deliberately: it injects controlled failures and attack-like conditions into systems to verify that controls,
-detections and responses work as expected.
+detections and responses work as expected. Figure 19.4 shows how a security chaos experiment becomes an automated control test.
 
 ![Figure 19.4 — A security chaos experiment becomes an automated control test](../../assets/diagrams/rendered/ch19-chaos-loop.png){#fig-19-4 width="100%"}
 
@@ -715,7 +715,7 @@ step-up bypass, with negative tests for each. The release record collected test 
 and provenance, the updated payment page script inventory and approvals from the payments service owner and a product
 security specialist. The code was deployed dark in 11 small releases; the feature flag was changed through a reviewed
 pull request to the configuration repository, first for staff accounts, then 1 percent, 10 percent and 100 percent of
-eligible customers, with canary analysis on authorization failures, step-up challenge rates and payment declines.
+eligible customers, with canary analysis on authorization failures, step-up challenge rates and payment declines. Figure 19.5 shows the payment change from dark deployment to full exposure with evidence at each step.
 
 ![Figure 19.5 — Payment change from dark deployment to full exposure with evidence at each step](../../assets/diagrams/rendered/ch19-payment-release.png){#fig-19-5 width="100%"}
 

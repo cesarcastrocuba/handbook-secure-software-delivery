@@ -37,7 +37,7 @@ list of high-confidence conditions.
 Static analysis examines code without running it. Modern tools range from simple pattern matchers to
 engines that build a model of the whole program and track data from sources to sinks. This section
 explains how these engines work, what they find well and badly, and how to manage the rules that decide
-what they report.
+what they report. Figure 7.1 shows static analysis placed across the developer workflow.
 
 ![Figure 7.1 — Static analysis placed across the developer workflow](../../assets/diagrams/rendered/ch07-sast-placement.png){#fig-7-1 width="100%"}
 
@@ -202,7 +202,7 @@ analysis (SCA) identifies these components and matches them against databases of
 vulnerabilities and licences. The challenge is not finding vulnerabilities but deciding which of the many
 reported ones matter. This section covers how composition analysis works and how reachability,
 exploitation data and context reduce the noise. The broader management of dependencies, including
-selection and updates, is the subject of Chapter 12.
+selection and updates, is the subject of Chapter 12. Figure 7.2 illustrates prioritizing dependency findings by reachability, exploitation and exposure.
 
 ![Figure 7.2 — Prioritizing dependency findings by reachability, exploitation and exposure](../../assets/diagrams/rendered/ch07-sca-funnel.png){#fig-7-2 width="100%"}
 
@@ -387,7 +387,7 @@ Choose how to prioritize dependency findings.
 Credentials in code repositories, build logs and artefacts are among the most frequently exploited
 weaknesses in software delivery, because attackers scan public and leaked repositories for them
 continuously. This section covers how to prevent secrets from entering repositories, how to find those
-that already have, and how to respond when a secret leaks.
+that already have, and how to respond when a secret leaks. Figure 7.3 shows how leaked secrets are stopped, found and responded to.
 
 ![Figure 7.3 — Stopping, finding and responding to leaked secrets](../../assets/diagrams/rendered/ch07-secret-lifecycle.png){#fig-7-3 width="100%"}
 
@@ -665,7 +665,7 @@ Choose who triages findings.
 A security gate is a check that can stop a change from merging or deploying. Gates enforce standards,
 but badly designed gates stop delivery or are switched off. This section describes how to choose
 conditions, place gates, handle exceptions and measure their effect so that they protect without
-blocking the flow of work.
+blocking the flow of work. Figure 7.4 illustrates introducing a security gate gradually.
 
 ![Figure 7.4 — Introducing a security gate gradually](../../assets/diagrams/rendered/ch07-gate-rollout.png){#fig-7-4 width="100%"}
 
@@ -817,7 +817,7 @@ mapped to the service catalogue. Each repository adopted the workflow through a 
 adoption, baselines were recorded and push protection enabled. Gates followed the staged introduction of
 Section 7.5, starting with secrets. Teams kept the option to run additional tools, but only the baseline
 results counted for gates and measures. Adoption took 14 weeks; the last repositories migrated after the
-second sale period.
+second sale period. Figure 7.5 shows one baseline workflow across 40 repositories.
 
 ![Figure 7.5 — One baseline workflow across 40 repositories](../../assets/diagrams/rendered/ch07-one-baseline.png){#fig-7-5 width="100%"}
 
