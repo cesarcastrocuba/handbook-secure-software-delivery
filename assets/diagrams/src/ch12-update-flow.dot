@@ -6,6 +6,7 @@ digraph G {
  test [label="Tests and\nbehaviour checks"];
  merge [label="Auto-merge patches\nor human review"];
  fast [shape=box, label="Security fast path"];
+ appr [label="Exception approved\nexplicitly by champion"];
  secpr [label="Immediate security\nupdate pull request"];
- rel -> delay -> bot -> test -> merge; rel -> fast [style=dashed]; fast -> secpr [style=dashed]; secpr -> test [style=dashed];
+ rel -> delay -> bot -> test -> merge; rel -> fast [style=dashed]; fast -> appr [style=dashed]; appr -> secpr [style=dashed]; secpr -> test [style=dashed];
 }

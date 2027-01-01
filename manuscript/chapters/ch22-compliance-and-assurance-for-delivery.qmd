@@ -231,7 +231,10 @@ these practices has most of the evidence; what remains is to organize it as tech
 The requirement to place products on the market without known exploitable vulnerabilities deserves
 particular attention, because it ties the release decision directly to vulnerability management. A
 release gate checks the SBOM of each product release against known exploited vulnerabilities
-and open findings in the Act category of Chapter 20. Described in Chapters 19 and 20, this
+and open findings in the Act category of Chapter 20. Exploitable but not yet exploited
+vulnerabilities in the product also block the release unless a VEX statement shows that they are not
+exploitable, because Annex I asks for no known exploitable vulnerabilities, which is broader than
+known exploited. Described in Chapters 19 and 20, this
 gate turns the requirement into a pipeline control with evidence for every release. Exceptions, if any, need a
 documented rationale in the technical file.
 
@@ -325,7 +328,8 @@ not provide the safety a person may expect, and the Directive names a lack of se
 non-compliance with cybersecurity requirements as relevant circumstances. Manufacturers remain
 liable for updates they supply or should have supplied. Damage includes death, personal injury,
 including recognised psychological harm, damage to property and the destruction or corruption of
-data not used for professional purposes. Courts can order disclosure of evidence, and defectiveness
+data not used for professional purposes. Damage to the defective product itself and to property used
+exclusively for professional purposes is excluded. Courts can order disclosure of evidence, and defectiveness
 is presumed in some cases, such as when the manufacturer fails to disclose. Claims expire ten years
 after the product was placed on the market, or 25 years for latent personal injury.
 
@@ -342,8 +346,10 @@ suppliers need contracts that pass liability back where their defect caused the 
 **Example.** The reference retailer sells own-brand smart scales and a mobile app for its loyalty
 programme. Its legal team classified the scales' firmware and the app as products under the new
 Directive. The delivery team extended the retention of release evidence for these two products from
-13 months to eleven years: the ten-year expiry plus time for proceedings already started. Retention
-was set from the liability period, not from the storage budget. The supplier contract for the
+13 months to eleven years after the last unit of each release is placed on the market: the ten-year
+expiry, which counts from each unit, not from the release date, plus time for proceedings already
+started. A scale sold three years after its firmware release is exposed until three years later than
+one sold on release day. Retention was set from the liability period, not from the storage budget. The supplier contract for the
 scales' firmware was amended to cover security updates for the declared support period.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -469,7 +475,7 @@ established, it carries over from audit to audit.
 **Example.** The reference retailer built an evidence store fed by source control, the pipelines, the registry, the policy
 engines and the findings store, with release records linking them. Records were written to write-once storage.
 Operational evidence was kept 13 months; release evidence and technical documentation of the scales and the loyalty
-app, eleven years. Continuous monitoring ran 18 control queries daily, such as reviewed changes for every production deployment and signature verification for
+app, eleven years after the last unit of each release was placed on the market. Continuous monitoring ran 18 control queries daily, such as reviewed changes for every production deployment and signature verification for
 every tier 1 image, with a dashboard reviewed monthly by the product security lead.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}

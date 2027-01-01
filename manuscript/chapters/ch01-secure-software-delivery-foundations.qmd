@@ -771,7 +771,7 @@ first, then branch and workflow protection, then a curated registry, SBOM and pr
 **Costs and measures.** The baseline took 5 weeks and about 60 person-days. The 12-month plan was
 estimated at about 0.6 million euros, mostly platform engineering time. Four measures were chosen and
 reported monthly to the chief information security officer: the number of long-lived credentials in
-pipelines (14 at baseline), the share of repositories with branch and workflow protection (27 of 40),
+pipelines (14 at baseline), the share of repositories with branch protection (27 of 40) and with protected workflow files (none),
 the share of production artefacts with provenance (none) and the median time to fix a critical
 dependency vulnerability in production (31 days at baseline).
 

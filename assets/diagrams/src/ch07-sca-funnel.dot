@@ -1,9 +1,8 @@
 digraph G {
  rankdir=TB;
  all [label="All matched\nvulnerabilities"];
- reach [label="Reachable or unknown"];
- expl [label="Known exploited or\nhigh exploitation probability"];
- exp [class="focal", label="In exposed tier 1-2 services:\nfix within days"];
+ kev [class="focal", label="Known exploited and reachable\nin an internet-facing service:\nfix within days"];
+ sprint [label="Reachable or high\nexploitation probability:\nfix within the sprint cadence"];
  rout [shape=box, label="Routine dependency refresh"];
- all -> reach -> expl -> exp; all -> rout [label="unreachable"]; reach -> rout [label="low signals"];
+ all -> kev; all -> sprint; all -> rout [label="unreachable,\nlow exploitation probability"];
 }
