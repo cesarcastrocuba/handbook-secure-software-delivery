@@ -1,0 +1,10 @@
+type: bands
+title: The four assurances of secure delivery
+alt: Four assurances side by side, what we wrote, what we used, how we built it and what we shipped, with a secure release that is secure by default and provable across all four.
+across: "Secure release: secure by default and provable"
+across_highlight: true
+items:
+  - {label: What we wrote, text: "is secure: requirements, design, code and tests"}
+  - {label: What we used, text: "is trustworthy: dependencies, base images, tools"}
+  - {label: How we built it, text: "is trustworthy: source control, build, pipeline integrity"}
+  - {label: What we shipped, text: "is known and supported: provenance, inventory, vulnerability handling"}

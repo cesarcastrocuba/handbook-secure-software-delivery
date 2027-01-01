@@ -1,0 +1,9 @@
+type: cycle
+title: The fuzzing loop
+alt: A seed corpus feeds a coverage-guided fuzzing engine that drives the fuzz target under sanitizers; crashes come with a reproducer, are fixed with a regression test and the input joins the corpus.
+items:
+  - {label: Seed corpus, text: real samples}
+  - {label: Fuzzing engine, text: mutation guided by coverage, highlight: true}
+  - {label: Fuzz target, text: with sanitizers}
+  - {label: Crash or hang, text: with a reproducing input}
+  - {label: Fix, text: "regression test; input kept in the corpus"}

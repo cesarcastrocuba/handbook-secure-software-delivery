@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  pr [label="Merged change"];
  cls [label="Class computed\nfrom paths, tier,\nchange type"];
  ev [class="focal", label="Evidence gate\nchecks, findings,\nsignature, SBOM"];

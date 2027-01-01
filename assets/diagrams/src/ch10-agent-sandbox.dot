@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  issue [label="Issue from\nteam member"];
  sb [class="focal", label="Disposable sandbox\ntoolchain image"];
  egress [shape=box, label="Egress: source control,\npackage mirror, model"];

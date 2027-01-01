@@ -1,0 +1,7 @@
+type: timeline
+title: Sequencing initiatives in three phases
+alt: Six initiatives sequenced over 18 months in phases of about six months, from inventory, risk tiers and platform defaults, through requirements, threat modelling, defect management and champions, to measurement.
+items:
+  - {label: "Phase 1: first six months", text: "Application inventory and risk tiers; platform security defaults"}
+  - {label: "Phase 2: next six months", text: "Requirements and threat modelling; defect management; champions and training", highlight: true}
+  - {label: "Phase 3: to month 18", text: Measurement and optimization}

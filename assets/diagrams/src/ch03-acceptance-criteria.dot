@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  req [label="Security\nrequirement"];
  pos [label="Positive criterion\nwhat must work"];
  neg [label="Negative criteria\nabuse cases,\nauthorization limits"];

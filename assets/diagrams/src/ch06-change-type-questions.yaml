@@ -1,0 +1,9 @@
+type: steps
+title: Change-type questions from labels to review
+alt: A pull request is labelled from its changed paths, the labels select questions for the change type, the author answers them in the template and the reviewer checks answers and code.
+items:
+  - {label: Pull request, text: changed paths}
+  - {label: Labels, text: from the changed paths}
+  - {label: Questions, text: for the change type, highlight: true}
+  - {label: Author answers, text: in the template}
+  - {label: Reviewer checks, text: answers and code}

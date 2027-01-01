@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  rel [label="New release"];
  delay [class="focal", label="Minimum release\nage, a few days"];
  bot [label="Update pull request\ngrouped weekly"];

@@ -1,0 +1,10 @@
+type: steps
+title: Removing a class of injection bugs
+alt: Six steps from an inventory of 37 call sites to a blocking rule at zero call sites, shared by 31 of 40 repositories.
+items:
+  - {label: Inventory, text: 37 call sites}
+  - {label: Typed query builder, text: allow-listed sort columns}
+  - {label: Rule in report mode, text: flags raw query strings without blocking}
+  - {label: Migrate over two quarters, text: external endpoints first}
+  - {label: Rule blocking, text: at zero call sites, highlight: true}
+  - {label: Shared rule package, text: 31 of 40 repositories}

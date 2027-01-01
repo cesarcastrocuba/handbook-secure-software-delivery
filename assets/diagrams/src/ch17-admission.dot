@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  req [label="API request\ncreate workload"];
  mut [label="Mutating\nadmission"];
  schema [label="Schema\nvalidation"];

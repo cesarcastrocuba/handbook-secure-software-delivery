@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  vol [label="Volunteer with\nmanager agreement"];
  ch [class="focal", label="Security champion\n10% protected time"];
  team [label="Own team\nthreat models, triage,\nreviews"];

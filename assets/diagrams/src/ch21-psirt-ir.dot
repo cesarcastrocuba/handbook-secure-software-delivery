@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  psirt [label="PSIRT\nanalysis, fixes,\nadvisories"];
  crit [shape=diamond, label="Exploited, data\nexposed or build\ncompromised?"];
  ic [class="focal", label="Joint handling\nincident commander,\nshared case record"];

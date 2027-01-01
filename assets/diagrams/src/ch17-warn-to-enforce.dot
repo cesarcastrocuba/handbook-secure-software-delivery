@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  std [label="18 standards\n34 policies"];
  waves [label="Four waves by\nimpact and readiness"];
  audit [label="Audit\ntwo weeks"];

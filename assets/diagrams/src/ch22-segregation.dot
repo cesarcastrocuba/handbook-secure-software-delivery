@@ -1,10 +1,10 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  auth [label="Author"];
- rev [label="Independent\nreviewer"];
- br [label="Protected branch\nrulesets"];
- pipe [class="focal", label="Pipeline deploys\nno direct production\naccess"];
- em [label="Emergency path\nsame pipeline,\nretrospective review"];
- pop [label="Population queries\nre-performed by\nauditors"];
+ rev [class="titled", label="Independent\nreviewer"];
+ br [class="titled", label="Protected branch\nrulesets"];
+ pipe [class="focal titled", label="Pipeline deploys\nno direct production\naccess"];
+ em [class="titled", label="Emergency path\nsame pipeline,\nretrospective review"];
+ pop [class="titled", label="Population queries\nre-performed by\nauditors"];
  auth -> rev -> br -> pipe; em -> pipe [style=dashed]; pipe -> pop;
 }

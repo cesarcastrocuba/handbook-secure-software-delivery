@@ -1,13 +1,13 @@
 digraph G {
  rankdir=LR;
- cust [label="Customer\ndevice"];
- idp [class="focal", label="Customer identity\nservice"];
- prov [label="Text message\nprovider"];
+ cust [class="titled", label="Customer\ndevice"];
+ idp [class="focal titled", label="Customer identity\nservice"];
+ prov [class="titled", label="Text message\nprovider"];
  subgraph cluster_b { label="New trust boundary"; prov; }
- t1 [shape=note, label="Code not bound\nto session"];
- t2 [shape=note, label="Spoofed delivery\ncallbacks"];
- t3 [shape=note, label="SIM swap and\nnumber recycling"];
- t4 [shape=note, label="SMS pumping\ncosts"];
+ t1 [class="titled", shape=note, label="Code not bound\nto session"];
+ t2 [class="titled", shape=note, label="Spoofed delivery\ncallbacks"];
+ t3 [class="titled", shape=note, label="SIM swap and\nnumber recycling"];
+ t4 [class="titled", shape=note, label="SMS pumping\ncosts"];
  cust -> idp [label="request code"]; idp -> prov [label="send"]; prov -> cust [label="code"];
  prov -> idp [label="status callback"];
  t1 -> idp [style=dashed]; t2 -> prov [style=dashed]; t3 -> cust [style=dashed]; t4 -> prov [style=dashed];

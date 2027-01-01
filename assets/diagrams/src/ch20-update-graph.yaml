@@ -1,0 +1,9 @@
+type: steps
+title: Updating along the dependency graph
+alt: The fixed upstream version goes first into the platform file and internal libraries, then update pull requests open on all dependants, which rebuild, test and deploy progressively; the case closes on the SBOM of the deployed image.
+items:
+  - {label: Fixed upstream version}
+  - {label: Platform file and internal libraries, text: released first, highlight: true}
+  - {label: Update pull requests, text: on all dependants}
+  - {label: Rebuild and test, text: progressive deployment}
+  - {label: Close the case, text: on the SBOM of the deployed image}

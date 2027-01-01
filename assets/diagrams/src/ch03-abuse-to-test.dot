@@ -1,10 +1,10 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  feat [label="Planned feature"];
- ab [label="Abuse and misuse cases\nwith attacker personas"];
+ ab [class="titled", label="Abuse and misuse cases\nwith attacker personas"];
  dec [shape=diamond, label="Decision"];
- prev [class="focal", label="Prevent\ncriterion and\nnegative test"];
- det [label="Detect\nlog event, alert"];
- acc [label="Accept\nowner, review date"];
+ prev [class="focal titled", label="Prevent\ncriterion and\nnegative test"];
+ det [class="titled", label="Detect\nlog event, alert"];
+ acc [class="titled", label="Accept\nowner, review date"];
  feat -> ab -> dec; dec -> prev; dec -> det; dec -> acc;
 }
