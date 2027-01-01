@@ -778,8 +778,8 @@ and moved the vendored library to the internal registry.
   Technology, 2017.
 - Center for Internet Security. *CIS Benchmarks*. Consulted December 2026. CIS Kubernetes Benchmark.
 - Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
-- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
-  Applications*. O'Reilly, 2020.
+- Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native
+  Applications*. 2nd edition, O'Reilly, 2025.
 - National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
   Hardening Guide*, version 1.2. 2022.
 

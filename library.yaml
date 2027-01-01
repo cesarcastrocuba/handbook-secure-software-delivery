@@ -120,7 +120,7 @@ references:
     - nsa-cisa-kubernetes-hardening-guide
     - opa-documentation
     - ray-2024-policy-as-code
-    - rice-2020-container-security-fundamental
+    - rice-2025-container-security-2nd
     - shortridge-2023-security-chaos-engineering
     - nist-sp-800-190
     part-v-vulnerabilities-compliance-and-performance:
@@ -459,7 +459,7 @@ further_reading:
     - nist-sp-800-190
     - cis-benchmarks: CIS Kubernetes Benchmark.
     - kubernetes-pod-security-standards
-    - rice-2020-container-security-fundamental
+    - rice-2025-container-security-2nd
     - nsa-cisa-kubernetes-hardening-guide
     ch19:
     - pci-dss-4-0-1: Requirement 6.

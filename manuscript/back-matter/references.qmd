@@ -205,8 +205,8 @@ sibling security books.
 - Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
   version.
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
-- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
-  Applications*. O'Reilly, 2020.
+- Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native
+  Applications*. 2nd edition, O'Reilly, 2025.
 - Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software
   and Systems*. O'Reilly, 2023.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and

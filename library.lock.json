@@ -1,5 +1,5 @@
 {
-  "commit": "aa947a498198b0876055cb8f94122ef21064e22f",
+  "commit": "8a5deb04ec0c558fa25f2ff99ce6788a0e64ab12",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -736,6 +736,7 @@
     "crossley-2024-software-supply-chain": {
       "citation": "Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Supply Chain Security",
       "year": 2024
     },
@@ -789,6 +790,7 @@
     "dora-2024-accelerate-state-devops": {
       "citation": "DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Accelerate State of DevOps Report",
       "year": 2024
     },
@@ -900,6 +902,7 @@
     "forsgren-2025-frictionless-7-steps": {
       "citation": "Forsgren, N. and Noda, A. *Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era*. Shift Key Press, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Frictionless: 7 Steps to Remove Barriers, Unlock Value, and Outpace Your Competition in the AI Era",
       "year": 2025
     },
@@ -937,6 +940,7 @@
     "hughes-2024-effective-vulnerability-management": {
       "citation": "Hughes, C. and Robinson, N. *Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem*. Wiley, 2024.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Effective Vulnerability Management: Managing Risk in the Vulnerable Digital Ecosystem",
       "year": 2024
     },
@@ -1015,6 +1019,7 @@
     "janca-2025-alice-bob-learn": {
       "citation": "Janca, T. *Alice and Bob Learn Secure Coding*. Wiley, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Alice and Bob Learn Secure Coding",
       "year": 2025
     },
@@ -1034,6 +1039,7 @@
     "kohnfelder-2021-designing-secure-software": {
       "citation": "Kohnfelder, L. *Designing Secure Software: A Guide for Developers*. No Starch Press, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Designing Secure Software: A Guide for Developers",
       "year": 2021
     },
@@ -1066,12 +1072,14 @@
     "magnusson-2020-practical-vulnerability-management": {
       "citation": "Magnusson, A. *Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk*. No Starch Press, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Practical Vulnerability Management: A Strategic Approach to Managing Cyber Risk",
       "year": 2020
     },
     "mandiant-2026-m-trends-2026": {
       "citation": "Mandiant. *M-Trends 2026*. Google Cloud, 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "M-Trends 2026",
       "year": 2026
     },
@@ -1512,11 +1520,13 @@
       "title": "Best Current Practice for OAuth 2.0 Security",
       "year": 2025
     },
-    "rice-2020-container-security-fundamental": {
-      "citation": "Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized Applications*. O'Reilly, 2020.",
+    "rice-2025-container-security-2nd": {
+      "citation": "Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native Applications*. 2nd edition, O'Reilly, 2025.",
       "kind": "book",
-      "title": "Container Security: Fundamental Technology Concepts that Protect Containerized Applications",
-      "year": 2020
+      "reviewed": "2027-01-01",
+      "title": "Container Security: Fundamental Technology Concepts That Protect Cloud Native Applications",
+      "url": "https://www.oreilly.com/library/view/container-security-2nd/9798341627697/",
+      "year": 2025
     },
     "sarif-2-1-0": {
       "citation": "OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard, 2020.",
@@ -1535,6 +1545,7 @@
     "shortridge-2023-security-chaos-engineering": {
       "citation": "Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software and Systems*. O'Reilly, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Security Chaos Engineering: Sustaining Resilience in Software and Systems",
       "year": 2023
     },
@@ -1620,6 +1631,7 @@
     "winters-2020-software-engineering-google": {
       "citation": "Winters, T., Manshreck, T. and Wright, H. *Software Engineering at Google*. O'Reilly Media, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Engineering at Google",
       "year": 2020
     },
