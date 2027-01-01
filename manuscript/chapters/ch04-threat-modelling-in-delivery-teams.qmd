@@ -198,6 +198,8 @@ Each STRIDE category violates one security property, as the table summarizes wit
 | Denial of service | Availability | Checkout is flooded during a promotion |
 | Elevation of privilege | Authorization | A store user reaches head-office administration functions |
 
+: STRIDE categories, the property each violates and retail examples
+
 **Why it is needed.** It is easy to learn, works with any diagram and finds a broad range of technical
 threats.
 
@@ -226,6 +228,8 @@ Attack trees and kill chains look at the same attacker from different angles, as
 | Structure | AND and OR branches down to concrete steps | A sequence of stages |
 | Attributes | Cost, skill or detectability on each leaf | Controls that prevent or detect each stage |
 | Best for | Business logic and fraud goals, such as a refund without returning goods | Multi-stage technical attacks |
+
+: Attack trees and kill chains compared
 
 **Why it is needed.** Element-by-element techniques may list many threats without showing which
 combinations lead to serious harm.
@@ -296,6 +300,8 @@ time and miss others.
 | Change involving personal data | [LINDDUN]{source=linddun} with STRIDE | Data minimization review |
 | Authentication or session change | Reusable account takeover attack tree | STRIDE on new flows |
 | AI feature or agent | AI-specific threat catalogue (Section 4.4) | Abuse cases for tool use |
+
+: Threat modelling technique per type of change
 
 **Example.** The reference retailer's payments team used three techniques when it introduced refunds to
 alternative payment methods. A STRIDE pass on the new flows with the payment provider found the need to
@@ -678,6 +684,8 @@ made the case for modelling in language that product owners already used.
 | Design flaws found later that a model should have caught | Outcome | Quality of models |
 | Median time from model to mitigation in production | Outcome | Speed of response |
 
+: Outcome measures of threat modelling
+
 ### 4.5.5 Embedding Threat Modelling in the Delivery Flow
 
 **Definition.** Embedding makes threat modelling part of the tools and rituals teams already use, rather
@@ -735,6 +743,8 @@ treated text message codes as a weaker method.
 | Redo the system threat model | Two-day workshop on the whole identity service | Delays the change by weeks; most of the service unchanged |
 | Checklist only | Apply the authentication checklist from the threat library | Misses abuse specific to text message codes and costs |
 | Change model on the living system model | One-hour session with STRIDE on new flows, the account takeover attack tree and abuse cases | Depends on the system model being current |
+
+: Options considered for modelling the change
 
 **Outcome.** The team chose a change model on the living system model. The session, facilitated by the
 champion with a product security specialist and a fraud analyst, updated the model in the repository

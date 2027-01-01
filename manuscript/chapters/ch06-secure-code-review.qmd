@@ -200,6 +200,8 @@ Risk factors combine into a review level, as the table illustrates.
 | Size | A few dozen lines | Hundreds of lines across modules |
 | Origin | Established team member | New contributor, external party or AI assistant |
 
+: Risk factors that set the review level of a change
+
 **Why it is needed.** Without classification, either every change gets a deep review, which is
 impossible at scale, or every change gets a light one, which misses the risky few.
 
@@ -404,13 +406,13 @@ human still approves the change.
 Review bots have become common on public repositories. Counts of review events by bot accounts in
 2025 and 2026 put a handful of them far ahead of the rest.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Review in the platform or the coding agent | [Codex]{product=openai-codex} (OpenAI), [Copilot code review]{product=copilot-code-review} (GitHub), [Devin]{product=devin} (Cognition) | Part of a tool the team already licenses; reviews on request or for every pull request, often with a suggested fix |
 | Dedicated review services | [CodeRabbit]{product=coderabbit}, [Greptile]{product=greptile} | Review of every pull request with context from the whole repository, learned team rules and summaries; a separate supplier that reads the code |
 | Open-source review agents | [PR-Agent]{product=pr-agent} | Run in the team's own pipeline with a model of its choice; review, description and suggestions as comments |
+
+: Market examples of review assistants (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -474,12 +476,12 @@ patches; how its findings enter the same backlog as those of other analysers (Ch
 skill packs, the review, pinning and approved catalogue that apply to any other extension of an
 agent (Section 10.3).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What to check |
 | :--- | :--- | :--- |
 | Security agents from model makers | [Claude Security]{product=claude-security} (Anthropic), [CodeMender]{product=codemender} (Google), [Codex Security]{product=codex-security} (OpenAI) | Preview or beta status; how a finding is confirmed; where proofs of concept run; data terms for the code read |
-| Community skill packs | Anthropic-Cybersecurity-Skills, an independent collection of about 800 skills that is not affiliated with Anthropic, and similar collections | Publisher and licence; what each skill runs or downloads; dual-use offensive content |
+| Community skill packs | [Anthropic-Cybersecurity-Skills]{source=market-security-agents}, an independent collection of about 800 skills that is not affiliated with Anthropic, and similar collections | Publisher and licence; what each skill runs or downloads; dual-use offensive content |
+
+: Market examples of security agents and skill packs (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -598,6 +600,8 @@ Checks are blocking or advisory according to their confidence and the harm they 
 | Failing tests | Blocking | The change does not meet its own criteria |
 | Lower-confidence rules | Advisory | Too many false positives to stop merges |
 | New checks under evaluation | Advisory, with a date for blocking | Teams adjust before they are blocked |
+
+: Blocking and advisory checks and the reason for each mode
 
 **Why it is needed.** Blocking on noisy checks trains teams to bypass them; never blocking means known
 problems merge.
@@ -816,6 +820,8 @@ produced with an AI assistant. The team wanted the feature live before the Janua
 | Standard review of one large pull request | One reviewer from the team | Too large to review well; no refund expertise |
 | External code audit before release | A security firm reviews the finished change | Late findings; two weeks of delay in the sale period |
 | Split change, champion and expert review, refund checklist | Five smaller pull requests, design review first | More coordination; depends on expert availability |
+
+: Options considered for reviewing the refund flow
 
 **Outcome.** The team chose to split the change and review it in stages. A 30-minute design review with
 a product security specialist and a fraud analyst, based on the threat model update, agreed four rules:

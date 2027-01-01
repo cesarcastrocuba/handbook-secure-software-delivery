@@ -68,6 +68,8 @@ Each step along the spectrum gives the tool more autonomy and calls for stronger
 | Editor or terminal agent | Edits files and runs commands | Confirmation of commands | Sandbox, least-privilege credentials |
 | Background agent | Works from an issue or schedule and opens a pull request | Review of the finished change | Own identity, sandbox, labelled changes, required review |
 
+: Kinds of AI coding tools, their autonomy and their controls
+
 **Why it is needed.** Rules designed for autocomplete are inadequate for agents, and rules designed for
 agents are excessive for autocomplete.
 
@@ -174,6 +176,8 @@ Each AI-specific supply chain risk has a matching control, as the table summariz
 | Unsafe model files | Loading a model executes code | Formats that store only tensors and metadata, scanning |
 | Poisoned or unlicensed datasets | Training or tuning data carries harm or legal risk | Dataset records, licence and source review |
 
+: AI-specific supply chain risks and their controls
+
 **Why it is needed.** Each of these can introduce malicious code or behaviour into the delivery system
 through a channel that traditional controls do not watch.
 
@@ -258,7 +262,7 @@ training use and data location; central configuration, such as disabling suggest
 code where licensing matters and restricting connected plug-ins; enforcement through single sign-on and
 device management; and a request process for new tools.
 
-**Market examples (as of December 2026).** Approval looks different for each mode of use:
+Approval looks different for each mode of use:
 
 | Mode | Examples | Controls to decide |
 | :--- | :--- | :--- |
@@ -266,6 +270,8 @@ device management; and a request process for new tools.
 | Agent in the terminal | [Claude Code]{product=claude-code}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Command permissions, sandbox (Section 10.2.2), credentials in reach |
 | Agent in the cloud that opens pull requests | [Copilot coding agent]{product=github-copilot-coding-agent}, [Devin]{product=devin}, [Jules]{product=google-jules} | Repository scope, pipeline checks (Section 10.2.4), identity |
 | Review bot | Code review features of the hosting platforms and assistant vendors | What it may approve: comments only, never merges |
+
+: Market examples of AI coding tools by mode of use (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -387,6 +393,8 @@ commands and network; confirmations; rules for unknown repositories; and updates
 | Switching off all confirmations | Not possible | Only in a disposable sandbox without secrets |
 | Unknown repository | Open in the sandbox | Open locally after a look at its agent files |
 | Control of the desktop or browser | Off | A separate user account or virtual machine |
+
+: Safe defaults for agents on the developer's own machine
 
 **Why it is needed.** Opening a repository was never completely safe, but agents increase the risk: a
 folder can bring instructions, hooks and tool servers that the agent loads at start. In November 2026, a
@@ -864,6 +872,8 @@ and agent changes to pipelines or ownership rules.
 | Agent on developers' machines | Each developer runs the agent locally on assigned issues | Developer credentials exposed; no central logs |
 | Agent in CI with the pipeline's token | Run the agent as a pipeline job with existing permissions | Pipeline token too broad; agent could edit its own workflow |
 | Managed sandbox, own identity, restricted paths | Disposable sandbox per task, agent identity limited to branches, sensitive paths blocked | Platform effort to build and maintain |
+
+: Options considered for letting a coding agent open pull requests
 
 **Outcome.** The platform team chose the managed sandbox. Each task ran in a disposable container built from
 the pipeline's toolchain image, with egress to source control, the internal package mirror and the approved

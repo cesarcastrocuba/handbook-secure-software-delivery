@@ -198,6 +198,8 @@ SBOMs produced at different stages describe different things and serve different
 | Deployed | What is installed in an environment | Finding where a vulnerable component runs |
 | Runtime | Observation of what is loaded | Separating installed components from those in use |
 
+: SBOM types by stage and their best use
+
 **Why it is needed.** A source SBOM may list development dependencies that never ship; an analysed SBOM may
 miss components that are statically linked; consumers need to know which they hold.
 
@@ -343,6 +345,8 @@ Each VEX status tells consumers something different and carries its own detail, 
 | Affected | The product is exploitable | Recommended actions |
 | Fixed | A version of the product contains the fix | The fixed versions |
 | Under investigation | Analysis is not complete | An update when analysis ends |
+
+: VEX statuses and the detail each requires
 
 **Why it is needed.** Composition analysis of an SBOM typically reports many vulnerabilities that do not affect
 the product, as discussed for reachability in [Chapter 7](ch07-static-and-composition-analysis.qmd); without VEX,
@@ -728,6 +732,8 @@ inventory described in this chapter partly in place.
 | Improve manual runbook | Scripts to search repositories, registries and servers | Still slow; misses supplied software and running state |
 | Commercial asset scanning | Agents scan servers and containers for components | Runtime-only view; no supplier software without agents |
 | SBOM inventory linked to deployments, supplier SBOMs and VEX | Build SBOMs, supplier SBOMs, deployment links, VEX, rehearsed query | Depends on coverage of SBOMs and deployment links |
+
+: Options considered for answering "are we affected?"
 
 **Outcome.** The platform team chose the SBOM inventory. It completed build-time SBOMs for all production images,
 linked artefacts to running workloads through cluster records and to bought software through the configuration

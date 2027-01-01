@@ -202,6 +202,8 @@ How a reference is pinned depends on what it is, as the table shows.
 | Any locked package | Content hash or integrity value | A changed file with the same version is rejected |
 | Pipeline action or source reference | Commit hash | Tags can be moved; hashes cannot |
 
+: How to pin each kind of reference
+
 **Why it is needed.** Without pinning, a malicious or broken new version published to a registry can enter
 the next build automatically, without any change in the repository.
 
@@ -674,6 +676,8 @@ Licence obligations depend on the category and on how the software is distribute
 | Strong copyleft | GPL | Share the source of the combined work when distributed | Device firmware and distributed apps |
 | Network copyleft | AGPL | Share the source of a modified version with users who interact with it over a network | Web applications and services |
 
+: Licence categories and their obligations
+
 **Why it is needed.** Distributed products, such as mobile apps and firmware, carry obligations that can
 require publishing source code or notices; failing to meet them creates legal and reputational risk.
 
@@ -778,6 +782,8 @@ laptops, had happened in this team. The storefront had to remain fast to change 
 | Keep public registry, add scanning | Scan installed packages and alert on malicious ones | Detects after installation; credentials already exposed |
 | Strict allow-list registry | Only reviewed packages and versions can be installed | Blocks development; queue for every new package |
 | Curated proxy registry with policies | Proxy with malicious-package blocking, three-day delay, scope protection, install scripts off, evaluation for new packages | Registry to operate; some friction for new packages |
+
+: Options considered for the storefront's package registry
 
 **Outcome.** The team chose a curated proxy registry. The internal registry proxied the public npm registry
 with policies that blocked packages on malicious feeds, held new versions for three days, refused public

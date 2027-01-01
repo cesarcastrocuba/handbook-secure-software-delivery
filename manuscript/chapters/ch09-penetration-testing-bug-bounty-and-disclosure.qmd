@@ -201,6 +201,8 @@ The published methodologies differ in scope and in what they are best used for, 
 | [OWASP Web Security Testing Guide]{source=owasp-wstg-4-2} | Web applications | Test cases for web and API applications |
 | OWASP Mobile Application Security Testing Guide | Mobile apps | Test cases for app storage, communication and platform use |
 
+: Published penetration testing methodologies
+
 **Why it is needed.** Without a methodology, the scope of a test depends on what each tester happens to
 try, and two tests of the same system cannot be compared.
 
@@ -230,6 +232,8 @@ The amount of information given to testers changes what a test can show, as the 
 | Grey box | Accounts, specifications and architecture | Authorization and business logic flaws | Less realistic as an outsider view |
 | White box | Source code, often with code review | Weaknesses deep in the code | Needs more skill and time per line |
 | Hybrid | Information added during the test | Outsider view first, then depth | Harder to plan and compare |
+
+: Black, grey and white box testing compared
 
 **Why it is needed.** Each level answers a different question; choosing the wrong one wastes the test.
 
@@ -324,6 +328,8 @@ The value of the test lies in how the results are judged.
 | An identifier that is meant to be public, such as a restricted map key | No finding if its restrictions work |
 | The server accepts a forbidden action from a changed app | Severity according to the action (Section 9.4.2); the check is missing on the server |
 | A protection that was meant to hold for five days was removed in two | Finding only if the app relies on the protection |
+
+: How to judge the results of a reverse-engineering test
 
 **Why it is needed.** Functional tests use the app as it was built, and everything works as intended. An
 attacker changes the app or sends requests without it. A changed copy leaves out the check of the
@@ -777,6 +783,8 @@ high findings had stayed open through the sale, two of them in checkout.
 | Keep the September test, add more fixing capacity | Same timing; contractors to fix findings faster | Fixes during freeze remain risky; capacity costly |
 | Move the annual test to spring | Same scope, tested in April | Changes made over summer untested before the sale |
 | Split: core test in spring, change-driven tests, bounty, pre-sale verification | Annual core in April, quarterly change-driven tests, bounty, short September retest of sale changes | More engagements to coordinate; scope work each quarter |
+
+: Options considered for organizing penetration testing
 
 **Outcome.** The retailer chose the split approach. The annual core test of the storefront, checkout,
 payments and accounts moved to April, leaving months to fix findings before the sale. Change-driven tests

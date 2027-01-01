@@ -65,6 +65,8 @@ Each link of the chain can be attacked in its own way, as the table summarizes.
 | Artefacts and registries | Packages, images, binaries | Replaced or tampered artefacts |
 | Distribution and deployment | Release channels, update servers | Malicious updates |
 
+: Links of the software supply chain and their typical attacks
+
 **Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
 and attackers choose the weakest link.
 
@@ -433,6 +435,8 @@ The main supply chain frameworks focus on different parts of the chain, as the t
 | NIST SP 800-204D | Supply chain security in CI/CD pipelines | Strategies for build, artefacts and attestations |
 | EU Cyber Resilience Act | Products placed on the EU market | Legal duties, including due diligence on components |
 
+: Software supply chain frameworks and standards compared
+
 **Why it is needed.** No single framework covers consumption, production, verification and regulation;
 organizations combine them.
 
@@ -767,6 +771,8 @@ campaign.
 | Composition analysis report | Summarize dependency vulnerabilities across repositories | Answers the wrong question; ignores pipelines and build |
 | External supply chain audit | Consultancy assesses the chain against frameworks | Costly; findings arrive after the planning cycle |
 | Internal map, reach ranking, scenarios and framework gaps | Generate the map, rank components, run scenarios, assess against [SLSA]{source=slsa-spec} and [S2C2F]{source=openssf-s2c2f} | Platform team time; depends on automated discovery |
+
+: Options considered for mapping the checkout's supply chain
 
 **Outcome.** The platform team built the map from manifests, lock files, pipeline definitions, image
 manifests and runner configurations, as described in Section 11.4. It ranked components by reach and

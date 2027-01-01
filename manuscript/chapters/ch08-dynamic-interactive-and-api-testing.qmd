@@ -279,6 +279,8 @@ Each testing approach sees the application differently and finds different class
 | Fuzzing | Parsers and handlers with generated input | Crashes, memory errors, unexpected states | Logic flaws without a crash |
 | Runtime self-protection | Production requests inside the process | Attacks in progress | Weaknesses not yet attacked |
 
+: Application testing approaches compared
+
 **Why it is needed.** Tools are often bought one at a time in response to an audit finding or a vendor
 pitch, resulting in overlap in some classes and no coverage in others.
 
@@ -362,6 +364,8 @@ The OWASP API Security Top 10 (2023) risks map to concrete tests, as the table s
 | Broken function-level authorization | A customer calls an administrative operation | Call administrative operations with customer credentials |
 | Unrestricted access to sensitive business flows | A bot buys limited stock at scale | Repeat the flow at volume and check limits |
 | Unrestricted resource consumption | A request causes unbounded work | Send oversized pages, bodies and query depths |
+
+: OWASP API Security Top 10 risks and their tests
 
 **Why it is needed.** Generic web scanners were built for classic web weaknesses and find few of these,
 especially the authorization classes at the top of the list.
@@ -757,6 +761,8 @@ campaign.
 | Manual penetration test of the order API | External testers examine all operations | Point-in-time; no protection against new operations |
 | Traffic replay tool | Replay recorded traffic with a second user's session and compare | Misses operations not in recorded traffic; no gate |
 | Authorization model, generated tests, gate and identifier change | Model roles and ownership, test every operation, block untested ones, move to random identifiers | Effort to build the model; identifier migration |
+
+: Options considered for testing the order API for broken object-level authorization
 
 **Outcome.** The team chose the authorization model approach. It modelled five roles (anonymous, customer,
 store employee, customer service agent, partner carrier) and ownership for orders, returns and deliveries,

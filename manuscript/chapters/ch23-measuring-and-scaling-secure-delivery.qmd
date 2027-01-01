@@ -55,6 +55,8 @@ The delivery measures pair speed with stability, as the table summarizes.
 | Change failure rate | Stability | Share of deployments that need remediation |
 | Time to restore | Stability | Time to recover from a failed deployment |
 
+: Delivery performance measures
+
 **Why it is needed.** A security programme that halves deployment frequency may reduce some risks but increases others,
 such as slower fixes, larger releases and frustrated teams.
 
@@ -130,6 +132,8 @@ Each common distortion has a sign to watch and a counter-metric, as the table sh
 | Suppressing findings | Counts fall while scanners change little | Suppressions per team, with review |
 | Accepting risks to meet targets | Remediation times improve as acceptances grow | Acceptance rate beside remediation time |
 | Reclassifying changes to avoid review | Fewer high-risk changes with no change in content | Sampled classification checks |
+
+: Metric distortions, their signs and counter-metrics
 
 **Why it is needed.** Every metric used for targets will be optimized; without counter-metrics, optimization may work
 against security.
@@ -695,6 +699,8 @@ the third year.
 | Activity report | List of tools deployed and practices introduced | Shows effort, not results |
 | Maturity score | [SAMM]{source=owasp-samm-2} before and after | Abstract; little link to business outcomes |
 | Scorecard with stories | Baseline and current values for delivery, security, coverage and experience, plus real events | Requires reliable data for every measure |
+
+: Options considered for presenting the two-year review
 
 **Outcome.** The programme team chose the scorecard with stories. Every baseline weakness from Chapter 1 had a current
 value: long-lived pipeline credentials from 14 to none, with the last three retired with the legacy registry; shared

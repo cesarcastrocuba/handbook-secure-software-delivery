@@ -122,14 +122,14 @@ set of high-confidence rules; pull request analysis that reports on changed code
 branch for deeper analysis and for the baseline; and a standard results format, such as [SARIF]{source=sarif-2-1-0}, that lets
 different tools report into the same interfaces.
 
-**Market examples (as of December 2026).** Tools by kind of analysis:
-
 | Kind | Open source | Commercial or hosted |
 | :--- | :--- | :--- |
 | Static analysis (SAST) | [CodeQL]{product=codeql} (free for public code), [Semgrep Community Edition]{product=semgrep-ce}, [SonarQube Community Build]{product=sonarqube-community-build} | [Checkmarx One]{product=checkmarx-one}, [GitHub Advanced Security]{product=github-advanced-security}, [Snyk Code]{product=snyk-code}, [Veracode]{product=veracode} |
 | Composition analysis (SCA) and updates | [Dependabot]{product=dependabot}, [OSV-Scanner]{product=osv-scanner}, [OWASP Dependency-Check]{product=owasp-dependency-check}, [Renovate]{product=renovate} | [Black Duck]{product=black-duck}, [Mend]{product=mend}, [Snyk Open Source]{product=snyk-open-source}, [Sonatype Lifecycle]{product=sonatype-lifecycle} |
 | Secrets detection | [Gitleaks]{product=gitleaks}, [TruffleHog]{product=trufflehog} | [GitGuardian]{product=gitguardian}, [GitHub secret scanning]{product=github-secret-scanning} |
 | Images and SBOM generation | [cdxgen]{product=cdxgen}, [Grype]{product=grype}, [Syft]{product=syft}, [Trivy]{product=trivy} | Scanners of the container registries and cloud platforms |
+
+: Market examples of analysis tools by kind (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -248,6 +248,8 @@ The sources differ in who maintains them and what they add:
 | OSV and ecosystem advisories | Open source, GitHub Advisory Database and package registries | Exact affected package versions per ecosystem |
 | Known Exploited Vulnerabilities and [EPSS]{source=first-epss} | CISA; FIRST | Evidence and probability of exploitation (Chapter 20) |
 
+: Vulnerability data sources, their maintainers and what each adds
+
 No single source is complete or always current. NVD enrichment fell months behind from 2024, and in
 April 2025 the contract that funds the CVE Program came within a day of lapsing before it was
 extended. The episode showed how much of the ecosystem depends on one programme. OSV-style ecosystem
@@ -313,6 +315,8 @@ Each signal answers a different question about a vulnerability, as the table sum
 | Reachability | Does our code call the vulnerable function? | Call-graph analysis |
 | Exposure and data | What would an attacker reach? | Service tier, internet exposure, data handled |
 | Compensating controls | Is exploitation already blocked? | Web application firewall rule |
+
+: Signals for judging a vulnerability and the question each answers
 
 **Why it is needed.** A critical-severity vulnerability in an internal batch job with no network input
 may matter less than a high-severity one being actively exploited in an internet-facing service.
@@ -542,6 +546,8 @@ Each triage outcome has its own meaning, evidence and owner, as the table shows.
 | Mitigate | Another control reduces the risk until a fix | The control and how it was verified | Owning team |
 | Accept | The risk is understood and tolerated for a time | Rationale, approver and expiry date | Risk owner |
 | False positive | The finding is not a real weakness | Reason the code is safe | Reviewer who dismissed it |
+
+: Triage outcomes, their evidence and their owners
 
 **Why it is needed.** Untriaged findings accumulate until the dashboard is ignored; triage without
 criteria becomes inconsistent across teams.
@@ -801,6 +807,8 @@ could not disrupt delivery during two sale periods.
 | Keep each team's tools, aggregate results | Central dashboard over existing tools | Inconsistent rules; aggregation does not reduce noise |
 | One tool per category, mandatory full rule sets | Replace all tools and enforce vendor defaults | Repeats the noisy rollout that made teams switch tools off |
 | One baseline: shared configuration, baselines and staged gates | One configuration per category in a shared workflow, baselines, findings store | Migration effort; teams lose some tool choice |
+
+: Options considered for bringing 40 repositories under one baseline
 
 **Outcome.** The platform team chose one baseline. It published a reusable pipeline workflow that ran one
 pattern-based static analyser with the curated rule set and the custom rules, one composition tool with

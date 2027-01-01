@@ -129,6 +129,8 @@ Each trust zone runs different work with different privileges, as the table summ
 | Release | Signing and provenance generation | Signing identity |
 | Deployment | Rollout to environments | Environment-scoped credentials |
 
+: Trust zones of the delivery system
+
 **Why it is needed.** If all jobs run in one zone with the same privileges, the least trusted code has the most
 access.
 
@@ -200,8 +202,6 @@ the organization operates and registers with the service.
 runners for jobs that need special hardware, network access to internal systems, larger resources or specific
 compliance; and hybrid models with hosted runners for most jobs and self-hosted for exceptions.
 
-**Market examples (as of December 2026).** Delivery platforms and their security features:
-
 | Platform | Hosted and self-hosted runners | Workload identity federation | Notes |
 | :--- | :--- | :--- | :--- |
 | [Azure DevOps (Azure Pipelines)]{product=azure-pipelines} | Both | Yes, to Azure and other clouds | Integrated with Azure Boards and Repos |
@@ -210,6 +210,8 @@ compliance; and hybrid models with hosted runners for most jobs and self-hosted 
 | [Jenkins]{product=jenkins} | Self-hosted only | Through plug-ins | Largest plug-in ecosystem; plug-ins are a supply chain |
 | [Buildkite]{product=buildkite}, [CircleCI]{product=circleci} | Both or hosted | Yes (OIDC) | Hosted control plane with own agents |
 | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [Tekton]{product=tekton} | Self-hosted, on Kubernetes | Through Kubernetes identities | Pull-based deployment (GitOps) and pipelines as Kubernetes resources |
+
+: Market examples of delivery platforms and their security features (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -404,6 +406,8 @@ Each job gets only the permissions its step needs, as the table illustrates.
 | Sign | The signing identity | Source write access |
 | Deploy | Credentials for one environment | Rights in other environments |
 
+: Permissions each pipeline job needs and must not have
+
 **Why it is needed.** If every job can deploy, a compromised test dependency can deploy; if every job can push to
 the registry, a compromised linter can replace images.
 
@@ -495,8 +499,7 @@ required status checks; dismissal of approvals on new commits; restrictions on f
 history rewriting; protection of release tags; and rules applied at organization level so that new repositories
 inherit them.
 
-**Market examples (as of December 2026).** The same controls carry different names on each hosting
-platform:
+The same controls carry different names on each hosting platform:
 
 | Platform | Branch protection | Required reviewers | Required checks |
 | :--- | :--- | :--- | :--- |
@@ -504,6 +507,8 @@ platform:
 | [Bitbucket]{product=bitbucket} | Branch restrictions | Default reviewers, merge checks | Required builds |
 | [GitHub]{product=github} | Rulesets and branch protection | CODEOWNERS with required review | Required status checks |
 | [GitLab]{product=gitlab} | Protected branches, push rules | CODEOWNERS, approval rules | Pipelines must succeed |
+
+: Market examples of branch protection by platform (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -772,6 +777,8 @@ through the sale season, and the platform team of eight had other commitments.
 | Fix findings repository by repository | Each team hardens its own pipelines with guidance | Slow and inconsistent; shared runners and platform settings not addressed |
 | Migrate to a new CI/CD platform | Start fresh with a hardened platform | Large migration; disrupts delivery for months |
 | Harden the existing platform as tier 0 | Organization rulesets, ephemeral runners, federation, shared templates, secrets manager, audit | Coordination across teams; staged over two quarters |
+
+: Options considered for hardening the shared build platform
 
 **Outcome.** The platform team chose to harden the existing platform in stages, ordered by risk. First,
 administrators moved to privileged accounts with hardware keys, audit logs streamed to security operations, and the

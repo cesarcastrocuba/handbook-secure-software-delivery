@@ -111,6 +111,8 @@ The four assurances cover different parts of delivery and are shown by different
 | How we built it is trustworthy | Source control, build and pipeline integrity | Branch protection settings, build provenance |
 | What we shipped is known and supported | Provenance, inventory, vulnerability handling and disclosure | SBOM per release, signatures, advisories |
 
+: The four assurances of secure delivery and their evidence
+
 **Why it is needed.** Attackers who cannot break the code attack its inputs and its build. An
 organization that secures only what it wrote leaves the other three assurances to chance.
 
@@ -283,6 +285,8 @@ Each boundary in the delivery flow has its own check, as the table shows.
 | Artifacts entering production | Provenance and signature verification at admission | Artifacts built outside the trusted pipeline |
 | Changes to the pipeline definition | Separate approval | Tampering with the build itself |
 
+: Trust boundaries in the delivery flow and their checks
+
 **Why it is needed.** Controls placed away from boundaries check things that may still change
 afterwards. A scan of source code is of limited value if the build can fetch a different version.
 
@@ -403,6 +407,8 @@ to dismiss findings, which is worse than running it less often.
 | Deep static analysis | Pull request (incremental) and nightly (full) | Full scans too slow for every change |
 | Authenticated dynamic testing | Test environment after deployment | Needs a running system and test users |
 | Runtime and exposure monitoring | Production | Only production has real configuration and traffic |
+
+: Where each security activity gives the best feedback
 
 ### 1.3.4 Feedback Loops Between Production and Development
 
@@ -702,6 +708,8 @@ team owned.
 | Security tool selection and tuning | C | R | A |
 | Vulnerability disclosure and advisories | C | I | R, A |
 
+: Responsibility matrix for secure delivery
+
 **Example.** The reference retailer wrote its first secure delivery responsibility matrix after a
 review found that nobody had rotated a signing key in three years: the platform team thought key
 management belonged to security, and security thought it belonged to the platform. The matrix assigned
@@ -744,6 +752,8 @@ asked for a baseline of the checkout delivery system within six weeks, without s
 | Tool-driven scan | Run commercial scanners on all repositories and report findings | Measures code, not the delivery system; thousands of findings, no priorities |
 | Framework assessment | Assess every [SSDF]{source=nist-2022-secure-software-development} practice for the checkout | Thorough but slow; little technical depth on pipelines |
 | Attack surface map plus targeted checks | Map paths to production, then check each against the four assurances | Depends on access to platform engineers' time |
+
+: Options considered for the baseline of the checkout delivery system
 
 **Outcome.** The retailer chose the attack surface map with targeted checks, run by two product
 security engineers with one platform engineer for half their time. They mapped every path from a

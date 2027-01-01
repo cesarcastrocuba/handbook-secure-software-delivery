@@ -187,6 +187,8 @@ Each scanning point finds a different kind of problem, as the table summarizes.
 | Running clusters | Images that run but are no longer rebuilt | Find owners and replace |
 | VEX matching | Findings shown not to affect the image | Suppress with the VEX statement as evidence |
 
+: Container scanning points and what each finds
+
 **Why it is needed.** A scan only at build time misses the vulnerabilities disclosed during the weeks or months an
 image runs in production.
 
@@ -324,6 +326,8 @@ Each security context setting removes one capability an attacker could use after
 | Root file system | Read-only | Writing tools or changing the application |
 | Seccomp profile | Runtime default | Unusual system calls |
 | Host namespaces, host paths, privileged mode | Not allowed | Escape to the node |
+
+: Security context settings and the attacker capability each removes
 
 **Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
 easier, and many public incidents have followed that path.
@@ -703,6 +707,8 @@ upstream patch, without weekend heroics.
 | Emergency procedure | Document a war-room process for critical base flaws | Still manual; depends on people available |
 | Hot patching running containers | Patch libraries in running containers | Breaks immutability and provenance; drift |
 | Automated rebuild chain | Few approved bases, automatic rebuild, test and progressive deploy, image age limit | Requires base consolidation and reliable tests for every service |
+
+: Options considered for rebuilding every image within 48 hours
 
 **Outcome.** The platform team chose the automated rebuild chain. It consolidated base images to the four approved
 bases described in Section 18.1, moved every service onto the trusted build template and the workload chart, and

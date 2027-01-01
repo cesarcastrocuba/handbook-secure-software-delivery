@@ -121,16 +121,16 @@ enforcement points.
 **What it includes.** Criteria such as coverage of input types, language accessibility, testing support, performance,
 operational footprint and community; a default engine per enforcement domain; and rules for introducing new ones.
 
-**Market examples (as of December 2026).**
-
 | Engine | Language | Typical domain |
 | :--- | :--- | :--- |
 | [Open Policy Agent]{product=open-policy-agent}, with [Conftest]{product=conftest} and [Gatekeeper]{product=opa-gatekeeper} | Rego | General purpose: configuration files, Kubernetes, APIs |
 | [Kyverno]{product=kyverno} | YAML policies with [CEL]{source=cel-spec} | Kubernetes admission and mutation |
-| Kubernetes validating admission policies | CEL | Built-in admission rules without an extra engine |
+| [Kubernetes validating admission policies]{source=kubernetes-admission-control-docs} | [CEL]{source=cel-spec} | Built-in admission rules without an extra engine |
 | [Checkov]{product=checkov}, [KICS]{product=kics} | Built-in rules, Python or YAML | Infrastructure as code scanning (Chapter 16) |
 | [Cedar]{product=cedar} | Cedar | Application authorization |
 | [HashiCorp Sentinel]{product=hashicorp-sentinel} | Sentinel | Policies in HashiCorp products |
+
+: Market examples of policy engines (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -225,6 +225,8 @@ Guardrails and gates differ in who decides and how fast feedback comes, as the t
 | Feedback | Immediate, in the tool the team uses | When the approver responds |
 | Best for | Clear rules, such as no public storage | Judgement, such as accepting a risk |
 | Exceptions | Fast, recorded as code | Part of the approval |
+
+: Guardrails and gates compared
 
 **Why it is needed.** Organizations that rely on manual gates slow delivery and get inconsistent results; those that
 rely only on trust miss known risks.
@@ -383,6 +385,8 @@ Validating and mutating admission do different jobs, as the table compares.
 | Typical rules | No privileged containers; images from approved registries only | Add a security context, labels or resource requests |
 | Risk | Blocks deployments when rules are wrong | Hides from teams what actually runs |
 | Order | Runs after mutation, on the final request | Needs rules about ordering between mutations |
+
+: Validating and mutating admission compared
 
 **Why it is needed.** Mutation can fix many small issues automatically, but it can also hide problems and surprise teams.
 
@@ -741,6 +745,8 @@ disrupting about 120 production deployments a week.
 | More frequent audits | Monthly sample audits instead of quarterly | Still after the fact; sampling misses issues |
 | Enforce all 18 at once | Write policies and enforce on a single date | High risk of breakage; pressure to roll back |
 | Staged policy as code per standard | Policies with tests, audit, warn and enforce per standard, exceptions as code | Long programme; needs coordination and dashboards |
+
+: Options considered for enforcing the 18 standards
 
 **Outcome.** The platform and security teams chose staged policy as code. The 18 standards were translated into 34
 policies, each mapped to its standard in the policy repository and tested. Standards were grouped into four waves by

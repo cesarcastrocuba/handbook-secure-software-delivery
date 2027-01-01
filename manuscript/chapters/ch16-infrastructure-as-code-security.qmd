@@ -81,6 +81,8 @@ Each common misconfiguration has a check that catches it before apply, as the ta
 | Identity policies with wildcards | Excessive privilege | Reject wildcard actions and resources |
 | Logging disabled | Attacks go unseen | Require logging on supported resources |
 
+: Common infrastructure misconfigurations and their checks
+
 **Why it is needed.** Most of these can be detected automatically, and most can be prevented by secure defaults in
 modules.
 
@@ -292,6 +294,8 @@ Each IaC check runs at the point where its input exists, as the table summarizes
 | Before approval | Plan generation and policy checks on the plan | Blocking for conditions such as public storage or administrator roles |
 | Module change | Module tests in ephemeral environments | Blocking for the module's release |
 | Running environment | Drift detection and configuration monitoring | Alerts and reconciliation |
+
+: Where each infrastructure-as-code check runs
 
 **Why it is needed.** Checks run outside the flow, such as periodic audits, find problems after they are deployed.
 
@@ -724,6 +728,8 @@ with secure modules without slowing checkout teams before the spring campaign.
 | Fix the two templates | Correct the templates and ask teams to recopy | Copies already diverged; no update path |
 | Central infrastructure team creates all resources | Teams request resources from the platform team | Bottleneck; slows delivery |
 | Secure modules on a golden path, with plan checks | Versioned modules with fixed security settings, golden path, plan policy, migration support | Module development effort; migration of existing resources |
+
+: Options considered for securing the landing zone modules
 
 **Outcome.** The platform team built secure modules for the five most used resource types and a golden path for new
 services, as described in Section 16.4. Plan-based policy checks blocked the five high-impact conditions of section

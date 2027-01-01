@@ -275,6 +275,8 @@ The conformity route depends on the product's class, as the table summarizes.
 | Important, class II | Third-party assessment |
 | Critical | European cybersecurity certification where a delegated act requires it; otherwise third-party assessment as for class II |
 
+: Cyber Resilience Act conformity routes by product class
+
 **Why it is needed.** Placing a product on the market without the correct assessment is a breach of the regulation.
 
 For default products under internal control, the manufacturer assesses itself, but the assessment must still be
@@ -639,6 +641,8 @@ Each auditor concern has an answer in an automated delivery system, as the table
 | Emergency changes bypass controls | Emergency path through the same pipelines with after-the-fact review | Break-glass logs and reviews |
 | Evidence is hard to sample | Queries over complete populations | Continuous control monitoring results |
 
+: Auditor concerns and how an automated delivery system answers them
+
 **Why it is needed.** Unaddressed concerns lead auditors to recommend change boards and release windows that slow
 delivery without improving control.
 
@@ -765,6 +769,8 @@ delivery at about 120 production deployments a week.
 | Better screenshot process | Templates and a shared folder for screenshots | Still manual; sample-based; effort grows with volume |
 | Compliance tool overlay | Third-party tool scraping platforms periodically | Faster; partial coverage; another system to trust |
 | Evidence from the delivery system | Release records, evidence store, population queries, mapping to requirement 6 | Requires store, retention and auditor engagement |
+
+: Options considered for producing PCI DSS Requirement 6 evidence
 
 **Outcome.** The retailer chose evidence from the delivery system. Each PCI DSS requirement 6 sub-requirement in scope was
 mapped to controls in the common control set and to evidence types and queries. Release records linked every deployment

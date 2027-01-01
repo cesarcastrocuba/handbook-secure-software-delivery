@@ -87,6 +87,8 @@ Each external source of requirements applies to a different scope of software, a
 | NIS2 | Systems of essential or important entities | Risk-management measures, including secure development |
 | Contracts | Integrations with partners, marketplaces and payment providers | Security clauses agreed with each party |
 
+: External sources of security requirements and what they apply to
+
 **Why it is needed.** Regulatory requirements carry penalties and can stop a product from being sold.
 They must be identified before design, not discovered in an audit.
 
@@ -278,6 +280,8 @@ lightest everywhere leaves critical services exposed.
 | 2 — Standard | Customer-facing or personal data | ASVS level 2 | Automated checks, threat model per feature |
 | 3 — Low | Internal, no sensitive data, not exposed | ASVS level 1 subset | Automated checks only |
 
+: Requirement tiers by risk
+
 ### 3.2.5 Keeping Requirements Current
 
 **Definition.** Requirement maintenance is the process of updating a product's security requirements
@@ -393,6 +397,8 @@ Each persona has its own goal and capability, so each suggests different abuse c
 | Malicious or compromised partner | Data or actions beyond the agreement | Misuse of legitimate integration access |
 | Insider | Personal gain or harm | Misuse of legitimate access |
 | Opportunistic attacker | Any exploitable system | Scanning for known vulnerabilities |
+
+: Attacker personas, their goals and their methods
 
 **Why it is needed.** Abuse cases written without personas tend to be either trivial or fantastical.
 Personas anchor them in what actually happens.
@@ -561,6 +567,8 @@ A method recorded per requirement answers both.
 | Security configuration | Policy check in pipeline or at admission | Policy decision log |
 | Business logic invariant | Automated test plus review of changes | Test results; review record |
 | Resistance to skilled attack | Penetration test | Report and retest |
+
+: Preferred verification method per requirement type
 
 ### 3.4.5 Acceptance Criteria for Third-Party Components
 
@@ -756,6 +764,8 @@ competitor had exposed customers' addresses through guessable links.
 | Generic checklist | Apply the tier 1 [ASVS]{source=owasp-2025-application-security-verification} subset and nothing else | Misses logic and sharing risks specific to the feature |
 | Full threat modelling workshop | Two-day workshop with security architects | Too slow for the timeline; disproportionate for one feature |
 | Catalogue baseline plus abuse case session | Generated baseline, one-hour abuse case session, criteria and tests | Depends on the right people attending the session |
+
+: Options considered for defining the saved-cart security requirements
 
 **Outcome.** The team chose the catalogue baseline plus an abuse case session. The catalogue generated 18
 applicable requirements, of which 13 were met by the service template and platform. A one-hour session
