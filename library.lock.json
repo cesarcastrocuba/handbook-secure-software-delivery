@@ -1,5 +1,5 @@
 {
-  "commit": "5e1da0476d96f89c15783edc72df6057dfc843fd",
+  "commit": "aa947a498198b0876055cb8f94122ef21064e22f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -603,6 +603,7 @@
     "cedar-documentation": {
       "citation": "Cedar policy language. *Cedar documentation*.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Cedar documentation"
     },
     "cel-spec": {
@@ -612,6 +613,7 @@
       "citation": "Common Expression Language project. *CEL specification*. Current version.",
       "kind": "specification",
       "label": "CEL",
+      "reviewed": "2027-01-01",
       "title": "CEL specification"
     },
     "chandramouli-2024-strategies-integration-software": {
@@ -632,18 +634,21 @@
     "cisa-2023-case-memory-safe": {
       "citation": "CISA, NSA and international partners. *The Case for Memory Safe Roadmaps*. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "The Case for Memory Safe Roadmaps",
       "year": 2023
     },
     "cisa-2023-sbom-types": {
       "citation": "CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Types of Software Bill of Materials (SBOM) Documents",
       "year": 2023
     },
     "cisa-2023-secure-by-design": {
       "citation": "Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design: Shifting the Balance of Cybersecurity Risk*. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Secure by Design: Shifting the Balance of Cybersecurity Risk",
       "year": 2023
     },
@@ -656,12 +661,14 @@
     "cisa-2024-framing-sbom": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *Framing Software Component Transparency: Establishing a Common Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Framing Software Component Transparency: Establishing a Common Software Bill of Materials (SBOM)",
       "year": 2024
     },
     "cisa-2025-memory-safe-languages": {
       "citation": "CISA and NSA. *Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development*. 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development",
       "year": 2025
     },
@@ -684,12 +691,14 @@
     "cisa-fbi-2024-secure-by-demand": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Secure by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem*. CISA, 2024.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Secure by Demand Guide: How Software Customers Can Drive a Secure Technology Ecosystem",
       "year": 2024
     },
     "cisa-fbi-2025-product-security-bad-practices": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product Security Bad Practices*. Version 2, CISA, 2025.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Product Security Bad Practices",
       "year": 2025
     },
@@ -752,6 +761,7 @@
       "citation": "FIRST. *Common Vulnerability Scoring System Version 4.0 Specification*. FIRST, 2023.",
       "kind": "specification",
       "label": "CVSS v4.0",
+      "reviewed": "2027-01-01",
       "title": "Common Vulnerability Scoring System Version 4.0 Specification",
       "year": 2023
     },
@@ -865,6 +875,7 @@
       "citation": "FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.",
       "kind": "specification",
       "label": "EPSS",
+      "reviewed": "2027-01-01",
       "title": "Exploit Prediction Scoring System (EPSS)"
     },
     "first-psirt-services-framework": {
@@ -908,6 +919,7 @@
     "google-oss-fuzz-documentation": {
       "citation": "Google. *OSS-Fuzz documentation*. Current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "OSS-Fuzz documentation"
     },
     "gtig-2026-gtig-ai-threat": {
@@ -947,6 +959,7 @@
       "citation": "in-toto project. *in-toto Attestation Framework*. Current specification.",
       "kind": "specification",
       "label": "in-toto",
+      "reviewed": "2027-01-01",
       "title": "in-toto Attestation Framework"
     },
     "iso-iec-27001": {
@@ -1027,12 +1040,14 @@
     "kubernetes-admission-control-docs": {
       "citation": "Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Admission Control"
     },
     "kubernetes-pod-security-standards": {
       "citation": "Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.",
       "kind": "specification",
       "label": "Pod Security Standards",
+      "reviewed": "2027-01-01",
       "title": "Pod Security Standards"
     },
     "linddun": {
@@ -1116,6 +1131,7 @@
       "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
       "kind": "framework",
       "label": "MITRE ATLAS",
+      "reviewed": "2027-01-01",
       "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
     },
     "morris-infrastructure-as-code": {
@@ -1174,6 +1190,7 @@
       "citation": "Scarfone, K. and others. *Technical Guide to Information Security Testing and Assessment*. NIST SP 800-115, 2008.",
       "kind": "guideline",
       "label": "NIST SP 800-115",
+      "reviewed": "2027-01-01",
       "title": "Technical Guide to Information Security Testing and Assessment",
       "year": 2008
     },
@@ -1243,23 +1260,27 @@
     "opa-documentation": {
       "citation": "Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Open Policy Agent documentation"
     },
     "openssf-2023-concise-guide-developing": {
       "citation": "Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF, 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Concise Guide for Developing More Secure Software",
       "year": 2023
     },
     "openssf-2023-concise-guide-evaluating": {
       "citation": "Open Source Security Foundation. *Concise Guide for Evaluating Open Source Software*. OpenSSF, 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Concise Guide for Evaluating Open Source Software",
       "year": 2023
     },
     "openssf-ai-code-assistant-guide": {
       "citation": "Open Source Security Foundation. Guidance on secure use of AI code assistants. OpenSSF, current edition.",
-      "kind": "guideline"
+      "kind": "guideline",
+      "reviewed": "2027-01-01"
     },
     "openssf-cisa-2024-package-repository-security": {
       "citation": "Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package Repository Security*. OpenSSF, 2024.",
@@ -1271,12 +1292,14 @@
       "citation": "Open Source Security Foundation. *Secure Supply Chain Consumption Framework (S2C2F)*. Current version.",
       "kind": "framework",
       "label": "S2C2F",
+      "reviewed": "2027-01-01",
       "title": "Secure Supply Chain Consumption Framework (S2C2F)"
     },
     "openssf-scorecard": {
       "citation": "Open Source Security Foundation. *OpenSSF Scorecard*. OpenSSF, current version.",
       "kind": "web",
       "label": "OpenSSF Scorecard",
+      "reviewed": "2027-01-01",
       "title": "OpenSSF Scorecard"
     },
     "owasp-2025-application-security-verification": {
@@ -1312,17 +1335,20 @@
     "owasp-cheat-sheet-series": {
       "citation": "OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "OWASP Cheat Sheet Series"
     },
     "owasp-code-review-guide-2": {
       "citation": "OWASP Foundation. *OWASP Code Review Guide*, version 2.0. OWASP, 2017.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "OWASP Code Review Guide",
       "year": 2017
     },
     "owasp-dependency-track": {
       "citation": "OWASP Foundation. *OWASP Dependency-Track*. OWASP, current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "OWASP Dependency-Track"
     },
     "owasp-foundation-owasp-ai-exchange": {
@@ -1351,6 +1377,7 @@
       "citation": "OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later updates.",
       "kind": "framework",
       "label": "OWASP SAMM",
+      "reviewed": "2027-01-01",
       "title": "Software Assurance Maturity Model (SAMM) version 2",
       "year": 2020
     },
@@ -1358,6 +1385,7 @@
       "citation": "OWASP Foundation. *Software Component Verification Standard (SCVS)*. Version 1.0, OWASP, 2020.",
       "kind": "standard",
       "label": "SCVS",
+      "reviewed": "2027-01-01",
       "title": "Software Component Verification Standard (SCVS)",
       "year": 2020
     },
@@ -1381,6 +1409,7 @@
       "citation": "OWASP Foundation. *OWASP Top 10 CI/CD Security Risks*. OWASP, 2022.",
       "kind": "guideline",
       "label": "OWASP Top 10 CI/CD Security Risks",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 CI/CD Security Risks",
       "year": 2022
     },
@@ -1493,6 +1522,7 @@
       "citation": "OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard, 2020.",
       "kind": "standard",
       "label": "SARIF",
+      "reviewed": "2027-01-01",
       "title": "Static Analysis Results Interchange Format (SARIF) Version 2.1.0",
       "year": 2020
     },
@@ -1534,6 +1564,7 @@
       "citation": "OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.",
       "kind": "framework",
       "label": "SLSA",
+      "reviewed": "2027-01-01",
       "title": "Supply-chain Levels for Software Artifacts (SLSA) Specification",
       "url": "https://slsa.dev/spec/v1.2/",
       "year": 2025
@@ -1545,6 +1576,7 @@
       "citation": "SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.",
       "kind": "specification",
       "label": "SPDX 3.0",
+      "reviewed": "2027-01-01",
       "title": "SPDX Specification 3.0",
       "year": 2024
     },
