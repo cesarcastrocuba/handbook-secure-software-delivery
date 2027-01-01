@@ -19,7 +19,7 @@ edition before relying on a specific clause.
 | :--- | :--- | :--- | :--- |
 | [Secure Software Development Framework]{source=nist-2022-secure-software-development} (SSDF) | NIST, SP 800-218 version 1.1 (2022); version 1.2 in draft | Outcome-based secure development practices; basis of attestations | 1, 2, 22 |
 | [OWASP SAMM]{source=owasp-samm-2} | OWASP, version 2 | Maturity assessment and roadmap for software assurance | 2, 23 |
-| BSIMM | Black Duck, [BSIMM16]{source=bsimm16} (2025) | Observed software security activities across organizations | 2, 23 |
+| BSIMM | Black Duck, [BSIMM16]{source=bsimm16} (2026) | Observed software security activities across organizations | 2, 23 |
 | [Secure by Design]{source=cisa-2023-secure-by-design} | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
 | [Memory safe roadmaps]{source=cisa-2023-case-memory-safe} | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
 | [DORA metrics]{source=dora-research-program} and [SPACE]{source=forsgren-2021-space-developer-productivity} | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |

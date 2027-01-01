@@ -371,7 +371,7 @@ domains, with the share of participants observed doing each.
 **What it includes.** Four domains (Governance, Intelligence, Secure Software Development Lifecycle
 Touchpoints and Deployment), twelve practices and, in recent editions, about 125 activities. Each
 activity has a level based on how commonly it is observed. The sixteenth edition, BSIMM16, was
-published in 2025.
+published in February 2026 and draws on 111 organizations.
 
 **Why it is needed.** Executives often ask "what do others do?". BSIMM gives a data-based answer
 instead of anecdotes.
