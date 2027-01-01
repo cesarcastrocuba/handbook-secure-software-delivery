@@ -718,8 +718,8 @@ consulted, and every row of the matrix now links to the dashboard or record that
 working.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-"Security is everyone's responsibility." The phrase is true and assigns nothing. Every control ends up
-with everyone and therefore with no one. Name one accountable team per delivery control and record
+Responsibility given to everyone. "Security is everyone's responsibility" is true and assigns nothing.
+Every control ends up with everyone and therefore with no one. Name one accountable team per delivery control and record
 where its evidence lives.
 :::
 
