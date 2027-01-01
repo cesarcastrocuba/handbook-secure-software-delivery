@@ -56,9 +56,9 @@
       "styled_source_sha256": "e54b34dfeb1d82431d18db9aaf1c4a3a3cc2b2c52be2e903dae341f682024a75"
     },
     "ch03-abuse-to-test": {
-      "png_sha256": "654561cc1582f061548db476fb16a8149595774f134b7bf5cf038f3dc53e52e5",
-      "source_sha256": "ce6ab0dbb2c1ac8b3e1b0f722225515c1ddb94290e81944c9d9de65d8d02db07",
-      "styled_source_sha256": "9795f35b24aff396b7875f6ce5be518fd03d0781011223c1880921b10ffc52e5"
+      "png_sha256": "1e59cb6e4e53ef6d268582559bd680606593314f104533ccfefc93cdf7ed98c3",
+      "source_sha256": "a96fe9a122cc99297292c69b185187487c67b259a35d33651e9a8cb29290fde7",
+      "styled_source_sha256": "d98b192ec0ac9a462004a489431d8192883eda09868a4264e1a915b769b7dd24"
     },
     "ch03-acceptance-criteria": {
       "png_sha256": "4a97909f875077bf177299605dd1ef1b4770bf19ce7bfd03fe1e7800b474236b",
