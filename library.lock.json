@@ -1,5 +1,5 @@
 {
-  "commit": "795b7e233e35ca934ea461b0d51bb6cd9340c791",
+  "commit": "5e1da0476d96f89c15783edc72df6057dfc843fd",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -1058,11 +1058,13 @@
     },
     "market-cncf-open-source-projects": {
       "citation": "Cloud Native Computing Foundation and open-source projects: Argo CD, cdxgen, Checkov, CodeQL, Conftest, Dependabot, Flux, Gatekeeper, Gitleaks, Grype, KICS, Kyverno, Open Policy Agent, OSV-Scanner, OWASP Dependency-Check, Renovate, Semgrep, SonarQube, Syft, Tekton, Trivy, TruffleHog.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-delivery-platforms": {
       "citation": "Hosting and delivery platforms, from their documentation: Atlassian Bitbucket, Azure DevOps (Azure Pipelines and Azure Repos), Buildkite, CircleCI, GitHub (Actions, Advanced Security, Copilot, secret scanning), GitLab, Jenkins.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-iac-state-documentation": {
       "citation": "HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples. Current versions.",
@@ -1073,8 +1075,9 @@
       "kind": "documentation"
     },
     "market-ssd-vendors": {
-      "citation": "Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx, Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains, Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.",
-      "kind": "documentation"
+      "citation": "Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx, Cognition (Devin, Devin Desktop), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains, Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "mcgraw-2006-software-security-building": {
       "citation": "McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.",
@@ -1465,6 +1468,7 @@
       "citation": "Foudil, E. and Shafranovich, Y. *A File Format to Aid in Security Vulnerability Disclosure*. RFC 9116, IETF, 2022.",
       "kind": "standard",
       "label": "RFC 9116",
+      "reviewed": "2027-01-01",
       "title": "A File Format to Aid in Security Vulnerability Disclosure",
       "year": 2022
     },
