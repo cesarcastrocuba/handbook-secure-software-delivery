@@ -1,5 +1,5 @@
 {
-  "commit": "8a5deb04ec0c558fa25f2ff99ce6788a0e64ab12",
+  "commit": "6a0d3fbccac33da61e32fc2700d235b8acb8a089",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -536,6 +536,7 @@
     "adkins-2020-building-secure-reliable": {
       "citation": "Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building Secure and Reliable Systems*. O'Reilly, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Building Secure and Reliable Systems",
       "year": 2020
     },
@@ -554,7 +555,9 @@
     "bacchelli-2013-expectations-outcomes-challenges": {
       "citation": "Bacchelli, A. and Bird, C. \"Expectations, Outcomes, and Challenges of Modern Code Review\". *ICSE*, 2013.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Expectations, Outcomes, and Challenges of Modern Code Review",
+      "url": "https://doi.org/10.1109/ICSE.2013.6606617",
       "year": 2013
     },
     "ball-2022-hacking-apis-breaking": {
@@ -567,19 +570,24 @@
     "bar-2025-s1ngularity-supply-chain": {
       "citation": "Bar, M. and McCarthy, R. \"s1ngularity: Supply Chain Attack Leaks Secrets on GitHub\". Wiz, 27 August 2025, updated 29 August 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "s1ngularity: Supply Chain Attack Leaks Secrets on GitHub",
+      "url": "https://www.wiz.io/blog/s1ngularity-supply-chain-attack",
       "year": 2025
     },
     "bell-2017-agile-application-security": {
       "citation": "Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Agile Application Security",
       "year": 2017
     },
     "birsan-2021-dependency-confusion-how": {
       "citation": "Birsan, A. \"Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies\". 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Dependency Confusion: How I Hacked Into Apple, Microsoft and Dozens of Other Companies",
+      "url": "https://medium.com/@alex.birsan/dependency-confusion-4a5d60fec610",
       "year": 2021
     },
     "boyens-2022-cybersecurity-supply-chain": {
@@ -619,7 +627,9 @@
     "chandramouli-2024-strategies-integration-software": {
       "citation": "Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Strategies for the Integration of Software Supply Chain Security in DevSecOps CI/CD Pipelines",
+      "url": "https://csrc.nist.gov/pubs/sp/800/204/d/final",
       "year": 2024
     },
     "cis-benchmarks": {
@@ -655,7 +665,9 @@
     "cisa-2023-vex-minimum-requirements": {
       "citation": "CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Minimum Requirements for Vulnerability Exploitability eXchange (VEX)",
+      "url": "https://www.cisa.gov/sites/default/files/2023-04/minimum-requirements-for-vex-508c.pdf",
       "year": 2023
     },
     "cisa-2024-framing-sbom": {
@@ -725,7 +737,9 @@
       "citation": "Cybersecurity and Infrastructure Security Agency. *Stakeholder-Specific Vulnerability Categorization Guide*. CISA, 2022.",
       "kind": "guideline",
       "label": "SSVC",
+      "reviewed": "2027-01-01",
       "title": "Stakeholder-Specific Vulnerability Categorization Guide",
+      "url": "https://www.cisa.gov/ssvc",
       "year": 2022
     },
     "cisa-vulnerability-disclosure-policy": {
@@ -752,7 +766,9 @@
       "citation": "CVE Program. *CVE Numbering Authority (CNA) Operational Rules*. Current version.",
       "kind": "guideline",
       "label": "CNA Operational Rules",
-      "title": "CVE Numbering Authority (CNA) Operational Rules"
+      "reviewed": "2027-01-01",
+      "title": "CVE Numbering Authority (CNA) Operational Rules",
+      "url": "https://www.cve.org/ResourcesSupport/AllResources/CNARules"
     },
     "cvss-4-0": {
       "aliases": [
@@ -816,19 +832,25 @@
     "enisa-2021-supply-chain-threat-landscape": {
       "citation": "ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Threat Landscape for Supply Chain Attacks",
+      "url": "https://www.enisa.europa.eu/publications/threat-landscape-for-supply-chain-attacks",
       "year": 2021
     },
     "enisa-2023-supply-chain-good-practices": {
       "citation": "ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Good Practices for Supply Chain Cybersecurity",
+      "url": "https://www.enisa.europa.eu/publications/good-practices-for-supply-chain-cybersecurity",
       "year": 2023
     },
     "enisa-2026-frontier-ai-view": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *ENISA View on Cybersecurity in the Frontier AI Era*. July 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "ENISA View on Cybersecurity in the Frontier AI Era",
+      "url": "https://www.enisa.europa.eu/publications/enisas-view-on-cybersecurity-in-the-frontier-ai-era",
       "year": 2026
     },
     "enisa-euvd": {
@@ -884,6 +906,7 @@
       "citation": "FIRST. *PSIRT Services Framework*. Version 1.1, FIRST, 2020.",
       "kind": "framework",
       "label": "PSIRT Services Framework",
+      "reviewed": "2027-01-01",
       "title": "PSIRT Services Framework",
       "year": 2020
     },
@@ -916,6 +939,7 @@
     "gawande-2009-checklist-manifesto": {
       "citation": "Gawande, A. *The Checklist Manifesto*. Metropolitan Books, 2009.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Checklist Manifesto",
       "year": 2009
     },
@@ -934,6 +958,7 @@
     "hughes-2023-software-transparency-supply": {
       "citation": "Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a Software-Driven Society*. Wiley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Transparency: Supply Chain Security in an Era of a Software-Driven Society",
       "year": 2023
     },
@@ -947,13 +972,16 @@
     "humble-2010-continuous-delivery": {
       "citation": "Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Continuous Delivery",
       "year": 2010
     },
     "ict-scrm-2024-software-acquisition-guide": {
       "citation": "ICT Supply Chain Risk Management Task Force. *Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle*. CISA, 2024.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Software Acquisition Guide for Government Enterprise Consumers: Software Assurance in the Cyber-Supply Chain Risk Management (C-SCRM) Lifecycle",
+      "url": "https://www.cisa.gov/sag",
       "year": 2024
     },
     "in-toto-attestation-framework": {
@@ -1013,6 +1041,7 @@
     "janca-2020-alice-bob-learn": {
       "citation": "Janca, T. *Alice and Bob Learn Application Security*. Wiley, 2020.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Alice and Bob Learn Application Security",
       "year": 2020
     },
@@ -1033,6 +1062,7 @@
     "kim-2021-devops-handbook": {
       "citation": "Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition, IT Revolution, 2021.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The DevOps Handbook",
       "year": 2021
     },
@@ -1060,7 +1090,9 @@
       "citation": "Wuyts, K., Sion, L. and Joosen, W. *LINDDUN: Privacy Threat Modeling Framework*. DistriNet, KU Leuven, current version.",
       "kind": "framework",
       "label": "LINDDUN",
-      "title": "LINDDUN: Privacy Threat Modeling Framework"
+      "reviewed": "2027-01-01",
+      "title": "LINDDUN: Privacy Threat Modeling Framework",
+      "url": "https://www.nist.gov/privacy-framework/linddun-privacy-threat-modeling-framework"
     },
     "madden-2020-api-security-action": {
       "citation": "Madden, N. *API Security in Action*. Manning, 2020.",
@@ -1115,6 +1147,7 @@
     "mcgraw-2006-software-security-building": {
       "citation": "McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Software Security: Building Security In",
       "year": 2006
     },
@@ -1154,7 +1187,9 @@
     "newman-2022-sigstore-software-signing": {
       "citation": "Newman, Z., Meyers, J. S. and Torres-Arias, S. \"Sigstore: Software Signing for Everybody\". *ACM Conference on Computer and Communications Security*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Sigstore: Software Signing for Everybody",
+      "url": "https://par.nsf.gov/biblio/10470793",
       "year": 2022
     },
     "nist-2022-secure-software-development": {
@@ -1226,12 +1261,14 @@
       "citation": "Black, P. E., Guttman, B. and Okun, V. *Guidelines on Minimum Standards for Developer Verification of Software*. NIST Interagency Report 8397, 2021.",
       "kind": "guideline",
       "label": "NISTIR 8397",
+      "reviewed": "2027-01-01",
       "title": "Guidelines on Minimum Standards for Developer Verification of Software",
       "year": 2021
     },
     "nsa-cisa-2023-defending-ci-cd": {
       "citation": "NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*. 2023.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Defending Continuous Integration/Continuous Delivery (CI/CD) Environments",
       "year": 2023
     },
@@ -1293,7 +1330,9 @@
     "openssf-cisa-2024-package-repository-security": {
       "citation": "Open Source Security Foundation Securing Software Repositories Working Group and CISA. *Principles for Package Repository Security*. OpenSSF, 2024.",
       "kind": "guideline",
+      "reviewed": "2027-01-01",
       "title": "Principles for Package Repository Security",
+      "url": "https://repos.openssf.org/principles-for-package-repository-security",
       "year": 2024
     },
     "openssf-s2c2f": {
@@ -1447,13 +1486,17 @@
     "pearce-2022-asleep-keyboard-assessing": {
       "citation": "Pearce, H. et al. \"Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions\". *IEEE Symposium on Security and Privacy*, 2022.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Asleep at the Keyboard? Assessing the Security of GitHub Copilot's Code Contributions",
+      "url": "https://arxiv.org/abs/2108.09293",
       "year": 2022
     },
     "perry-2023-do-users-write": {
       "citation": "Perry, N. et al. \"Do Users Write More Insecure Code with AI Assistants?\". *ACM CCS*, 2023.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Do Users Write More Insecure Code with AI Assistants?",
+      "url": "https://arxiv.org/abs/2211.03622",
       "year": 2023
     },
     "php-foundation-2026-today-s-php": {
@@ -1472,7 +1515,9 @@
       "citation": "PTES Technical Guidelines working group. *Penetration Testing Execution Standard*. Current version.",
       "kind": "framework",
       "label": "PTES",
-      "title": "Penetration Testing Execution Standard"
+      "reviewed": "2027-01-01",
+      "title": "Penetration Testing Execution Standard",
+      "url": "https://pentest-standard.readthedocs.io/"
     },
     "ray-2024-policy-as-code": {
       "citation": "Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.",
@@ -1540,7 +1585,9 @@
       "citation": "Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding Standard for Java*. Carnegie Mellon University, current editions.",
       "kind": "standard",
       "label": "SEI CERT coding standards",
-      "title": "SEI CERT C Coding Standard"
+      "reviewed": "2027-01-01",
+      "title": "SEI CERT C Coding Standard",
+      "url": "https://sei.cmu.edu/library/sei-cert-coding-standards-wiki"
     },
     "shortridge-2023-security-chaos-engineering": {
       "citation": "Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software and Systems*. O'Reilly, 2023.",
@@ -1594,6 +1641,7 @@
     "sutton-2007-fuzzing-brute-force": {
       "citation": "Sutton, M., Greene, A. and Amini, P. *Fuzzing: Brute Force Vulnerability Discovery*. Addison-Wesley, 2007.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Fuzzing: Brute Force Vulnerability Discovery",
       "year": 2007
     },
@@ -1613,13 +1661,17 @@
     "tmm-2020-threat-modeling-manifesto": {
       "citation": "Threat Modeling Manifesto working group. *Threat Modeling Manifesto*. 2020.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Threat Modeling Manifesto",
+      "url": "https://threatmodelingmanifesto.org/",
       "year": 2020
     },
     "torres-arias-2019-toto-providing-farm": {
       "citation": "Torres-Arias, S. and others. \"in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes\". *USENIX Security Symposium*, 2019.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "in-toto: Providing Farm-to-Table Guarantees for Bits and Bytes",
+      "url": "https://www.usenix.org/conference/usenixsecurity19/presentation/torres-arias",
       "year": 2019
     },
     "vijayan-2026-ai-led-remediation": {
