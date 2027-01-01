@@ -20,10 +20,10 @@ edition before relying on a specific clause.
 | [Secure Software Development Framework]{source=nist-2022-secure-software-development} (SSDF) | NIST, SP 800-218 version 1.1 (2022); version 1.2 in draft | Outcome-based secure development practices; basis of attestations | 1, 2, 22 |
 | [OWASP SAMM]{source=owasp-samm-2} | OWASP, version 2 | Maturity assessment and roadmap for software assurance | 2, 23 |
 | BSIMM | Black Duck, [BSIMM16]{source=bsimm16} (2025) | Observed software security activities across organizations | 2, 23 |
-| Secure by Design | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
-| Memory safe roadmaps | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
-| DORA metrics and SPACE | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |
-| Product Security Bad Practices | CISA and FBI, version 2 (2025) | Practices manufacturers should avoid, such as default passwords and missing patches | 1 |
+| [Secure by Design]{source=cisa-2023-secure-by-design} | CISA and partner agencies (2023) | Principles for manufacturers to take ownership of customer security outcomes | 1, 5 |
+| [Memory safe roadmaps]{source=cisa-2023-case-memory-safe} | CISA, NSA and partners (2023, 2025) | Planning the move to memory-safe languages | 5 |
+| [DORA metrics]{source=dora-research-program} and [SPACE]{source=forsgren-2021-space-developer-productivity} | DORA research; Forsgren and others (2021) | Delivery performance and developer experience measures | 23 |
+| [Product Security Bad Practices]{source=cisa-fbi-2025-product-security-bad-practices} | CISA and FBI, version 2 (2025) | Practices manufacturers should avoid, such as default passwords and missing patches | 1 |
 
 : Secure development frameworks and maturity models
 
@@ -48,8 +48,8 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| Threat Modeling Manifesto | Threat Modeling Manifesto working group (2020) | Values and principles for threat modelling | 4 |
-| STRIDE | Described by Shostack (2014) | Threat categories per element and flow | 4 |
+| [Threat Modeling Manifesto]{source=tmm-2020-threat-modeling-manifesto} | Threat Modeling Manifesto working group (2020) | Values and principles for threat modelling | 4 |
+| [STRIDE]{source=shostack-2014-threat-modeling-designing} | Described by Shostack (2014) | Threat categories per element and flow | 4 |
 | [LINDDUN]{source=linddun} | KU Leuven, current | Privacy threat categories | 4 |
 | [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} | MITRE, current | Adversarial techniques against AI systems | 4, 10 |
 
@@ -61,23 +61,23 @@ edition before relying on a specific clause.
 | :--- | :--- | :--- | :--- |
 | [SLSA]{source=slsa-spec} | OpenSSF, version 1.2 (2025) | Build and source track levels for artefact integrity | 11, 13, 15 |
 | [S2C2F]{source=openssf-s2c2f} | OpenSSF, current | Maturity framework for consuming open source | 11, 12 |
-| NIST SP 800-161 | NIST, Revision 1 (2022) | Cybersecurity supply chain risk management | 11 |
-| NIST SP 800-204D | NIST (2024) | Supply chain security in DevSecOps pipelines | 11, 16 |
+| [NIST SP 800-161]{source=boyens-2022-cybersecurity-supply-chain} | NIST, Revision 1 (2022) | Cybersecurity supply chain risk management | 11 |
+| [NIST SP 800-204D]{source=chandramouli-2024-strategies-integration-software} | NIST (2024) | Supply chain security in DevSecOps pipelines | 11, 16 |
 | [in-toto]{source=in-toto-attestation-framework} | in-toto project, attestation framework | Format for signed statements about software artefacts | 13 |
-| Sigstore | Sigstore project, current | Keyless signing and transparency log | 13 |
+| [Sigstore]{source=sigstore} | Sigstore project, current | Keyless signing and transparency log | 13 |
 | [SPDX]{source=spdx-2024-spdx-specification-3} | Linux Foundation, version 3.0 (2024); ISO/IEC 5962:2021 | SBOM format | 14 |
 | [CycloneDX]{source=ecma-424} | Ecma International, ECMA-424 (2024) | SBOM, VEX and ML-BOM format | 10, 14 |
-| Minimum elements for an SBOM | NTIA (2021) | Baseline SBOM content | 14 |
-| VEX minimum requirements | CISA (2023) | Exploitability statements | 14 |
+| [Minimum elements for an SBOM]{source=ntia-2021-sbom-minimum-elements} | NTIA (2021) | Baseline SBOM content | 14 |
+| [VEX minimum requirements]{source=cisa-2023-vex-minimum-requirements} | CISA (2023) | Exploitability statements | 14 |
 | [CSAF]{source=csaf-2-0} | OASIS, version 2.0 (2022) | Machine-readable advisories and VEX | 14, 21 |
-| OpenSSF Scorecard | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |
+| [OpenSSF Scorecard]{source=openssf-scorecard} | OpenSSF, current | Automated health checks of open source projects and workflows | 7, 12, 15 |
 | [OWASP Top 10 CI/CD Security Risks]{source=owasp-top-10-ci-cd-2022} | OWASP (2022) | Main risks of CI/CD systems | 15 |
-| Defending CI/CD Environments | NSA and CISA (2023) | Hardening guidance for pipelines | 15 |
-| Secure by Demand Guide | CISA and FBI (2024) | Questions customers ask software manufacturers before buying | 11 |
-| Software Acquisition Guide for Government Enterprise Consumers | CISA ICT Supply Chain Risk Management Task Force (2024) | Supplier questions across the acquisition lifecycle | 11 |
-| Good Practices for Supply Chain Cybersecurity | ENISA (2023) | Supply chain security practices for organizations in the EU | 11 |
-| Principles for Package Repository Security | OpenSSF and CISA (2024) | Security capabilities expected of package registries | 12 |
-| Framing Software Component Transparency | CISA, 3rd edition (2024) | Common SBOM terms and minimum and recommended practices | 14 |
+| [Defending CI/CD Environments]{source=nsa-cisa-2023-defending-ci-cd} | NSA and CISA (2023) | Hardening guidance for pipelines | 15 |
+| [Secure by Demand Guide]{source=cisa-fbi-2024-secure-by-demand} | CISA and FBI (2024) | Questions customers ask software manufacturers before buying | 11 |
+| [Software Acquisition Guide for Government Enterprise Consumers]{source=ict-scrm-2024-software-acquisition-guide} | CISA ICT Supply Chain Risk Management Task Force (2024) | Supplier questions across the acquisition lifecycle | 11 |
+| [Good Practices for Supply Chain Cybersecurity]{source=enisa-2023-supply-chain-good-practices} | ENISA (2023) | Supply chain security practices for organizations in the EU | 11 |
+| [Principles for Package Repository Security]{source=openssf-cisa-2024-package-repository-security} | OpenSSF and CISA (2024) | Security capabilities expected of package registries | 12 |
+| [Framing Software Component Transparency]{source=cisa-2024-framing-sbom} | CISA, 3rd edition (2024) | Common SBOM terms and minimum and recommended practices | 14 |
 | Software Component Verification Standard ([SCVS]{source=owasp-scvs}) | OWASP, version 1.0 (2020) | Verification requirements for component analysis and SBOMs | 14 |
 
 : Supply chain, build integrity and transparency references
@@ -99,15 +99,15 @@ edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in secure delivery | See |
 | :--- | :--- | :--- | :--- |
-| European Vulnerability Database (EUVD) | ENISA, under NIS2, since May 2025 | European vulnerability identifiers and exploited vulnerabilities | 7.2.2 |
+| [European Vulnerability Database (EUVD)]{source=enisa-euvd} | ENISA, under NIS2, since May 2025 | European vulnerability identifiers and exploited vulnerabilities | 7.2.2 |
 | [CVSS]{source=cvss-4-0} | FIRST, version 4.0 (2023) | Severity scoring | 20 |
 | [EPSS]{source=first-epss} | FIRST, current | Probability of exploitation | 7, 20 |
 | [SSVC]{source=cisa-ssvc} | CISA guide (2022) | Decision tree for vulnerability prioritization | 20 |
-| Known Exploited Vulnerabilities Catalog | CISA, continuously updated | Evidence of exploitation | 7, 20 |
+| [Known Exploited Vulnerabilities Catalog]{source=cisa-kev} | CISA, continuously updated | Evidence of exploitation | 7, 20 |
 | [ISO/IEC 29147]{source=iso-iec-29147} | ISO/IEC, 2018 edition | Vulnerability disclosure | 9, 21 |
 | [ISO/IEC 30111]{source=iso-iec-30111} | ISO/IEC, 2019 edition | Vulnerability handling processes | 9, 20, 21 |
 | [PSIRT Services Framework]{source=first-psirt-services-framework} | FIRST, version 1.1 (2020) | Services of a product security incident response team | 21 |
-| CVE Program CNA rules | CVE Program, current | Assigning and publishing CVE records | 21 |
+| [CVE Program CNA rules]{source=cve-cna-rules} | CVE Program, current | Assigning and publishing CVE records | 21 |
 | [security.txt]{source=rfc-9116} | IETF, RFC 9116 (2022) | Publishing security contact information | 9, 21 |
 
 : Vulnerability management and disclosure references
@@ -120,7 +120,7 @@ edition before relying on a specific clause.
 | Cyber Resilience Act | EU, [Regulation (EU) 2024/2847]{source=eu-regulation-2024-2847}; reporting from 11 September 2026, main obligations from 11 December 2027 | Essential requirements, vulnerability handling and reporting for products with digital elements | 3, 14, 21, 22 |
 | [PCI DSS]{source=pci-dss-4-0-1} | PCI Security Standards Council, v4.0.1 (2024) | Requirement 6 for secure systems and software; change management | 3, 19, 22 |
 | [ISO/IEC 27001]{source=iso-iec-27001} | ISO/IEC, 2022 edition, Annex A 8.25–8.31, with 8.4, 8.32 and 8.33 | Secure development controls in an ISMS | 22 |
-| Secure Software Development Attestation Form | CISA (2024); optional for US federal agencies since OMB memorandum M-26-05 (January 2026) | Attestation of secure development practices | 2, 11, 22 |
+| [Secure Software Development Attestation Form]{source=cisa-secure-software-attestation-form} | CISA (2024); optional for US federal agencies since OMB memorandum M-26-05 (January 2026) | Attestation of secure development practices | 2, 11, 22 |
 | AI RMF [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | NIST, AI 600-1 (2024) | Risks of generative AI, including in development | 10 |
 | [SSDF]{source=nist-2022-secure-software-development} Community Profile for Generative AI | NIST, [SP 800-218A]{source=nist-2024-secure-software-development} (2024) | AI-specific secure development practices for model and AI system producers and acquirers | 10, 22 |
 | [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 edition | AI management system | 22 |
