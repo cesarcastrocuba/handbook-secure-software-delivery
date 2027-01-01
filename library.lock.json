@@ -1,5 +1,5 @@
 {
-  "commit": "6a0d3fbccac33da61e32fc2700d235b8acb8a089",
+  "commit": "6f7565e19a30339737adf2a9bc8f152f74c081df",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -543,7 +543,9 @@
     "asig-2026-mini-shai-hulud": {
       "citation": "Akamai Security Intelligence Group. \"Mini Shai-Hulud: The Worm Returns and Goes Public\". Akamai, 15 May 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Mini Shai-Hulud: The Worm Returns and Goes Public",
+      "url": "https://www.akamai.com/blog/security-research/2026/may/mini-shai-hulud-worm-returns-goes-public",
       "year": 2026
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
@@ -687,7 +689,9 @@
     "cisa-2025-widespread-supply-chain": {
       "citation": "Cybersecurity and Infrastructure Security Agency. \"Widespread Supply Chain Compromise Impacting npm Ecosystem\". CISA alert, 23 September 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Widespread Supply Chain Compromise Impacting npm Ecosystem",
+      "url": "https://www.cisa.gov/news-events/alerts/2025/09/23/widespread-supply-chain-compromise-impacting-npm-ecosystem",
       "year": 2025
     },
     "cisa-2026-sbom-minimum-elements": {
@@ -952,7 +956,9 @@
     "gtig-2026-gtig-ai-threat": {
       "citation": "Google Threat Intelligence Group. \"GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold\". 16 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
       "year": 2026
     },
     "hughes-2023-software-transparency-supply": {
