@@ -278,7 +278,7 @@ recommendations. Their documentation is updated continuously and is cited withou
   not affiliated with Anthropic).
 - Cedar policy language. *Cedar documentation*.
 - Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
-  Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
-  Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.
+  Cognition (Devin, Devin Desktop), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
+  Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode.
 
 <!-- /library -->
