@@ -1,0 +1,10 @@
+type: bands
+title: One policy bundle enforced at four points in delivery
+alt: The same policy bundle is enforced at commit and pull request, at build and artefact, at deploy and admission, and at run time with continuous compliance.
+across: The same policy bundle at every point
+across_highlight: true
+items:
+  - {label: Commit, text: and pull request}
+  - {label: Build, text: and artefact}
+  - {label: Deploy, text: and admission}
+  - {label: Run time, text: continuous compliance}

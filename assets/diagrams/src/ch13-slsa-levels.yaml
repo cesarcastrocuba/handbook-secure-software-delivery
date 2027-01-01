@@ -1,0 +1,7 @@
+type: steps
+title: SLSA build levels 1 to 3
+alt: Level 1, provenance exists, the minimum for everything built; level 2, a hosted build platform signs provenance, for other production artefacts; level 3, isolated builds with signing out of reach of build steps, for tier 1 services, distributed products and widely consumed libraries and images.
+items:
+  - {label: Level 1, text: "provenance exists; the minimum for everything built"}
+  - {label: Level 2, text: "a hosted build platform signs provenance; other production artefacts"}
+  - {label: Level 3, text: "isolated builds, signing out of reach of build steps; tier 1 and shared artefacts", highlight: true}

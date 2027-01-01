@@ -331,9 +331,9 @@
       "styled_source_sha256": "6c0708c429d29fb409e000ef9a3a091989c1f08d0f80758ebf293800d63d23c9"
     },
     "ch13-slsa-levels": {
-      "png_sha256": "33b22d5199ce7f4b25f61049304a6365d747bd9ffb0ebdd2478d216f9ca2be63",
-      "source_sha256": "e95e511a46bee5828e5ce58d4203a5e3658e94118198b655a496c8eafb6a8da5",
-      "styled_source_sha256": "80db633890b3b070eff40463828ca128a8975f9c8099670b3aa348140a9a5bfc"
+      "png_sha256": "89a861e7ed87bef81fa8c06c0752cb76d45375ff692a177783e97dc534388528",
+      "source_sha256": "d445b1f606996cef55670b1c3018bb8ca575249724fe67801a433581e6ffc96b",
+      "styled_source_sha256": "736d4a6770a0deec3ae55dbff1c4d8e7c937ad8fa1e80964a90a157b9c314535"
     },
     "ch14-are-we-affected": {
       "png_sha256": "146284035ac6b64a5ca8c166a8dbe5846ba372cc228563d919be55af835de76c",
@@ -421,9 +421,9 @@
       "styled_source_sha256": "8eebac36b8de44cf2605a65c7d8d17215ea8398f6adbd595be90e1ceb99a3541"
     },
     "ch17-enforcement-points": {
-      "png_sha256": "6c50a2a30844e5f1f23ae87df91c7f699a638657b3431d6eb85c22289b1d37aa",
-      "source_sha256": "350848ab75656b167f8473d8bfcd10c32e221fdfc670e4a645a89266485a8596",
-      "styled_source_sha256": "493598435222adf965d029bf706bf7821f59450965d6f9190ff1eea1cfd1b7aa"
+      "png_sha256": "037f7b2762c7cddb321a4c83efe1ba1674dc855e6bab024132ba5ed878e90f06",
+      "source_sha256": "280f79a71bd0cebd1b4b25873af162112dcc5b7486e2743281811e726399a3f4",
+      "styled_source_sha256": "99da9200c8eecd8c7de0097454d3a3bf35c58077e9000c879926dfb167df8c2f"
     },
     "ch17-exceptions-as-code": {
       "png_sha256": "c0d6c7275984da8786125a59b08427fc71cb6481759f8be139e97a3fa1b7c8ad",
@@ -466,9 +466,9 @@
       "styled_source_sha256": "61ea9c51ce79b35cd0b32e014470335b837d3ccd5ae44a803bfc4d01dbdb7938"
     },
     "ch18-workload-settings": {
-      "png_sha256": "f9757cbd7bf92f24f72281357c24ac5836d0c30038268d7dd6bd188fcff58c25",
-      "source_sha256": "be6468b130b501593aa4c10dc988f9b3a899f61989dc535d11e25fd7204bf673",
-      "styled_source_sha256": "661bb55fef8bf89408f78e567737d95e38ab01a746977bbd996a8f50d5710805"
+      "png_sha256": "c52c20eb848c047acc95fd06843e2526f001ed8e3e41e2412640c41316eaf30e",
+      "source_sha256": "ce22ea20ef84fbb681f17be3d9f49bbaa4bf41502856dd25714875dd596ca848",
+      "styled_source_sha256": "3d3ef1030563700aee0275c64987378e2452a73392b4f74638728f1fb9a4d255"
     },
     "ch19-canary-signals": {
       "png_sha256": "3361aea0a2561ce1561610306ba90f857dc1661fc2ea312f602e7d35d1f6515b",
@@ -521,9 +521,9 @@
       "styled_source_sha256": "0dacd916cf0b217a10409484e110637d0348cb794985e54de01713f7ade90ea0"
     },
     "ch20-vuln-metrics": {
-      "png_sha256": "51ddeac886750147917f27cf245834ee4df35c52ac5df2f55781471ee4d7dd44",
-      "source_sha256": "1e91882b0981f9fd22af6252e95c7b68c17af0209881026f70f9147f7c21c5e8",
-      "styled_source_sha256": "9942e86f77ad462080802112610843aacd575bffad3161bb9594296677e33b8e"
+      "png_sha256": "75dfa871787061c7ba4df5a947d59423a930da1a4834e1858fe0c8232c99668f",
+      "source_sha256": "b26f82d37bbbdfc08404dc8bc5c4ab561c0f0f42d009d080897ad67b8b5bb0da",
+      "styled_source_sha256": "51ffe1ccc9f46e1244a44d821753286d6870aa53b4d459d09c1039115d5c4aa7"
     },
     "ch21-advisory-pipeline": {
       "png_sha256": "c0417cc72a41de99ea3ef332de807806c8a62c82bc0204b215b32cc869b5dd4b",
@@ -601,9 +601,9 @@
       "styled_source_sha256": "da67b458c0dd5196e3394312a905ad01e329355094838d579493d53217f808a5"
     },
     "ch23-roadmap": {
-      "png_sha256": "a3ec78d617d32531795adcec251f138a73bc7a47a5ba85bd1512720fa15c601e",
-      "source_sha256": "9a27ea894ce1670d81602c29b251dca5782d7f2e193bc3bebf5be292c7c00d13",
-      "styled_source_sha256": "3c98f0d4526a76ca7b5cd7bf6fd2c9c655386f34b24ec9270594236099a7a623"
+      "png_sha256": "6214a2ba705b2f731963251adade80abd0c68d564a59d382232754140347a961",
+      "source_sha256": "abecd1cf81c6ac68c1d87bfb53913ad826ed51bba68460b25af382b0927dd3b4",
+      "styled_source_sha256": "d7095377f89b9ffdbfb075c44756f01a293c3d79649ffd3589d4e18f4fbe135b"
     },
     "ch23-two-years": {
       "png_sha256": "bf245c2ba06f84345e12c672be211bd22888c254d066bdc522ccd141e56e338b",
