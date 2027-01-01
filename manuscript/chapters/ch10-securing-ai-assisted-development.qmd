@@ -268,7 +268,7 @@ Approval looks different for each mode of use:
 | :--- | :--- | :--- |
 | Assistant in the editor | [Cursor]{product=cursor}, [GitHub Copilot]{product=github-copilot}, [JetBrains AI Assistant]{product=jetbrains-ai-assistant}, [Windsurf]{product=windsurf} | Data terms, public-code filter, connected tools |
 | Agent in the terminal | [Claude Code]{product=claude-code}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Command permissions, sandbox (Section 10.2.2), credentials in reach |
-| Agent in the cloud that opens pull requests | [Copilot coding agent]{product=github-copilot-coding-agent}, [Devin]{product=devin}, [Jules]{product=google-jules} | Repository scope, pipeline checks (Section 10.2.4), identity |
+| Agent in the cloud that opens pull requests | [Copilot cloud agent]{product=github-copilot-coding-agent}, [Devin]{product=devin}, [Jules]{product=google-jules} | Repository scope, pipeline checks (Section 10.2.4), identity |
 | Review bot | Code review features of the hosting platforms and assistant vendors | What it may approve: comments only, never merges |
 
 : Market examples of AI coding tools by mode of use (December 2026)
