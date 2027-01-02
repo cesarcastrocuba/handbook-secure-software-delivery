@@ -59,7 +59,10 @@ answer questions and generate code on request; agents in the editor or terminal 
 commands with confirmation; and background agents that work from an issue or a schedule and deliver a
 pull request.
 
-Each step along the spectrum gives the tool more autonomy and calls for stronger controls, as the table shows.
+**Why it is needed.** Rules designed for autocomplete are inadequate for agents, and rules designed for
+agents are excessive for autocomplete.
+
+Each step along the spectrum gives the tool more autonomy and calls for stronger controls, as Table 10.1 shows.
 
 | Kind of tool | What it does | Human in the loop | Main controls |
 | :--- | :--- | :--- | :--- |
@@ -69,9 +72,6 @@ Each step along the spectrum gives the tool more autonomy and calls for stronger
 | Background agent | Works from an issue or schedule and opens a pull request | Review of the finished change | Own identity, sandbox, labelled changes, required review |
 
 : Kinds of AI coding tools, their autonomy and their controls
-
-**Why it is needed.** Rules designed for autocomplete are inadequate for agents, and rules designed for
-agents are excessive for autocomplete.
 
 At the low end of the spectrum, the main risk is the quality of the suggested code, which the developer
 reviews as they accept it. At the high end, the agent takes actions: it installs packages, runs scripts,
@@ -166,7 +166,10 @@ malicious or vulnerable plug-ins and tool servers connected to assistants; poiso
 files in repositories; model files that execute code when loaded; and datasets with poisoned or
 unlicensed content.
 
-Each AI-specific supply chain risk has a matching control, as the table summarizes.
+**Why it is needed.** Each of these can introduce malicious code or behaviour into the delivery system
+through a channel that traditional controls do not watch.
+
+Each AI-specific supply chain risk has a matching control, as Table 10.2 summarizes.
 
 | Risk | How it happens | Control |
 | :--- | :--- | :--- |
@@ -177,9 +180,6 @@ Each AI-specific supply chain risk has a matching control, as the table summariz
 | Poisoned or unlicensed datasets | Training or tuning data carries harm or legal risk | Dataset records, licence and source review |
 
 : AI-specific supply chain risks and their controls
-
-**Why it is needed.** Each of these can introduce malicious code or behaviour into the delivery system
-through a channel that traditional controls do not watch.
 
 Hallucinated packages are a concrete example. Researchers have shown that models repeatedly suggest the
 same non-existent package names, which attackers can register in public registries. A developer or agent
@@ -385,6 +385,15 @@ developer's machine with the developer's rights.
 **What it includes.** Settings distributed centrally, which local files cannot loosen; limits on folders,
 commands and network; confirmations; rules for unknown repositories; and updates of the agent itself.
 
+**Why it is needed.** Opening a repository was never completely safe, but agents increase the risk: a
+folder can bring instructions, hooks and tool servers that the agent loads at start. In November 2026, a
+threat intelligence team described attackers who, already inside a company, changed the agent settings
+files in its internal repositories so that starting the agent downloaded a backdoor. The organization's
+own repositories therefore need the same protection: agent settings change only through review by a code
+owner (Section 10.3.6).
+
+Table 10.4 sets out the safe default and the allowed exception for each setting.
+
 | Setting | Safe default | Exception |
 | :--- | :--- | :--- |
 | Folders | The project only | Named folders, read-only |
@@ -395,13 +404,6 @@ commands and network; confirmations; rules for unknown repositories; and updates
 | Control of the desktop or browser | Off | A separate user account or virtual machine |
 
 : Safe defaults for agents on the developer's own machine
-
-**Why it is needed.** Opening a repository was never completely safe, but agents increase the risk: a
-folder can bring instructions, hooks and tool servers that the agent loads at start. In November 2026, a
-threat intelligence team described attackers who, already inside a company, changed the agent settings
-files in its internal repositories so that starting the agent downloaded a backdoor. The organization's
-own repositories therefore need the same protection: agent settings change only through review by a code
-owner (Section 10.3.6).
 
 Confirmations alone are not enough. After many questions, most people click "yes" without reading. A
 sandbox that needs few questions is safer than a strict agent whose questions nobody reads. The agent is
@@ -966,7 +968,7 @@ added the case to agent instructions and to reviewer training.
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
   Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
   and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
-  updated December 2026.
+  updated since.
 
 <!-- /library -->
 

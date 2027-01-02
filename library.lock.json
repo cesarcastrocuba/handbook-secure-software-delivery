@@ -1,5 +1,5 @@
 {
-  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
+  "commit": "f444eeb7ac425b82cdfa4e6100ff50ada5100786",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -18,8 +18,9 @@
       "category": "delivery-platforms",
       "licence": "proprietary service",
       "name": "Azure Pipelines",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://azure.microsoft.com/en-us/products/devops/pipelines"
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/overview"
     },
     "azure-repos": {
       "category": "delivery-platforms",
@@ -549,9 +550,11 @@
       "year": 2026
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
-      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.",
+      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated since.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Careful Adoption of Agentic AI Services",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf",
       "year": 2026
     },
     "bacchelli-2013-expectations-outcomes-challenges": {
@@ -726,12 +729,16 @@
       "citation": "Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*. Continuously updated.",
       "kind": "web",
       "label": "Known Exploited Vulnerabilities Catalog",
-      "title": "Known Exploited Vulnerabilities Catalog"
+      "reviewed": "2027-01-02",
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     "cisa-secure-software-attestation-form": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*. CISA, 2024.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Secure Software Development Attestation Form",
+      "url": "https://www.cisa.gov/secure-software-attestation-form",
       "year": 2024
     },
     "cisa-ssvc": {
@@ -749,7 +756,9 @@
     "cisa-vulnerability-disclosure-policy": {
       "citation": "CISA. *Vulnerability Disclosure Policy Template*. CISA, current version.",
       "kind": "web",
-      "title": "Vulnerability Disclosure Policy Template"
+      "reviewed": "2027-01-02",
+      "title": "Vulnerability Disclosure Policy Template",
+      "url": "https://www.cisa.gov/vulnerability-disclosure-policy-template"
     },
     "crossley-2024-software-supply-chain": {
       "citation": "Crossley, C. *Software Supply Chain Security*. O'Reilly, 2024.",
@@ -806,7 +815,9 @@
     "disclose-io-vulnerability-disclosure-policy": {
       "citation": "disclose.io. *Vulnerability disclosure policy templates*. Current version.",
       "kind": "web",
-      "title": "Vulnerability disclosure policy templates"
+      "reviewed": "2027-01-02",
+      "title": "Vulnerability disclosure policy templates",
+      "url": "https://github.com/disclose/dioterms"
     },
     "dora-2024-accelerate-state-devops": {
       "citation": "DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.",
@@ -822,6 +833,7 @@
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
       "kind": "web",
       "label": "DORA",
+      "reviewed": "2027-01-02",
       "title": "DORA Research Program and Software Delivery Performance Metrics",
       "url": "https://dora.dev/",
       "year": 2026
@@ -868,7 +880,9 @@
       "citation": "ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.",
       "kind": "web",
       "label": "EUVD",
+      "reviewed": "2027-01-02",
       "title": "European Vulnerability Database (EUVD)",
+      "url": "https://www.enisa.europa.eu/topics/vulnerability-services",
       "year": 2025
     },
     "eu-directive-2024-2853": {
@@ -903,6 +917,14 @@
       "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
+    },
+    "european-commission-2026-cra-guidance": {
+      "citation": "European Commission. *Communication on the Cyber Resilience Act (CRA) guidance*, C(2026) 6013. 27 July 2026.",
+      "kind": "guideline",
+      "reviewed": "2027-01-02",
+      "title": "Communication on the Cyber Resilience Act (CRA) guidance",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-new-guidance-support-timely-cyber-resilience-act-implementation",
+      "year": 2026
     },
     "first-epss": {
       "citation": "FIRST. *Exploit Prediction Scoring System (EPSS)*. FIRST, current version.",
@@ -1133,7 +1155,9 @@
     "market-ai-code-review": {
       "citation": "Review of pull requests by AI, from their documentation: CodeRabbit, Codex (OpenAI), Copilot code review (GitHub), Devin (Cognition), Greptile, PR-Agent. Shares of review events by bot accounts: Star History, \"The Year in AI Code Review\", December 2026.",
       "kind": "documentation",
+      "reviewed": "2027-01-02",
       "title": "The Year in AI Code Review",
+      "url": "https://www.star-history.com/blog/ai-code-review-2026",
       "year": 2026
     },
     "market-cncf-open-source-projects": {
@@ -1147,12 +1171,16 @@
       "reviewed": "2027-01-01"
     },
     "market-iac-state-documentation": {
-      "citation": "HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples. Current versions.",
-      "kind": "documentation"
+      "citation": "HashiCorp, *Manage sensitive data in your configuration* (Terraform documentation), and OpenTofu, *State and Plan Encryption* (OpenTofu documentation). Labelled examples, current versions.",
+      "kind": "documentation",
+      "reviewed": "2027-01-02",
+      "url": "https://developer.hashicorp.com/terraform/language/state/sensitive-data"
     },
     "market-security-agents": {
       "citation": "Security agents and skill packs, from their documentation: Anthropic Claude Security, Google CodeMender, OpenAI Codex Security; Anthropic-Cybersecurity-Skills (community project on GitHub, not affiliated with Anthropic).",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-02",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills"
     },
     "market-ssd-vendors": {
       "citation": "Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx, Cognition (Devin, Devin Desktop), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains, Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode.",
@@ -1317,6 +1345,14 @@
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
+    "omb-m-26-05": {
+      "citation": "Office of Management and Budget. *Adopting a Risk-based Approach to Software and Hardware Security*. Memorandum M-26-05, 23 January 2026.",
+      "kind": "web",
+      "reviewed": "2027-01-02",
+      "title": "Adopting a Risk-based Approach to Software and Hardware Security",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-based-Approach-to-Software-and-Hardware-Security.pdf",
+      "year": 2026
+    },
     "opa-documentation": {
       "citation": "Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.",
       "kind": "documentation",
@@ -1456,7 +1492,9 @@
     "owasp-source-code-analysis-tools": {
       "citation": "OWASP Foundation. *Source Code Analysis Tools*. OWASP, current edition.",
       "kind": "web",
-      "title": "Source Code Analysis Tools"
+      "reviewed": "2027-01-02",
+      "title": "Source Code Analysis Tools",
+      "url": "https://owasp.org/www-community/Source_Code_Analysis_Tools"
     },
     "owasp-top-10-2025": {
       "aliases": [
@@ -1519,13 +1557,17 @@
     "php-foundation-2026-today-s-php": {
       "citation": "PHP Foundation. \"Today's PHP Security Release and How We're Strengthening PHP Security\". 21 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Today's PHP Security Release and How We're Strengthening PHP Security",
+      "url": "https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/",
       "year": 2026
     },
     "php-group-2026-security-advisory-critical": {
       "citation": "PHP Group. \"Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now\". php.net, 21 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Security Advisory: Critical Remote Code Execution Vulnerabilities, Update Now",
+      "url": "https://www.php.net/archive/2026.php#2026-10-21-5",
       "year": 2026
     },
     "ptes": {
@@ -1553,7 +1595,9 @@
     "reproducible-builds": {
       "citation": "Reproducible Builds project. *Reproducible Builds documentation*. Current version.",
       "kind": "documentation",
-      "title": "Reproducible Builds documentation"
+      "reviewed": "2027-01-02",
+      "title": "Reproducible Builds documentation",
+      "url": "https://reproducible-builds.org/docs/"
     },
     "rfc-8725": {
       "citation": "Sheffer, Y., Hardt, D. and Jones, M. *JSON Web Token Best Current Practices*. RFC 8725, IETF, 2020.",
@@ -1675,7 +1719,9 @@
     "the-record-2025-cisa-extends-cve": {
       "citation": "The Record. \"CISA extends CVE program contract with MITRE for 11 months amid alarm over potential lapse\". April 2025.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "CISA extends CVE program contract with MITRE for 11 months amid alarm over potential lapse",
+      "url": "https://therecord.media/cisa-extends-cve-program-contract-with-mitre",
       "year": 2025
     },
     "tmm-2020-threat-modeling-manifesto": {
@@ -1697,7 +1743,9 @@
     "vijayan-2026-ai-led-remediation": {
       "citation": "Vijayan, J. \"AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties\". *Dark Reading*, 8 April 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "AI-Led Remediation Crisis Prompts HackerOne to Pause Bug Bounties",
+      "url": "https://www.darkreading.com/application-security/ai-led-remediation-crisis-prompts-hackerone-pause-bug-bounties",
       "year": 2026
     },
     "winters-2020-software-engineering-google": {
@@ -1710,7 +1758,9 @@
     "xiao-2026-measuring-llms-impact": {
       "citation": "Xiao, W., Abbott, T., Carlini, N. et al. \"Measuring LLMs' Impact on N-Day Exploits\". Anthropic, 8 June 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Measuring LLMs' Impact on N-Day Exploits",
+      "url": "https://www.anthropic.com/research/n-days",
       "year": 2026
     }
   },

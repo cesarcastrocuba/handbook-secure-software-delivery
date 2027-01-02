@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  pub [label="Public registries"];
  reg [class="focal titled", label="Internal registry\npolicies, cache, logs"];
  int [class="titled", label="Internal packages\nreserved scope"];

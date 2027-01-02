@@ -193,7 +193,10 @@ compatible versions; exact versions in lock files for applications and services;
 integrity values in lock files; and pinning by commit hash for pipeline actions and other references to
 source repositories.
 
-How a reference is pinned depends on what it is, as the table shows.
+**Why it is needed.** Without pinning, a malicious or broken new version published to a registry can enter
+the next build automatically, without any change in the repository.
+
+How a reference is pinned depends on what it is, as Table 12.1 shows.
 
 | Reference | Pinning | Reason |
 | :--- | :--- | :--- |
@@ -203,9 +206,6 @@ How a reference is pinned depends on what it is, as the table shows.
 | Pipeline action or source reference | Commit hash | Tags can be moved; hashes cannot |
 
 : How to pin each kind of reference
-
-**Why it is needed.** Without pinning, a malicious or broken new version published to a registry can enter
-the next build automatically, without any change in the repository.
 
 Applications and libraries differ. A library published for others should declare ranges, so that consumers
 are not forced into conflicts. An application or service should lock every version, direct and transitive,
@@ -667,7 +667,10 @@ distribution model, since obligations differ for internal services, web applicat
 firmware; automated licence checks in composition analysis; review by legal counsel for unusual licences; and
 records of notices and source offers for distributed products.
 
-Licence obligations depend on the category and on how the software is distributed, as the table summarizes.
+**Why it is needed.** Distributed products, such as mobile apps and firmware, carry obligations that can
+require publishing source code or notices; failing to meet them creates legal and reputational risk.
+
+Licence obligations depend on the category and on how the software is distributed, as Table 12.2 summarizes.
 
 | Category | Examples | Main obligation | Watch for |
 | :--- | :--- | :--- | :--- |
@@ -677,9 +680,6 @@ Licence obligations depend on the category and on how the software is distribute
 | Network copyleft | AGPL | Share the source of a modified version with users who interact with it over a network | Web applications and services |
 
 : Licence categories and their obligations
-
-**Why it is needed.** Distributed products, such as mobile apps and firmware, carry obligations that can
-require publishing source code or notices; failing to meet them creates legal and reputational risk.
 
 Licence rules depend on how software is distributed. A strong copyleft library used in an internal service
 may create no obligation; the same library in device firmware sold to customers may require offering the

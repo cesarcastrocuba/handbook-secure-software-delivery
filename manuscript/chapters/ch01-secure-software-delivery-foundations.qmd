@@ -102,7 +102,10 @@ tests. *What we used* is trustworthy: dependencies, base images and tools. *How 
 trustworthy: source control, build and pipeline integrity. *What we shipped* is known and supported:
 provenance, inventory, vulnerability handling and disclosure.
 
-The four assurances cover different parts of delivery and are shown by different evidence, as the table summarizes.
+**Why it is needed.** Attackers who cannot break the code attack its inputs and its build. An
+organization that secures only what it wrote leaves the other three assurances to chance.
+
+The four assurances cover different parts of delivery and are shown by different evidence, as Table 1.1 summarizes.
 
 | Assurance | Covers | Typical evidence |
 | :--- | :--- | :--- |
@@ -112,9 +115,6 @@ The four assurances cover different parts of delivery and are shown by different
 | What we shipped is known and supported | Provenance, inventory, vulnerability handling and disclosure | SBOM per release, signatures, advisories |
 
 : The four assurances of secure delivery and their evidence
-
-**Why it is needed.** Attackers who cannot break the code attack its inputs and its build. An
-organization that secures only what it wrote leaves the other three assurances to chance.
 
 The four assurances are used throughout this book as a checklist for any delivery change. Parts I and
 II cover the first, Part III the second and third, Part IV the build and deployment platform, and Part
@@ -276,7 +276,10 @@ to higher trust unchecked.
 dependency policy at the build; provenance and signature verification at admission to production;
 approval for changes to the pipeline definition itself.
 
-Each boundary in the delivery flow has its own check, as the table shows.
+**Why it is needed.** Controls placed away from boundaries check things that may still change
+afterwards. A scan of source code is of limited value if the build can fetch a different version.
+
+Each boundary in the delivery flow has its own check, as Table 1.2 shows.
 
 | Boundary | Check | What it stops |
 | :--- | :--- | :--- |
@@ -286,9 +289,6 @@ Each boundary in the delivery flow has its own check, as the table shows.
 | Changes to the pipeline definition | Separate approval | Tampering with the build itself |
 
 : Trust boundaries in the delivery flow and their checks
-
-**Why it is needed.** Controls placed away from boundaries check things that may still change
-afterwards. A scan of source code is of limited value if the build can fetch a different version.
 
 A frequent gap is the boundary between the pipeline definition and the pipeline. If any contributor
 can change the workflow file that defines which secrets a job receives, branch protection on
@@ -707,6 +707,7 @@ team owned.
 | Fixing code and dependency findings | R, A | C (base images) | C |
 | Security tool selection and tuning | C | R | A |
 | Vulnerability disclosure and advisories | C | I | R, A |
+| Supplier SBOMs and attestations | C | I | R, A |
 
 : Responsibility matrix for secure delivery
 

@@ -317,7 +317,10 @@ attacks.
 detection for login and checkout; runtime application self-protection agents where justified; and protection of
 payment page scripts.
 
-Each runtime protection layer stops a different kind of attack, as the table summarizes.
+**Why it is needed.** Even well-built applications have unknown vulnerabilities, and some attacks, such as credential
+stuffing, abuse correct functionality rather than defects.
+
+Each runtime protection layer stops a different kind of attack, as Table 19.1 summarizes.
 
 | Layer | Stops | Managed as |
 | :--- | :--- | :--- |
@@ -328,9 +331,6 @@ Each runtime protection layer stops a different kind of attack, as the table sum
 | Payment page protection | Changed or unexpected scripts on payment pages | Script inventory, content security policy, integrity checks |
 
 : Runtime protection layers and what each stops
-
-**Why it is needed.** Even well-built applications have unknown vulnerabilities, and some attacks, such as credential
-stuffing, abuse correct functionality rather than defects.
 
 Runtime protection is a complement to secure delivery, not a substitute. Rules that block an attack against a known
 vulnerability should be temporary, with the fix tracked to completion. Permanent rules belong in the application or
@@ -471,7 +471,10 @@ admission controls and deployment paths.
 permissions; using a revoked credential; deploying a workload with a privileged security context; disabling audit
 logging in a test account; and introducing a dependency from an unapproved source.
 
-Each experiment tests one delivery control, as the table shows.
+**Why it is needed.** Delivery controls are configured once and rarely tested; a policy left in warn mode or an
+alert routed to an old mailbox can go unnoticed for months.
+
+Each experiment tests one delivery control, as Table 19.2 shows.
 
 | Experiment | Control tested | Expected result |
 | :--- | :--- | :--- |
@@ -483,9 +486,6 @@ Each experiment tests one delivery control, as the table shows.
 | Add a dependency from an unapproved source | Internal registry policy | Install fails |
 
 : Chaos experiments for the delivery system
-
-**Why it is needed.** Delivery controls are configured once and rarely tested; a policy left in warn mode or an
-alert routed to an old mailbox can go unnoticed for months.
 
 Experiments should run in production where it is safe to do so, because that is where controls must work. Attempting
 to deploy an unsigned image to a production namespace, for example, has no effect if the control works and a

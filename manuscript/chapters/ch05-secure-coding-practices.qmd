@@ -80,7 +80,11 @@ untrusted data into a page without context-aware encoding; broken access control
 checks that each handler must remember to perform; memory corruption from manual memory management;
 server-side request forgery from services that fetch any URL a caller supplies.
 
-Each class has a root cause and a structural fix that removes it, as the table summarizes.
+**Why it is needed.** A team that fixes a reported SQL injection by escaping one parameter has removed
+one instance and left the pattern that produced it. The same pattern will appear again in the next
+query written under time pressure.
+
+Each class has a root cause and a structural fix that removes it, as Table 5.1 summarizes.
 
 | Class | Root cause | Structural fix |
 | :--- | :--- | :--- |
@@ -91,10 +95,6 @@ Each class has a root cause and a structural fix that removes it, as the table s
 | Server-side request forgery | Services that fetch any URL a caller supplies | Allow-listed destinations behind a fetch service |
 
 : Vulnerability classes, root causes and structural fixes
-
-**Why it is needed.** A team that fixes a reported SQL injection by escaping one parameter has removed
-one instance and left the pattern that produced it. The same pattern will appear again in the next
-query written under time pressure.
 
 Root-cause statements point directly at the remedies that work. If the root cause of injection is
 string concatenation, the remedy is an interface that does not accept strings, such as parameterized
@@ -226,7 +226,10 @@ that often lead to remote code execution.
 TypeScript; Rust, which achieves memory safety through ownership rules checked by the compiler; and the
 explicit unsafe escape hatches each of these languages provides for interoperability and performance.
 
-Languages reach memory safety in different ways, and each keeps an unsafe escape hatch, as the table compares.
+**Why it is needed.** Memory corruption bugs are hard to find by review and testing, and when found by
+attackers they often give full control of the process.
+
+Languages reach memory safety in different ways, and each keeps an unsafe escape hatch, as Table 5.2 compares.
 
 | Language family | How memory safety is achieved | Escape hatch |
 | :--- | :--- | :--- |
@@ -237,9 +240,6 @@ Languages reach memory safety in different ways, and each keeps an unsafe escape
 | C and C++ | Not memory safe | Not applicable: hardening and sanitizers reduce risk |
 
 : How language families reach memory safety
-
-**Why it is needed.** Memory corruption bugs are hard to find by review and testing, and when found by
-attackers they often give full control of the process.
 
 Memory safety is a property of code, not only of languages. A Java service that calls a native image
 library, or a Rust program with large unsafe blocks, still contains memory-unsafe code. The useful

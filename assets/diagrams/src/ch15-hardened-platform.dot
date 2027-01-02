@@ -6,6 +6,6 @@ digraph G {
  rel [class="titled", label="Release\nkeyless signing"];
  dep [class="focal titled", label="Deployment\nfederated deploy role"];
  sm [shape=cylinder, label="Secrets manager"];
- soc [class="titled", shape=box, label="Audit logs to\nsecurity operations"];
+ soc [shape=box, label="Audit logs to\nsecurity operations"];
  src -> ub; src -> tb -> rel -> dep; sm -> dep [style=dashed]; src -> soc [style=dashed];
 }

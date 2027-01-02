@@ -1,8 +1,8 @@
 digraph G {
  rankdir=TB;
  req [label="Request"];
- pdp [class="titled", label="Authorization\npolicy service"];
- ok [class="titled", shape=diamond, label="Decision\nreceived?"];
+ pdp [label="Authorization\npolicy service"];
+ ok [shape=diamond, label="Decision\nreceived?"];
  allow [class="titled", label="Allow or deny\nas decided"];
  deny [class="focal titled", label="Deny, generic error\nwith correlation id"];
  log [class="titled", label="Detailed internal\nlog and alert"];

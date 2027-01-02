@@ -4,6 +4,6 @@ digraph G {
  cve [class="titled", label="CVE record\nassigned as CNA"];
  adv [class="focal titled", label="Advisory\naffected and fixed\nversions, mitigations"];
  csaf [class="titled", label="CSAF document\nsigned, in provider\nmetadata"];
- not [class="titled", label="Notify users\nand partners"];
+ not [label="Notify users\nand partners"];
  vul -> cve -> adv; adv -> csaf; adv -> not;
 }

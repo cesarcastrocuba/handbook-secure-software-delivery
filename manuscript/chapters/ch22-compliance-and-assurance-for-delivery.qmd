@@ -151,7 +151,7 @@ when controls change; versioning of the mapping; and change records.
 controls evolve; stale mappings lead to failed audits or false assurance.
 
 The CRA is a current example. Its essential requirements are being supported by harmonized standards that will give a
-presumption of conformity, and guidance continues to appear. The Commission published CRA guidance in July 2026, on scope,
+presumption of conformity, and guidance continues to appear. The Commission published [CRA guidance]{source=european-commission-2026-cra-guidance} in July 2026, on scope,
 support periods, conformity assessment and reporting; mappings should be checked against it. A mapping written in 2025
 will need revision as harmonized standards are published. Assigning an owner for each regulation and reviewing the mapping at least twice a year keeps up with such
 changes.
@@ -269,7 +269,9 @@ requirements, such as internal control, EU-type examination by a notified body, 
 simplify assessment for important class I products; third-party assessment for important class II products; and
 European cybersecurity certification for critical products where a delegated act requires it.
 
-The conformity route depends on the product's class, as the table summarizes.
+**Why it is needed.** Placing a product on the market without the correct assessment is a breach of the regulation.
+
+The conformity route depends on the product's class, as Table 22.1 summarizes.
 
 | Product class | Route |
 | :--- | :--- |
@@ -279,8 +281,6 @@ The conformity route depends on the product's class, as the table summarizes.
 | Critical | European cybersecurity certification where a delegated act requires it; otherwise third-party assessment as for class II |
 
 : Cyber Resilience Act conformity routes by product class
-
-**Why it is needed.** Placing a product on the market without the correct assessment is a breach of the regulation.
 
 For default products under internal control, the manufacturer assesses itself, but the assessment must still be
 documented and defensible. Using harmonized standards, once available, gives a presumption of conformity and reduces
@@ -516,7 +516,7 @@ exceptions or plans of action; and supporting evidence available on request.
 practices; many contracts and some procurement rules ask for it.
 
 The CISA Secure Software Development Attestation Form was required for software sold to US federal agencies until
-January 2026. OMB memorandum M-26-05 made it optional; agencies may still request it under a risk-based approach. It
+January 2026. [OMB memorandum M-26-05]{source=omb-m-26-05} made it optional; agencies may still request it under a risk-based approach. It
 asks producers to attest to practices such as secure development environments, trusted source code supply chains,
 provenance for internal and third-party components, and vulnerability management. Similar requests appear in private
 contracts, many of them still adapted from the same form.
@@ -637,7 +637,10 @@ automated releases, such as lack of segregation of duties, lack of approval and 
 that automated tests replace human testing; that emergency changes bypass controls; and that evidence is hard to
 sample.
 
-Each auditor concern has an answer in an automated delivery system, as the table shows.
+**Why it is needed.** Unaddressed concerns lead auditors to recommend change boards and release windows that slow
+delivery without improving control.
+
+Each auditor concern has an answer in an automated delivery system, as Table 22.2 shows.
 
 | Concern | Answer | Evidence |
 | :--- | :--- | :--- |
@@ -648,9 +651,6 @@ Each auditor concern has an answer in an automated delivery system, as the table
 | Evidence is hard to sample | Queries over complete populations | Continuous control monitoring results |
 
 : Auditor concerns and how an automated delivery system answers them
-
-**Why it is needed.** Unaddressed concerns lead auditors to recommend change boards and release windows that slow
-delivery without improving control.
 
 Most concerns stem from the assumption that control requires a human gate between development and production. The
 answer is to show where the controls are in the automated path and that they apply to every change, which a periodic
@@ -852,5 +852,14 @@ evidence export is missing for more than a day.
   Version 1.1*, SP 800-218. 2022.
 - Kim, G., Humble, J., Debois, P., Willis, J. and Forsgren, N. *The DevOps Handbook*. 2nd edition,
   IT Revolution, 2021.
+- Directive (EU) 2024/2853 on liability for defective products. 2024.
+- Office of Management and Budget. *Adopting a Risk-based Approach to Software and Hardware
+  Security*. Memorandum M-26-05, 23 January 2026.
+- National Institute of Standards and Technology. *Secure Software Development Practices for
+  Generative AI and Dual-Use Foundation Models: An SSDF Community Profile*, SP 800-218A. 2024.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+- European Commission. *Communication on the Cyber Resilience Act (CRA) guidance*, C(2026) 6013. 27
+  July 2026.
 
 <!-- /library -->

@@ -1,6 +1,6 @@
 digraph G {
  rankdir=TB;
- adv [class="titled", label="Advisory\npublished"];
+ adv [label="Advisory\npublished"];
  q [class="titled", label="SBOM query\n60 components, 20 min"];
  mit [class="titled", label="Gateway rule\nhour 3"];
  upd [class="focal titled", label="Ordered updates\nlibraries then services"];

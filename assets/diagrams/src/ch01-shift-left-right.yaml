@@ -6,4 +6,4 @@ items:
   - {label: Pull request, text: "secrets, dependency policy, incremental static analysis"}
   - {label: Merge and nightly, text: "full static analysis, image scans"}
   - {label: Test environment, text: authenticated dynamic tests}
-  - {label: Production, text: "runtime, exposure, new vulnerabilities; feeds new tests and policies back to the pull request", highlight: true}
+  - {label: Production, text: "runtime, exposure, new vulnerabilities; feeds tests back", highlight: true}

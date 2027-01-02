@@ -191,7 +191,10 @@ most.
 authorization, payment, cryptography and security configuration; the size of the change; and whether
 the change came from a new contributor, an external party or an AI assistant.
 
-Risk factors combine into a review level, as the table illustrates.
+**Why it is needed.** Without classification, either every change gets a deep review, which is
+impossible at scale, or every change gets a light one, which misses the risky few.
+
+Risk factors combine into a review level, as Table 6.1 illustrates.
 
 | Risk factor | Lower risk | Higher risk |
 | :--- | :--- | :--- |
@@ -201,9 +204,6 @@ Risk factors combine into a review level, as the table illustrates.
 | Origin | Established team member | New contributor, external party or AI assistant |
 
 : Risk factors that set the review level of a change
-
-**Why it is needed.** Without classification, either every change gets a deep review, which is
-impossible at scale, or every change gets a light one, which misses the risky few.
 
 Classification should be automatic wherever possible. Paths, labels and file types can mark most
 sensitive changes; the service tier comes from the service catalogue. Authors can raise the level but
@@ -590,7 +590,10 @@ reports without preventing the merge.
 dependencies with a fix available, and failing tests; advisory for lower-confidence rules and new checks
 being evaluated; a documented path from advisory to blocking; and an exception process for urgent fixes.
 
-Checks are blocking or advisory according to their confidence and the harm they prevent, as the table shows.
+**Why it is needed.** Blocking on noisy checks trains teams to bypass them; never blocking means known
+problems merge.
+
+Checks are blocking or advisory according to their confidence and the harm they prevent, as Table 6.4 shows.
 
 | Check | Mode | Reason |
 | :--- | :--- | :--- |
@@ -602,9 +605,6 @@ Checks are blocking or advisory according to their confidence and the harm they 
 | New checks under evaluation | Advisory, with a date for blocking | Teams adjust before they are blocked |
 
 : Blocking and advisory checks and the reason for each mode
-
-**Why it is needed.** Blocking on noisy checks trains teams to bypass them; never blocking means known
-problems merge.
 
 New checks should start as advisory, with their false-positive rate measured over a few weeks, and become
 blocking once the rate is low and the existing findings in the repository have been resolved or accepted.

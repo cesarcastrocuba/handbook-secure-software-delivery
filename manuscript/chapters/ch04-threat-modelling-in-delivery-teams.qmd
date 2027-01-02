@@ -187,7 +187,10 @@ subject to all six, data stores mainly to tampering, information disclosure and 
 the specific threats in each category, and the mitigations. Each category corresponds to a security
 property: authentication, integrity, non-repudiation, confidentiality, availability and authorization.
 
-Each STRIDE category violates one security property, as the table summarizes with retail examples.
+**Why it is needed.** It is easy to learn, works with any diagram and finds a broad range of technical
+threats.
+
+Each STRIDE category violates one security property, as Table 4.1 summarizes with retail examples.
 
 | Category | Property violated | Retail example |
 | :--- | :--- | :--- |
@@ -199,9 +202,6 @@ Each STRIDE category violates one security property, as the table summarizes wit
 | Elevation of privilege | Authorization | A store user reaches head-office administration functions |
 
 : STRIDE categories, the property each violates and retail examples
-
-**Why it is needed.** It is easy to learn, works with any diagram and finds a broad range of technical
-threats.
 
 STRIDE's weakness is that it produces generic threats unless the participants know the system well,
 and it does not prompt for business logic abuse or privacy harms. It works best combined with abuse
@@ -220,7 +220,10 @@ cheapest attack path and the best place to break it.
 AND and OR branches, and attributes on leaves such as cost, skill or detectability. For kill chains: the
 stages and, for each, the controls that prevent or detect it.
 
-Attack trees and kill chains look at the same attacker from different angles, as the table compares.
+**Why it is needed.** Element-by-element techniques may list many threats without showing which
+combinations lead to serious harm.
+
+Attack trees and kill chains look at the same attacker from different angles, as Table 4.2 compares.
 
 | Aspect | Attack tree | Kill chain |
 | :--- | :--- | :--- |
@@ -230,9 +233,6 @@ Attack trees and kill chains look at the same attacker from different angles, as
 | Best for | Business logic and fraud goals, such as a refund without returning goods | Multi-stage technical attacks |
 
 : Attack trees and kill chains compared
-
-**Why it is needed.** Element-by-element techniques may list many threats without showing which
-combinations lead to serious harm.
 
 Attack trees are particularly useful for fraud and business logic, where the goal is clear and the paths
 are many. They are also reusable: a tree for "take over a customer account" serves every team that

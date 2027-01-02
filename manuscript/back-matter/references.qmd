@@ -62,7 +62,7 @@ sibling security books.
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
   Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
   and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
-  updated December 2026.
+  updated since.
 - Bacchelli, A. and Bird, C. "Expectations, Outcomes, and Challenges of Modern Code Review". *ICSE*,
   2013.
 - Ball, C. *Hacking APIs: Breaking Web Application Programming Interfaces*. No Starch Press, 2022.
@@ -192,8 +192,8 @@ sibling security books.
 - Common Expression Language project. *CEL specification*. Current version.
 - Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT
   Revolution, 2018.
-- HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples.
-  Current versions.
+- HashiCorp, *Manage sensitive data in your configuration* (Terraform documentation), and OpenTofu,
+  *State and Plan Encryption* (OpenTofu documentation). Labelled examples, current versions.
 - Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.
 - Kubernetes project. *Admission Control* and *Validating Admission Policy* documentation. Current
   version.
@@ -218,6 +218,10 @@ sibling security books.
 
 <!-- library:references part-v-vulnerabilities-compliance-and-performance -->
 - Directive (EU) 2024/2853 on liability for defective products. 2024.
+- European Commission. *Communication on the Cyber Resilience Act (CRA) guidance*, C(2026) 6013. 27
+  July 2026.
+- Office of Management and Budget. *Adopting a Risk-based Approach to Software and Hardware
+  Security*. Memorandum M-26-05, 23 January 2026.
 - ENISA. *European Vulnerability Database (EUVD)*. euvd.enisa.europa.eu, since 2025.
 - The Record. "CISA extends CVE program contract with MITRE for 11 months amid alarm over potential
   lapse". April 2025.

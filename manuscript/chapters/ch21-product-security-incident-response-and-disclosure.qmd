@@ -373,7 +373,10 @@ to act, beyond publishing it on a web page.
 registered owners; partner security contact lists with advance notice; developer portal notices for SDK and API
 consumers; and support scripts.
 
-Each kind of user is reached through its own channel, as the table summarizes.
+**Why it is needed.** Few users read advisory pages; without active notification, vulnerable versions remain in use for
+months.
+
+Each kind of user is reached through its own channel, as Table 21.1 summarizes.
 
 | Audience | Channel |
 | :--- | :--- |
@@ -384,9 +387,6 @@ Each kind of user is reached through its own channel, as the table summarizes.
 | Customers who call support | Support scripts |
 
 : Notification channels per audience
-
-**Why it is needed.** Few users read advisory pages; without active notification, vulnerable versions remain in use for
-months.
 
 For apps, a server-side minimum supported version check, which prompts or forces users to update, is the most effective
 tool, but it must be used with care: forcing an update on a large user base can overload support and app store
@@ -477,7 +477,10 @@ corrective measures taken or available; and a final report no later than 14 days
 measure is available. Severe incidents follow a similar early warning and 72-hour notification, with a final report
 within one month.
 
-The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets three reporting stages, as the table summarizes.
+**Why it is needed.** A 24-hour deadline cannot be met by a process that starts with finding out who should write the
+report.
+
+The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets three reporting stages, as Table 21.2 summarizes.
 
 | Stage | Actively exploited vulnerability | Severe incident |
 | :--- | :--- | :--- |
@@ -486,9 +489,6 @@ The [Cyber Resilience Act]{source=eu-regulation-2024-2847} sets three reporting 
 | Final report | No later than 14 days after a corrective or mitigating measure is available | Within one month |
 
 : Cyber Resilience Act reporting stages and deadlines
-
-**Why it is needed.** A 24-hour deadline cannot be met by a process that starts with finding out who should write the
-report.
 
 The clock starts when the manufacturer becomes aware, not when analysis is complete. A PSIRT that receives a report
 on Friday evening with credible evidence of exploitation has until Saturday evening for the early warning. On-call

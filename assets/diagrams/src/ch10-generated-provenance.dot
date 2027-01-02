@@ -3,7 +3,7 @@ digraph G {
  dev [class="titled", label="Developer directs\nassistant or agent"];
  ch [class="titled", label="Change with tool\ntrailer and session link"];
  ci [class="focal titled", label="Pipeline checks\ntrailer, labels\nthe pull request"];
- rev [class="titled", label="Independent review\nfor sensitive changes"];
- met [class="titled", label="Findings per labelled\nand unlabelled change"];
+ rev [label="Independent review\nfor sensitive changes"];
+ met [label="Findings per labelled\nand unlabelled change"];
  dev -> ch -> ci -> rev; ci -> met [style=dashed];
 }

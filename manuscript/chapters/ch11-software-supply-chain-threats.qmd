@@ -54,7 +54,10 @@ their hosting); dependencies (packages, images, actions, tools, models); the bui
 compilers); artefacts (packages, images, binaries) and their registries; distribution and deployment; and
 consumers, including the organization's own services and its customers.
 
-Each link of the chain can be attacked in its own way, as the table summarizes.
+**Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
+and attackers choose the weakest link.
+
+Each link of the chain can be attacked in its own way, as Table 11.1 summarizes.
 
 | Link | Examples | Typical attack |
 | :--- | :--- | :--- |
@@ -66,9 +69,6 @@ Each link of the chain can be attacked in its own way, as the table summarizes.
 | Distribution and deployment | Release channels, update servers | Malicious updates |
 
 : Links of the software supply chain and their typical attacks
-
-**Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
-and attackers choose the weakest link.
 
 The [SLSA]{source=slsa-spec} framework describes the chain in similar terms and uses it to name threats at each step: an
 attacker may submit unauthorized changes to source, compromise the source repository, build from modified
@@ -424,7 +424,10 @@ maturity levels for consuming open source; the OWASP Software Component Verifica
 third-party components; and regulatory frameworks such as the EU [Cyber Resilience Act]{source=eu-regulation-2024-2847}, which requires
 manufacturers to exercise due diligence on third-party components.
 
-The main supply chain frameworks focus on different parts of the chain, as the table compares.
+**Why it is needed.** No single framework covers consumption, production, verification and regulation;
+organizations combine them.
+
+The main supply chain frameworks focus on different parts of the chain, as Table 11.2 compares.
 
 | Framework | Focus | Form |
 | :--- | :--- | :--- |
@@ -436,9 +439,6 @@ The main supply chain frameworks focus on different parts of the chain, as the t
 | EU Cyber Resilience Act | Products placed on the EU market | Legal duties, including due diligence on components |
 
 : Software supply chain frameworks and standards compared
-
-**Why it is needed.** No single framework covers consumption, production, verification and regulation;
-organizations combine them.
 
 S2C2F is particularly useful for organizations that mainly consume open source, because it focuses on
 ingestion: how packages enter the organization, how they are scanned, inventoried, updated and, at higher
