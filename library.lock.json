@@ -1,5 +1,5 @@
 {
-  "commit": "6f7565e19a30339737adf2a9bc8f152f74c081df",
+  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "argo-cd": {
@@ -81,7 +81,7 @@
       "category": "infrastructure-security-scanners",
       "licence": "Apache-2.0",
       "name": "Checkov",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.checkov.io/"
     },
@@ -100,7 +100,7 @@
       "category": "coding-agents",
       "licence": "Commercial",
       "name": "Claude Code",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://claude.com/product/claude-code"
     },
@@ -122,8 +122,7 @@
     },
     "codeql": {
       "category": "application-security-testing",
-      "free for public code": null,
-      "licence": "MIT (queries and libraries); CodeQL CLI under GitHub terms",
+      "licence": "MIT (queries and libraries); CodeQL CLI under GitHub terms, free for public code",
       "name": "CodeQL",
       "reviewed": "2027-01-01",
       "status": "active",
@@ -150,7 +149,7 @@
       "category": "policy-engines",
       "licence": "Apache-2.0",
       "name": "Conftest",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.conftest.dev/"
     },
@@ -170,7 +169,8 @@
       "category": "coding-agents",
       "licence": "proprietary",
       "name": "Cursor",
-      "reviewed": "2026-10-27",
+      "notes": "SpaceX completed its acquisition of Anysphere, the maker of Cursor, in August 2026.",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cursor.com/"
     },
@@ -178,7 +178,7 @@
       "category": "dependency-updates",
       "licence": "Commercial (included in GitHub)",
       "name": "Dependabot",
-      "reviewed": "2026-11-02",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.github.com/en/code-security/dependabot"
     },
@@ -202,7 +202,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Gemini CLI",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/google-gemini/gemini-cli"
     },
@@ -247,20 +247,20 @@
       "category": "coding-agents",
       "licence": "commercial service",
       "name": "GitHub Copilot",
-      "reviewed": "2026-12-08",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/features/copilot"
     },
     "github-copilot-coding-agent": {
       "aliases": [
-        "GitHub Copilot coding agent",
-        "Copilot coding agent"
+        "Copilot coding agent",
+        "GitHub Copilot coding agent"
       ],
       "category": "coding-agents",
       "licence": "Commercial",
       "name": "GitHub Copilot cloud agent",
       "notes": "Renamed from Copilot coding agent to Copilot cloud agent in 2026 (GitHub changelog).",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
     },
@@ -292,7 +292,7 @@
       "category": "secret-scanning",
       "licence": "MIT",
       "name": "Gitleaks",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://gitleaks.io/"
     },
@@ -319,7 +319,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Grype",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/anchore/grype"
     },
@@ -354,7 +354,7 @@
       "category": "infrastructure-security-scanners",
       "licence": "Apache-2.0",
       "name": "KICS",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kics.io/"
     },
@@ -362,7 +362,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "Kyverno",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kyverno.io/"
     },
@@ -381,7 +381,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "OPA Gatekeeper",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open-policy-agent.github.io/gatekeeper/"
     },
@@ -389,7 +389,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -402,7 +402,7 @@
       "category": "coding-agents",
       "licence": "Commercial; CLI Apache-2.0",
       "name": "OpenAI Codex",
-      "reviewed": "2026-12-19",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://openai.com/codex/"
     },
@@ -434,7 +434,7 @@
       "category": "dependency-updates",
       "licence": "AGPL-3.0",
       "name": "Renovate",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.renovatebot.com/"
     },
@@ -482,7 +482,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Syft",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/anchore/syft"
     },
@@ -498,7 +498,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Trivy",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://trivy.dev/"
     },
@@ -506,7 +506,7 @@
       "category": "secret-scanning",
       "licence": "AGPL-3.0",
       "name": "TruffleHog",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://trufflesecurity.com/trufflehog"
     },
@@ -800,6 +800,7 @@
       "citation": "CycloneDX. *Machine Learning Bill of Materials (ML-BOM)*. CycloneDX specification, version 1.5 and later.",
       "kind": "specification",
       "label": "CycloneDX ML-BOM",
+      "reviewed": "2027-01-01",
       "title": "Machine Learning Bill of Materials (ML-BOM)"
     },
     "disclose-io-vulnerability-disclosure-policy": {
@@ -815,6 +816,9 @@
       "year": 2024
     },
     "dora-research-program": {
+      "aliases": [
+        "DORA research programme"
+      ],
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
       "kind": "web",
       "label": "DORA",
@@ -871,6 +875,7 @@
       "citation": "Directive (EU) 2024/2853 on liability for defective products. 2024.",
       "kind": "law",
       "label": "Directive (EU) 2024/2853",
+      "reviewed": "2027-01-01",
       "url": "https://eur-lex.europa.eu/eli/dir/2024/2853/oj",
       "year": 2024
     },
@@ -917,12 +922,15 @@
     "forsgren-2018-accelerate-science-lean": {
       "citation": "Forsgren, N., Humble, J. and Kim, G. *Accelerate: The Science of Lean Software and DevOps*. IT Revolution, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-02",
       "title": "Accelerate: The Science of Lean Software and DevOps",
+      "url": "https://www.oreilly.com/library/view/accelerate/9781457191435/",
       "year": 2018
     },
     "forsgren-2021-space-developer-productivity": {
       "citation": "Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. \"The SPACE of Developer Productivity\". *ACM Queue*, 19(1), 2021.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The SPACE of Developer Productivity",
       "year": 2021
     },
@@ -978,8 +986,9 @@
     "humble-2010-continuous-delivery": {
       "citation": "Humble, J. and Farley, D. *Continuous Delivery*. Addison-Wesley, 2010.",
       "kind": "book",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Continuous Delivery",
+      "url": "https://martinfowler.com/books/continuousDelivery.html",
       "year": 2010
     },
     "ict-scrm-2024-software-acquisition-guide": {
@@ -1311,8 +1320,9 @@
     "opa-documentation": {
       "citation": "Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current version.",
       "kind": "documentation",
-      "reviewed": "2027-01-01",
-      "title": "Open Policy Agent documentation"
+      "reviewed": "2027-01-02",
+      "title": "Open Policy Agent documentation",
+      "url": "https://www.openpolicyagent.org/docs"
     },
     "openssf-2023-concise-guide-developing": {
       "citation": "Open Source Security Foundation. *Concise Guide for Developing More Secure Software*. OpenSSF, 2023.",
@@ -1411,6 +1421,7 @@
       "citation": "OWASP Foundation. *OWASP AI Exchange*. Current edition.",
       "kind": "guideline",
       "label": "OWASP AI Exchange",
+      "reviewed": "2027-01-01",
       "title": "OWASP AI Exchange"
     },
     "owasp-masvs": {
@@ -1614,6 +1625,7 @@
       "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
       "kind": "web",
       "label": "Sigstore",
+      "reviewed": "2027-01-02",
       "title": "Sigstore documentation",
       "url": "https://docs.sigstore.dev/",
       "year": 2026
@@ -1621,6 +1633,8 @@
     "skelton-2019-team-topologies": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.",
       "kind": "book",
+      "notes": "A second edition was published in September 2025 (IT Revolution).",
+      "reviewed": "2027-01-02",
       "title": "Team Topologies",
       "year": 2019
     },
@@ -1826,7 +1840,7 @@
         "SSD": "The image from which application images are built, providing operating system libraries and runtimes."
       },
       "definition": "A standard, hardened image from which servers or containers are built.",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
     },
@@ -2688,7 +2702,7 @@
         "SSD": "Defining infrastructure in declarative, version-controlled files applied by tools."
       },
       "definition": "The practice of defining infrastructure in machine-readable files that tools apply to create and change it.",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "source": "book:INE:1.4.1",
       "term": "Infrastructure as code"
     },
@@ -2852,7 +2866,7 @@
         "SSD": "A declaration of which pods may connect to which destinations in a cluster."
       },
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
     },
