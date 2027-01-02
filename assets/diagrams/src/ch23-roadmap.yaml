@@ -1,0 +1,9 @@
+type: cycle
+title: Yearly roadmap review cycle
+alt: Each year the scorecard and failure scenarios, the threat and regulatory horizon, a maturity reassessment and organizational change feed a revised roadmap and budget, which the next scorecard measures.
+items:
+  - {label: Scorecard trends, text: incidents and failure scenarios}
+  - {label: Threat intelligence, text: and the regulatory horizon}
+  - {label: Maturity, text: reassessment}
+  - {label: Organizational change, text: such as acquisitions}
+  - {label: Revised roadmap, text: and budget, highlight: true}

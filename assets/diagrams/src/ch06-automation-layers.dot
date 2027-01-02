@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  pr [label="Pull request"];
  auto [label="Automated checks\non changed lines"];
  blk [label="Blocking: secrets, high-\nconfidence rules, critical\nfixable dependencies, tests"];

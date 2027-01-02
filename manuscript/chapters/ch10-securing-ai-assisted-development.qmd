@@ -42,7 +42,7 @@ chain controls to models and datasets as to any other dependency.
 
 AI assistants range from autocomplete in the editor to autonomous agents that plan and carry out tasks
 with tools. Each step along that range adds capability and risk. This section describes the main risks
-so that controls in later sections can be matched to them.
+so that controls in later sections can be matched to them. Figure 10.1 shows the autonomy spectrum of AI coding tools.
 
 ![Figure 10.1 — The autonomy spectrum of AI coding tools](../../assets/diagrams/rendered/ch10-autonomy-spectrum.png){#fig-10-1 width="100%"}
 
@@ -67,6 +67,8 @@ Each step along the spectrum gives the tool more autonomy and calls for stronger
 | Chat assistant | Answers questions and generates code on request | The developer copies what they use | Approved tools, context hygiene |
 | Editor or terminal agent | Edits files and runs commands | Confirmation of commands | Sandbox, least-privilege credentials |
 | Background agent | Works from an issue or schedule and opens a pull request | Review of the finished change | Own identity, sandbox, labelled changes, required review |
+
+: Kinds of AI coding tools, their autonomy and their controls
 
 **Why it is needed.** Rules designed for autocomplete are inadequate for agents, and rules designed for
 agents are excessive for autocomplete.
@@ -174,6 +176,8 @@ Each AI-specific supply chain risk has a matching control, as the table summariz
 | Unsafe model files | Loading a model executes code | Formats that store only tensors and metadata, scanning |
 | Poisoned or unlicensed datasets | Training or tuning data carries harm or legal risk | Dataset records, licence and source review |
 
+: AI-specific supply chain risks and their controls
+
 **Why it is needed.** Each of these can introduce malicious code or behaviour into the delivery system
 through a channel that traditional controls do not watch.
 
@@ -241,7 +245,7 @@ Choose the organization's stance on AI coding tools.
 Guardrails are the technical controls that limit what assistants can do and check what they produce. They
 sit in three places: around the tool, around the environment the agent runs in, and in the pipeline that
 every change passes through. This section covers each, and closes with agents that work directly on a
-developer's own machine.
+developer's own machine. Figure 10.2 shows guardrails around an agent from tool to review.
 
 ![Figure 10.2 — Guardrails around an agent from tool to review](../../assets/diagrams/rendered/ch10-agent-guardrails.png){#fig-10-2 width="100%"}
 
@@ -258,14 +262,16 @@ training use and data location; central configuration, such as disabling suggest
 code where licensing matters and restricting connected plug-ins; enforcement through single sign-on and
 device management; and a request process for new tools.
 
-**Market examples (as of December 2026).** Approval looks different for each mode of use:
+Approval looks different for each mode of use:
 
 | Mode | Examples | Controls to decide |
 | :--- | :--- | :--- |
-| Assistant in the editor | [Cursor]{product=cursor}, [GitHub Copilot]{product=github-copilot}, [JetBrains AI Assistant]{product=jetbrains-ai-assistant}, [Windsurf]{product=windsurf} | Data terms, public-code filter, connected tools |
+| Assistant in the editor | [Cursor]{product=cursor}, [GitHub Copilot]{product=github-copilot}, [JetBrains AI Assistant]{product=jetbrains-ai-assistant}, [Devin Desktop]{product=windsurf} (formerly Windsurf) | Data terms, public-code filter, connected tools |
 | Agent in the terminal | [Claude Code]{product=claude-code}, [Codex CLI]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Command permissions, sandbox (Section 10.2.2), credentials in reach |
-| Agent in the cloud that opens pull requests | [Copilot coding agent]{product=github-copilot-coding-agent}, [Devin]{product=devin}, [Jules]{product=google-jules} | Repository scope, pipeline checks (Section 10.2.4), identity |
+| Agent in the cloud that opens pull requests | [Copilot cloud agent]{product=github-copilot-coding-agent}, [Devin]{product=devin}, [Jules]{product=google-jules} | Repository scope, pipeline checks (Section 10.2.4), identity |
 | Review bot | Code review features of the hosting platforms and assistant vendors | What it may approve: comments only, never merges |
+
+: Market examples of AI coding tools by mode of use (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -388,6 +394,8 @@ commands and network; confirmations; rules for unknown repositories; and updates
 | Unknown repository | Open in the sandbox | Open locally after a look at its agent files |
 | Control of the desktop or browser | Off | A separate user account or virtual machine |
 
+: Safe defaults for agents on the developer's own machine
+
 **Why it is needed.** Opening a repository was never completely safe, but agents increase the risk: a
 folder can bring instructions, hooks and tool servers that the agent loads at start. In November 2026, a
 threat intelligence team described attackers who, already inside a company, changed the agent settings
@@ -428,7 +436,7 @@ Choose where coding agents run.
 What an assistant sees determines both the quality of what it produces and what it can leak. Context
 includes the open files, the repository, instructions files, connected tools and anything pasted into a
 conversation. This section covers how to manage context so that assistants have what they need and no
-more.
+more. Figure 10.3 shows the three capabilities that together enable exfiltration.
 
 ![Figure 10.3 — The three capabilities that together enable exfiltration](../../assets/diagrams/rendered/ch10-lethal-combination.png){#fig-10-3 width="100%"}
 
@@ -588,7 +596,7 @@ Choose how much context assistants receive.
 
 When a weakness is found, the organization needs to know how the code came to exist. For generated code,
 that means knowing which tool, configuration and context produced it, and which human accepted it.
-This section covers how to record provenance without burdening developers.
+This section covers how to record provenance without burdening developers. Figure 10.4 illustrates recording the provenance of generated code.
 
 ![Figure 10.4 — Recording the provenance of generated code](../../assets/diagrams/rendered/ch10-generated-provenance.png){#fig-10-4 width="100%"}
 
@@ -721,7 +729,7 @@ Organizations increasingly download models and datasets, for use in their produc
 to fine-tune their own. These artefacts are dependencies like any other, with their own risks: code that
 runs on load, poisoned training data, unclear licences and unknown provenance. This section extends the
 supply chain controls of Part III to them. Securing AI features in production is covered in the
-[*Security Architecture Handbook*]({SEC:20.2}).
+[*Security Architecture Handbook*]({SEC:20.2}). Figure 10.5 shows models and datasets entering through an internal registry.
 
 ![Figure 10.5 — Models and datasets entering through an internal registry](../../assets/diagrams/rendered/ch10-model-supply-chain.png){#fig-10-5 width="100%"}
 
@@ -865,6 +873,8 @@ and agent changes to pipelines or ownership rules.
 | Agent in CI with the pipeline's token | Run the agent as a pipeline job with existing permissions | Pipeline token too broad; agent could edit its own workflow |
 | Managed sandbox, own identity, restricted paths | Disposable sandbox per task, agent identity limited to branches, sensitive paths blocked | Platform effort to build and maintain |
 
+: Options considered for letting a coding agent open pull requests
+
 **Outcome.** The platform team chose the managed sandbox. Each task ran in a disposable container built from
 the pipeline's toolchain image, with egress to source control, the internal package mirror and the approved
 model endpoint only. A dedicated agent identity received a token for one repository, valid for two hours,
@@ -872,7 +882,7 @@ that could push to branches with an agent prefix and open pull requests, but not
 branch protection or read pipeline secrets. A pipeline check rejected agent pull requests that changed
 workflow files, ownership files or instructions files. Agent pull requests ran without secrets, were
 labelled, and needed approval from a human other than the person who assigned the issue. Only issues created
-or approved by team members could be assigned to the agent; issues from external contributors could not.
+or approved by team members could be assigned to the agent; issues from external contributors could not. Figure 10.6 shows boundaries around the background coding agent.
 
 ![Figure 10.6 — Boundaries around the background coding agent](../../assets/diagrams/rendered/ch10-agent-sandbox.png){#fig-10-6 width="100%"}
 

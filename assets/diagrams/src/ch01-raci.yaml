@@ -1,0 +1,10 @@
+type: bands
+title: Shared responsibilities gathered in one responsibility matrix
+alt: Product teams, the platform team, product security and suppliers each hold part of secure delivery; one responsibility matrix with a row per control, RACI letters and evidence spans them.
+across: "Responsibility matrix: one row per control, RACI letters, link to evidence"
+across_highlight: true
+items:
+  - {label: Product teams, text: "requirements, threat models, fixes in code and dependencies"}
+  - {label: Platform team, text: "pipeline, identity, signing, registries, base images"}
+  - {label: Product security, text: "standards, triage, testing, PSIRT, champions"}
+  - {label: Suppliers and open source, text: "contracts, SBOMs, project selection"}

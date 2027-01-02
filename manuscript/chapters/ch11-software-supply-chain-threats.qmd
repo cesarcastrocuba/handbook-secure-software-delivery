@@ -36,7 +36,7 @@ write specific, verifiable requirements for suppliers.
 
 Supply chain attacks are diverse, but they can be organized by where in the chain the attacker
 intervenes. A taxonomy helps an organization check that its controls cover each link rather than only
-the one that was in the news most recently. This section describes the main classes.
+the one that was in the news most recently. This section describes the main classes. Figure 11.1 shows the links of the software supply chain.
 
 ![Figure 11.1 — The links of the software supply chain](../../assets/diagrams/rendered/ch11-chain-links.png){#fig-11-1 width="100%"}
 
@@ -64,6 +64,8 @@ Each link of the chain can be attacked in its own way, as the table summarizes.
 | Build | Pipelines, runners, compilers | Code injected during compilation, poisoned caches |
 | Artefacts and registries | Packages, images, binaries | Replaced or tampered artefacts |
 | Distribution and deployment | Release channels, update servers | Malicious updates |
+
+: Links of the software supply chain and their typical attacks
 
 **Why it is needed.** Controls focused on one link, such as dependency scanning, leave the others open,
 and attackers choose the weakest link.
@@ -188,7 +190,7 @@ Choose the scope of supply chain security.
 Public incidents are the best teachers of supply chain security because they show what attackers actually
 do. This section summarizes a selection of well-documented incidents, grouped by the lesson each teaches.
 The facts are drawn from public reports by the affected organizations, government agencies and
-researchers; details beyond those reports are deliberately omitted.
+researchers; details beyond those reports are deliberately omitted. Figure 11.2 shows public incidents grouped by the link they attacked.
 
 ![Figure 11.2 — Public incidents grouped by the link they attacked](../../assets/diagrams/rendered/ch11-incident-classes.png){#fig-11-2 width="100%"}
 
@@ -338,7 +340,7 @@ Choose how to use public incidents.
 Several frameworks organize supply chain controls. They differ in scope and audience: some describe
 technical levels for builds and sources, others enterprise processes for managing suppliers, others
 how to integrate controls into DevSecOps pipelines. This section introduces the main ones and how they fit
-together.
+together. Figure 11.3 shows supply chain frameworks mapped to one control set.
 
 ![Figure 11.3 — Supply chain frameworks mapped to one control set](../../assets/diagrams/rendered/ch11-frameworks.png){#fig-11-3 width="100%"}
 
@@ -433,6 +435,8 @@ The main supply chain frameworks focus on different parts of the chain, as the t
 | NIST SP 800-204D | Supply chain security in CI/CD pipelines | Strategies for build, artefacts and attestations |
 | EU Cyber Resilience Act | Products placed on the EU market | Legal duties, including due diligence on components |
 
+: Software supply chain frameworks and standards compared
+
 **Why it is needed.** No single framework covers consumption, production, verification and regulation;
 organizations combine them.
 
@@ -486,7 +490,7 @@ Choose the primary supply chain framework.
 
 Not every link carries the same risk. A compromise of a pipeline component used in every repository
 reaches further than a compromise of a library used by one internal tool. This section describes how to
-map an organization's supply chain, identify the links with the widest reach and rank risks for action.
+map an organization's supply chain, identify the links with the widest reach and rank risks for action. Figure 11.4 shows the path from the supply chain map to risk scenarios.
 
 ![Figure 11.4 — From the supply chain map to risk scenarios](../../assets/diagrams/rendered/ch11-supply-chain-map.png){#fig-11-4 width="100%"}
 
@@ -768,6 +772,8 @@ campaign.
 | External supply chain audit | Consultancy assesses the chain against frameworks | Costly; findings arrive after the planning cycle |
 | Internal map, reach ranking, scenarios and framework gaps | Generate the map, rank components, run scenarios, assess against [SLSA]{source=slsa-spec} and [S2C2F]{source=openssf-s2c2f} | Platform team time; depends on automated discovery |
 
+: Options considered for mapping the checkout's supply chain
+
 **Outcome.** The platform team built the map from manifests, lock files, pipeline definitions, image
 manifests and runner configurations, as described in Section 11.4. It ranked components by reach and
 privilege, ran tabletop scenarios for the five attack classes, and assessed checkout against SLSA build
@@ -776,7 +782,7 @@ repositories ran with long-lived cloud credentials, so a compromise like the one
 exposed production access. The team proposed a plan with five measures: pin and internalize high-reach
 actions; replace long-lived credentials with federation; install packages only through an internal mirror;
 generate provenance and SBOMs for all artefacts; and add supplier requirements for the 14 critical delivery
-suppliers.
+suppliers. Figure 11.5 shows the checkout supply chain ranked by reach and privilege.
 
 ![Figure 11.5 — The checkout supply chain ranked by reach and privilege](../../assets/diagrams/rendered/ch11-checkout-chain-map.png){#fig-11-5 width="100%"}
 

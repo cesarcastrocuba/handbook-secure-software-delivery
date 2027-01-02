@@ -1,0 +1,9 @@
+type: steps
+title: Guardrails from the environment repository to the shared cluster
+alt: The environment repository feeds a GitOps agent scoped to the team; admission enforces pod security, signatures and labels before workloads reach the team namespace with quotas and policies, on a shared cluster configured as code.
+items:
+  - {label: Environment repository}
+  - {label: GitOps agent, text: scoped to the team}
+  - {label: Admission, text: "pod security, signatures, labels", highlight: true}
+  - {label: Team namespace, text: "quotas, policies"}
+  - {label: Shared cluster, text: configured as code}

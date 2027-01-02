@@ -34,7 +34,7 @@ than human code, let tools handle everything they can check, and measure what re
 
 A review without a goal becomes a skim followed by an approval. Security review works when reviewers
 know which questions matter for the kind of change in front of them. This section defines what secure
-code review is for, what it is not for, and how checklists help without turning review into a form.
+code review is for, what it is not for, and how checklists help without turning review into a form. Figure 6.1 shows review questions selected by change type and answered by the author.
 
 ![Figure 6.1 — Review questions selected by change type and answered by the author](../../assets/diagrams/rendered/ch06-change-type-questions.png){#fig-6-1 width="100%"}
 
@@ -174,7 +174,7 @@ Choose how security questions reach reviewers.
 
 Not every change deserves the same scrutiny. A change to a help text and a change to refund
 authorization pass through the same pull request interface, but their risk differs by orders of
-magnitude. This section shows how to classify changes by risk and adjust who reviews them and how deeply.
+magnitude. This section shows how to classify changes by risk and adjust who reviews them and how deeply. Figure 6.2 shows review levels chosen by change risk.
 
 ![Figure 6.2 — Review levels chosen by change risk](../../assets/diagrams/rendered/ch06-review-levels.png){#fig-6-2 width="100%"}
 
@@ -199,6 +199,8 @@ Risk factors combine into a review level, as the table illustrates.
 | Paths touched | Display text, styling, tests | Authentication, authorization, payment, cryptography, security configuration |
 | Size | A few dozen lines | Hundreds of lines across modules |
 | Origin | Established team member | New contributor, external party or AI assistant |
+
+: Risk factors that set the review level of a change
 
 **Why it is needed.** Without classification, either every change gets a deep review, which is
 impossible at scale, or every change gets a light one, which misses the risky few.
@@ -404,13 +406,13 @@ human still approves the change.
 Review bots have become common on public repositories. Counts of review events by bot accounts in
 2025 and 2026 put a handful of them far ahead of the rest.
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What differs |
 | :--- | :--- | :--- |
 | Review in the platform or the coding agent | [Codex]{product=openai-codex} (OpenAI), [Copilot code review]{product=copilot-code-review} (GitHub), [Devin]{product=devin} (Cognition) | Part of a tool the team already licenses; reviews on request or for every pull request, often with a suggested fix |
 | Dedicated review services | [CodeRabbit]{product=coderabbit}, [Greptile]{product=greptile} | Review of every pull request with context from the whole repository, learned team rules and summaries; a separate supplier that reads the code |
 | Open-source review agents | [PR-Agent]{product=pr-agent} | Run in the team's own pipeline with a model of its choice; review, description and suggestions as comments |
+
+: Market examples of review assistants (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -474,12 +476,12 @@ patches; how its findings enter the same backlog as those of other analysers (Ch
 skill packs, the review, pinning and approved catalogue that apply to any other extension of an
 agent (Section 10.3).
 
-**Market examples (as of December 2026).**
-
 | Kind | Examples | What to check |
 | :--- | :--- | :--- |
 | Security agents from model makers | [Claude Security]{product=claude-security} (Anthropic), [CodeMender]{product=codemender} (Google), [Codex Security]{product=codex-security} (OpenAI) | Preview or beta status; how a finding is confirmed; where proofs of concept run; data terms for the code read |
-| Community skill packs | Anthropic-Cybersecurity-Skills, an independent collection of about 800 skills that is not affiliated with Anthropic, and similar collections | Publisher and licence; what each skill runs or downloads; dual-use offensive content |
+| Community skill packs | [Anthropic-Cybersecurity-Skills]{source=market-security-agents}, an independent collection of about 800 skills that is not affiliated with Anthropic, and similar collections | Publisher and licence; what each skill runs or downloads; dual-use offensive content |
+
+: Market examples of security agents and skill packs (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -531,7 +533,7 @@ Choose how generated changes are reviewed.
 Every check a tool can do reliably is one a human reviewer no longer has to remember. Automation in the
 pull request makes routine findings appear before a human looks, so that review time goes to the
 questions only humans can answer. This section covers what to automate, how to present results and how
-to avoid drowning reviewers in noise.
+to avoid drowning reviewers in noise. Figure 6.3 shows automated checks before human review.
 
 ![Figure 6.3 — Automated checks before human review](../../assets/diagrams/rendered/ch06-automation-layers.png){#fig-6-3 width="100%"}
 
@@ -598,6 +600,8 @@ Checks are blocking or advisory according to their confidence and the harm they 
 | Failing tests | Blocking | The change does not meet its own criteria |
 | Lower-confidence rules | Advisory | Too many false positives to stop merges |
 | New checks under evaluation | Advisory, with a date for blocking | Teams adjust before they are blocked |
+
+: Blocking and advisory checks and the reason for each mode
 
 **Why it is needed.** Blocking on noisy checks trains teams to bypass them; never blocking means known
 problems merge.
@@ -817,6 +821,8 @@ produced with an AI assistant. The team wanted the feature live before the Janua
 | External code audit before release | A security firm reviews the finished change | Late findings; two weeks of delay in the sale period |
 | Split change, champion and expert review, refund checklist | Five smaller pull requests, design review first | More coordination; depends on expert availability |
 
+: Options considered for reviewing the refund flow
+
 **Outcome.** The team chose to split the change and review it in stages. A 30-minute design review with
 a product security specialist and a fraud analyst, based on the threat model update, agreed four rules:
 the refund amount for an item cannot exceed what was paid for it after discounts; each refund request
@@ -826,7 +832,7 @@ credential changes go to manual approval. The change was split into five pull re
 lines. The refund checklist asked authors to show where each rule was enforced and tested. Reviews found
 that a generated discount calculation rounded per item rather than per order, allowing refunds a few
 cents higher than paid, and that a retry path called the provider again without checking the idempotency
-record.
+record. Figure 6.4 shows staged review of the partial refund change.
 
 ![Figure 6.4 — Staged review of the partial refund change](../../assets/diagrams/rendered/ch06-refund-review.png){#fig-6-4 width="100%"}
 

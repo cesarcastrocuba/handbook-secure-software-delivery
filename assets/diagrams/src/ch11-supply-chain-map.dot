@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  man [label="Manifests, lock files,\npipeline definitions,\nimage manifests"];
  map [class="focal", label="Supply chain map\npackages, actions,\nbase images, tools"];
  reach [label="Reach and privilege\nper component"];

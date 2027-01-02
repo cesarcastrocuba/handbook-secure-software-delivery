@@ -34,7 +34,7 @@ pipeline can prove it.
 Security requirements arrive from many directions: architecture standards, regulations, contracts,
 threat models, incidents and verification standards. Without a clear list of sources, teams either
 miss requirements or drown in duplicates. This section sorts the sources and shows how to turn them
-into one set per product.
+into one set per product. Figure 3.1 shows sources of security requirements consolidated per product.
 
 ![Figure 3.1 — Sources of security requirements consolidated per product](../../assets/diagrams/rendered/ch03-requirement-sources.png){#fig-3-1 width="100%"}
 
@@ -86,6 +86,8 @@ Each external source of requirements applies to a different scope of software, a
 | Cyber Resilience Act | Products with digital elements placed on the EU market | Annex I essential requirements, vulnerability handling |
 | NIS2 | Systems of essential or important entities | Risk-management measures, including secure development |
 | Contracts | Integrations with partners, marketplaces and payment providers | Security clauses agreed with each party |
+
+: External sources of security requirements and what they apply to
 
 **Why it is needed.** Regulatory requirements carry penalties and can stop a product from being sold.
 They must be identified before design, not discovered in an audit.
@@ -192,7 +194,7 @@ Choose how to manage generic security requirements.
 
 Requirements that live outside the backlog are not planned, estimated or tested. This section shows
 the forms a security requirement can take in agile delivery and how to keep them visible without
-flooding the backlog.
+flooding the backlog. Figure 3.2 shows the forms a security requirement takes in delivery.
 
 ![Figure 3.2 — The forms a security requirement takes in delivery](../../assets/diagrams/rendered/ch03-backlog-forms.png){#fig-3-2 width="100%"}
 
@@ -278,6 +280,8 @@ lightest everywhere leaves critical services exposed.
 | 2 — Standard | Customer-facing or personal data | ASVS level 2 | Automated checks, threat model per feature |
 | 3 — Low | Internal, no sensitive data, not exposed | ASVS level 1 subset | Automated checks only |
 
+: Requirement tiers by risk
+
 ### 3.2.5 Keeping Requirements Current
 
 **Definition.** Requirement maintenance is the process of updating a product's security requirements
@@ -324,7 +328,7 @@ Choose how a security requirement enters delivery.
 
 User stories describe what legitimate users should be able to do. Abuse cases describe what attackers
 and careless users will try. They are one of the cheapest ways to bring an attacker's view into
-everyday planning.
+everyday planning. Figure 3.3 shows the path from abuse cases to prevention, detection or acceptance.
 
 ![Figure 3.3 — From abuse cases to prevention, detection or acceptance](../../assets/diagrams/rendered/ch03-abuse-to-test.png){#fig-3-3 width="100%"}
 
@@ -393,6 +397,8 @@ Each persona has its own goal and capability, so each suggests different abuse c
 | Malicious or compromised partner | Data or actions beyond the agreement | Misuse of legitimate integration access |
 | Insider | Personal gain or harm | Misuse of legitimate access |
 | Opportunistic attacker | Any exploitable system | Scanning for known vulnerabilities |
+
+: Attacker personas, their goals and their methods
 
 **Why it is needed.** Abuse cases written without personas tend to be either trivial or fantastical.
 Personas anchor them in what actually happens.
@@ -478,7 +484,7 @@ Choose when abuse cases are written.
 ## 3.4 Security Acceptance Criteria {#sec-security-acceptance-criteria}
 
 A requirement that cannot be tested will be argued about. Acceptance criteria make security
-requirements precise enough that a test, a pipeline check or a reviewer can decide whether they are met.
+requirements precise enough that a test, a pipeline check or a reviewer can decide whether they are met. Figure 3.4 shows positive and negative acceptance criteria and how they are verified.
 
 ![Figure 3.4 — Positive and negative acceptance criteria and how they are verified](../../assets/diagrams/rendered/ch03-acceptance-criteria.png){#fig-3-4 width="100%"}
 
@@ -561,6 +567,8 @@ A method recorded per requirement answers both.
 | Security configuration | Policy check in pipeline or at admission | Policy decision log |
 | Business logic invariant | Automated test plus review of changes | Test results; review record |
 | Resistance to skilled attack | Penetration test | Report and retest |
+
+: Preferred verification method per requirement type
 
 ### 3.4.5 Acceptance Criteria for Third-Party Components
 
@@ -757,6 +765,8 @@ competitor had exposed customers' addresses through guessable links.
 | Full threat modelling workshop | Two-day workshop with security architects | Too slow for the timeline; disproportionate for one feature |
 | Catalogue baseline plus abuse case session | Generated baseline, one-hour abuse case session, criteria and tests | Depends on the right people attending the session |
 
+: Options considered for defining the saved-cart security requirements
+
 **Outcome.** The team chose the catalogue baseline plus an abuse case session. The catalogue generated 18
 applicable requirements, of which 13 were met by the service template and platform. A one-hour session
 with the champion, a fraud analyst and a product security engineer listed 11 abuse cases: guessing shared
@@ -764,7 +774,7 @@ links, using a shared link to see the sharer's address, converting a saved cart 
 price, saving carts in bulk to hold limited stock, and others. The team wrote 14 acceptance criteria, 12 of
 them automated as tests: share links used 128-bit random tokens and expired after 14 days; a shared cart
 showed only items and quantities, never personal data; conversion re-priced every item and re-validated
-every promotion; saved carts did not reserve stock; and each customer could hold at most 20 saved carts.
+every promotion; saved carts did not reserve stock; and each customer could hold at most 20 saved carts. Figure 3.5 shows the path from abuse cases to tested acceptance criteria for saved carts.
 
 ![Figure 3.5 — From abuse cases to tested acceptance criteria for saved carts](../../assets/diagrams/rendered/ch03-saved-carts.png){#fig-3-5 width="100%"}
 

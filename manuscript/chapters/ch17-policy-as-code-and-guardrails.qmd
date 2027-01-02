@@ -34,7 +34,7 @@ owners and expiry; and release policies like software, from warn to enforce, wit
 
 A policy engine evaluates structured input, such as a plan, a manifest or a request, against rules written in a
 policy language and returns a decision. Choosing engines and languages, and keeping their number small, shapes how
-maintainable the organization's guardrails will be. This section covers the main options and how to choose.
+maintainable the organization's guardrails will be. This section covers the main options and how to choose. Figure 17.1 shows the policy repository feeds versioned bundles to every engine.
 
 ![Figure 17.1 — The policy repository feeds versioned bundles to every engine](../../assets/diagrams/rendered/ch17-policy-repo.png){#fig-17-1 width="100%"}
 
@@ -121,16 +121,16 @@ enforcement points.
 **What it includes.** Criteria such as coverage of input types, language accessibility, testing support, performance,
 operational footprint and community; a default engine per enforcement domain; and rules for introducing new ones.
 
-**Market examples (as of December 2026).**
-
 | Engine | Language | Typical domain |
 | :--- | :--- | :--- |
 | [Open Policy Agent]{product=open-policy-agent}, with [Conftest]{product=conftest} and [Gatekeeper]{product=opa-gatekeeper} | Rego | General purpose: configuration files, Kubernetes, APIs |
 | [Kyverno]{product=kyverno} | YAML policies with [CEL]{source=cel-spec} | Kubernetes admission and mutation |
-| Kubernetes validating admission policies | CEL | Built-in admission rules without an extra engine |
+| [Kubernetes validating admission policies]{source=kubernetes-admission-control-docs} | [CEL]{source=cel-spec} | Built-in admission rules without an extra engine |
 | [Checkov]{product=checkov}, [KICS]{product=kics} | Built-in rules, Python or YAML | Infrastructure as code scanning (Chapter 16) |
 | [Cedar]{product=cedar} | Cedar | Application authorization |
 | [HashiCorp Sentinel]{product=hashicorp-sentinel} | Sentinel | Policies in HashiCorp products |
+
+: Market examples of policy engines (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -202,7 +202,7 @@ Choose the policy engine strategy.
 ## 17.2 Guardrails at Commit, Build, Deploy and Run {#sec-guardrails-stages}
 
 A guardrail is most useful where it gives feedback early and where it cannot be bypassed. These are often different
-places. This section describes the enforcement points along the delivery flow and how to place each rule.
+places. This section describes the enforcement points along the delivery flow and how to place each rule. Figure 17.2 shows one policy bundle enforced at four points in delivery.
 
 ![Figure 17.2 — One policy bundle enforced at four points in delivery](../../assets/diagrams/rendered/ch17-enforcement-points.png){#fig-17-2 width="100%"}
 
@@ -225,6 +225,8 @@ Guardrails and gates differ in who decides and how fast feedback comes, as the t
 | Feedback | Immediate, in the tool the team uses | When the approver responds |
 | Best for | Clear rules, such as no public storage | Judgement, such as accepting a risk |
 | Exceptions | Fast, recorded as code | Part of the approval |
+
+: Guardrails and gates compared
 
 **Why it is needed.** Organizations that rely on manual gates slow delivery and get inconsistent results; those that
 rely only on trust miss known risks.
@@ -339,7 +341,7 @@ Choose where a production-critical rule is enforced.
 
 Admission control is the mechanism by which a runtime platform, most commonly Kubernetes, evaluates requests to create
 or change resources before accepting them. It is the strongest guardrail for workloads, and also one that can stop
-production if misconfigured. This section covers how to use it well.
+production if misconfigured. This section covers how to use it well. Figure 17.3 shows admission control phases for a workload request.
 
 ![Figure 17.3 — Admission control phases for a workload request](../../assets/diagrams/rendered/ch17-admission.png){#fig-17-3 width="100%"}
 
@@ -383,6 +385,8 @@ Validating and mutating admission do different jobs, as the table compares.
 | Typical rules | No privileged containers; images from approved registries only | Add a security context, labels or resource requests |
 | Risk | Blocks deployments when rules are wrong | Hides from teams what actually runs |
 | Order | Runs after mutation, on the final request | Needs rules about ordering between mutations |
+
+: Validating and mutating admission compared
 
 **Why it is needed.** Mutation can fix many small issues automatically, but it can also hide problems and surprise teams.
 
@@ -474,7 +478,7 @@ Choose how Kubernetes admission rules are implemented.
 
 Every policy will meet a legitimate case it did not anticipate. How exceptions are granted determines whether policy as
 code remains trusted or becomes a source of friction and workarounds. This section describes handling exceptions as
-code: reviewed, owned, scoped and expiring.
+code: reviewed, owned, scoped and expiring. Figure 17.4 shows policy exceptions as code, approved by risk level and expiring automatically.
 
 ![Figure 17.4 — Policy exceptions as code, approved by risk level and expiring automatically](../../assets/diagrams/rendered/ch17-exceptions-as-code.png){#fig-17-4 width="100%"}
 
@@ -742,12 +746,14 @@ disrupting about 120 production deployments a week.
 | Enforce all 18 at once | Write policies and enforce on a single date | High risk of breakage; pressure to roll back |
 | Staged policy as code per standard | Policies with tests, audit, warn and enforce per standard, exceptions as code | Long programme; needs coordination and dashboards |
 
+: Options considered for enforcing the 18 standards
+
 **Outcome.** The platform and security teams chose staged policy as code. The 18 standards were translated into 34
 policies, each mapped to its standard in the policy repository and tested. Standards were grouped into four waves by
 impact and readiness, starting with those with fewest existing violations. Each policy ran two weeks in audit, two weeks
 in warn and then enforced, with a dashboard of affected resources by owner. Exceptions were recorded as code with expiry.
 The last wave, network policy for every namespace, needed a new egress gateway module before enforcement, as described
-in Section 17.4.
+in Section 17.4. Figure 17.5 shows how each wave of policies moves from audit to warn to enforce.
 
 ![Figure 17.5 — Each wave of policies moves from audit to warn to enforce](../../assets/diagrams/rendered/ch17-warn-to-enforce.png){#fig-17-5 width="100%"}
 

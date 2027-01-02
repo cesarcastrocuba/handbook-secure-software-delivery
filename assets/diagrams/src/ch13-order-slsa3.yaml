@@ -1,0 +1,10 @@
+type: steps
+title: The order service at SLSA Build Level 3
+alt: The order service repository references a trusted template by commit; ephemeral hosted runners build without network, a separate provenance job signs keylessly with the template identity, the registry holds image and attestations and admission control checks repository, branch and identity.
+items:
+  - {label: Order service repository, text: references the template by commit}
+  - {label: Trusted template, text: ephemeral hosted runners}
+  - {label: Build job, text: no network}
+  - {label: Provenance job, text: keyless signing with the template identity, highlight: true}
+  - {label: Registry, text: image and attestations}
+  - {label: Admission control, text: "repository, branch, identity"}

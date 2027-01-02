@@ -1,0 +1,9 @@
+type: cycle
+title: Security chaos experiments as a loop
+alt: A hypothesis, a controlled experiment, observation of controls, alerts and people, improvements with owners and an automated daily control test, which repeats the experiment.
+items:
+  - {label: Hypothesis, text: how the system should respond}
+  - {label: Controlled experiment, text: limited blast radius, highlight: true}
+  - {label: Observe, text: "controls, alerts, people"}
+  - {label: Improvements, text: with owners}
+  - {label: Automated control test, text: "daily, repeats the experiment"}

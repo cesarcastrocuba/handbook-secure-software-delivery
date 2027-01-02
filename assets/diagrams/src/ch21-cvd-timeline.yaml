@@ -1,0 +1,9 @@
+type: steps
+title: Coordinated disclosure timeline
+alt: A report is acknowledged within 2 working days and triaged within 10; the fix ships with an embargoed notice to partners and the advisory follows, by default within 90 days.
+items:
+  - {label: Report}
+  - {label: Acknowledge, text: within 2 working days}
+  - {label: Triage outcome, text: within 10 working days}
+  - {label: Fix, text: embargoed notice to partners, highlight: true}
+  - {label: Advisory, text: default 90 days}

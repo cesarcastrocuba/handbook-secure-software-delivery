@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  code [label="IaC change"];
  scan [label="Static scan\nsource"];
  plan [class="focal", label="Plan-based\npolicy checks"];

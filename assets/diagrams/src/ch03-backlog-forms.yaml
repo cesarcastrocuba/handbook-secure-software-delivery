@@ -1,0 +1,9 @@
+type: bands
+title: The forms a security requirement takes in delivery
+alt: A security requirement enters delivery in one of four forms, a security story, an item of the definition of done, an acceptance criterion on one feature or a constraint recorded in decisions, each with examples.
+across: A security requirement takes one of four forms
+items:
+  - {label: Security story, text: "a capability to build: MFA options, revoke all sessions"}
+  - {label: Definition of done, text: "applies to every change: checks passed, second review"}
+  - {label: Acceptance criterion, text: "constrains one feature: authorization limits, negative tests", highlight: true}
+  - {label: Constraint, text: "recorded in decisions: data residency, session lifetime"}

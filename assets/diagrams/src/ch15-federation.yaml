@@ -1,0 +1,9 @@
+type: steps
+title: Workload identity federation for pipelines
+alt: A pipeline job receives an identity token naming repository, branch, workflow and environment; the cloud provider's trust policy checks it and issues short-lived credentials for the cloud resources.
+items:
+  - {label: Pipeline job}
+  - {label: Identity token, text: "repository, branch, workflow, environment"}
+  - {label: Trust policy, text: at the cloud provider, highlight: true}
+  - {label: Short-lived credentials}
+  - {label: Cloud resources}

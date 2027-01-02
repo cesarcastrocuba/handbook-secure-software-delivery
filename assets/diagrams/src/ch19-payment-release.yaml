@@ -1,0 +1,10 @@
+type: steps
+title: Payment change from dark deployment to full exposure with evidence at each step
+alt: Eleven dark releases, a release record with approvals, then the feature flag for staff, 1 percent, 10 percent and 100 percent of eligible customers.
+items:
+  - {label: Dark deployment, text: 11 small releases}
+  - {label: Release record, text: and approvals}
+  - {label: Flag for staff accounts}
+  - {label: 1 percent, text: canary analysis}
+  - {label: 10 percent, text: canary analysis}
+  - {label: 100 percent, text: of eligible customers, highlight: true}

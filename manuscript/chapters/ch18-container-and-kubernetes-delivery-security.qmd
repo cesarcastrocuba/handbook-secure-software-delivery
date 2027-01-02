@@ -35,7 +35,7 @@ looks like for each workload.
 
 The image is the unit of delivery. Its contents decide how many vulnerabilities a workload carries, what tools an
 attacker finds after a compromise and how quickly a fix can be shipped. This section describes how to build images
-that contain only what the workload needs.
+that contain only what the workload needs. Figure 18.1 shows a multi-stage build onto an approved minimal base.
 
 ![Figure 18.1 — A multi-stage build onto an approved minimal base](../../assets/diagrams/rendered/ch18-multistage.png){#fig-18-1 width="100%"}
 
@@ -163,7 +163,7 @@ Choose a base image strategy.
 
 An image is secure only on the day it is built. New vulnerabilities are published every day against the
 components it contains. This section covers scanning images, deciding which findings matter and rebuilding often
-enough that the answer to most findings is "already fixed in the next build".
+enough that the answer to most findings is "already fixed in the next build". Figure 18.2 shows how a base image change triggers rebuild, test and redeploy of dependent images.
 
 ![Figure 18.2 — Base image change triggers rebuild, test and redeploy of dependent images](../../assets/diagrams/rendered/ch18-rebuild-chain.png){#fig-18-2 width="100%"}
 
@@ -186,6 +186,8 @@ Each scanning point finds a different kind of problem, as the table summarizes.
 | Registry, continuously | New vulnerabilities in images already built | Rebuild and redeploy |
 | Running clusters | Images that run but are no longer rebuilt | Find owners and replace |
 | VEX matching | Findings shown not to affect the image | Suppress with the VEX statement as evidence |
+
+: Container scanning points and what each finds
 
 **Why it is needed.** A scan only at build time misses the vulnerabilities disclosed during the weeks or months an
 image runs in production.
@@ -299,7 +301,7 @@ Choose a rebuild policy.
 
 The manifest decides what a container may do on its node and in the cluster. Secure settings limit the damage of
 a compromised application; permissive settings can turn a bug in one service into control of a node or a cluster.
-This section describes the settings that matter most and how to make them the default.
+This section describes the settings that matter most and how to make them the default. Figure 18.3 shows workload settings that limit a compromised container.
 
 ![Figure 18.3 — Workload settings that limit a compromised container](../../assets/diagrams/rendered/ch18-workload-settings.png){#fig-18-3 width="100%"}
 
@@ -324,6 +326,8 @@ Each security context setting removes one capability an attacker could use after
 | Root file system | Read-only | Writing tools or changing the application |
 | Seccomp profile | Runtime default | Unusual system calls |
 | Host namespaces, host paths, privileged mode | Not allowed | Escape to the node |
+
+: Security context settings and the attacker capability each removes
 
 **Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
 easier, and many public incidents have followed that path.
@@ -437,7 +441,7 @@ Choose how workload settings are applied.
 
 A cluster shared by several teams needs boundaries: who may deploy where, what may run and how the cluster itself is
 changed. This section covers the guardrails that the delivery system depends on, leaving the design of the cluster
-platform to the [*Security Architecture Handbook*]({SEC:13.2}).
+platform to the [*Security Architecture Handbook*]({SEC:13.2}). Figure 18.4 shows guardrails between a team's deployment and the shared cluster.
 
 ![Figure 18.4 — Guardrails between a team's deployment and the shared cluster](../../assets/diagrams/rendered/ch18-namespace-guardrails.png){#fig-18-4 width="100%"}
 
@@ -567,7 +571,7 @@ Choose cluster tenancy for delivery teams.
 Prevention in the delivery system reduces risk but never removes it. Some attacks exploit vulnerabilities that are
 not yet known; some abuse legitimate functions. Runtime detection watches workloads in production for signs of
 compromise. This section describes what the delivery system should hand over so that detection works well; the
-detection practices themselves are covered in the [*Detection and Incident Response Handbook*]({DIR:7.4}).
+detection practices themselves are covered in the [*Detection and Incident Response Handbook*]({DIR:7.4}). Figure 18.5 shows runtime detection handing off through the delivery system.
 
 ![Figure 18.5 — Runtime detection handing off through the delivery system](../../assets/diagrams/rendered/ch18-runtime-handoff.png){#fig-18-5 width="100%"}
 
@@ -704,12 +708,14 @@ upstream patch, without weekend heroics.
 | Hot patching running containers | Patch libraries in running containers | Breaks immutability and provenance; drift |
 | Automated rebuild chain | Few approved bases, automatic rebuild, test and progressive deploy, image age limit | Requires base consolidation and reliable tests for every service |
 
+: Options considered for rebuilding every image within 48 hours
+
 **Outcome.** The platform team chose the automated rebuild chain. It consolidated base images to the four approved
 bases described in Section 18.1, moved every service onto the trusted build template and the workload chart, and
 built a dependency graph from provenance records linking each service image to its base. Dependency update tooling
 triggered rebuilds when a base changed. Tier 2 and 3 services with passing tests deployed automatically through
 progressive delivery; tier 1 services opened pull requests that the owning team approved. An admission policy on
-image age, 30 days, ensured that every service kept a working pipeline.
+image age, 30 days, ensured that every service kept a working pipeline. Figure 18.6 shows the path from upstream patch to redeployed fleet in under 48 hours.
 
 ![Figure 18.6 — Upstream patch to redeployed fleet in under 48 hours](../../assets/diagrams/rendered/ch18-48h-rebuild.png){#fig-18-6 width="100%"}
 
@@ -772,8 +778,8 @@ and moved the vendored library to the internal registry.
   Technology, 2017.
 - Center for Internet Security. *CIS Benchmarks*. Consulted December 2026. CIS Kubernetes Benchmark.
 - Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
-- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
-  Applications*. O'Reilly, 2020.
+- Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native
+  Applications*. 2nd edition, O'Reilly, 2025.
 - National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
   Hardening Guide*, version 1.2. 2022.
 

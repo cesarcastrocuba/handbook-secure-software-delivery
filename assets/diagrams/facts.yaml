@@ -1,0 +1,10 @@
+# Figures that draw on sections other than the one they sit in (HandbookForge `check`, step `figures`).
+# Figure 1.6 shows the baseline weaknesses that Section 1.2.5 counts (46 engineers with write access).
+ch01-checkout-delivery-paths:
+  sections: ["1.2.5"]
+# Figure 11.5 sits in the worked example and draws the inventory counted in Section 11.4.5.
+ch11-checkout-chain-map:
+  sections: ["11.4.5"]
+# Figure 21.1 opens Chapter 21 and shows the services of the whole chapter, including CSAF (21.3).
+ch21-psirt-services:
+  sections: ["21.3"]

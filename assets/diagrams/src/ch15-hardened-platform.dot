@@ -1,11 +1,11 @@
 digraph G {
- rankdir=LR;
- src [label="Source control\norg rulesets,\nprotected workflows"];
- ub [label="Untrusted builds\nephemeral, no secrets"];
- tb [label="Trusted builds\nshared templates"];
- rel [label="Release\nkeyless signing"];
- dep [class="focal", label="Deployment\nfederated deploy role"];
+ rankdir=TB;
+ src [class="titled", label="Source control\norg rulesets,\nprotected workflows"];
+ ub [class="titled", label="Untrusted builds\nephemeral, no secrets"];
+ tb [class="titled", label="Trusted builds\nshared templates"];
+ rel [class="titled", label="Release\nkeyless signing"];
+ dep [class="focal titled", label="Deployment\nfederated deploy role"];
  sm [shape=cylinder, label="Secrets manager"];
- soc [shape=box, label="Audit logs to\nsecurity operations"];
+ soc [class="titled", shape=box, label="Audit logs to\nsecurity operations"];
  src -> ub; src -> tb -> rel -> dep; sm -> dep [style=dashed]; src -> soc [style=dashed];
 }

@@ -1,0 +1,9 @@
+type: bands
+title: Vulnerability metrics that drive the right behaviour
+alt: Time to remediate as median and 90th percentile, target adherence and backlog age, and coverage and escapes feed a monthly report to leadership and evidence for audits.
+across: "Monthly report to leadership; evidence for audits"
+across_highlight: true
+items:
+  - {label: Time to remediate, text: median and 90th percentile}
+  - {label: Target adherence, text: and backlog age}
+  - {label: Coverage, text: and escapes}

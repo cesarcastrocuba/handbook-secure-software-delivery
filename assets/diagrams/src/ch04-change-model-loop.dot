@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  trig [label="Change meets\na trigger"];
  q1 [label="What are we\nworking on?"];
  q2 [class="focal", label="What can\ngo wrong?"];

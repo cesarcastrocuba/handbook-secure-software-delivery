@@ -16,7 +16,7 @@ sibling security books.
 - Adkins, H., Beyer, B., Blankinship, P., Lewandowski, P., Oprea, A. and Stubblefield, A. *Building
   Secure and Reliable Systems*. O'Reilly, 2020.
 - Bell, L., Brunton-Spall, M., Smith, R. and Bird, J. *Agile Application Security*. O'Reilly, 2017.
-- Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
 - Cybersecurity and Infrastructure Security Agency and Federal Bureau of Investigation. *Product
   Security Bad Practices*. Version 2, CISA, 2025.
 - Cybersecurity and Infrastructure Security Agency and partner agencies. *Secure by Design: Shifting
@@ -97,7 +97,7 @@ sibling security books.
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29
   October 2026.
-- MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
+- MITRE. *2026 CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, December 2026.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management
   Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - OASIS. *Static Analysis Results Interchange Format (SARIF) Version 2.1.0*. OASIS Standard, 2020.
@@ -150,7 +150,8 @@ sibling security books.
   Establishing a Common Software Bill of Materials (SBOM)*. 3rd edition, CISA, 2024.
 - Cybersecurity and Infrastructure Security Agency. "Widespread Supply Chain Compromise Impacting
   npm Ecosystem". CISA alert, 23 September 2025.
-- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
+- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition (CycloneDX
+  1.7), December 2025.
 - ENISA. *Good Practices for Supply Chain Cybersecurity*. ENISA, 2023.
 - ENISA. *Threat Landscape for Supply Chain Attacks*. ENISA, 2021.
 - Hughes, C. and Turner, T. *Software Transparency: Supply Chain Security in an Era of a
@@ -160,8 +161,8 @@ sibling security books.
   2024.
 - in-toto project. *in-toto Attestation Framework*. Current specification.
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
-- National Telecommunications and Information Administration. *The Minimum Elements for a Software
-  Bill of Materials (SBOM)*. 2021.
+- Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026
+  Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.
 - Newman, Z., Meyers, J. S. and Torres-Arias, S. "Sigstore: Software Signing for Everybody". *ACM
   Conference on Computer and Communications Security*, 2022.
 - NSA and CISA. *Defending Continuous Integration/Continuous Delivery (CI/CD) Environments*. 2023.
@@ -204,8 +205,8 @@ sibling security books.
 - Open Policy Agent project. *Open Policy Agent documentation*, as a labelled example. Current
   version.
 - Ray, J. *Policy as Code: Improving Cloud Native Security*. O'Reilly, 2024.
-- Rice, L. *Container Security: Fundamental Technology Concepts that Protect Containerized
-  Applications*. O'Reilly, 2020.
+- Rice, L. *Container Security: Fundamental Technology Concepts That Protect Cloud Native
+  Applications*. 2nd edition, O'Reilly, 2025.
 - Shortridge, K. with Rinehart, A. *Security Chaos Engineering: Sustaining Resilience in Software
   and Systems*. O'Reilly, 2023.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
@@ -259,7 +260,7 @@ sibling security books.
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products as examples, not as
+The tables captioned "Market examples of … (December 2026)" name products as examples, not as
 recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->
@@ -278,7 +279,7 @@ recommendations. Their documentation is updated continuously and is cited withou
   not affiliated with Anthropic).
 - Cedar policy language. *Cedar documentation*.
 - Vendors, from their product documentation: Anthropic (Claude Code), Black Duck, Checkmarx,
-  Cognition (Devin), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp Sentinel, JetBrains,
-  Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode, Windsurf.
+  Cognition (Devin, Devin Desktop), Cursor, GitGuardian, Google (Gemini CLI, Jules), HashiCorp
+  Sentinel, JetBrains, Mend, OpenAI (Codex CLI), Snyk, Sonatype, Veracode.
 
 <!-- /library -->

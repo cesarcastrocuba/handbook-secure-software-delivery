@@ -1,0 +1,9 @@
+type: steps
+title: Keyless signing
+alt: A trusted build presents its workload identity token, a certificate authority issues a certificate valid for minutes, the artefact is signed with an ephemeral key, a transparency log records it and a verifier checks identity and inclusion proof.
+items:
+  - {label: Trusted build, text: workload identity token}
+  - {label: Certificate authority, text: certificate valid for minutes}
+  - {label: Sign the artefact, text: with an ephemeral key, highlight: true}
+  - {label: Transparency log, text: records signature and certificate}
+  - {label: Verifier, text: checks identity and inclusion proof}

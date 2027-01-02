@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  pr [label="CISA secure by\ndesign principles"];
  lang [label="Eliminate classes\nmemory-safe languages,\nsafe frameworks"];
  def [label="Secure defaults\nno default passwords,\nlogging on"];

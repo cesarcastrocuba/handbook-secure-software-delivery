@@ -31,7 +31,7 @@ regulations and practices.
 
 Security programmes often measure activity: scans run, trainings completed, findings closed. Delivery teams measure
 flow: deployment frequency, lead time, change failure rate. Reported separately, the two sets of numbers invite trade-offs
-that hurt both. This section describes a combined view.
+that hurt both. This section describes a combined view. Figure 23.1 shows security and delivery metrics read together.
 
 ![Figure 23.1 — Security and delivery metrics read together](../../assets/diagrams/rendered/ch23-metrics.png){#fig-23-1 width="100%"}
 
@@ -54,6 +54,8 @@ The delivery measures pair speed with stability, as the table summarizes.
 | Lead time for changes | Throughput | Time from commit or merge to production |
 | Change failure rate | Stability | Share of deployments that need remediation |
 | Time to restore | Stability | Time to recover from a failed deployment |
+
+: Delivery performance measures
 
 **Why it is needed.** A security programme that halves deployment frequency may reduce some risks but increases others,
 such as slower fixes, larger releases and frustrated teams.
@@ -131,6 +133,8 @@ Each common distortion has a sign to watch and a counter-metric, as the table sh
 | Accepting risks to meet targets | Remediation times improve as acceptances grow | Acceptance rate beside remediation time |
 | Reclassifying changes to avoid review | Fewer high-risk changes with no change in content | Sampled classification checks |
 
+: Metric distortions, their signs and counter-metrics
+
 **Why it is needed.** Every metric used for targets will be optimized; without counter-metrics, optimization may work
 against security.
 
@@ -180,7 +184,7 @@ Choose the scope of the secure delivery scorecard.
 ## 23.2 Developer Experience and Friction {#sec-developer-experience}
 
 Secure delivery depends on engineers. If security tools are slow, noisy or confusing, engineers find ways around them,
-and the controls exist only on paper. Developer experience is therefore a security concern, not a matter of comfort.
+and the controls exist only on paper. Developer experience is therefore a security concern, not a matter of comfort. Figure 23.2 shows friction, workarounds and the feedback that removes them.
 
 ![Figure 23.2 — Friction, workarounds and the feedback that removes them](../../assets/diagrams/rendered/ch23-friction.png){#fig-23-2 width="100%"}
 
@@ -304,7 +308,7 @@ Choose how to handle a noisy but important check.
 
 Practices spread when the secure way is also the easy way. Paved roads, sometimes called golden paths, are supported,
 pre-built ways of doing common tasks with security built in. A platform team builds and maintains them, and product teams
-choose them because they save time.
+choose them because they save time. Figure 23.3 shows paved road components maintained by the platform team.
 
 ![Figure 23.3 — Paved road components maintained by the platform team](../../assets/diagrams/rendered/ch23-paved-road.png){#fig-23-3 width="100%"}
 
@@ -553,7 +557,7 @@ Choose how to justify security investment.
 ## 23.5 Roadmap and Emerging Practices {#sec-roadmap-emerging}
 
 Secure delivery is not a project with an end date. Threats evolve, regulations arrive, tools and practices change. This
-section describes how to keep the roadmap current and which developments are likely to shape the next years.
+section describes how to keep the roadmap current and which developments are likely to shape the next years. Figure 23.4 shows the yearly roadmap review cycle.
 
 ![Figure 23.4 — Yearly roadmap review cycle](../../assets/diagrams/rendered/ch23-roadmap.png){#fig-23-4 width="100%"}
 
@@ -696,13 +700,15 @@ the third year.
 | Maturity score | [SAMM]{source=owasp-samm-2} before and after | Abstract; little link to business outcomes |
 | Scorecard with stories | Baseline and current values for delivery, security, coverage and experience, plus real events | Requires reliable data for every measure |
 
+: Options considered for presenting the two-year review
+
 **Outcome.** The programme team chose the scorecard with stories. Every baseline weakness from Chapter 1 had a current
 value: long-lived pipeline credentials from 14 to none, with the last three retired with the legacy registry; shared
 runners replaced by ephemeral and hosted runners; branch protection and workflow file ownership on all 40 repositories;
 SBOMs for all checkout production images; provenance at [SLSA]{source=slsa-spec} Build Level 3 for order, payments and checkout; and a
 three-page open source policy with an internal registry. Median time to fix critical dependency vulnerabilities fell from
 31 to 9 days. Delivery held at about 120 deployments a week, while lead time from merge to production fell from three days
-to under four hours.
+to under four hours. Figure 23.5 shows two years from baseline to current state.
 
 ![Figure 23.5 — Two years from baseline to current state](../../assets/diagrams/rendered/ch23-two-years.png){#fig-23-5 width="100%"}
 
@@ -768,7 +774,7 @@ onto the paved road the first priority for the third year.
 - DORA. *Accelerate State of DevOps Report*. Google Cloud, 2024.
 - Forsgren, N., Storey, M.-A., Maddila, C., Zimmermann, T., Houck, B. and Butler, J. "The SPACE of
   Developer Productivity". *ACM Queue*, 19(1), 2021.
-- Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later
   updates.
 - Fournier, C. and Nowland, I. *Platform Engineering: A Guide for Technical, Product, and People

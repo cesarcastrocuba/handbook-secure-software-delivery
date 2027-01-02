@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  req [label="Exception record\nin policy repository\nscope, owner, reason"];
  appr [shape=diamond, label="Risk level"];
  ch [label="Champion or\nplatform engineer"];

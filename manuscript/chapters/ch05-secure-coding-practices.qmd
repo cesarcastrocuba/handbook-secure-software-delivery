@@ -35,7 +35,7 @@ closed on errors, and keep a short coding standard per language family that tool
 A vulnerability class is a family of weaknesses with a common cause, such as mixing code and data or
 trusting a value the attacker controls. Working at the level of classes rather than individual bugs
 lets an organization invest once and prevent many future defects. This section explains how to use the
-public catalogues of weaknesses and how to trace each class to the design decision that allows it.
+public catalogues of weaknesses and how to trace each class to the design decision that allows it. Figure 5.1 shows vulnerability classes traced to root causes and structural remedies.
 
 ![Figure 5.1 — Vulnerability classes traced to root causes and structural remedies](../../assets/diagrams/rendered/ch05-root-causes.png){#fig-5-1 width="100%"}
 
@@ -43,7 +43,7 @@ public catalogues of weaknesses and how to trace each class to the design decisi
 
 **Definition.** A weakness catalogue is a curated list of software weakness types with identifiers,
 descriptions and examples. The Common Weakness Enumeration (CWE), maintained by MITRE, is the reference
-catalogue; the [CWE Top 25]{source=cwe-top-25-2025} Most Dangerous Software Weaknesses and the [OWASP Top 10]{source=owasp-top-10-2025} summarize the most
+catalogue; the [CWE Top 25]{source=cwe-top-25-2026} Most Dangerous Software Weaknesses and the [OWASP Top 10]{source=owasp-top-10-2025} summarize the most
 important entries for general software and web applications.
 
 **Purpose.** A shared catalogue gives findings from different tools, tests and reports a common
@@ -57,8 +57,9 @@ standards.
 **Why it is needed.** Without a common vocabulary, each tool reports in its own terms, duplicates are
 counted twice and trends are invisible. A team cannot decide to eliminate a class it cannot measure.
 
-The public lists change slowly but they do change. The 2025 edition of the CWE Top 25 ranks
-cross-site scripting and SQL injection first and second and moves missing authorization up to fourth, and the OWASP Top 10:2025
+The public lists change slowly but they do change. The 2026 edition of the CWE Top 25, the first to weigh
+exploitation as well as frequency and severity, ranks cross-site scripting, operating system command injection and SQL
+injection first to third, with missing authentication for critical functions fourth, and the OWASP Top 10:2025
 keeps broken access control first while adding software supply chain failures and mishandling of
 exceptional conditions. An organization should not copy these lists as its priorities, because its own
 findings may differ: an estate of JVM services will see few memory safety defects and many access control
@@ -88,6 +89,8 @@ Each class has a root cause and a structural fix that removes it, as the table s
 | Broken access control | Checks that each handler must remember to perform | Authorization enforced centrally by the framework |
 | Memory corruption | Manual memory management | Memory-safe languages for new code |
 | Server-side request forgery | Services that fetch any URL a caller supplies | Allow-listed destinations behind a fetch service |
+
+: Vulnerability classes, root causes and structural fixes
 
 **Why it is needed.** A team that fixes a reported SQL injection by escaping one parameter has removed
 one instance and left the pattern that produced it. The same pattern will appear again in the next
@@ -206,7 +209,7 @@ Choose how to respond to a recurring vulnerability class.
 About two thirds of serious vulnerabilities in large codebases written in C and C++ have been memory
 safety defects, according to analyses published by several major software producers. Memory-safe
 languages remove most of these by design. This section covers how to decide where memory safety matters,
-how to choose languages for new code, and how to reduce risk in code that will stay unsafe.
+how to choose languages for new code, and how to reduce risk in code that will stay unsafe. Figure 5.2 shows the three moves of a memory safety roadmap.
 
 ![Figure 5.2 — The three moves of a memory safety roadmap](../../assets/diagrams/rendered/ch05-memory-roadmap.png){#fig-5-2 width="100%"}
 
@@ -232,6 +235,8 @@ Languages reach memory safety in different ways, and each keeps an unsafe escape
 | Python, JavaScript, TypeScript | Managed runtime | Native extensions and modules |
 | Rust | Ownership rules checked by the compiler | Unsafe blocks |
 | C and C++ | Not memory safe | Not applicable: hardening and sanitizers reduce risk |
+
+: How language families reach memory safety
 
 **Why it is needed.** Memory corruption bugs are hard to find by review and testing, and when found by
 attackers they often give full control of the process.
@@ -358,7 +363,7 @@ Choose how to handle a memory-unsafe component.
 Modern web frameworks prevent many vulnerability classes when they are used as intended: templates
 encode output, object-relational mappers parameterize queries, and session libraries set secure cookie
 flags. Vulnerabilities appear where developers bypass these defaults or where defaults are weak. This
-section covers how to choose frameworks, keep their protections on and make bypasses visible.
+section covers how to choose frameworks, keep their protections on and make bypasses visible. Figure 5.3 shows safe defaults with a visible, reviewed exception path.
 
 ![Figure 5.3 — Safe defaults with a visible, reviewed exception path](../../assets/diagrams/rendered/ch05-safe-defaults.png){#fig-5-3 width="100%"}
 
@@ -503,7 +508,7 @@ Errors are where assumptions break. A service that handles the expected path cor
 unexpected condition, skip an authorization check, leak a stack trace, leave a transaction half-done or
 fall back to an insecure mode. The [OWASP Top 10:2025]{source=owasp-top-10-2025} lists mishandling of exceptional conditions as its
 own category. This section covers how to design error handling that fails closed and reveals nothing
-useful to attackers.
+useful to attackers. Figure 5.4 illustrates failing closed when the authorization decision does not arrive.
 
 ![Figure 5.4 — Failing closed when the authorization decision does not arrive](../../assets/diagrams/rendered/ch05-fail-closed.png){#fig-5-4 width="100%"}
 
@@ -798,6 +803,8 @@ delivery in the peak season.
 | Detection only | Add a custom static analysis rule that fails builds on string-built SQL | Blocks new code but leaves 37 existing call sites |
 | Structural removal | Introduce a typed query builder, migrate all call sites, then ban string-built SQL | Most effort up front; needs a safe way to express dynamic filters |
 
+: Options considered for removing the class of injection bugs
+
 **Outcome.** The team chose structural removal. An inventory found 37 call sites that built SQL from
 strings, 22 of them with dynamic filters and sort orders. The team introduced a typed query builder
 library (a labelled open source example) already used by another team, with allow-listed sort columns
@@ -806,7 +813,7 @@ database driver's raw query interface; at first it reported only, so that migrat
 without blocking delivery. The team migrated the call sites over two quarters, starting with the
 endpoints reachable from outside the staff network, and switched the rule to blocking once the count
 reached zero. Suppressions required a reason, an expiry date and approval from the champion, recorded in
-the repository.
+the repository. Figure 5.5 illustrates removing string-built SQL from the order service.
 
 ![Figure 5.5 — Removing string-built SQL from the order service](../../assets/diagrams/rendered/ch05-injection-removal.png){#fig-5-5 width="100%"}
 
@@ -866,7 +873,7 @@ of active suppressions to the champions' meeting.
 ## 5.8 Further Reading
 
 <!-- library:further-reading ch05 -->
-- MITRE. *CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, 2025.
+- MITRE. *2026 CWE Top 25 Most Dangerous Software Weaknesses*. MITRE, December 2026.
 - OWASP Foundation. *OWASP Top 10:2025*. OWASP, 2025.
 - OWASP Foundation. *OWASP Cheat Sheet Series*. OWASP, current edition.
 - Software Engineering Institute. *SEI CERT C Coding Standard* and *SEI CERT Oracle Coding Standard

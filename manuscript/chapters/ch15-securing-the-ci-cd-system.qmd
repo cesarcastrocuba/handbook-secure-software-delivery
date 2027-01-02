@@ -38,7 +38,7 @@ log and review everything the platform does.
 Before hardening a pipeline, it helps to know how it can be attacked. A pipeline has entry points, privileges
 and assets like any system, and a threat model of it reveals risks that are invisible when the pipeline is seen
 only as plumbing. This section applies the threat modelling of
-[Chapter 4](ch04-threat-modelling-in-delivery-teams.qmd) to the delivery system.
+[Chapter 4](ch04-threat-modelling-in-delivery-teams.qmd) to the delivery system. Figure 15.1 shows entry points into a pipeline job and what it can reach.
 
 ![Figure 15.1 — Entry points into a pipeline job and what it can reach](../../assets/diagrams/rendered/ch15-pipeline-attack-surface.png){#fig-15-1 width="100%"}
 
@@ -129,6 +129,8 @@ Each trust zone runs different work with different privileges, as the table summ
 | Release | Signing and provenance generation | Signing identity |
 | Deployment | Rollout to environments | Environment-scoped credentials |
 
+: Trust zones of the delivery system
+
 **Why it is needed.** If all jobs run in one zone with the same privileges, the least trusted code has the most
 access.
 
@@ -185,7 +187,7 @@ Choose who owns the delivery platform's security.
 
 Runners are the machines that execute pipeline jobs. Every job runs code: the organization's, its
 dependencies' and, for pull requests, possibly an attacker's. How runners are isolated determines whether one
-job can affect another, steal its secrets or reach systems it should not. This section covers runner design.
+job can affect another, steal its secrets or reach systems it should not. This section covers runner design. Figure 15.2 shows runner groups as trust zones.
 
 ![Figure 15.2 — Runner groups as trust zones](../../assets/diagrams/rendered/ch15-runner-groups.png){#fig-15-2 width="100%"}
 
@@ -200,8 +202,6 @@ the organization operates and registers with the service.
 runners for jobs that need special hardware, network access to internal systems, larger resources or specific
 compliance; and hybrid models with hosted runners for most jobs and self-hosted for exceptions.
 
-**Market examples (as of December 2026).** Delivery platforms and their security features:
-
 | Platform | Hosted and self-hosted runners | Workload identity federation | Notes |
 | :--- | :--- | :--- | :--- |
 | [Azure DevOps (Azure Pipelines)]{product=azure-pipelines} | Both | Yes, to Azure and other clouds | Integrated with Azure Boards and Repos |
@@ -210,6 +210,8 @@ compliance; and hybrid models with hosted runners for most jobs and self-hosted 
 | [Jenkins]{product=jenkins} | Self-hosted only | Through plug-ins | Largest plug-in ecosystem; plug-ins are a supply chain |
 | [Buildkite]{product=buildkite}, [CircleCI]{product=circleci} | Both or hosted | Yes (OIDC) | Hosted control plane with own agents |
 | [Argo CD]{product=argo-cd}, [Flux]{product=flux}, [Tekton]{product=tekton} | Self-hosted, on Kubernetes | Through Kubernetes identities | Pull-based deployment (GitOps) and pipelines as Kubernetes resources |
+
+: Market examples of delivery platforms and their security features (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -337,7 +339,7 @@ Choose the runner model.
 Pipelines need to authenticate to cloud providers, registries, clusters and other services. Traditionally they
 did so with stored secrets: access keys, tokens, passwords. Workload identity federation replaces these with
 short-lived tokens issued on demand, tied to the specific repository, workflow and environment. This section
-covers how to design pipeline identity.
+covers how to design pipeline identity. Figure 15.3 shows workload identity federation for a pipeline job.
 
 ![Figure 15.3 — Workload identity federation for a pipeline job](../../assets/diagrams/rendered/ch15-federation.png){#fig-15-3 width="100%"}
 
@@ -403,6 +405,8 @@ Each job gets only the permissions its step needs, as the table illustrates.
 | Publish | Push to the release registry | Deployment credentials |
 | Sign | The signing identity | Source write access |
 | Deploy | Credentials for one environment | Rights in other environments |
+
+: Permissions each pipeline job needs and must not have
 
 **Why it is needed.** If every job can deploy, a compromised test dependency can deploy; if every job can push to
 the registry, a compromised linter can replace images.
@@ -479,7 +483,7 @@ Choose how deployment to production is authorized.
 
 Source control is where the delivery system begins. Its settings decide who can change code, which changes
 need review and whether history can be rewritten. An attacker who can change those settings can remove every
-control downstream. This section covers protecting the source control platform and its repositories.
+control downstream. This section covers protecting the source control platform and its repositories. Figure 15.4 shows source control protections around the default branch.
 
 ![Figure 15.4 — Source control protections around the default branch](../../assets/diagrams/rendered/ch15-source-control.png){#fig-15-4 width="100%"}
 
@@ -495,8 +499,7 @@ required status checks; dismissal of approvals on new commits; restrictions on f
 history rewriting; protection of release tags; and rules applied at organization level so that new repositories
 inherit them.
 
-**Market examples (as of December 2026).** The same controls carry different names on each hosting
-platform:
+The same controls carry different names on each hosting platform:
 
 | Platform | Branch protection | Required reviewers | Required checks |
 | :--- | :--- | :--- | :--- |
@@ -504,6 +507,8 @@ platform:
 | [Bitbucket]{product=bitbucket} | Branch restrictions | Default reviewers, merge checks | Required builds |
 | [GitHub]{product=github} | Rulesets and branch protection | CODEOWNERS with required review | Required status checks |
 | [GitLab]{product=gitlab} | Protected branches, push rules | CODEOWNERS, approval rules | Pipelines must succeed |
+
+: Market examples of branch protection by platform (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -631,7 +636,7 @@ Choose where branch protection is configured.
 
 Even with federation, pipelines still need some secrets: tokens for services that do not support federation,
 credentials for test environments, API keys for third parties. How these are stored, scoped, exposed and rotated
-determines how much damage a compromised job can do. This section covers secrets management in pipelines.
+determines how much damage a compromised job can do. This section covers secrets management in pipelines. Figure 15.5 illustrates remaining pipeline secrets, retrieved at run time and rotated.
 
 ![Figure 15.5 — Remaining pipeline secrets, retrieved at run time and rotated](../../assets/diagrams/rendered/ch15-pipeline-secrets.png){#fig-15-5 width="100%"}
 
@@ -773,6 +778,8 @@ through the sale season, and the platform team of eight had other commitments.
 | Migrate to a new CI/CD platform | Start fresh with a hardened platform | Large migration; disrupts delivery for months |
 | Harden the existing platform as tier 0 | Organization rulesets, ephemeral runners, federation, shared templates, secrets manager, audit | Coordination across teams; staged over two quarters |
 
+: Options considered for hardening the shared build platform
+
 **Outcome.** The platform team chose to harden the existing platform in stages, ordered by risk. First,
 administrators moved to privileged accounts with hardware keys, audit logs streamed to security operations, and the
 default job token became read-only. Second, organization rulesets protected default and release branches and
@@ -780,7 +787,7 @@ workflow files in all 40 repositories. Third, pull request builds were moved to 
 secrets, and shared runners were replaced by ephemeral ones. Fourth, the 14 long-lived cloud credentials were
 replaced by federated roles generated from templates, except three for a legacy registry. Fifth, remaining secrets moved to the external secrets
 manager. Throughout, repositories adopted the shared build and deployment templates, which carried most of the new
-controls.
+controls. Figure 15.6 shows trust zones of the hardened checkout delivery platform.
 
 ![Figure 15.6 — Trust zones of the hardened checkout delivery platform](../../assets/diagrams/rendered/ch15-hardened-platform.png){#fig-15-6 width="100%"}
 

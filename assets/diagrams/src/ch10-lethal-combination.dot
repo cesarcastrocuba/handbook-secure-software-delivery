@@ -1,9 +1,9 @@
 digraph G {
  rankdir=TB;
- a [label="Untrusted input\nissues, web, docs"];
- b [label="Sensitive data\nsecrets, private code"];
- c [label="External\ncommunication"];
+ a [class="titled", label="Untrusted input\nissues, web, docs"];
+ b [class="titled", label="Sensitive data\nsecrets, private code"];
+ c [class="titled", label="External\ncommunication"];
  agent [class="focal", label="Agent"];
  a -> agent; b -> agent; agent -> c;
- note [shape=note, label="Remove any one\nto break the chain"];
+ note [class="titled", shape=note, label="Remove any one\nto break the chain"];
 }

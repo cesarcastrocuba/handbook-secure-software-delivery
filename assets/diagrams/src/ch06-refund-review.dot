@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  dr [label="Design review\n4 refund rules"];
  split [label="Five pull requests\n150-300 lines"];
  chk [label="Refund checklist\nanswered by authors"];

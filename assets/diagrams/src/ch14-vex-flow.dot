@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  vuln [label="New vulnerability\nmatches SBOM"];
  an [label="Analysis:\nreachability, config"];
  st [shape=diamond, label="Status"];

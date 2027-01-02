@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  tpl [label="Service template\nwith security settings"];
  lib [label="Shared libraries\n(encoding, authorization,\nURL fetch, crypto)"];
  code [label="Team code"];

@@ -1,0 +1,8 @@
+type: steps
+title: The disclosure ladder
+alt: A disclosure policy with safe harbour comes first, then triage capacity, then a private bounty with invited researchers, and only then a public bounty.
+items:
+  - {label: Disclosure policy, text: "safe harbour, security.txt"}
+  - {label: Triage capacity, text: "acknowledge, validate, route"}
+  - {label: Private bounty, text: invited researchers, highlight: true}
+  - {label: Public bounty, text: open to all researchers}

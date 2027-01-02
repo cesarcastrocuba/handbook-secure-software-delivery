@@ -1,0 +1,9 @@
+type: steps
+title: From release records to assessor-tested evidence for requirement 6
+alt: Source control, pipelines, the registry and policy engines write to a write-once evidence store; release records link each deployment to reviews, scans, signatures and test leftover checks; population queries map to requirement 6; the assessor sampled 25 changes and re-performed three queries.
+items:
+  - {label: Delivery system, text: "source control, pipelines, registry, policy engines"}
+  - {label: Evidence store, text: write-once}
+  - {label: Release records, text: "reviews, scans, signatures, test leftover checks"}
+  - {label: Population queries, text: mapped to requirement 6, highlight: true}
+  - {label: Assessor, text: "samples 25 changes, re-performs three queries"}

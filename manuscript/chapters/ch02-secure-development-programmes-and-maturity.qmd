@@ -32,7 +32,7 @@ security champions protected time, a clear mandate and a community.
 ## 2.1 The Secure Software Development Framework {#sec-ssdf}
 
 The [SSDF]{source=nist-2022-secure-software-development}, introduced in Chapter 1, is the most widely referenced statement of secure development
-outcomes. This section looks at its structure, how organizations use it and where it stops.
+outcomes. This section looks at its structure, how organizations use it and where it stops. Figure 2.1 shows the four practice groups of the SSDF.
 
 ![Figure 2.1 — The four practice groups of the SSDF](../../assets/diagrams/rendered/ch02-ssdf-groups.png){#fig-2-1 width="100%"}
 
@@ -60,6 +60,8 @@ The four SSDF groups each answer one question about secure development, as the t
 | Protect the Software (PS) | Can code and releases be tampered with? | Code protection, release integrity verification, archiving of releases |
 | Produce Well-Secured Software (PW) | Is the software built securely? | Secure design, reuse, coding, review, testing, secure defaults |
 | Respond to Vulnerabilities (RV) | Are vulnerabilities found and fixed for good? | Identification, assessment, remediation, root cause analysis |
+
+: The four SSDF practice groups
 
 **Why it is needed.** A structured list prevents gaps: organizations that grow their practices
 ad hoc often have strong testing and no release integrity, or strong review and no vulnerability
@@ -195,6 +197,8 @@ Choose the depth of an SSDF assessment.
 The OWASP Software Assurance Maturity Model ([SAMM]{source=owasp-samm-2}) is an open maturity model for software security. It
 answers the questions the [SSDF]{source=nist-2022-secure-software-development} leaves open: how well is each practice done, and what is the next step?
 
+Figure 2.2 shows the business functions of OWASP SAMM.
+
 ![Figure 2.2 — The business functions of OWASP SAMM](../../assets/diagrams/rendered/ch02-samm-model.png){#fig-2-2 width="100%"}
 
 ### 2.2.1 Business Functions and Security Practices
@@ -220,6 +224,8 @@ The five SAMM business functions group fifteen security practices, as the table 
 | Implementation | Secure build; secure deployment; defect management |
 | Verification | Architecture assessment; requirements-driven testing; security testing |
 | Operations | Incident management; environment management; operational management |
+
+: SAMM business functions and their security practices
 
 **Why it is needed.** Organizations tend to invest in what is visible, such as scanners. A model that
 covers 15 practices exposes neglected areas, such as defect management or environment hardening.
@@ -326,6 +332,8 @@ level only partly satisfies an SSDF task.
 | Verification | Produce Well-Secured Software (PW) | Security testing supports PW.8 |
 | Operations | Respond to Vulnerabilities (RV) | Incident management supports RV.1 and RV.2 |
 
+: How SAMM business functions link to SSDF practice groups
+
 **Example.** The reference retailer's first SAMM assessment covered the commerce product line. It
 scored level 2 in secure deployment and security testing, where the platform team had invested, and
 below level 1 in threat assessment, security requirements and defect management. The assessment showed
@@ -365,7 +373,7 @@ domains, with the share of participants observed doing each.
 **What it includes.** Four domains (Governance, Intelligence, Secure Software Development Lifecycle
 Touchpoints and Deployment), twelve practices and, in recent editions, about 125 activities. Each
 activity has a level based on how commonly it is observed. The sixteenth edition, BSIMM16, was
-published in 2025.
+published in February 2026 and draws on 111 organizations.
 
 **Why it is needed.** Executives often ask "what do others do?". BSIMM gives a data-based answer
 instead of anecdotes.
@@ -462,6 +470,8 @@ question gives poor answers.
 | What do peers do that we do not? | BSIMM | Observed activities across participants |
 | Which product risks need which practices? | Risk assessment | Frameworks cannot see your threats |
 
+: Which model answers which question: SSDF, SAMM or BSIMM
+
 **Example.** The reference retailer compared its activities with the published BSIMM activity list. It
 found that most participants had a software security group with a formal charter and a security
 champions programme, neither of which the retailer had. It also found that it was ahead of many
@@ -487,7 +497,7 @@ Choose how to compare the programme with peers.
 ## 2.4 Building the Programme Roadmap {#sec-programme-roadmap}
 
 An assessment is useful only if it becomes a funded plan. This section turns gaps into a roadmap that
-leadership will fund and teams can follow.
+leadership will fund and teams can follow. Figure 2.3 illustrates sequencing initiatives in three phases.
 
 ![Figure 2.3 — Sequencing initiatives in three phases](../../assets/diagrams/rendered/ch02-roadmap-phases.png){#fig-2-3 width="100%"}
 
@@ -631,7 +641,7 @@ Choose how to fund the programme.
 
 Specialists cannot be present in every team. Security champions are developers, testers or engineers
 who take a security role within their own team. This section covers how to make the role work and
-how to train everyone else.
+how to train everyone else. Figure 2.4 shows the security champion between the team, the community and specialists.
 
 ![Figure 2.4 — The security champion between the team, the community and specialists](../../assets/diagrams/rendered/ch02-champions.png){#fig-2-4 width="100%"}
 
@@ -780,6 +790,8 @@ million euros over 18 months, including people time.
 | Tool-led | Buy an application security platform and roll it out to all teams | Adds findings without changing practices |
 | [SAMM]{source=owasp-samm-2} assessment with risk-based targets | Assess 15 practices, set targets per stream from risks and obligations | Requires interviews and evidence from busy teams |
 
+: Options considered for building the 18-month plan
+
 **Outcome.** The retailer chose the SAMM assessment with risk-based targets. Two specialists and an
 external facilitator interviewed 38 people over four weeks. The baseline averaged 1.1 across streams,
 with level 2 in secure deployment and security testing and below level 1 in threat assessment,
@@ -787,7 +799,7 @@ security requirements and defect management. Targets were set for nine streams, 
 and level 3 for secure build because of the payment service. The 22 gaps, which are the streams below
 level 2, nine with a target and 13 without, were grouped into six
 initiatives and sequenced in three phases of six months. A mapping to the SSDF showed which initiatives
-closed attestation gaps, which allowed the retailer to give the partner a dated plan of action.
+closed attestation gaps, which allowed the retailer to give the partner a dated plan of action. Figure 2.5 shows current and target SAMM maturity for the commerce product line.
 
 ![Figure 2.5 — Current and target SAMM maturity for the commerce product line](../../assets/diagrams/rendered/ch02-samm-targets.png){#fig-2-5 width="100%"}
 
@@ -849,7 +861,7 @@ findings separately from fixed ones.
   Version 1.1*, SP 800-218. 2022.
 - OWASP Foundation. *Software Assurance Maturity Model (SAMM) version 2*. OWASP, 2020 and later
   updates.
-- Black Duck. *Building Security In Maturity Model (BSIMM16)*. 2025.
+- Black Duck. *Building Security In Maturity Model (BSIMM16)*. February 2026.
 - Cybersecurity and Infrastructure Security Agency. *Secure Software Development Attestation Form*.
   CISA, 2024.
 - McGraw, G. *Software Security: Building Security In*. Addison-Wesley, 2006.

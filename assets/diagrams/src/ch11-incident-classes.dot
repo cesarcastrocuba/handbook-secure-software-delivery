@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  node [shape=box];
  a [label="Build system compromise\n(SolarWinds, 2020)"];
  b [label="Maintainer compromise\n(xz utils, 2024)"];

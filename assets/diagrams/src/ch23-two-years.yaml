@@ -1,0 +1,19 @@
+type: before-after
+title: Two years from baseline to current state
+alt: At baseline, 14 long-lived pipeline credentials, three shared stateful runners, branch protection on 27 of 40 repositories, no SBOMs or provenance and a median of 31 days to fix critical dependency flaws; after two years none, ephemeral and hosted runners, all 40 protected, SBOMs and SLSA Build Level 3, and 9 days.
+before:
+  label: Baseline (Chapter 1)
+  items:
+    - {label: 14 long-lived credentials, text: cloud credentials in pipelines}
+    - {label: 3 shared runners, text: "self-hosted, state kept between jobs"}
+    - {label: 27 of 40 repositories, text: with branch protection}
+    - {label: No SBOMs or provenance}
+    - {label: 31 days, text: median fix of critical dependency flaws}
+after:
+  label: After two years
+  items:
+    - {label: No long-lived credentials, text: last three retired with the legacy registry}
+    - {label: Ephemeral and hosted runners}
+    - {label: All 40 repositories, text: branch protection and workflow file ownership}
+    - {label: SBOMs and provenance, text: "SLSA Build Level 3 for order, payments and checkout"}
+    - {label: 9 days, text: median fix of critical dependency flaws, highlight: true}

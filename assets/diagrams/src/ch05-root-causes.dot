@@ -1,9 +1,17 @@
 digraph G {
  rankdir=LR;
  node [shape=box];
- c1 [label="Strings joined\nwith untrusted data"]; r1 [label="Parameterized queries,\nquery builder"];
- c2 [label="Output without\ncontext encoding"]; r2 [label="Auto-encoding templates,\ntrusted types"];
- c3 [label="Checks each handler\nmust remember"]; r3 [class="focal", label="Central policy point,\ndeny by default"];
- c4 [label="Manual memory\nmanagement"]; r4 [label="Memory-safe language,\nhardening, fuzzing"];
- c1 -> r1; c2 -> r2; c3 -> r3; c4 -> r4;
+ c1 [class="titled", label="Injection\nstrings joined with\nuntrusted data"];
+ r1 [label="Parameterized queries,\nsafe query builders"];
+ c2 [class="titled", label="Cross-site scripting\noutput without\ncontext encoding"];
+ r2 [label="Templates that\nencode automatically"];
+ c3 [class="titled", label="Broken access control\nchecks each handler\nmust remember"];
+ r3 [class="focal", label="Authorization enforced\ncentrally by the framework"];
+ c4 [class="titled", label="Memory corruption\nmanual memory\nmanagement"];
+ r4 [label="Memory-safe languages\nfor new code"];
+ c5 [class="titled", label="Server-side request forgery\nservices fetch any URL\na caller supplies"];
+ r5 [label="Allow-listed destinations\nbehind a fetch service"];
+ {rank=same; c1; c2; c3; c4; c5;}
+ c1 -> c2 -> c3 -> c4 -> c5 [style=invis];
+ c1 -> r1; c2 -> r2; c3 -> r3; c4 -> r4; c5 -> r5;
 }

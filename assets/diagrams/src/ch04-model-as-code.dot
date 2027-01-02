@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  src [shape=folder, label="Model file\nnext to the code"];
  pr [label="Pull request\nreview"];
  gen [class="focal", label="Generator in\nthe pipeline"];

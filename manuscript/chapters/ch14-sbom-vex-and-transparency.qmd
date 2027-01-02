@@ -35,7 +35,7 @@ which vulnerabilities matter, and meet regulatory obligations as a by-product of
 
 An SBOM is useful only if machines can read it and people agree on what it contains. Two formats dominate,
 each with a long history and broad tool support. This section describes what an SBOM contains, the main
-formats and the minimum elements that public guidance expects.
+formats and the minimum elements that public guidance expects. Figure 14.1 shows what an SBOM records.
 
 ![Figure 14.1 — What an SBOM records](../../assets/diagrams/rendered/ch14-sbom-content.png){#fig-14-1 width="100%"}
 
@@ -85,7 +85,8 @@ while preparing to move.
 ### 14.1.3 CycloneDX
 
 **Definition.** [CycloneDX]{source=ecma-424} is an open standard for bills of materials, developed by the OWASP community and
-standardized by Ecma International as ECMA-424 in 2024.
+standardized by Ecma International as ECMA-424 in 2024; the second edition, of December 2025, covers
+CycloneDX 1.7.
 
 **Purpose.** CycloneDX provides a lightweight, security-focused format for SBOMs and related bills of
 materials.
@@ -110,10 +111,11 @@ SBOM to be useful.
 
 **Purpose.** Minimum elements give producers and consumers a shared baseline for what an SBOM must contain.
 
-**What it includes.** The 2021 minimum elements published by the US NTIA: supplier name, component name,
-version, other unique identifiers, dependency relationships, author of the SBOM data and timestamp, together
-with automation support and practices such as frequency and depth; and a 2025 update proposed by CISA that
-adds fields such as component hashes, licence, the generating tool and the generation context.
+**What it includes.** The [2026 minimum elements]{source=cisa-2026-sbom-minimum-elements}, published in July 2026 by CISA with the NSA, the FBI and
+15 agencies of other countries, which replace the 2021 NTIA baseline: for each component its producer,
+name, version, identifiers, hash, licence and dependency relationships; for the SBOM itself its author and
+the author's signature, a timestamp, its version, its data format and the tool and context that generated it;
+and practices such as frequency, depth and distribution.
 
 **Why it is needed.** SBOMs that omit versions, identifiers or relationships cannot be matched reliably
 against vulnerability data.
@@ -171,7 +173,7 @@ Choose which SBOM formats to produce.
 
 An SBOM can describe software at different stages: as designed, as written, as built, as deployed or as
 running. Each stage sees different things. This section covers when and how to generate SBOMs so that they
-are accurate, complete and connected to the artefacts they describe.
+are accurate, complete and connected to the artefacts they describe. Figure 14.2 shows SBOMs across the lifecycle feeding one inventory.
 
 ![Figure 14.2 — SBOMs across the lifecycle feeding one inventory](../../assets/diagrams/rendered/ch14-sbom-lifecycle.png){#fig-14-2 width="100%"}
 
@@ -197,6 +199,8 @@ SBOMs produced at different stages describe different things and serve different
 | Analysed | Inspection of a finished artefact | Third-party artefacts without a build SBOM |
 | Deployed | What is installed in an environment | Finding where a vulnerable component runs |
 | Runtime | Observation of what is loaded | Separating installed components from those in use |
+
+: SBOM types by stage and their best use
 
 **Why it is needed.** A source SBOM may list development dependencies that never ship; an analysed SBOM may
 miss components that are statically linked; consumers need to know which they hold.
@@ -318,7 +322,7 @@ Choose when SBOMs are generated.
 An SBOM tells consumers which components are present; vulnerability databases tell them which components
 have known vulnerabilities. Neither tells them whether a vulnerability actually affects the product. VEX
 documents and security advisories fill that gap. This section covers what they contain, how to produce them
-and how to use them.
+and how to use them. Figure 14.3 illustrates producing a VEX statement.
 
 ![Figure 14.3 — Producing a VEX statement](../../assets/diagrams/rendered/ch14-vex-flow.png){#fig-14-3 width="100%"}
 
@@ -343,6 +347,8 @@ Each VEX status tells consumers something different and carries its own detail, 
 | Affected | The product is exploitable | Recommended actions |
 | Fixed | A version of the product contains the fix | The fixed versions |
 | Under investigation | Analysis is not complete | An update when analysis ends |
+
+: VEX statuses and the detail each requires
 
 **Why it is needed.** Composition analysis of an SBOM typically reports many vulnerabilities that do not affect
 the product, as discussed for reachability in [Chapter 7](ch07-static-and-composition-analysis.qmd); without VEX,
@@ -459,7 +465,7 @@ Choose how VEX statements are published.
 
 The organization runs software it did not build: commercial applications, appliances, libraries from vendors,
 software-as-a-service agents. Supplier SBOMs extend the inventory to them. This section covers how to request,
-validate, store and use SBOMs from suppliers.
+validate, store and use SBOMs from suppliers. Figure 14.4 illustrates consuming supplier SBOMs.
 
 ![Figure 14.4 — Consuming supplier SBOMs](../../assets/diagrams/rendered/ch14-supplier-sbom.png){#fig-14-4 width="100%"}
 
@@ -729,6 +735,8 @@ inventory described in this chapter partly in place.
 | Commercial asset scanning | Agents scan servers and containers for components | Runtime-only view; no supplier software without agents |
 | SBOM inventory linked to deployments, supplier SBOMs and VEX | Build SBOMs, supplier SBOMs, deployment links, VEX, rehearsed query | Depends on coverage of SBOMs and deployment links |
 
+: Options considered for answering "are we affected?"
+
 **Outcome.** The platform team chose the SBOM inventory. It completed build-time SBOMs for all production images,
 linked artefacts to running workloads through cluster records and to bought software through the configuration
 management database, loaded supplier SBOMs and VEX, and wrote a runbook with a saved query by package URL and
@@ -737,7 +745,7 @@ rehearsed quarterly with a recent real vulnerability. Six months later, a critic
 a widely used XML processing library. Within 40 minutes, the inventory showed 23 production images containing
 affected versions, 9 of them in checkout, and 2 supplied products; VEX analysis by the end of the day classified
 14 images as not affected because the vulnerable feature was disabled, and the remaining 9 were patched within
-three days.
+three days. Figure 14.5 shows the path from vulnerability announcement to owners in under an hour.
 
 ![Figure 14.5 — From vulnerability announcement to owners in under an hour](../../assets/diagrams/rendered/ch14-are-we-affected.png){#fig-14-5 width="100%"}
 
@@ -792,9 +800,10 @@ measure, the share of production workloads with an SBOM in the inventory, to the
 
 <!-- library:further-reading ch14 -->
 - SPDX. *SPDX Specification 3.0*, AI and Dataset profiles. 2024.
-- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 1st edition, 2024.
-- National Telecommunications and Information Administration. *The Minimum Elements for a Software
-  Bill of Materials (SBOM)*. 2021.
+- Ecma International. *ECMA-424: CycloneDX Bill of Materials Specification*. 2nd edition (CycloneDX
+  1.7), December 2025.
+- Cybersecurity and Infrastructure Security Agency, NSA, FBI and international partners. *2026
+  Minimum Elements for a Software Bill of Materials (SBOM)*. July 2026.
 - CISA. *Types of Software Bill of Materials (SBOM) Documents*. 2023.
 - CISA. *Minimum Requirements for Vulnerability Exploitability eXchange (VEX)*. 2023.
 - OASIS. *Common Security Advisory Framework (CSAF) Version 2.0*. OASIS Standard, 2022.

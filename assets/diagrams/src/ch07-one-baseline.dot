@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  wf [class="focal", label="Shared baseline\nworkflow"];
  sast [label="Static analysis\ncurated + custom rules"];
  sca [label="Composition analysis\nwith reachability"];

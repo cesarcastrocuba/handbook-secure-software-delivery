@@ -1,0 +1,10 @@
+type: steps
+title: The automated rebuild chain
+alt: An upstream patch triggers a rebuild of the approved base image; the dependency graph from provenance finds the service images to rebuild and test, they deploy progressively and admission checks signature and age.
+items:
+  - {label: Upstream patch}
+  - {label: Approved base image, text: rebuilt, highlight: true}
+  - {label: Dependency graph, text: from provenance}
+  - {label: Service images, text: rebuilt and tested}
+  - {label: Progressive deployment}
+  - {label: Admission, text: "signature, age"}

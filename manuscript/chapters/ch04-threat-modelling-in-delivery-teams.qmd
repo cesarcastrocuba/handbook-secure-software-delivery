@@ -34,7 +34,7 @@ than the number of diagrams.
 
 The classic threat model is a substantial document produced at design time. Delivery teams need
 something smaller and more frequent. This section describes the four questions at the heart of every
-technique and how to apply them continuously.
+technique and how to apply them continuously. Figure 4.1 shows the four questions applied to a change, starting from the living model.
 
 ![Figure 4.1 — The four questions applied to a change, starting from the living model](../../assets/diagrams/rendered/ch04-change-model-loop.png){#fig-4-1 width="100%"}
 
@@ -169,7 +169,7 @@ Choose the unit of threat modelling.
 ## 4.2 Techniques and When to Use Them {#sec-threat-modelling-techniques}
 
 The question "what can go wrong?" can be answered with many techniques. Each finds some kinds of
-threats well and others poorly. This section compares the main techniques and helps teams choose.
+threats well and others poorly. This section compares the main techniques and helps teams choose. Figure 4.2 illustrates choosing a technique by the main concern of the change.
 
 ![Figure 4.2 — Choosing a technique by the main concern of the change](../../assets/diagrams/rendered/ch04-technique-choice.png){#fig-4-2 width="100%"}
 
@@ -197,6 +197,8 @@ Each STRIDE category violates one security property, as the table summarizes wit
 | Information disclosure | Confidentiality | An order API returns another customer's address |
 | Denial of service | Availability | Checkout is flooded during a promotion |
 | Elevation of privilege | Authorization | A store user reaches head-office administration functions |
+
+: STRIDE categories, the property each violates and retail examples
 
 **Why it is needed.** It is easy to learn, works with any diagram and finds a broad range of technical
 threats.
@@ -226,6 +228,8 @@ Attack trees and kill chains look at the same attacker from different angles, as
 | Structure | AND and OR branches down to concrete steps | A sequence of stages |
 | Attributes | Cost, skill or detectability on each leaf | Controls that prevent or detect each stage |
 | Best for | Business logic and fraud goals, such as a refund without returning goods | Multi-stage technical attacks |
+
+: Attack trees and kill chains compared
 
 **Why it is needed.** Element-by-element techniques may list many threats without showing which
 combinations lead to serious harm.
@@ -297,6 +301,8 @@ time and miss others.
 | Authentication or session change | Reusable account takeover attack tree | STRIDE on new flows |
 | AI feature or agent | AI-specific threat catalogue (Section 4.4) | Abuse cases for tool use |
 
+: Threat modelling technique per type of change
+
 **Example.** The reference retailer's payments team used three techniques when it introduced refunds to
 alternative payment methods. A STRIDE pass on the new flows with the payment provider found the need to
 verify webhook signatures and to log refund decisions. Abuse cases found that refunds could be routed to
@@ -324,7 +330,7 @@ Choose the depth of threat analysis for a change.
 
 If a threat model is a document, it ages like a document. If it is code, it can be reviewed, versioned,
 tested and generated alongside the system it describes. This section covers the approaches and their
-limits.
+limits. Figure 4.3 shows a threat model as code, from model file to tests.
 
 ![Figure 4.3 — A threat model as code, from model file to tests](../../assets/diagrams/rendered/ch04-model-as-code.png){#fig-4-3 width="100%"}
 
@@ -456,7 +462,7 @@ Choose how threat models are stored and maintained.
 ## 4.4 Modelling APIs, Events and AI Features {#sec-modelling-apis-events-ai}
 
 Modern systems are made of APIs, asynchronous events and, increasingly, AI components. Each brings
-threats that classic web application models underweight. This section gives specific prompts for each.
+threats that classic web application models underweight. This section gives specific prompts for each. Figure 4.4 shows threat prompts for APIs, events, AI features and third parties in a reusable library.
 
 ![Figure 4.4 — Threat prompts for APIs, events, AI features and third parties in a reusable library](../../assets/diagrams/rendered/ch04-threat-prompts.png){#fig-4-4 width="100%"}
 
@@ -678,6 +684,8 @@ made the case for modelling in language that product owners already used.
 | Design flaws found later that a model should have caught | Outcome | Quality of models |
 | Median time from model to mitigation in production | Outcome | Speed of response |
 
+: Outcome measures of threat modelling
+
 ### 4.5.5 Embedding Threat Modelling in the Delivery Flow
 
 **Definition.** Embedding makes threat modelling part of the tools and rituals teams already use, rather
@@ -736,6 +744,8 @@ treated text message codes as a weaker method.
 | Checklist only | Apply the authentication checklist from the threat library | Misses abuse specific to text message codes and costs |
 | Change model on the living system model | One-hour session with STRIDE on new flows, the account takeover attack tree and abuse cases | Depends on the system model being current |
 
+: Options considered for modelling the change
+
 **Outcome.** The team chose a change model on the living system model. The session, facilitated by the
 champion with a product security specialist and a fraud analyst, updated the model in the repository
 with three new flows and one new trust boundary (the provider). STRIDE on the new flows found the need
@@ -745,12 +755,12 @@ team limited code sign-in to accounts with a phone number verified for at least 
 second factor for changes to email, password or payment methods after a code sign-in. Abuse cases found
 "SMS pumping", where attackers trigger large volumes of messages to premium numbers to earn revenue
 share, which led to per-number, per-account and per-country limits and a daily spending cap with the
-provider. The session produced 12 mitigations, each linked to a backlog item and a test.
+provider. The session produced 12 mitigations, each linked to a backlog item and a test. Figure 4.5 shows threats found in the text message sign-in change.
 
 ![Figure 4.5 — Threats found in the text message sign-in change](../../assets/diagrams/rendered/ch04-sms-signin-change.png){#fig-4-5 width="100%"}
 
 **Costs and measures.** The modelling took about one hour of five people's time plus half a day for the
-champion to update the model and backlog, about 1.5 person-days in total. The 12 mitigations added about
+champion to update the model and backlog, about one person-day in total. The 12 mitigations added about
 eight person-days to the feature. In the first two months after launch, monitoring blocked about 4,000
 code requests per week from automated clients, the provider's daily cap was never reached, and there was
 no confirmed account takeover through code sign-in.

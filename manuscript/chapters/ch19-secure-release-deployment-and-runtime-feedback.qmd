@@ -34,7 +34,7 @@ non-production environments.
 
 A release gate is a decision point before a change reaches production. The question is not whether to have gates,
 but what they check and who decides. This section describes gates that scale with the risk of a change and rely on
-evidence rather than meetings.
+evidence rather than meetings. Figure 19.1 shows the risk-based release path from evidence to approval.
 
 ![Figure 19.1 — Risk-based release path from evidence to approval](../../assets/diagrams/rendered/ch19-release-gate.png){#fig-19-1 width="100%"}
 
@@ -169,7 +169,7 @@ Choose a release approval model.
 
 Progressive delivery exposes a change to a small part of production first, observes it and widens exposure only if it
 behaves well. It was developed for reliability, but it is equally valuable for security: a change that weakens a
-control or leaks data can be caught while it affects a few users, and rolled back before it affects everyone.
+control or leaks data can be caught while it affects a few users, and rolled back before it affects everyone. Figure 19.2 shows a canary rollout watched by security and reliability signals.
 
 ![Figure 19.2 — Canary rollout watched by security and reliability signals](../../assets/diagrams/rendered/ch19-canary-signals.png){#fig-19-2 width="100%"}
 
@@ -301,7 +301,7 @@ Choose a progressive delivery technique for tier 1 services.
 
 Some protection must operate at run time, in front of or inside the application. And everything the delivery system
 learns from production, from attacks blocked to vulnerabilities exploited, should flow back into design, code and
-pipelines. This section covers both.
+pipelines. This section covers both. Figure 19.3 shows runtime protection feeding changes back to delivery.
 
 ![Figure 19.3 — Runtime protection feeding changes back to delivery](../../assets/diagrams/rendered/ch19-runtime-feedback.png){#fig-19-3 width="100%"}
 
@@ -326,6 +326,8 @@ Each runtime protection layer stops a different kind of attack, as the table sum
 | Bot detection | Automated abuse of login and checkout | Detection settings per flow |
 | Runtime self-protection | Attacks inside the application, where justified | Agent configuration |
 | Payment page protection | Changed or unexpected scripts on payment pages | Script inventory, content security policy, integrity checks |
+
+: Runtime protection layers and what each stops
 
 **Why it is needed.** Even well-built applications have unknown vulnerabilities, and some attacks, such as credential
 stuffing, abuse correct functionality rather than defects.
@@ -435,7 +437,7 @@ Choose where runtime rules are managed.
 
 Security controls are usually tested only when an attacker tests them. Security chaos engineering tests them
 deliberately: it injects controlled failures and attack-like conditions into systems to verify that controls,
-detections and responses work as expected.
+detections and responses work as expected. Figure 19.4 shows how a security chaos experiment becomes an automated control test.
 
 ![Figure 19.4 — A security chaos experiment becomes an automated control test](../../assets/diagrams/rendered/ch19-chaos-loop.png){#fig-19-4 width="100%"}
 
@@ -479,6 +481,8 @@ Each experiment tests one delivery control, as the table shows.
 | Deploy a privileged workload | Admission policy | Rejected |
 | Disable audit logging in a test account | Configuration monitoring | Alert raised and change reverted |
 | Add a dependency from an unapproved source | Internal registry policy | Install fails |
+
+: Chaos experiments for the delivery system
 
 **Why it is needed.** Delivery controls are configured once and rarely tested; a policy left in warn mode or an
 alert routed to an old mailbox can go unnoticed for months.
@@ -703,13 +707,15 @@ requirement 6 evidence for this change. The team wanted to release within the qu
 | Release behind a flag, no extra controls | Deploy dark, enable by flag | Fast; flag change bypasses review; weak evidence |
 | Risk-based release with evidence | High-risk class, threat model, evidence gates, canary with security signals, flag through reviewed configuration | Needs classification, signals and release record tooling |
 
+: Options considered for releasing the payment change
+
 **Outcome.** The team chose the risk-based release. The pipeline classified the change as high risk because it touched
 the payment service and the payment page. The threat model was updated, adding abuse cases for token replay and
 step-up bypass, with negative tests for each. The release record collected test results, scan findings, signed image
 and provenance, the updated payment page script inventory and approvals from the payments service owner and a product
 security specialist. The code was deployed dark in 11 small releases; the feature flag was changed through a reviewed
 pull request to the configuration repository, first for staff accounts, then 1 percent, 10 percent and 100 percent of
-eligible customers, with canary analysis on authorization failures, step-up challenge rates and payment declines.
+eligible customers, with canary analysis on authorization failures, step-up challenge rates and payment declines. Figure 19.5 shows the payment change from dark deployment to full exposure with evidence at each step.
 
 ![Figure 19.5 — Payment change from dark deployment to full exposure with evidence at each step](../../assets/diagrams/rendered/ch19-payment-release.png){#fig-19-5 width="100%"}
 

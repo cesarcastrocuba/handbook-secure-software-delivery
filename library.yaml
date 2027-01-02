@@ -55,7 +55,7 @@ references:
     - rfc-9700
     - mandiant-2026-m-trends-2026
     - meyer-2026-when-malware-borrows
-    - cwe-top-25-2025
+    - cwe-top-25-2026
     - nist-2024-artificial-intelligence-risk
     - sarif-2-1-0
     - openssf-ai-code-assistant-guide
@@ -94,7 +94,7 @@ references:
     - ict-scrm-2024-software-acquisition-guide
     - in-toto-attestation-framework
     - spdx-2024-spdx-specification-3
-    - ntia-2021-sbom-minimum-elements
+    - cisa-2026-sbom-minimum-elements
     - newman-2022-sigstore-software-signing
     - nsa-cisa-2023-defending-ci-cd
     - csaf-2-0
@@ -120,7 +120,7 @@ references:
     - nsa-cisa-kubernetes-hardening-guide
     - opa-documentation
     - ray-2024-policy-as-code
-    - rice-2020-container-security-fundamental
+    - rice-2025-container-security-2nd
     - shortridge-2023-security-chaos-engineering
     - nist-sp-800-190
     part-v-vulnerabilities-compliance-and-performance:
@@ -345,7 +345,7 @@ further_reading:
     - madden-2020-api-security-action
     - tarandach-2020-threat-modeling-practical
     ch05:
-    - cwe-top-25-2025
+    - cwe-top-25-2026
     - owasp-top-10-2025
     - owasp-cheat-sheet-series
     - sei-cert-coding-standards
@@ -429,7 +429,7 @@ further_reading:
     ch14:
     - spdx-2024-spdx-specification-3
     - ecma-424
-    - ntia-2021-sbom-minimum-elements
+    - cisa-2026-sbom-minimum-elements
     - cisa-2023-sbom-types
     - cisa-2023-vex-minimum-requirements
     - csaf-2-0
@@ -459,7 +459,7 @@ further_reading:
     - nist-sp-800-190
     - cis-benchmarks: CIS Kubernetes Benchmark.
     - kubernetes-pod-security-standards
-    - rice-2020-container-security-fundamental
+    - rice-2025-container-security-2nd
     - nsa-cisa-kubernetes-hardening-guide
     ch19:
     - pci-dss-4-0-1: Requirement 6.

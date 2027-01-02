@@ -1,0 +1,10 @@
+type: bands
+title: Workload settings that limit a compromised container
+alt: A workload created from the template gets a restricted security context, resource limits and a node pool, its own service account with a federated identity, and a default-deny network policy.
+across: "Workload from the template"
+across_highlight: true
+items:
+  - {label: Security context, text: "non-root, no escalation, capabilities dropped, read-only file system"}
+  - {label: Resources, text: "limits and node pool"}
+  - {label: Identity, text: "own service account, federated identity"}
+  - {label: Network, text: default-deny network policy}
