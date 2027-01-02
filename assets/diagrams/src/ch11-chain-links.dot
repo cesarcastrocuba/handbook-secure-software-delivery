@@ -4,8 +4,8 @@ digraph G {
  src [label="Sources"];
  dep [class="titled", label="Dependencies\npackages, images,\nactions, tools"];
  bld [class="focal titled", label="Build\npipelines, runners"];
- art [class="titled", label="Artefacts\nand registries"];
+ art [label="Artefacts\nand registries"];
  dpl [label="Deployment"];
- run [class="titled", label="Running services\nand customers"];
+ run [label="Running services\nand customers"];
  dev -> src -> bld -> art -> dpl -> run; dep -> bld;
 }

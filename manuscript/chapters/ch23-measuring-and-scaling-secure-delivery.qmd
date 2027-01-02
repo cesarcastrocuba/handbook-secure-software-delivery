@@ -46,7 +46,10 @@ that hurt both. This section describes a combined view. Figure 23.1 shows securi
 deployments that cause failures needing remediation; and time to restore after failures, with later research adding
 reliability and rework measures.
 
-The delivery measures pair speed with stability, as the table summarizes.
+**Why it is needed.** A security programme that halves deployment frequency may reduce some risks but increases others,
+such as slower fixes, larger releases and frustrated teams.
+
+The delivery measures pair speed with stability, as Table 23.1 summarizes.
 
 | Measure | Kind | What it shows |
 | :--- | :--- | :--- |
@@ -56,9 +59,6 @@ The delivery measures pair speed with stability, as the table summarizes.
 | Time to restore | Stability | Time to recover from a failed deployment |
 
 : Delivery performance measures
-
-**Why it is needed.** A security programme that halves deployment frequency may reduce some risks but increases others,
-such as slower fixes, larger releases and frustrated teams.
 
 The research behind these measures found that high performers achieve both speed and stability, and that the two are not
 in conflict. Security belongs in the same picture: practices such as small changes, automated testing and fast rollback,
@@ -125,7 +125,10 @@ metric improves without the underlying goal improving.
 reclassification of changes to avoid review; and pairing each metric with a counter-metric, such as remediation time with
 acceptance rate.
 
-Each common distortion has a sign to watch and a counter-metric, as the table shows.
+**Why it is needed.** Every metric used for targets will be optimized; without counter-metrics, optimization may work
+against security.
+
+Each common distortion has a sign to watch and a counter-metric, as Table 23.2 shows.
 
 | Distortion | Sign | Counter-metric |
 | :--- | :--- | :--- |
@@ -134,9 +137,6 @@ Each common distortion has a sign to watch and a counter-metric, as the table sh
 | Reclassifying changes to avoid review | Fewer high-risk changes with no change in content | Sampled classification checks |
 
 : Metric distortions, their signs and counter-metrics
-
-**Why it is needed.** Every metric used for targets will be optimized; without counter-metrics, optimization may work
-against security.
 
 The retailer's experience in Chapter 2, where accepted findings rose from 6 to 31 percent when acceptance became easier, is
 a classic case. Pairing time to remediate with the share of accepted findings would have revealed the shift earlier.

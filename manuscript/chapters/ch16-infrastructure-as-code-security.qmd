@@ -70,7 +70,10 @@ administrative ports; databases with public endpoints; encryption disabled or us
 customer-managed keys are required; logging and monitoring disabled; identity policies with wildcards; workloads
 with administrator roles; missing backups or retention; and Kubernetes clusters with public control planes.
 
-Each common misconfiguration has a check that catches it before apply, as the table shows.
+**Why it is needed.** Most of these can be detected automatically, and most can be prevented by secure defaults in
+modules.
+
+Each common misconfiguration has a check that catches it before apply, as Table 16.1 shows.
 
 | Misconfiguration | Risk | Check |
 | :--- | :--- | :--- |
@@ -82,9 +85,6 @@ Each common misconfiguration has a check that catches it before apply, as the ta
 | Logging disabled | Attacks go unseen | Require logging on supported resources |
 
 : Common infrastructure misconfigurations and their checks
-
-**Why it is needed.** Most of these can be detected automatically, and most can be prevented by secure defaults in
-modules.
 
 The [CIS Benchmarks]{source=cis-benchmarks} for cloud providers and Kubernetes describe recommended configurations in detail and are the
 basis for many scanning rule sets. The organization's own standards, derived from its security architecture, add
@@ -286,7 +286,9 @@ changes, with gates proportionate to risk.
 module tests on module changes; blocking gates for high-confidence, high-impact conditions such as public storage or
 administrator roles; and advisory findings for the rest.
 
-Each IaC check runs at the point where its input exists, as the table summarizes.
+**Why it is needed.** Checks run outside the flow, such as periodic audits, find problems after they are deployed.
+
+Each IaC check runs at the point where its input exists, as Table 16.2 summarizes.
 
 | Stage | Check | Mode |
 | :--- | :--- | :--- |
@@ -296,8 +298,6 @@ Each IaC check runs at the point where its input exists, as the table summarizes
 | Running environment | Drift detection and configuration monitoring | Alerts and reconciliation |
 
 : Where each infrastructure-as-code check runs
-
-**Why it is needed.** Checks run outside the flow, such as periodic audits, find problems after they are deployed.
 
 Gates for infrastructure can often be stricter than for application code, because the conditions are clearer and
 the impact larger. "No new public storage outside the designated account" and "no new wildcard identity policies"
@@ -799,7 +799,7 @@ version, and used the registry's consumer list to update the four teams using th
 - Chandramouli, R. and others. *Strategies for the Integration of Software Supply Chain Security in
   DevSecOps CI/CD Pipelines*. NIST SP 800-204D, 2024.
 - Kubernetes project. *Pod Security Standards* and *Pod Security Admission*. Current versions.
-- HashiCorp and OpenTofu project documentation on sensitive values and state, as labelled examples.
-  Current versions.
+- HashiCorp, *Manage sensitive data in your configuration* (Terraform documentation), and OpenTofu,
+  *State and Plan Encryption* (OpenTofu documentation). Labelled examples, current versions.
 
 <!-- /library -->

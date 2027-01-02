@@ -192,7 +192,10 @@ and reporting; [NIST SP 800-115]{source=nist-sp-800-115}, a technical guide to i
 Testing Guide for web applications; and the OWASP Mobile Application Security Testing Guide for mobile
 apps.
 
-The published methodologies differ in scope and in what they are best used for, as the table summarizes.
+**Why it is needed.** Without a methodology, the scope of a test depends on what each tester happens to
+try, and two tests of the same system cannot be compared.
+
+The published methodologies differ in scope and in what they are best used for, as Table 9.1 summarizes.
 
 | Methodology | Scope | Best used for |
 | :--- | :--- | :--- |
@@ -202,9 +205,6 @@ The published methodologies differ in scope and in what they are best used for, 
 | OWASP Mobile Application Security Testing Guide | Mobile apps | Test cases for app storage, communication and platform use |
 
 : Published penetration testing methodologies
-
-**Why it is needed.** Without a methodology, the scope of a test depends on what each tester happens to
-try, and two tests of the same system cannot be compared.
 
 The organization does not need to choose a single methodology, but it should ask testers which they
 follow and how their report maps to it. For web and API testing, the OWASP Web Security Testing Guide
@@ -224,7 +224,9 @@ they find.
 accounts, specifications and architecture; white box tests with source code access, often combined with
 code review; and hybrid approaches that start black box and add information later.
 
-The amount of information given to testers changes what a test can show, as the table compares.
+**Why it is needed.** Each level answers a different question; choosing the wrong one wastes the test.
+
+The amount of information given to testers changes what a test can show, as Table 9.2 compares.
 
 | Approach | Testers receive | Shows best | Limitation |
 | :--- | :--- | :--- | :--- |
@@ -234,8 +236,6 @@ The amount of information given to testers changes what a test can show, as the 
 | Hybrid | Information added during the test | Outsider view first, then depth | Harder to plan and compare |
 
 : Black, grey and white box testing compared
-
-**Why it is needed.** Each level answers a different question; choosing the wrong one wastes the test.
 
 For most application tests, grey or white box gives the best value. Testers with source code can confirm
 suspected weaknesses quickly, find logic flaws by reading code and spend their time on depth rather than
@@ -319,7 +319,11 @@ addresses and hidden functions; removal of checks in the app; requests to the se
 and, if the app claims them, the resilience controls of the OWASP Mobile Application Security
 Verification Standard, tested with the cases of its Testing Guide (Section 9.2.1).
 
-The value of the test lies in how the results are judged.
+**Why it is needed.** Functional tests use the app as it was built, and everything works as intended. An
+attacker changes the app or sends requests without it. A changed copy leaves out the check of the
+discount and sends the result.
+
+The value of the test lies in how the results are judged, as Table 9.3 shows.
 
 | Result | Judgement |
 | :--- | :--- |
@@ -330,10 +334,6 @@ The value of the test lies in how the results are judged.
 | A protection that was meant to hold for five days was removed in two | Finding only if the app relies on the protection |
 
 : How to judge the results of a reverse-engineering test
-
-**Why it is needed.** Functional tests use the app as it was built, and everything works as intended. An
-attacker changes the app or sends requests without it. A changed copy leaves out the check of the
-discount and sends the result.
 
 Testers and attackers now both use AI tools to read compiled code. The test should therefore allow the
 tester such tools; otherwise the result understates what an attacker can do today. Agreements on tools

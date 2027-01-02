@@ -178,7 +178,10 @@ layers, with vulnerability databases and advisories.
 registry; scanning of images running in clusters; and matching against VEX statements to suppress findings shown
 not to affect the image.
 
-Each scanning point finds a different kind of problem, as the table summarizes.
+**Why it is needed.** A scan only at build time misses the vulnerabilities disclosed during the weeks or months an
+image runs in production.
+
+Each scanning point finds a different kind of problem, as Table 18.1 summarizes.
 
 | Point | Finds | Action |
 | :--- | :--- | :--- |
@@ -188,9 +191,6 @@ Each scanning point finds a different kind of problem, as the table summarizes.
 | VEX matching | Findings shown not to affect the image | Suppress with the VEX statement as evidence |
 
 : Container scanning points and what each finds
-
-**Why it is needed.** A scan only at build time misses the vulnerabilities disclosed during the weeks or months an
-image runs in production.
 
 Continuous scanning is cheapest when it works from SBOMs rather than re-reading every image. The SBOM produced at
 build time, as described in [Chapter 14](ch14-sbom-vex-and-transparency.qmd), lists the components once; a daily job
@@ -316,7 +316,10 @@ Linux capabilities, file system and kernel features available to a container.
 and adding back only those required; a read-only root file system; a default seccomp profile; and no host
 namespaces, host paths or privileged mode.
 
-Each security context setting removes one capability an attacker could use after compromising a container, as the table shows.
+**Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
+easier, and many public incidents have followed that path.
+
+Each security context setting removes one capability an attacker could use after compromising a container, as Table 18.2 shows.
 
 | Setting | Value | Attacker capability removed |
 | :--- | :--- | :--- |
@@ -328,9 +331,6 @@ Each security context setting removes one capability an attacker could use after
 | Host namespaces, host paths, privileged mode | Not allowed | Escape to the node |
 
 : Security context settings and the attacker capability each removes
-
-**Why it is needed.** Privileged or root containers with host access make container escape and node compromise far
-easier, and many public incidents have followed that path.
 
 The Kubernetes [Pod Security Standards]{source=kubernetes-pod-security-standards} group these settings into three levels: privileged, baseline and restricted.
 The restricted level is achievable for almost all application workloads built from minimal, hardened images. The

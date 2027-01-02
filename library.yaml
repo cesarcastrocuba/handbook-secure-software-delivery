@@ -125,6 +125,8 @@ references:
     - nist-sp-800-190
     part-v-vulnerabilities-compliance-and-performance:
     - eu-directive-2024-2853
+    - european-commission-2026-cra-guidance
+    - omb-m-26-05
     - enisa-euvd
     - the-record-2025-cisa-extends-cve
     - cve-cna-rules
@@ -498,6 +500,11 @@ further_reading:
     - iso-iec-27001: Annex A controls 8.25 to 8.31, with 8.4, 8.32 and 8.33.
     - nist-2022-secure-software-development
     - kim-2021-devops-handbook
+    - eu-directive-2024-2853
+    - omb-m-26-05
+    - nist-2024-secure-software-development
+    - eu-regulation-2024-1689
+    - european-commission-2026-cra-guidance
     ch23:
     - forsgren-2018-accelerate-science-lean
     - dora-2024-accelerate-state-devops

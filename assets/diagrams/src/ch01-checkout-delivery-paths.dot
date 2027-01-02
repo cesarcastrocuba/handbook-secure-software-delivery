@@ -1,14 +1,14 @@
 digraph G {
  rankdir=TB;
- {rank=same; eng wf script}
- {rank=same; ci job}
  eng [class="titled", label="46 engineers\nwith write access"];
  wf [class="titled", label="Workflow files\neditable by all"];
- script [class="titled", label="Manual deployment\nscript (incidents)"];
+ script [class="titled", label="Manual script\nused in incidents"];
  ci [class="titled", label="Pipelines\n14 long-lived cloud keys"];
  job [class="titled", label="Scheduled job\nlong-lived key"];
  console [class="titled", label="Deployment tool\nadmin console"];
  runners [class="titled", label="3 shared self-hosted runners\nstate kept between jobs"];
  prod [class="focal", label="Checkout production"];
- eng -> wf -> ci -> runners -> prod; script -> prod; job -> prod; console -> prod;
+ eng -> wf -> ci -> runners -> prod;
+ script -> job -> console [style=invis];
+ script -> prod; job -> prod; console -> prod;
 }

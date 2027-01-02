@@ -217,7 +217,10 @@ within it; a gate is a checkpoint where work stops until someone or something ap
 need human judgement; conversion of manual gates into automated guardrails where rules are clear; and fast exception
 paths.
 
-Guardrails and gates differ in who decides and how fast feedback comes, as the table compares.
+**Why it is needed.** Organizations that rely on manual gates slow delivery and get inconsistent results; those that
+rely only on trust miss known risks.
+
+Guardrails and gates differ in who decides and how fast feedback comes, as Table 17.2 compares.
 
 | Aspect | Guardrail | Gate |
 | :--- | :--- | :--- |
@@ -227,9 +230,6 @@ Guardrails and gates differ in who decides and how fast feedback comes, as the t
 | Exceptions | Fast, recorded as code | Part of the approval |
 
 : Guardrails and gates compared
-
-**Why it is needed.** Organizations that rely on manual gates slow delivery and get inconsistent results; those that
-rely only on trust miss known risks.
 
 The enterprise architecture view of moving from gates to guardrails applies directly to delivery. A manual security
 review before every release is a gate; a policy that blocks public storage in every plan is a guardrail. The second
@@ -377,7 +377,9 @@ defaults that can be applied safely.
 registries only; mutation for safe defaults, such as adding a security context, labels or resource requests; and rules
 about ordering and interaction between mutations.
 
-Validating and mutating admission do different jobs, as the table compares.
+**Why it is needed.** Mutation can fix many small issues automatically, but it can also hide problems and surprise teams.
+
+Validating and mutating admission do different jobs, as Table 17.3 compares.
 
 | Aspect | Validating admission | Mutating admission |
 | :--- | :--- | :--- |
@@ -387,8 +389,6 @@ Validating and mutating admission do different jobs, as the table compares.
 | Order | Runs after mutation, on the final request | Needs rules about ordering between mutations |
 
 : Validating and mutating admission compared
-
-**Why it is needed.** Mutation can fix many small issues automatically, but it can also hide problems and surprise teams.
 
 Mutation should be used sparingly for security. A mutation that silently changes a container to run as non-root may break
 the application in ways that are hard to diagnose; a validation that rejects it with a clear message lets the team fix it

@@ -52,7 +52,11 @@ Software (PW): secure design, reuse of secure software, secure coding, review, t
 default configuration. Respond to Vulnerabilities (RV): identification, assessment and remediation of
 vulnerabilities and analysis of their root causes.
 
-The four SSDF groups each answer one question about secure development, as the table summarizes.
+**Why it is needed.** A structured list prevents gaps: organizations that grow their practices
+ad hoc often have strong testing and no release integrity, or strong review and no vulnerability
+response.
+
+The four SSDF groups each answer one question about secure development, as Table 2.1 summarizes.
 
 | Group | Question | Main practices |
 | :--- | :--- | :--- |
@@ -62,10 +66,6 @@ The four SSDF groups each answer one question about secure development, as the t
 | Respond to Vulnerabilities (RV) | Are vulnerabilities found and fixed for good? | Identification, assessment, remediation, root cause analysis |
 
 : The four SSDF practice groups
-
-**Why it is needed.** A structured list prevents gaps: organizations that grow their practices
-ad hoc often have strong testing and no release integrity, or strong review and no vulnerability
-response.
 
 The practice groups also give a simple way to explain a programme to executives: preparing, protecting,
 producing and responding are concepts that need no security background.
@@ -215,7 +215,10 @@ guidance); Design (threat assessment, security requirements, secure architecture
 requirements-driven testing, security testing); and Operations (incident management, environment
 management, operational management).
 
-The five SAMM business functions group fifteen security practices, as the table lists.
+**Why it is needed.** Organizations tend to invest in what is visible, such as scanners. A model that
+covers 15 practices exposes neglected areas, such as defect management or environment hardening.
+
+The five SAMM business functions group fifteen security practices, as Table 2.2 lists.
 
 | Business function | Security practices |
 | :--- | :--- |
@@ -226,9 +229,6 @@ The five SAMM business functions group fifteen security practices, as the table 
 | Operations | Incident management; environment management; operational management |
 
 : SAMM business functions and their security practices
-
-**Why it is needed.** Organizations tend to invest in what is visible, such as scanners. A model that
-covers 15 practices exposes neglected areas, such as defect management or environment hardening.
 
 Each practice is split into two streams, which allows progress on one aspect of a practice, such as
 the creation of requirements, independently of another, such as supplier requirements.

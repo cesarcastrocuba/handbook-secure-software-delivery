@@ -189,7 +189,10 @@ SBOMs generated during the build with knowledge of exactly what was included; an
 a finished artefact; deployed SBOMs describing what is installed in an environment; and runtime SBOMs from
 observing what is loaded.
 
-SBOMs produced at different stages describe different things and serve different uses, as the table summarizes.
+**Why it is needed.** A source SBOM may list development dependencies that never ship; an analysed SBOM may
+miss components that are statically linked; consumers need to know which they hold.
+
+SBOMs produced at different stages describe different things and serve different uses, as Table 14.1 summarizes.
 
 | Type | Source | Best use |
 | :--- | :--- | :--- |
@@ -201,9 +204,6 @@ SBOMs produced at different stages describe different things and serve different
 | Runtime | Observation of what is loaded | Separating installed components from those in use |
 
 : SBOM types by stage and their best use
-
-**Why it is needed.** A source SBOM may list development dependencies that never ship; an analysed SBOM may
-miss components that are statically linked; consumers need to know which they hold.
 
 For most organizations, the build SBOM is the most valuable, because the build knows exactly which
 dependencies were resolved and which files went into the artefact. Analysed SBOMs complement it by finding
@@ -339,7 +339,11 @@ as not affected, affected, fixed or under investigation; for "not affected", a j
 component not being present, the vulnerable code not being present, the code not being in the execution path,
 or the attacker being unable to control the input; and for "affected", recommended actions.
 
-Each VEX status tells consumers something different and carries its own detail, as the table shows.
+**Why it is needed.** Composition analysis of an SBOM typically reports many vulnerabilities that do not affect
+the product, as discussed for reachability in [Chapter 7](ch07-static-and-composition-analysis.qmd); without VEX,
+every consumer repeats the same analysis.
+
+Each VEX status tells consumers something different and carries its own detail, as Table 14.2 shows.
 
 | Status | Meaning | Detail required |
 | :--- | :--- | :--- |
@@ -349,10 +353,6 @@ Each VEX status tells consumers something different and carries its own detail, 
 | Under investigation | Analysis is not complete | An update when analysis ends |
 
 : VEX statuses and the detail each requires
-
-**Why it is needed.** Composition analysis of an SBOM typically reports many vulnerabilities that do not affect
-the product, as discussed for reachability in [Chapter 7](ch07-static-and-composition-analysis.qmd); without VEX,
-every consumer repeats the same analysis.
 
 VEX is the producer's assessment, shared. When the reference retailer's platform team determines that a
 vulnerability in a library is not exploitable in the order service because the vulnerable function is never

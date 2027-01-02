@@ -1,8 +1,8 @@
 digraph G {
  rankdir=TB;
- aware [class="titled", label="Manufacturer\nbecomes aware"];
+ aware [label="Manufacturer\nbecomes aware"];
  ew [class="focal titled", label="Early warning\nwithin 24 h"];
- notif [class="titled", label="Vulnerability\nnotification\nwithin 72 h"];
+ notif [label="Vulnerability\nnotification\nwithin 72 h"];
  measure [class="titled", label="Corrective measure\navailable"];
  final [class="titled", label="Final report\nwithin 14 days"];
  users [label="Inform users"];

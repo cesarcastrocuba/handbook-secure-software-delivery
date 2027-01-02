@@ -120,7 +120,10 @@ a trusted build zone for reviewed changes on protected branches; a release zone 
 happen; a deployment zone with credentials for environments; and boundaries enforced by runner groups,
 identities and network rules.
 
-Each trust zone runs different work with different privileges, as the table summarizes.
+**Why it is needed.** If all jobs run in one zone with the same privileges, the least trusted code has the most
+access.
+
+Each trust zone runs different work with different privileges, as Table 15.1 summarizes.
 
 | Zone | Runs | Privileges |
 | :--- | :--- | :--- |
@@ -130,9 +133,6 @@ Each trust zone runs different work with different privileges, as the table summ
 | Deployment | Rollout to environments | Environment-scoped credentials |
 
 : Trust zones of the delivery system
-
-**Why it is needed.** If all jobs run in one zone with the same privileges, the least trusted code has the most
-access.
 
 Zones make the design visible. A pull request from a fork should never run in the same zone as a production
 deployment; a test job should not be able to reach signing material. Drawing the zones, with the identities and
@@ -396,7 +396,10 @@ all jobs in a pipeline the same credentials.
 permissions for the CI/CD platform's own token, with elevation only where needed; environment-scoped credentials;
 and review of permissions when pipelines change.
 
-Each job gets only the permissions its step needs, as the table illustrates.
+**Why it is needed.** If every job can deploy, a compromised test dependency can deploy; if every job can push to
+the registry, a compromised linter can replace images.
+
+Each job gets only the permissions its step needs, as Table 15.3 illustrates.
 
 | Job | Needs | Must not have |
 | :--- | :--- | :--- |
@@ -407,9 +410,6 @@ Each job gets only the permissions its step needs, as the table illustrates.
 | Deploy | Credentials for one environment | Rights in other environments |
 
 : Permissions each pipeline job needs and must not have
-
-**Why it is needed.** If every job can deploy, a compromised test dependency can deploy; if every job can push to
-the registry, a compromised linter can replace images.
 
 Most CI/CD platforms issue a token to each job for interacting with the platform itself, such as reading the
 repository or writing statuses. Its default permissions are often broader than needed. Setting the default to

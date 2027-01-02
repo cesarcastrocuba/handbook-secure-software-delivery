@@ -269,7 +269,10 @@ runtime techniques chosen for a service or a class of services.
 each one; a default portfolio per service tier; criteria for adding interactive or runtime protection;
 and a periodic review against penetration test and incident findings.
 
-Each testing approach sees the application differently and finds different classes, as the table compares.
+**Why it is needed.** Tools are often bought one at a time in response to an audit finding or a vendor
+pitch, resulting in overlap in some classes and no coverage in others.
+
+Each testing approach sees the application differently and finds different classes, as Table 8.1 compares.
 
 | Approach | What it sees | Finds well | Misses |
 | :--- | :--- | :--- | :--- |
@@ -280,9 +283,6 @@ Each testing approach sees the application differently and finds different class
 | Runtime self-protection | Production requests inside the process | Attacks in progress | Weaknesses not yet attacked |
 
 : Application testing approaches compared
-
-**Why it is needed.** Tools are often bought one at a time in response to an audit finding or a vendor
-pitch, resulting in overlap in some classes and no coverage in others.
 
 The mapping usually shows that static and dynamic tools overlap heavily on injection and cross-site
 scripting, while authorization and business logic are covered mainly by tests written by people. That is
@@ -355,7 +355,10 @@ function-level authorization; unrestricted access to sensitive business flows; s
 forgery; security misconfiguration; improper inventory management; and unsafe consumption of
 third-party APIs.
 
-The OWASP API Security Top 10 (2023) risks map to concrete tests, as the table shows for the authorization and business-flow risks.
+**Why it is needed.** Generic web scanners were built for classic web weaknesses and find few of these,
+especially the authorization classes at the top of the list.
+
+The OWASP API Security Top 10 (2023) risks map to concrete tests, as Table 8.2 shows for the authorization and business-flow risks.
 
 | Risk | What goes wrong | Test |
 | :--- | :--- | :--- |
@@ -366,9 +369,6 @@ The OWASP API Security Top 10 (2023) risks map to concrete tests, as the table s
 | Unrestricted resource consumption | A request causes unbounded work | Send oversized pages, bodies and query depths |
 
 : OWASP API Security Top 10 risks and their tests
-
-**Why it is needed.** Generic web scanners were built for classic web weaknesses and find few of these,
-especially the authorization classes at the top of the list.
 
 Three of the top five risks are authorization failures at different levels: the object, the property
 and the function. None of them can be detected by looking at a single request and response without

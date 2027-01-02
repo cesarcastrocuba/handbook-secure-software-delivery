@@ -3,7 +3,7 @@ digraph G {
  api [class="titled", label="APIs\nOWASP API Top 10"];
  ev [class="titled", label="Events\nspoofing, replay,\npoison messages"];
  ai [class="titled", label="AI features\nOWASP LLM Top 10"];
- tp [class="titled", label="Third-party\nboundaries"];
+ tp [label="Third-party\nboundaries"];
  lib [class="focal titled", label="Threat library\nthreats, mitigations,\ntests per pattern"];
  tm [class="titled", label="Team threat\nmodel"];
  api -> lib; ev -> lib; ai -> lib; tp -> lib; lib -> tm;

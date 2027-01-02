@@ -97,7 +97,10 @@ the published one, detecting tampering in the original build.
 and build paths embedded in outputs; fixed timestamps, for example through a source date convention;
 documented build environments; and independent rebuilders that compare results.
 
-Ephemeral, hermetic and reproducible builds are three distinct properties, each answering a different threat, as the table compares.
+**Why it is needed.** Provenance and signatures prove who built an artefact and how, but not that the build
+was not compromised. An independent rebuild that produces the same bytes does.
+
+Ephemeral, hermetic and reproducible builds are three distinct properties, each answering a different threat, as Table 13.1 compares.
 
 | Property | Means | Protects against | Main technique |
 | :--- | :--- | :--- | :--- |
@@ -106,9 +109,6 @@ Ephemeral, hermetic and reproducible builds are three distinct properties, each 
 | Reproducible | The same inputs give the same output, bit for bit | A compromised builder going unnoticed | Removing non-determinism, independent rebuilders |
 
 : Ephemeral, hermetic and reproducible builds compared
-
-**Why it is needed.** Provenance and signatures prove who built an artefact and how, but not that the build
-was not compromised. An independent rebuild that produces the same bytes does.
 
 The Reproducible Builds project has driven this practice in open source distributions, where a large share
 of packages can now be rebuilt bit for bit. For an organization's own services, full reproducibility is
@@ -613,7 +613,10 @@ registry; verification in deployment pipelines before rollout; admission control
 such as a Kubernetes admission controller, that rejects non-compliant workloads; and verification by
 customers or devices for distributed artefacts.
 
-Each verification point stops a different path for an unverified artefact, as the table shows.
+**Why it is needed.** If verification happens only in the deployment pipeline, anyone who can deploy directly
+to the platform bypasses it.
+
+Each verification point stops a different path for an unverified artefact, as Table 13.2 shows.
 
 | Point | Who verifies | What it stops |
 | :--- | :--- | :--- |
@@ -623,9 +626,6 @@ Each verification point stops a different path for an unverified artefact, as th
 | Customer or device | The receiving system | Tampered artefacts in distribution |
 
 : Where artefacts are verified and what each point stops
-
-**Why it is needed.** If verification happens only in the deployment pipeline, anyone who can deploy directly
-to the platform bypasses it.
 
 Admission control in the runtime platform is the strongest point, because it applies to every workload
 regardless of how it was deployed: through the pipeline, by an operator with cluster access, or by an

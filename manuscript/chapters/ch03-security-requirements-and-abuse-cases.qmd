@@ -77,7 +77,10 @@ protection by design and by default; the [Cyber Resilience Act]{source=eu-regula
 NIS2 obligations where the organization is an essential or important entity; and security clauses in
 contracts with partners, marketplaces and payment providers.
 
-Each external source of requirements applies to a different scope of software, as the table summarizes.
+**Why it is needed.** Regulatory requirements carry penalties and can stop a product from being sold.
+They must be identified before design, not discovered in an audit.
+
+Each external source of requirements applies to a different scope of software, as Table 3.1 summarizes.
 
 | Source | Applies to | Typical requirements |
 | :--- | :--- | :--- |
@@ -88,9 +91,6 @@ Each external source of requirements applies to a different scope of software, a
 | Contracts | Integrations with partners, marketplaces and payment providers | Security clauses agreed with each party |
 
 : External sources of security requirements and what they apply to
-
-**Why it is needed.** Regulatory requirements carry penalties and can stop a product from being sold.
-They must be identified before design, not discovered in an audit.
 
 Regulatory requirements are rarely written in engineering terms. PCI DSS Requirement 6, for example,
 asks that bespoke and custom software be developed securely and that public-facing web applications be
@@ -386,7 +386,10 @@ credential-stuffing operators using leaked passwords; scalper bots buying limite
 scraping prices; malicious or compromised partners; insiders with legitimate access; and
 opportunistic attackers scanning for known vulnerabilities.
 
-Each persona has its own goal and capability, so each suggests different abuse cases, as the table shows.
+**Why it is needed.** Abuse cases written without personas tend to be either trivial or fantastical.
+Personas anchor them in what actually happens.
+
+Each persona has its own goal and capability, so each suggests different abuse cases, as Table 3.3 shows.
 
 | Persona | Goal | Typical method |
 | :--- | :--- | :--- |
@@ -399,9 +402,6 @@ Each persona has its own goal and capability, so each suggests different abuse c
 | Opportunistic attacker | Any exploitable system | Scanning for known vulnerabilities |
 
 : Attacker personas, their goals and their methods
-
-**Why it is needed.** Abuse cases written without personas tend to be either trivial or fantastical.
-Personas anchor them in what actually happens.
 
 Personas should be maintained centrally, with input from fraud, security operations and threat
 intelligence, and refreshed when attacks change. The [*Detection and Incident Response Handbook*]({DIR:3.3})
